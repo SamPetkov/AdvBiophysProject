@@ -1,0 +1,294 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,graphicx,booktabs,tabularx,array}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr,enumitem,hyperref,titlesec,float,needspace,etoolbox}
+\definecolor{oiBlue}{HTML}{0072B2}
+\definecolor{oiOrange}{HTML}{E69F00}
+\definecolor{oiGreen}{HTML}{009E73}
+\definecolor{oiRed}{HTML}{D55E00}
+\definecolor{oiPurple}{HTML}{CC79A7}
+\definecolor{ink}{HTML}{182733}
+\definecolor{muted}{HTML}{58636B}
+\hypersetup{colorlinks=true,linkcolor=oiBlue,urlcolor=oiBlue,citecolor=oiBlue,pdftitle={A replication fork as a moving probe of chromosome mechanics},pdfauthor={Samuil Vladimirov Petkov}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily AdvBiophysProject}
+\fancyhead[R]{\small\sffamily Research synthesis \textbar\ 24 October 2026}
+\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\section}{\Large\sffamily\bfseries\color{ink}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{oiBlue}}{\thesubsection}{.6em}{}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlist{nosep,leftmargin=*}\renewcommand{\arraystretch}{1.2}
+\newcommand{\status}[1]{\par\smallskip{\small\sffamily\color{oiBlue}\textbf{Evidence status.} #1}\par\smallskip}
+\newcommand{\fig}[3]{\begin{figure}[H]\centering\includegraphics[width=\linewidth]{../figures/#1.pdf}\caption{#2}\label{#3}\end{figure}}
+\newcommand{\R}{\mathbb R}
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\preto{\section}{\Needspace{8\baselineskip}}
+\preto{\subsection}{\Needspace{6\baselineskip}}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\color{oiBlue}\large ADVANCED BIOPHYSICS \quad / \quad RESEARCH SYNTHESIS}\par
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{29}{34}\selectfont A replication fork as a moving probe of chromosome mechanics}\par
+\vspace{5mm}
+{\Large\sffamily NAP turnover, torsional feedback and what structural inference can identify}\par
+\vspace{7mm}
+{\large Samuil Vladimirov Petkov}\par
+M2 ICFP, \'{E}cole normale sup\'{e}rieure--PSL\par
+24 October 2026\par
+\vspace{7mm}
+\section*{What this report establishes}
+The completed calculations support three conditional conclusions. First, a recovery-limited wake and a transport/removal-limited load ahead of a fork predict opposite speed dependences when their other parameters are held fixed. The ahead-load trend survives a controlled speed sweep and refinement of the existing coupled model. Second, shortening a DNA-like chain while increasing its stiffness can reverse the sign of its mean-distance response with segment scale. Third, a simple negative-feedback model has one stable local steady state but can still produce a non-monotonic assumed mechanical readout.
+
+These are analytical results and illustrative numerical mechanism tests. They are \textbf{not fits to Harju's inferred profiles}, not proof that a particular NAP causes the chromosome response, and not a completed topology-resolving chromosome simulation.
+
+\section*{The source paper in one minute}
+Harju and colleagues combine time-course Hi-C and origin-separation microscopy to infer ensembles of partially replicated \emph{Caulobacter} chromosomes. Their construction accounts for growth, replication connectivity and contacts within and between copies. Independent tagged-locus microscopy tests the resulting organization. Origin pulling and loop extrusion explain global features, but not the inferred extension behind and compaction ahead of replication forks. The authors propose NAP eviction/recovery and supercoiling; their final polymer model implements the local consequences through prescribed spring changes rather than explicit binding and topology dynamics \cite{Harju,HarjuSI}.
+
+\vfill
+{\small\color{muted}Source scope: the supplied main text posted 8 April 2025 and its supplement. No reconciliation with a later preprint version is claimed. The 2026 GapR mechanics study is identified as external context, not evidence available to that supplied version.}
+\newpage
+\section{What the paper does well---and what remains open}
+\subsection{Strengths}
+The contact statistic counts both cis and trans contributions after replication; the method does not simply convert each contact count into a distance. Cell geometry, chromosome connectivity and measured origin separation constrain the phase space and ensemble. Validation uses tagged loci not used as origin constraints and considers the microscopy resolution limit. Full, Hi-C-only and origin-only ensembles provide meaningful ablations. The local fork pattern is retained across several segment scales \cite[Model; Figs.~1--4]{Harju}\cite[Sections~5 and 7; Figs.~S10--S12]{HarjuSI}.
+
+\subsection{Limits of interpretation}
+\textbf{Ensembles are not trajectories.} Each time point has its own effective energies. An equilibrium-like probability law used for inference does not identify single-cell kinetics or physical interaction forces \cite[Imposing Hi-C constraints]{Harju}.
+
+\textbf{A selected distribution is not an identifiability theorem.} Maximum entropy selects one distribution on a specified phase space. It does not prove that every measurement-compatible distribution gives the same unmeasured geometry.
+
+\textbf{Mechanistic plausibility is not causal identification.} The final deformation profile is motivated by the inferred pattern. The paper explicitly states that the coarse-graining does not resolve NAP binding or supercoiling, and the supplementary MD permits strand passing \cite[pp.~8, 11]{Harju}\cite[Section~6.1]{HarjuSI}.
+
+\textbf{Relaxation estimates need uncertainty analysis.} The supplement fits exponentials with a constant using at least four post-replication points. Growing-exponential fits appear for some wider windows and are excluded from mean decay-time statistics. This is disclosed by the authors; it motivates model and uncertainty checks rather than a charge of selective reporting \cite[Section~7.1, Fig.~S12 and Table~S2]{HarjuSI}.
+
+\textbf{The pattern and its recovery have different robustness.} Hi-C-only inference retains extension behind and compaction ahead, but the near-origin recovery differs from the full model. The origin-only model lacks most of the fork pattern \cite[Section~7.3]{HarjuSI}.
+
+\subsection{Keep the observables distinct}
+The structural quantity is
+\begin{equation}
+ d_n(i)=|\mathbf r_{i+n}-\mathbf r_{i-n}|,\qquad
+ E_n(i,t)=\frac{\langle d_n(i)\rangle_t}{\langle d_n(i)\rangle_0}-1.
+ \label{eq:observable}
+\end{equation}
+The main paper uses a half-span of 20~kb, hence a 40-kb segment between endpoints. A later genomic averaging interval is a different scale. In particular, a 50--100-kb interval used to average extension ahead of the fork is \emph{not} an independently fitted exponential decay length \cite[Eqs.~3--4, Fig.~4D]{Harju}.
+
+Occupancy, load, radius of gyration, RMS distance and mean end-to-end distance are distinct. All kinetic outputs below remain labelled as occupancy or load. Our filtered extension proxy is not Eq.~\eqref{eq:observable}.
+\section{A conservative model that can be audited}
+\status{Existing coupled pilot, read against repository source and tested again in this release. Parameters remain illustrative.}
+Let $S_i$ be binding-site capacity, $B_i$ bound protein, $V$ the effective free-pool volume, and $c$ a globally mixed free-protein concentration. Total protein is
+\begin{equation}
+ N=Vc+\sum_iB_i.
+\end{equation}
+The reaction law is
+\begin{equation}
+ \dot B_i=k_{\mathrm{on}}c\,e^{\gamma s_i}(S_i-B_i)-k_{\mathrm{off}}B_i.
+\end{equation}
+At fork passage, $S_i$ doubles and an eviction fraction $\epsilon$ of bound protein returns to the free pool. Therefore
+\begin{equation}
+ S_i^+=2S_i^-,\quad B_i^+=(1-\epsilon)B_i^- ,\quad
+ \theta_i^+=\frac{1-\epsilon}{2}\theta_i^-.
+\end{equation}
+No protein is created by site doubling. Any supply is declared separately. This globally mixed variant is not a silent replacement of the older local-exchange Part~6 model.
+
+An effective nonnegative load is injected at the moving boundary and transported and removed ahead of it:
+\begin{equation}
+ \partial_t s=D_s\partial_x^2s-(k_0+k_G\theta)s,
+\end{equation}
+with source flux at the first unreplicated compartment. The existing model clears load when the fork crosses a compartment and records that loss separately. It does not identify the load with linking number, twist, writhe or absolute superhelical density.
+
+The declared readout is a linear response filter,
+\begin{equation}
+ \tau_m\dot e+e=A(1-\theta/\theta_0)-Bs.
+\end{equation}
+It is useful for sensitivity analysis, but $A,B$ are uncalibrated and $e$ is not a prediction of $E_n$.
+
+\fig{occupancy_controls}{The coupled pilot can enrich sites ahead of the fork relative to unreplicated background without restoring their initial occupancy. This is an occupancy effect, not a strain measurement.}{fig:occupancy}
+\section{Direction A: use fork speed to discriminate mechanisms}
+\status{Analytical reduced-model result and a completed coupled-model sweep.}
+\subsection{Two distinct length scales}
+For a deficit that recovers locally after passage, $\dot u=-u/\tau$, a fork at $x=v_ft$ gives
+\begin{equation}
+ u(x,t)=u_0\exp\left[-\frac{v_ft-x}{v_f\tau}\right],\qquad
+ \ell_{\mathrm{recovery}}=v_f\tau.
+\end{equation}
+Harju already uses speed times relaxation time; that relation alone is not our novelty claim. A separate diffusing and removing load, stationary in $\xi=x-v_ft>0$, satisfies
+\begin{equation}
+ D_s s''+v_fs'-\kappa s=0.
+\end{equation}
+The decaying root yields
+\begin{equation}
+ \boxed{\ell_{\mathrm{ahead}}=
+ \frac{2D_s}{v_f+\sqrt{v_f^2+4D_s\kappa}}.}
+ \label{eq:length}
+\end{equation}
+Holding $D_s,\kappa,\tau$ fixed, increasing speed lengthens recovery behind but shortens the load profile ahead. A single ahead length identifies only $D_s=v_f\ell+\kappa\ell^2$, not $D_s$ and $\kappa$ separately.
+
+\fig{speed_discrimination}{Opposite speed trends arise for distinct physical fields. They are not the two tails of a single fitted load profile. Source width, topological barriers and parameter covariation are omitted from this reduced calculation.}{fig:scaling}
+\subsection{Does the ahead trend survive the coupled pilot?}
+The source model was run at 13, 26 and 52~kb/min. Comparisons use the same replicated length, 1,053~kb, not the same elapsed time. Injection is proportional to speed, holding injected load per replicated kilobase fixed. An exponential is fitted to simulated load 25--200~kb ahead.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$v_f$ (kb/min)&Full model (kb)&Refined model (kb)&No feedback (kb)\\
+\midrule
+13&65.443&65.383&90.733\\
+26&50.012&49.909&62.332\\
+52&32.880&32.616&36.570\\
+\bottomrule
+\end{tabular}
+\end{center}
+The base calculation uses 405 compartments and $\Delta t=0.025$~min; refinement uses 810 and 0.0125~min. The maximum relative change in the fitted full-model decay length is below 0.81\%. This is a numerical check of the tested examples, not a biological uncertainty interval.
+
+\fig{coupled_speed_dependence}{The coupled pilot preserves the narrowing of the ahead-load profile with speed. Removing occupancy-dependent removal broadens it. Refined full-model values are shown as open diamonds.}{fig:speed}
+
+\textbf{A discriminating experiment.} Change fork speed while independently monitoring changes in protein abundance, stress removal and cell state. Test widths of an independently justified structural or torsional observable. The six wild-type time points alone are not such an intervention. A geometric width cannot be interpreted using Eq.~\eqref{eq:length} until its response to load is established.
+\section{Direction B: derive occupancy-to-geometry mechanics}
+\status{A free-chain control sampled directly; not a confined chromosome simulation.}
+The external 2026 GapR study reports increased bending and twist stiffness alongside modest contour shortening. Its persistence-length range of approximately 40--70~nm motivates the illustrative stiffness change; it does not calibrate an in-vivo chromosome spring \cite{Wei}.
+
+For an ideal force-free worm-like chain, tangent correlations give
+\begin{equation}
+ \langle R^2\rangle=2\ell_pL-2\ell_p^2(1-e^{-L/\ell_p}).
+\end{equation}
+We do not substitute $\sqrt{\langle R^2\rangle}$ for $\langle |R|\rangle$. The limiting mean-distance ratios, when binding multiplies contour by $q$ and persistence by $p$, are
+\begin{equation}
+ \frac{\langle |R|\rangle_{\rm bound}}{\langle |R|\rangle_{\rm bare}}
+ \longrightarrow q\quad(L\ll\ell_p),\qquad
+ \longrightarrow\sqrt{pq}\quad(L\gg\ell_p).
+\end{equation}
+Thus $q<1<pq$ permits a change of sign with scale.
+
+\fig{mechanical_scale_dependence}{Direct estimates of mean end-to-end distance from 16,000 paired discrete persistent chains. The assumed 10\% shortening is hypothetical, not a measured value imported from Wei et al. Error bars are twice the paired Monte Carlo standard error.}{fig:mechanics}
+
+At bare contour length 40~nm the ratio is 0.96880; at 1,600~nm it is 1.23951. Second moments agree with the exact discrete-chain expectation within 2.77 Monte Carlo standard errors at all saved checkpoints. This tests sampling, not biological realism. The absent effects---confinement, bridges, self-avoidance, applied tension and torsion---may change the response. A targeted polymer calculation should add these separately and measure Eq.~\eqref{eq:observable}.
+\section{Direction C: feedback has mathematical restrictions}
+\status{An analytical statement for a two-dimensional local model, plus numerical checks; not a theorem for the spatial model.}
+Consider
+\begin{align}
+ \dot\theta&=a(n-\theta)(1-\theta)e^{\gamma s}-b\theta=f(\theta,s),\\
+ \dot s&=j-(k_0+k_G\theta)s=g(\theta,s),
+\end{align}
+where $a,b,j,k_0>0$, $\gamma,k_G\geq0$ and $n>0$. The domain $0\leq\theta\leq\min(n,1)$, $s\geq0$ is invariant and the load is bounded above by a scalar comparison equation.
+
+At equilibrium $s=j/(k_0+k_G\theta)$. Substitution into $f=0$ gives a strictly decreasing function: the nonnegative factor $(n-\theta)(1-\theta)$ decreases, the exponential does not increase and $-b\theta$ decreases strictly. Endpoint signs imply exactly one interior equilibrium.
+
+Throughout the interior, $f_\theta<0$, $f_s\geq0$, $g_\theta\leq0$ and $g_s<0$. The Jacobian therefore has negative trace and positive determinant, so the equilibrium is linearly stable. Negative divergence excludes periodic orbits by Bendixson's criterion. This instantaneous local model cannot produce bistability or a sustained periodic orbit. Delays, cooperative alternatives and spatial instabilities are separate questions.
+
+An assumed compaction readout $C=A\theta+Bs$, $A,B>0$, nevertheless satisfies
+\begin{equation}
+ \frac{dC_*}{d\theta}=A-\frac{Bjk_G}{(k_0+k_G\theta)^2}.
+\end{equation}
+A minimum exists at $[\sqrt{Bjk_G/A}-k_0]/k_G$ when this lies in the allowable interval. The example gives 0.3080127. All 100 scanned local fixed points were stable; two independent Radau integrations at one total protein level converged to the root-solved equilibrium.
+
+\fig{feedback_dose_response}{A non-monotonic assumed readout does not require bistability. Direct binding and load removal compete. No experimental dose-response fit has been performed.}{fig:feedback}
+\subsection{The mechanical sign is still conditional}
+With the full kinetic history fixed, vary only $B/A$ in the declared response filter. The same occupancy and load trajectories can then produce extension on both sides, opposite signs, or compaction on both sides.
+
+\fig{mechanical_sign_sensitivity}{The highlighted interval yields the desired opposite proxy signs in this example. It is a range of unmeasured readout coefficients, not a biologically identified parameter region.}{fig:sign}
+
+\textbf{What would improve the argument?} Independently constrain at least one occupancy-to-geometry relation, the sign of the load contribution and protein supply. Then reserve a scale or condition from calibration. A model that freely changes mechanical gains for each profile has not explained those profiles.
+
+\section{Direction D: positive excess is not signed topology}
+Our load variable is nonnegative and represents an excess. It omits the negatively supercoiled baseline discussed by Harju \cite[Positive supercoiling could cause compaction ahead of replication forks]{Harju}. For the deliberately schematic constitutive choice $C\propto\sigma^2$ and $\sigma_0<0$,
+\begin{equation}
+ \Delta C\propto(\sigma_0+\delta)^2-\sigma_0^2
+ =\delta(2\sigma_0+\delta).
+\end{equation}
+A positive increment decreases compaction for $0<\delta<2|\sigma_0|$. This is a logical counterexample to a monotonic excess-to-compaction rule, not a realistic chromosome law. A physical extension would distinguish excess torsion, relaxed linking number, twist and writhe, and test buckling, barriers and baseline dependence.
+\fig{signed_topology}{The signed toy model illustrates why absolute state matters. The highlighted interval has less assumed compaction than the initial state despite a positive increment.}{fig:signed}
+
+\section{Direction E: what do the observations identify?}
+\status{Exact toy diagnostics; not yet applied to sampled Harju chromosome configurations.}
+For measured statistics $F$ and geometric statistic $G$, perturb an interior exponential-family distribution by $hG$ and readjust multipliers to keep $\langle F\rangle$ fixed. Differentiating expectations gives
+\begin{equation}
+ \left.\frac{d\langle G\rangle}{dh}\right|_{\langle F\rangle}
+ =\operatorname{Var}(G)-\operatorname{Cov}(G,F)
+ \operatorname{Cov}(F,F)^+\operatorname{Cov}(F,G)\geq0.
+ \label{eq:residual}
+\end{equation}
+The pseudoinverse handles redundant features. The result is a residual variance, a local sensitivity rather than a global range over all configurations. To apply it requires sampled configurations, careful feature reduction and covariance estimation. Processed means alone are insufficient.
+
+A three-state example has distances $(1,2,10)$ with $P(R=1)=0.2$. Its admissible mean distances span $[1.8,8.2]$; the MaxEnt distribution $(0.2,0.4,0.4)$ has mean 5. Its constrained susceptibility is 12.8, matched by a central finite difference. These numbers illustrate an inverse problem; they are not error bars on Harju's results.
+\fig{inference_constraint_example}{The contact constraint stays unchanged along this toy family while geometry varies. The maximum-entropy selection is one point in that family.}{fig:inverse}
+
+\subsection{A second ambiguity: the two clocks}
+Let $u(0)=1$, $e(0)=0$ and
+\begin{equation}
+ \dot u=-u/\tau_b,\qquad\tau_m\dot e+e=Au.
+\end{equation}
+For unequal positive times,
+\begin{equation}
+ e(t)=\frac{A\tau_b}{\tau_b-\tau_m}
+ \left(e^{-t/\tau_b}-e^{-t/\tau_m}\right).
+\end{equation}
+The transformation $(\tau_b,\tau_m,A)\mapsto(\tau_m,\tau_b,A\tau_b/\tau_m)$ leaves the full curve unchanged. The equal-time limit is $A(t/\tau)e^{-t/\tau}$. Under this model, more geometric observations cannot remove the exact rate-label symmetry; occupancy measurements can identify which rate is binding. Other initial conditions or readout assumptions require their own analysis.
+
+\textbf{Source connection.} Harju already discusses conformational changes after rebinding. Our contribution is the explicit identifiability calculation, not mentioning that mechanical rearrangement may be slow \cite[pp.~7--8]{Harju}.
+\fig{two_clock_identifiability}{Overlapping curves are an exact consequence of the stated model, not a low-resolution numerical accident.}{fig:clocks}
+
+\section{Direction F: local deformation and sister separation}
+Harju's full mechanistic example shows smaller separation of newly replicated regions after adding extension \cite[Fig.~5]{Harju}. That observation is not ours. It does not follow generically from ``softening''.
+
+For a Gaussian chain from a fixed fork at 0 to a pole at $L$, with link compliances $c_i=1/k_i$, conditioning on the endpoint gives
+\begin{equation}
+ \langle x_j\rangle=L\frac{\sum_{i\leq j}c_i}{\sum_{i\leq N}c_i}.
+\end{equation}
+For symmetric daughters, multiplying the $m$ links nearest the fork by $q$ yields, for $j\leq m$,
+\begin{equation}
+ \langle x_j^{(+)}\rangle-\langle x_j^{(-)}\rangle
+ =\frac{2Lqj}{qm+N-m},
+\end{equation}
+which increases with $q$ when $m<N$. This is separation of conditional means, not the mean norm of a stochastic inter-sister distance. The toy model omits excluded volume, confinement, contour changes and fork motion; it therefore does not refute the chromosome simulation. It gives a controlled MD question: which missing ingredient reverses the sign?
+\fig{sister_separation_control}{A fixed-end Gaussian-chain calculation supplies a counterexample to a generic softening-to-smaller-separation claim. It is not a simulation of the complete bacterial chromosome.}{fig:sisters}
+
+\section{Steering the project and selecting the presentation}
+The strongest current synthesis is \textbf{moving-fork scaling plus a mechanically explicit readout}. Scaling provides a discriminating prediction; mechanics determines whether the predicted field is comparable to the data. Coupled feedback and signed topology test assumptions of that synthesis. The inference programme is independently valuable once configurations are available; the local-to-global branch provides a precise role for targeted polymer simulation.
+
+All worthwhile branches remain part of the project. This release does not implement a transcription association study, a full configuration-ensemble robustness analysis, a maximum-caliber model or topology-resolving MD. These are retained as questions, not reported as finished results.
+
+\subsection{Eight-minute story}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{r X r}
+\toprule
+Slide&Main message&Seconds\\\midrule
+1&Harju: structural inference is stronger than molecular identification.&60\\
+2&Recovery and transport/removal predict opposing speed trends.&70\\
+3&The coupled pilot preserves the ahead-load trend under refinement.&85\\
+4&Binding can reverse the sign of mean extension with segment scale.&90\\
+5&The geometric signs remain conditional on the mechanical readout.&80\\
+6&Joint occupancy/geometry and a controlled speed change discriminate mechanisms.&60\\
+7&Two results, explicit limits, one focused next comparison.&35\\\midrule
+&Total&480\\\bottomrule
+\end{tabularx}\end{center}
+
+Derivations, source audit, feedback, clocks, signed topology and segregation belong in backup. If later work changes which result is strongest, the talk should change rather than defend this provisional ordering.
+\section{Reply to Rapha\"el and reproducibility record}
+\subsection{Draft reply---not sent}
+I agree that we should first understand and reproduce the NAP model rather than treat the AI document as established. We now have a self-contained implementation with conservation checks and controls. The key correction is that it predicts occupancy, not directly chromosome extension; we cannot yet say it works qualitatively but fails quantitatively for the deformation.
+
+Adding torsional effects is a good direction, but we should test the qualitative signs rather than build them in. Binding changes stiffness as well as contour length, and NAP-dependent load removal can oppose direct compaction. The useful comparisons are the uncoupled model, affinity-only coupling and full feedback, followed by a justified mechanical readout. Fork-speed dependence gives another way to distinguish mechanisms.
+
+For MD, I would give it a specific task: test the occupancy-to-geometry relation, or identify which ingredients make local extension reduce sister separation. A controlled segment simulation may suffice. We can investigate the broader branches for the paper, then choose the strongest supported result for the talk, with only one minute on Harju.
+
+\subsection{What was checked in this release}
+The six coupled-model unit tests passed again. The 16,000-chain sampling, the reduced-model calculations, six speed-sweep cases and three refined speed cases were rerun. All retained CSV/JSON numerical outputs matched their pre-style SHA-256 hashes: the visual redesign did not change the recorded data. Numerical conservation, positivity and refinement are implementation checks, not biological validation.
+
+The unchanged source model has Git blob \texttt{864cab210248bb6fc2f7a66ddfbb2d02fc9ccb8b}. The repository was read at commit \texttt{6b90e60db9e8677fca458bade1b148d2a7247058}. The new numerical figures use the Okabe--Ito palette with redundant markers/line styles and vector exports \cite{OkabeIto}.
+
+\subsection{Remaining data boundary}
+The first structural comparison requires \texttt{Stats/MaxEnt/Full\_MaxEnt\_correct\_oridist\_fast.h5} from the authors' analysis repository. Binary retrieval failed in this environment. It has \emph{not} been silently replaced with digitized or synthetic values. No quantitative fit to the Harju profiles has been performed. Means permit preliminary comparisons; configuration samples are needed for Eq.~\eqref{eq:residual}, and neither provides experimental Hi-C uncertainty by itself.
+
+\subsection{Rebuild}
+From the release directory, run \texttt{python render\_figures.py}. Full numerical regeneration is documented in \texttt{README.md}. Run \texttt{pdflatex report.tex} in \texttt{paper/} twice; the editable presentation is generated by \texttt{node presentation/build\_deck.js}. Saved tables, source code, tests, figures and checksums accompany the report.
+
+\clearpage
+\begin{thebibliography}{9}\small
+\bibitem{Harju} J. Harju et al., \emph{Learning the dynamic organization of a replicating bacterial chromosome from time-course Hi-C data}. Supplied bioRxiv main text, version posted 8 April 2025. DOI: \href{https://doi.org/10.1101/2025.04.03.647011}{10.1101/2025.04.03.647011}.
+\bibitem{HarjuSI} J. Harju et al., supplied supplementary information to the above: Sections 2, 5--7; Figs. S10--S15; Table S2.
+\bibitem{Wei} X. Wei, L. M. Kwiatkowski, R. Kawamura, J. F. Marko and M. S. Guo, \emph{GapR stiffens AT-rich and overtwisted DNA leading to differential effects on transcription based on gene context}. Nucleic Acids Research 54, gkag729 (2026). DOI: \href{https://doi.org/10.1093/nar/gkag729}{10.1093/nar/gkag729}. External experimental motivation; the hypothetical 10\% shortening here is not an estimate from that paper.
+\bibitem{Arias} R. Arias-Cartin et al., \emph{Replication fork passage drives asymmetric dynamics of a critical nucleoid-associated protein in Caulobacter}. EMBO J. 36, 301--318 (2017). DOI: 10.15252/embj.201695513. Additional reading cited by Harju; not used to calibrate a rate here.
+\bibitem{Guo} M. S. Guo et al., \emph{A bacterial chromosome structuring protein binds overtwisted DNA to stimulate type II topoisomerases and enable DNA replication}. Cell 175, 583--597.e23 (2018). DOI: 10.1016/j.cell.2018.08.029. Additional reading cited by Harju; not used to calibrate a rate here.
+\bibitem{OkabeIto} M. Okabe and K. Ito, \emph{Color Universal Design: how to make figures and presentations friendly to colorblind people}. \url{https://jfly.uni-koeln.de/color/}.
+\end{thebibliography}
+\end{document}

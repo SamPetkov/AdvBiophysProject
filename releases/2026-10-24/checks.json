@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-24",
+  "source_repository_commit": "6b90e60db9e8677fca458bade1b148d2a7247058",
+  "coupled_model_git_blob": "864cab210248bb6fc2f7a66ddfbb2d02fc9ccb8b",
+  "unit_tests_passed": 6,
+  "speed_sweep_cases_rerun": 6,
+  "refined_speed_cases_rerun": 3,
+  "paired_chain_samples": 16000,
+  "random_seed": 241026,
+  "pilot_32_case_grid": "retained; not rerun in this styling pass",
+  "numerical_outputs": "matched retained pre-style hashes",
+  "figures": 10,
+  "figure_formats": ["png", "pdf", "svg"],
+  "report_pages": 15,
+  "slides": 15,
+  "main_slide_seconds": [60,70,85,90,80,60,35],
+  "backup_slides": 8,
+  "palette": "Okabe-Ito",
+  "python": "3.13.5",
+  "packages": {"numpy":"2.3.5", "scipy":"1.17.0", "pandas":"2.2.3", "matplotlib":"3.10.8", "PyMuPDF":"1.26.7"},
+  "not_claimed": ["biological fit", "experimental parameter calibration", "full chromosome topology simulation", "hosted CI success", "new uncertainty bounds on Harju ensembles"],
+  "visual_qa": "All 15 report pages and all 15 slides rendered and inspected; source figure credited."
+}
