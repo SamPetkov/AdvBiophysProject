@@ -12,11 +12,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install dependencies
-        run: pip install -r analysis/nap_binding_checked/requirements.txt
+      - name: Install Python dependencies
+        run: |
+          pip install -r analysis/nap_binding_checked/requirements.txt
+          pip install -r analysis/steering/requirements.txt
       - name: Reproduce Part 6 audit
         run: python analysis/nap_binding_checked/run_part6_audit.py
       - name: Reproduce reduced later modules
         run: python analysis/nap_binding_checked/check_newer_modules.py
       - name: Test coupled moving-front pilot
         run: python -m unittest discover -s analysis/coupled_front -v
+      - name: Test final dark-release calculations
+        run: python analysis/steering/test_release.py
+      - name: Regenerate dark figure assets
+        run: python analysis/steering/make_dark_chart_assets.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Rebuild dark presentation
+        run: |
+          cd presentation
+          npm install
+          node build_dark_deck.js
