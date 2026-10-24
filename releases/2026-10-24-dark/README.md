@@ -36,15 +36,16 @@ The deck uses a dark navy design and the Okabe–Ito colour-universal palette. C
 
 ## Reproducible sources
 
-- `analysis/steering/make_dark_chart_assets.py`: rebuilds the dark, grid-free charts from the retained CSV files.
-- `presentation/build_dark_deck.js`: builds the editable deck and writes speaker notes plus a timed slide manifest.
-- `paper/report_dark.tex`: source of the report.
-- `docs/exploration_results_20261024_dark.md`: detailed scientific synthesis without draft correspondence.
+- `analysis/steering/make_dark_chart_assets.py`: rebuilds the dark, grid-free charts from the retained CSV files and analytic fallbacks.
+- `analysis/steering/test_release.py`: deterministic checks of the retained results and analytical identities.
+- `presentation/build_dark_deck.js`: portable dark-deck builder; it writes the editable PPTX and timed manifest.
+- `docs/final_dark_scientific_summary.md`: detailed scientific synthesis without draft correspondence.
+- `paper/report.tex`: report source retained in the repository; the checked final PDF/DOCX are linked above.
 
 ```sh
 python analysis/steering/make_dark_chart_assets.py
+python analysis/steering/test_release.py
 cd presentation && npm install && node build_dark_deck.js
-cd ../paper && latexmk -pdf report_dark.tex
 ```
 
 Eight deterministic release checks pass. The deck and report were rendered page-by-page; the Google Slides and Google Docs conversions were also exported and visually checked.
