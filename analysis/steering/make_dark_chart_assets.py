@@ -4,6 +4,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from scipy.optimize import brentq
 
 HERE=Path(__file__).resolve().parent
 DATA=HERE/'results'
@@ -63,7 +64,6 @@ def save(fig,name):
     fig.savefig(OUT/f'{name}.pdf',bbox_inches='tight',pad_inches=.08)
     plt.close(fig)
 
-# 01: exact speed scaling
 v=np.linspace(6.5,104,400);D=2000.;k=.3;tau=10.
 ell=2*D/(v+np.sqrt(v*v+4*D*k))
 fig,ax=base('Fork speed $v_f$ [kb min$^{-1}$]','Characteristic genomic length [kb]')
@@ -77,7 +77,6 @@ ax.annotate('narrower ahead profile',xy=(91,21),xytext=(43,48),color=C['blue'],f
             arrowprops=dict(arrowstyle='->',color=C['blue'],lw=1.6))
 save(fig,'01_opposing_speed_scalings_dark')
 
-# 02: coupled speed refinement
 d=pd.read_csv(DATA/'coupled_speed_sweep.csv'); fine=pd.read_csv(DATA/'speed_refinement.csv')
 fig,ax=base('Fork speed [kb min$^{-1}$]','Fitted ahead-load decay length [kb]')
 for kind,col,mark,ls,label in [('no_feedback','orange','s','--','Without load-removal feedback'),('full','blue','o','-','Full coupled model')]:
@@ -92,7 +91,6 @@ for _,r in d[d.variant=='full'].iterrows():
                 xytext=(5,-23),textcoords='offset points',color=C['blue'],fontsize=12)
 save(fig,'02_coupled_speed_refinement_dark')
 
-# 03: mechanical sign reversal
 d=pd.read_csv(DATA/'free_chain_mechanics.csv')
 fig,ax=base('Bare contour length [nm]','Bound / bare mean end-to-end distance')
 ax.axhline(1,color=C['muted'],lw=1.4,ls=':')
@@ -106,8 +104,18 @@ ax.text(150,1.263,'long-chain limit: $\\sqrt{pq}=1.255$',color=C['green'],fontsi
 ax.text(220,1.07,'larger-scale extension',color=C['blue'],fontsize=14)
 save(fig,'03_mechanical_sign_reversal_dark')
 
-# 04 feedback
-d=pd.read_csv(DATA/'feedback_titration.csv')
+feedback_file=DATA/'feedback_titration.csv'
+if feedback_file.exists():
+    d=pd.read_csv(feedback_file)
+else:
+    rows=[]
+    a,b,gamma,j,k0,kG=1.,1.,2.,.3,.1,.8
+    for n in np.geomspace(.015,12.,100):
+        load=lambda q:j/(k0+kG*q)
+        fun=lambda q:a*(n-q)*(1-q)*np.exp(gamma*load(q))-b*q
+        q=brentq(fun,0.,min(n,1.)); sv=load(q)
+        rows.append(dict(total_per_site=n,occupancy=q,load=sv,compaction_proxy=q+.5*sv))
+    d=pd.DataFrame(rows)
 fig,ax=base('Total protein per site [model units]','Compaction proxy [arbitrary units]')
 ax.plot(d.total_per_site,d.compaction_proxy,color=C['blue'],label='Total: $C=\\theta+0.5s$')
 ax.plot(d.total_per_site,d.occupancy,color=C['orange'],ls='--',label='Direct occupancy contribution')
@@ -119,8 +127,11 @@ ax.annotate('minimum without bistability',xy=(r.total_per_site,r.compaction_prox
 ax.set(xscale='log',xlim=(.012,15),ylim=(0,1.65));ax.legend(loc='upper right',fontsize=11)
 save(fig,'04_feedback_dose_response_dark')
 
-# 05 signed topology
-d=pd.read_csv(DATA/'signed_load_toy.csv');x=d.iloc[:,0].to_numpy();y=d.iloc[:,1].to_numpy()
+signed_file=DATA/'signed_load_toy.csv'
+if signed_file.exists():
+    d=pd.read_csv(signed_file);x=d.iloc[:,0].to_numpy();y=d.iloc[:,1].to_numpy()
+else:
+    x=np.linspace(0,3,301);y=x*(x-2)
 fig,ax=base(r'Positive increment $\delta/|\sigma_0|$','Change of compaction proxy [arbitrary units]')
 ax.axhline(0,color=C['muted'],lw=1.4,ls=':');ax.axvline(1,color=C['purple'],ls=':',lw=1.8)
 ax.fill_between(x,y,0,where=(y<0),color=C['blue'],alpha=.16)
@@ -130,7 +141,6 @@ ax.text(1.05,1.5,'zero absolute supercoiling',color=C['purple'],fontsize=12)
 ax.set(xlim=(0,3),ylim=(-1.22,3.3),xticks=[0,1,2,3])
 save(fig,'05_signed_topology_dark')
 
-# 06 contact geometry ambiguity
 p=np.linspace(0,.8,200)
 fig,ax=base(r'Probability of distant state, $P(R=10)$','Mean distance [toy units]')
 ax.plot(p,1.8+8*p,color=C['green']);ax.scatter([0,.8],[1.8,8.2],color=C['green'],marker='s',s=70)
@@ -141,7 +151,6 @@ ax.text(.02,1.35,'minimum 1.8',color=C['green'],fontsize=12);ax.text(.63,8.45,'m
 ax.set(xlim=(-.02,.84),ylim=(1,9.25),xticks=[0,.2,.4,.6,.8])
 save(fig,'06_contact_geometry_ambiguity_dark')
 
-# 07 two clocks
 age=np.linspace(0,60,401)
 def response(tb,tm,A):return A*tb/(tb-tm)*(np.exp(-age/tb)-np.exp(-age/tm))
 fig,ax=base('Time since fork passage [min]','Geometric response [arbitrary units]')
@@ -151,7 +160,6 @@ ax.set(xlim=(0,60),ylim=(0,.16));ax.legend(loc='upper right',fontsize=10.5)
 ax.text(27,.065,'the full curves coincide',color=C['white'],fontsize=14)
 save(fig,'07_two_clock_identifiability_dark')
 
-# 08 sister separation
 q=np.linspace(1,3,200);sep=2*q*10/(q*20+80);baseline=.2
 fig,ax=base('Near-fork link compliance multiplier','Mean sister separation / baseline')
 ax.plot(q,sep/baseline,color=C['purple'])
