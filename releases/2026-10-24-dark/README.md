@@ -13,7 +13,7 @@ This release contains only the scientific work and reproducibility materials. Dr
 - [Native Google Docs project report](https://docs.google.com/document/d/1HND6yvi8Kkv2y0zLcgpZ4-sJjdebQdxZ7r9keQ0MbnM/edit)
 - [Report PDF](https://drive.google.com/file/d/1YGaCGcg3TDGd8nN4Im2qMkhZLeMAc_hD/view)
 - [Dark figure booklet](https://drive.google.com/file/d/1Ap-xVtKCn-2_XqBZUt5pVfUvnIa2U_5J/view)
-- [Complete source/results bundle](https://drive.google.com/file/d/1E7b9cJx2aiHsH3bvNBXMbZ12VWdTE7EG/view)
+- [Complete source/results bundle](https://drive.google.com/file/d/16XOdwmbmXTthwGrB0J353uoApH4DwHP3/view)
 - [Drive release folder](https://drive.google.com/drive/folders/122NLEcluqKhIWKgzRdZmSuvUxOSiECfD)
 
 ## Presentation
@@ -48,7 +48,7 @@ python analysis/steering/test_release.py
 cd presentation && npm install && node build_dark_deck.js
 ```
 
-Eight deterministic release checks pass. The deck and report were rendered page-by-page; the Google Slides and Google Docs conversions were also exported and visually checked.
+Eight deterministic release checks pass locally. The deck and report were rendered page-by-page; the Google Slides and Google Docs conversions were also exported and visually checked. The repository's hosted Actions jobs currently fail before allocating any steps, so the release does not claim a hosted green CI run.
 
 ## Claim boundary
 
