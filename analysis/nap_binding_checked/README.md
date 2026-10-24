@@ -5,11 +5,17 @@ The original Google Drive files were not modified.
 
 ## Files and scope
 
-The two Part 6 source files are copied without modification from
-`Harju_Explorations_v2_2026-10-10.zip`, retrieved from the shared project folder.
-The source accompanying the 13 October report is copied as `source/newer_experiments.py`.
-Only its finite-state master equation and finite-pool feedback calculation were rerun
-here; the full chromosome MD, hybrid benchmark, and other modules were not rerun.
+The Part 6 implementations were ported from `Harju_Explorations_v2_2026-10-10.zip`,
+retrieved from the shared project folder. The GitHub port preserves the executable
+equations and logic used in the checked calculations; two large Python files were
+normalized only in comments/formatting during connector transfer and are therefore
+not claimed to be byte-for-byte archival copies. The exact checked bundle is retained
+separately in the project archive.
+
+The source accompanying the 13 October report is included as
+`source/newer_experiments.py`. Only its finite-state master equation and finite-pool
+feedback calculation were rerun here; the full chromosome MD, hybrid benchmark,
+and other modules were not rerun.
 
 Run the checks from a Python environment with requirements.txt installed:
 
