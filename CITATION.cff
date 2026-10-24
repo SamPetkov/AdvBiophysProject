@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the underlying Harju et al. preprint when using the analyses."
+title: "AdvBiophysProject: mechanistic analysis of a replicating bacterial chromosome"
+type: software
+authors:
+  - family-names: Petkov
+    given-names: Samuil Vladimirov
+version: 0.1.0
+date-released: 2026-10-24
+repository-code: "https://github.com/SamPetkov/AdvBiophysProject"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Learning the dynamic organization of a replicating bacterial chromosome from time-course Hi-C data"
+  authors:
+    - family-names: Harju
+      given-names: Janni
+    - family-names: Messelink
+      given-names: Joris J. B.
+    - family-names: Broedersz
+      given-names: Chase P.
+  year: 2025
+  doi: "10.1101/2025.04.03.647011"

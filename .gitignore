@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Generated numerical output outside tracked reference results
+analysis/**/scratch/
+analysis/**/tmp/
+analysis/nap_binding_checked/newer_checks/results/feedback_dose.csv
+analysis/nap_binding_checked/newer_checks/results/master_equation_curves.csv
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+paper/main.pdf
+presentation/slides.pdf
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
