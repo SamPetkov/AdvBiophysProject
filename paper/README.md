@@ -1,15 +1,18 @@
-# Manuscript draft
+# Implemented pilot report
 
-Build with:
+`main.tex` now reports the coupled-model pilot, not the earlier prospective scaffold.
+It is not a fitted biological paper. The compiled five-page report is in the dated
+Drive folder and distribution ZIP. Generate figures before compiling:
 
 ```bash
-latexmk -pdf main.tex
+python -m pip install -r analysis/coupled_front/requirements.txt
+python analysis/coupled_front/run_experiments.py
+cd paper
+pdflatex main.tex
+biber main
+pdflatex main.tex
+pdflatex main.tex
 ```
 
-The current manuscript is deliberately explicit about prospective versus completed results. Before circulation:
-
-1. add all contributors and affiliations;
-2. replace every `TODO` with a result or remove the claim;
-3. add a parameter-provenance table;
-4. archive exact figure-generation scripts;
-5. distinguish v1/v2 of the Harju preprint in the bibliography and text.
+Collaborator authorship remains to be agreed. New measurements, quantitative fitting,
+full MD and latest-version reconciliation are not claimed.

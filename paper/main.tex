@@ -1,100 +1,132 @@
 \documentclass[11pt]{article}
-\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage[a4paper,margin=2.3cm]{geometry}
 \usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
 \usepackage[backend=biber,style=numeric-comp,sorting=none]{biblatex}
 \addbibresource{references.bib}
 \usepackage[hidelinks]{hyperref}
-\usepackage{xcolor}
-
-\title{Coupled nucleoid-associated-protein redistribution and torsional stress around a moving bacterial replication fork\\\large Project manuscript draft}
-\author{Samuil Vladimirov Petkov \and collaborators to be added}
+\title{A conservative NAP--torsional-load model at a moving replication fork\\\large Implemented pilot and limits of its mechanical interpretation}
+\author{Samuil Vladimirov Petkov\\\small Working project note; collaborator authorship to be agreed}
 \date{24 October 2026}
-
-\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
-\newcommand{\En}{E_n}
-
 \begin{document}
 \maketitle
-
 \begin{abstract}
-Time-course Hi-C inference for replicating \emph{Caulobacter crescentus} suggests a local chromosome wake consisting of extension behind and compaction ahead of replication forks \parencite{harju2025dynamic}. The original mechanistic polymer model reproduces large-scale segregation using origin pulling and loop extrusion, but represents the local wake phenomenologically through prescribed spring changes. We audit a conservative nucleoid-associated-protein (NAP) redistribution model and show that it predicts protein occupancy rather than chromosome strain. We then formulate a minimal moving-front model coupling finite-pool binding to an effective torsional-load field. The project tests whether topology-dependent binding and occupancy-dependent load removal can localize the response ahead of the fork while retaining a depleted, relaxing wake behind it. This draft separates reproduced calculations, constitutive assumptions, and prospective predictions. \todo{Replace prospective language with final results after the bounded parameter study.}
+We implement a reduced model of finite-pool nucleoid-associated protein (NAP) binding coupled to an effective load generated ahead of a moving replication fork. The model tests a possible explanation of the fork-associated structural pattern inferred by Harju et al., rather than prescribing that pattern as a polymer deformation. Seven controls, a declared 32-case parameter grid, and discretization refinements distinguish localized occupancy enrichment from chromosome extension. Topology-sensitive affinity generates enrichment relative to unreplicated background; occupancy-dependent load removal weakens it. A separate, uncalibrated mechanical filter can produce opposite extension signs only in particular constitutive regimes. These computations establish conditional model behaviour, not a quantitative biological fit. The next necessary step is reproducing the authors' processed extension statistic and constraining the observation map.
 \end{abstract}
 
-\section{Biological and inference background}
-Harju \emph{et al.} infer time-dependent chromosome ensembles from synchronized Hi-C and microscopy data by maximum entropy. Their local observable is
+\section{The question and the observable}
+Harju et al. combine time-course Hi-C and microscopy to infer chromosome ensembles during replication \parencite{harju2025dynamic}. Their local extension is
 \begin{equation}
-\En(i,t)=\frac{\left\langle\lvert \mathbf r_{i+n}-\mathbf r_{i-n}\rvert\right\rangle_t}
-{\left\langle\lvert \mathbf r_{i+n}-\mathbf r_{i-n}\rvert\right\rangle_0}-1.
+E_n(i,t)=\frac{\langle |\mathbf r_{i+n}-\mathbf r_{i-n}|\rangle_t}{\langle |\mathbf r_{i+n}-\mathbf r_{i-n}|\rangle_0}-1.
 \end{equation}
-The inferred pattern is approximately a compacted region ahead of the fork and an extended wake behind it, with relaxation of order ten minutes \parencite{harju2025dynamic}. Origin pulling and loop extrusion do not generate this local sign pattern in the reported mechanistic simulations.
+The supplied main paper, dated 8 April 2025, reports extension behind and compaction ahead of replication forks (Fig. 4), which its origin-pulling and loop-extrusion models do not reproduce without additional local spring changes. The authors discuss replication-eviction and topology-sensitive binding, citing Arias-Cartin et al. and Guo et al. \parencite{ariascartin2017gapr,guo2018gapr}. We treat these as mechanistic motivations, not as numerical parameter calibrations. This pilot has not reconciled later paper versions.
 
-\section{Audit of the finite-pool NAP model}
-For compartment $i$, let $S_i$ be binding capacity, $B_i$ bound protein, and $F_i$ free protein. The checked reaction law is
+Our specific question is whether coupling can produce a localized occupancy response, and what further assumptions are needed to interpret it mechanically. We do not equate occupancy with $E_n$, and we do not implement explicit DNA supercoiling.
+
+\section{A self-contained reduced model}
+\subsection{Protein accounting and replication}
+A single genomic arm of length $L$ is partitioned into $n$ cells. Cell $i$ has site capacity $S_i$ and bound protein $B_i$. Free protein is globally mixed at concentration
 \begin{equation}
-R_i=k_{\mathrm{on}}\frac{F_i}{V_i}(S_i-B_i)-k_{\mathrm{off}}B_i.
+c=\frac{N-\sum_i B_i}{V},\qquad
+\dot B_i=k_{\rm on}c\,e^{\gamma s_i}(S_i-B_i)-k_{\rm off}B_i.
 \end{equation}
-With conservative exchange and explicit supply $P_i$,
+Here $N$ is total protein, $V$ is a fixed accessible volume, and $s_i$ is an effective load. Initially $S_i=1/n$, $B_i=\theta_0/n$, $c=1$, $V=\chi\theta_0$, and $N=V+\theta_0$. All protein amounts are normalized, not measured molecule counts. We choose $k_{\rm on}=\theta_0/\tau_b$ and $k_{\rm off}=(1-\theta_0)/\tau_b$. Thus $\tau_b$ is an occupancy-relaxation time at fixed $c=1$, not a residence or geometric-relaxation time.
+
+At fork passage,
 \begin{equation}
-\frac{d}{dt}\sum_i(B_i+F_i)=\sum_iP_i.
+S_i^+=2S_i^-,\quad B_i^+=(1-\epsilon)B_i^-,\quad
+N^+=N^-+\eta\theta_0S_i^-.
 \end{equation}
-At fork passage, the implemented reset is
+Evicted protein returns to the free pool through the accounting identity. The closed-pool case has $\eta=0$; $\eta=1$ supplies protein in proportion to new sites. Neither operation directly imposes a geometric deformation.
+
+\subsection{Effective load, not linking number}
+On unreplicated DNA,
 \begin{equation}
-S_i^+=2S_i^-,\qquad B_i^+=(1-\epsilon)B_i^-,\qquad F_i^+=F_i^-+\epsilon B_i^-.
+\partial_t s=D_s\partial_x^2s-(k_0+k_G\theta)s,\qquad \theta=B/S.
 \end{equation}
-This conserves protein and dilutes occupancy, but it is not an elastic deformation law. The reproduced illustrative calculations are documented in the repository. \todo{Insert verified table and convergence plot.}
-
-\section{Why localization requires an additional asymmetry}
-If two unreplicated regions have equal initial occupancy and see the same well-mixed free concentration, their occupancy difference remains zero. Therefore, a global eviction pulse cannot by itself select the region directly ahead of the fork. Candidate localization mechanisms include spatially restricted transport, topology-dependent affinity, and topological barriers.
-
-\section{Coupled moving-front model}
-Let $\xi=x-v_ft$ denote genomic distance in the frame of a fork. We introduce bound occupancy $b(\xi)$, free protein $c(\xi)$, and an effective positive torsional load $s(\xi)$. A minimal model is
-\begin{align}
--v_f b' &= R(b,c,s;S),\\
--v_f c' &= D_c c''-R+P,\\
--v_f s' &= D_s s''+j(\xi)-[k_0+k_Gb]s,
-\end{align}
-with
+A boundary flux $-D_s\partial_xs=J$ injects load at the moving fork, with no flux at the far end. The position of the source is imposed; its spatial response profile is not. When a cell is replicated, its load is cleared and recorded in a fork-loss ledger. Hence
 \begin{equation}
-R=k_{\mathrm{on}}c\exp(\gamma s)(S-b)-k_{\mathrm{off}}b.
+\int s\,dx+\text{bulk removal}+\text{fork loss}=\text{injected load}
 \end{equation}
-The exponential affinity factor is a constitutive approximation motivated by topology-sensitive GapR binding \parencite{guo2018gapr,wei2026gapr}. The variable $s$ is an effective load and is not identified with twist, writhe, torque, or superhelical density without an explicit mechanical closure.
+is the checked load budget. Clearing is a model assumption: load inheritance, precatenation and fork rotation are omitted. The field $s$ is not identified with torque, twist, writhe, linking number or signed superhelical density. Its diffusion coefficient describes transport along the genomic coordinate, not protein diffusion in real space.
 
-\section{Observation map and identifiability}
-A mechanical map
+For constant removal $k$, the steady ahead equation is $D_s s''+v s'-ks=0$. Its decay length is
 \begin{equation}
-\En=\mathcal G[b,s; n,\text{confinement}]
+\ell=\frac{2D_s}{v+\sqrt{v^2+4D_sk}},
 \end{equation}
-is required to compare the model with the inferred segment extension. GapR can alter contour length, bending stiffness, twist stiffness, and topological state, so a one-parameter occupancy-to-compaction rule is not generally justified \parencite{wei2026gapr}.
+which gives an independent check of the transport implementation.
 
-A second identifiability issue concerns the relaxation time. If occupancy recovers with time $\tau_b$ and geometry responds with time $\tau_m$,
+\subsection{Conditional mechanical response}
+We integrate two response bases,
 \begin{equation}
-\dot u=-u/\tau_b,\qquad \tau_m\dot e+e=Au,
+\tau_m\dot O+O=1-\theta/\theta_0,\qquad
+\tau_m\dot T+T=s,
 \end{equation}
-then
+and define the proxy $e=AO-BT$. Positive $A,B$ encode one candidate compaction law; their signs and magnitudes are not calibrated for GapR in vivo. This is a constitutive filter, not a polymer calculation of $E_n$.
+
+For positive mean $T$ in both windows and $A>0$, ahead compression and behind extension require
+\begin{equation}\label{eq:interval}
+\frac{O_a}{T_a}<\frac BA<\frac{O_b}{T_b}.
+\end{equation}
+This exact conditional criterion makes the remaining mechanical ambiguity explicit. Its numerical bounds depend on the arbitrary normalization of $s$.
+
+\section{Numerical method and controls}
+The binding step solves the scalar implicit equation
 \begin{equation}
-e(t)=\frac{A\tau_b}{\tau_b-\tau_m}\left(e^{-t/\tau_b}-e^{-t/\tau_m}\right).
+Vc+\sum_i\frac{B_i^{\rm old}+\Delta t\,a_i c S_i}{1+\Delta t(k_{\rm off}+a_i c)}=N,
+\quad a_i=k_{\rm on}e^{\gamma s_i}.
 \end{equation}
-Geometric relaxation alone need not identify which rate is molecular binding and which is mechanical rearrangement.
+Its left side is strictly increasing for admissible occupancy, so a bracketed root solve preserves the finite pool and site bounds without clipping. Load diffusion/removal uses backward Euler; reaction and load are split at first order. Fork events and output times are hit explicitly. Windows are measured from the discrete fork boundary to avoid mixing evicted bins into the ahead statistic.
 
-\section{Planned tests}
-\begin{enumerate}
-\item Recover the uncoupled conservative-binding limits.
-\item Test localization by comparing ahead and equivalent background regions.
-\item Map the dimensionless regimes controlling surplus ahead and deficit behind.
-\item Calibrate a range of mechanical responses using single-DNA measurements rather than prescribing the target strain.
-\item Hold out a genomic scale or perturbation as a prediction.
-\end{enumerate}
+Six automated tests pass: independent ODE comparison and reaction-step refinement; a no-affinity localization control; protein/load accounting and bounds; analytical ahead-length comparison; mechanical linearity and feedback; invalid-input handling. Production uses $n=405$ and $\Delta t=0.025$ min, with refinements $(810,0.0125)$ and $(1620,0.00625)$ at 45 min.
 
-\section{Alternative mechanisms and discriminating perturbations}
-Relevant alternatives include transcription-associated topological barriers, synchronization mixtures, and NAP-cluster mechanics. A generic NAP-clustering polymer mechanism has recently been explored in an explicit replication model \parencite{forte2026nucleoid}; the present project instead focuses on the fork-localized wake and topology-sensitive binding.
+Illustrative parameters are $L=2025$ kb, $v=26$ kb/min, $\theta_0=0.5$, $\chi=0.3$, $\tau_b=10$ min, $\epsilon=1$, $D_s=2000$ kb$^2$/min, $J=26$ load-kb/min, $k_0=0.1$ min$^{-1}$, $k_G=0.4$ min$^{-1}$, $\gamma=3$, $\tau_m=5$ min, $A=0.2$, $B=0.05$. The fork speed is consistent with the value used in the upstream local-extension analysis; the other numerical choices are not experimental estimates. The coarse scan varies supply, affinity and feedback over a declared 32-case grid, not an exhaustive biological parameter space.
 
-Perturbations with distinct expected signatures include GapR abundance changes, perturbations of gyrase or other topoisomerases, altered transcriptional barriers, and changes in replication speed. \todo{State signed predictions after finalizing the parameter regime.}
+\section{Results and their limits}
+At 45 min, we average ahead over 0--100 kb and background over 250--450 kb, relative to the fork. The localized contrast is their difference in occupancy normalized by its initial value.
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Case & Ahead change & Background change & Local contrast\\
+ & (\%) & (\%) & (percentage points)\\
+\midrule
+NAP only & $-13.50$ & $-13.50$ & $0.00$\\
+Affinity, no feedback & $-0.32$ & $-13.82$ & $13.50$\\
+Full, closed pool & $-6.65$ & $-13.68$ & $7.03$\\
+Full, matched supply & $19.50$ & $11.12$ & $8.38$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are model occupancy outputs, not experimental strain values. In the closed-pool case even the enriched ahead region remains depleted relative to its initial occupancy. Equivalent unreplicated regions remain identical when affinity is load-independent. Thus global redistribution alone cannot select the immediate ahead region in this well-mixed model.
 
-\section{Limitations}
-The Harju local extension is an inference from population-averaged Hi-C under a specified MaxEnt model, not direct imaging of 40--200 kb segment extension. The reduced model does not explicitly conserve DNA linking number and does not resolve twist--writhe conversion. The current parameter values are illustrative unless a provenance table states otherwise.
+Feedback lowers the average ahead load from approximately $0.403$ to $0.278$ arbitrary units and reduces the occupancy contrast. Across the seven controls, maximum absolute protein-budget error is below $5\times10^{-15}$ normalized units and load-budget error below $7\times10^{-11}$ load-kb. These are floating-point checks, not formal error bounds.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.91\linewidth]{../analysis/coupled_front/results/occupancy_controls.pdf}
+\caption{Declared illustrative controls at 45 min. The comparison concerns occupancy and protein supply; no local-extension data were fitted.}
+\end{figure}
+
+The full closed-pool contrast changes from 7.03 to 6.98 to 6.95 percentage points on the three refinements. Its sign is stable; these tests do not establish calibrated physical accuracy.
+
+With the default mechanical gains, the closed-pool proxy extends on both sides: approximately $+1.46\%$ ahead and $+5.67\%$ behind. Matched supply produces $-3.00\%$ and $+2.21\%$, respectively. This is a change of assumptions, not proof that the model fits the biological amplitudes. Equation~\eqref{eq:interval} permits opposite signs for approximately $1.19<B/A<2.53$ in the production closed-pool run; the finest grid gives $1.21<B/A<2.55$. The default ratio is 0.25.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.91\linewidth]{../analysis/coupled_front/results/mechanical_sign_sensitivity.pdf}
+\caption{The same occupancy/load trajectories permit different geometric signs when unmeasured mechanical gains change. The ordinate is an explicitly defined proxy, not Harju's $E_n$.}
+\end{figure}
+
+\section{The next bounded comparison}
+The authors' public analysis repository contains
+\path{Stats/MaxEnt/Full_MaxEnt_correct_oridist_fast.h5}, an 8,256,224-byte processed file. Its local-extension script reads \path{mean_local_extensions_varying_n} and \path{mean_forks} at 0, 10, 30, 45, 60 and 75 min. File metadata and the analysis script were read; the binary data were not retrieved in this pilot. The next step is to reproduce one Fig. 4/S12 statistic, verify dimensions and strand averaging, then make one constrained comparison with a held-out time window or genomic scale. Processed means do not supply experimental error bars.
+
+Full molecular dynamics, additional biological mechanisms and broad inverse inference are deferred. A short polymer simulation would be useful only as an independently specified test of the mechanical map. Agreement with a polymer that is assigned the same compaction law would not independently validate that law.
 
 \section{Conclusion}
-The minimal scientific target is not to reproduce a desired kymograph by prescribing local spring changes. It is to determine whether a conservative, topology-sensitive binding mechanism predicts the localization, signs, and scale hierarchy of the inferred fork wake under independently constrained mechanics.
+The implemented model supplies a controlled test of localization and feedback. It does not yet show that NAPs fail quantitatively, nor that adding torsion quantitatively resolves the paper's inferred wake. The strongest current result is that localized occupancy and opposite mechanical signs are separate obligations. The next missing input is the processed extension data together with a defensible, independently constrained observation map.
 
+\paragraph{Reproducibility.}
+Run the tests and \path{analysis/coupled_front/run_experiments.py}; all parameter choices, compact outputs, refinement results and source hashes are recorded. No data fit, new wet-lab evidence, whole-chromosome MD or novelty certification is claimed.
 \printbibliography
 \end{document}

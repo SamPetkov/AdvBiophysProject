@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-24",
+  "status": "Illustrative, not fitted to Harju data",
+  "tests_passed": 6,
+  "controls": 7,
+  "declared_scan_cases": 32,
+  "production_n": 405,
+  "production_dt_min": 0.025,
+  "refinement_n": [405, 810, 1620],
+  "refinement_dt_min": [0.025, 0.0125, 0.00625],
+  "scan_n": 135,
+  "scan_dt_min": 0.05,
+  "scan_supply": [0.0, 1.0],
+  "scan_affinity": [0.0, 1.0, 3.0, 6.0],
+  "scan_feedback_removal": [0.0, 0.2, 0.4, 0.8],
+  "code_blob_sha": "864cab210248bb6fc2f7a66ddfbb2d02fc9ccb8b",
+  "runner_blob_sha": "31fa14914ec3b3230d005ee917cd706c78bfdbaf",
+  "max_protein_error_seven_controls": 4.6074255521944e-15,
+  "max_load_error_seven_controls": 6.195932655828074e-11,
+  "full_outputs": "Regenerate with run_experiments.py; also retained in the dated Drive ZIP",
+  "hosted_ci": "Not verified"
+}
