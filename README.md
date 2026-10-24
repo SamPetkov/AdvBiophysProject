@@ -18,11 +18,10 @@ Harju infers extension behind and compaction ahead of replication forks. The pro
 
 - `analysis/nap_binding_checked/`: checked Part 6 source and audit runners.
 - `analysis/coupled_front/`: conservative coupled pilot, controls and tests.
-- `analysis/steering/`: executed scientific explorations, retained result tables and dark figure builder.
-- `docs/`: research roadmap, model contract and scientific exploration notes.
-- `paper/report_dark.tex`: source of the final scientific report.
-- `presentation/build_dark_deck.js`: portable dark-deck builder and embedded speaker script.
-- `presentation/title_replication_fork.jpg`: title visual used by the deck.
+- `analysis/steering/`: executed scientific explorations, retained result tables, release checks and dark figure builder.
+- `docs/final_dark_scientific_summary.md`: correspondence-free synthesis of the final scientific story.
+- `paper/report.tex`: LaTeX report source; the checked final PDF/DOCX are linked from the release index.
+- `presentation/build_dark_deck.js`: portable dark-deck builder with a native title-slide fallback.
 - `releases/2026-10-24-dark/README.md`: verified Drive/Google Workspace links, regeneration commands and claim boundaries.
 
 ## Rebuild the dark release
