@@ -2,21 +2,38 @@
 
 Advanced biophysics project on the dynamic organisation of a replicating bacterial chromosome, based on Harju et al. and its supplementary material.
 
-## Latest executed results — 25 October 2026
+## Current update — 26 October 2026
+
+**[Reproduction, bridge mechanics and conservative localisation](docs/sync_and_localisation_20261026.md)** · **[New code and derivation](analysis/conservative_localisation/README.md)**
+
+The earlier local figure-reproduction and history-driven multi-bridge modules are now versioned alongside the already committed recovered-data reproduction and single-bridge/force comparison. No earlier scientific modules or presentation files were replaced.
+
+A new quasi-static control shifts a declared fraction of the existing bound-protein pool towards the fork while conserving copy-number-weighted protein. For one illustrative setting, the ahead-minus-far compression contrast changes from +2.079 to -1.181 percentage points; the complete 45-case scan and refinements are reproducible. This is an assumed-preference sensitivity test, NOT a derived supercoiling mechanism or a fit to the whole narrow wake. Broad background compression remains.
+
+16 new tests and 30 retained tests passed locally. Source files have been read back after commit. This is not a complete repository or hosted CI run.
+
+**[Drive release folder](https://drive.google.com/drive/folders/1U1sLobzYpQ2zij317rJi1K4bRUpa2M3T)** · **[Current Google Docs results](https://docs.google.com/document/d/1LNOUIqiOGy5YaHzvDvolrYv2Q8FcbrZSsT0eOIjE5Y4/edit)**
+
+```sh
+python -m pip install -r analysis/conservative_localisation/requirements.txt
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s analysis/conservative_localisation -p 'test*.py' -v
+OPENBLAS_NUM_THREADS=1 python analysis/conservative_localisation/run.py
+python analysis/conservative_localisation/make_figures.py
+```
+
+## Source reproduction and finite 3D bridge tests — 25 October 2026
 
 **[Source reproduction and finite 3D bridge-eviction tests](docs/reproduction_and_bridge_results_20261025.md)**
 
 An earlier project notebook containing exported Harju model means has been recovered and independently re-executed. All 58 supplementary Table S2 estimates reproduce within 1.72e-12 minutes. The recovered 100-kb ahead-window profiles give mean relative compression of 5.3844% over both arms at 30–75 min. These are derived inferred-model exports, not newly acquired raw data; the original HDF5 has not been re-downloaded or rehashed.
 
-A new finite 3D Gaussian-chain calculation tests bridge eviction using mean Euclidean segment distance. Under tension, bridge removal can produce local extension and neighbouring compression without prescribing either deformation. At an illustrative setting: +10.0068% in the released span, -1.5507% outside. The compression disappears without prestretch and is broad on both flanks: this model does NOT yet explain the localised fork-front profile.
+A finite 3D Gaussian-chain calculation tests single-bridge eviction using mean Euclidean segment distance. Under tension, bridge removal can produce local extension and neighbouring compression without prescribing either deformation. At an illustrative setting: +10.0068% in the released span, -1.5507% outside. The compression disappears without prestretch and is broad on both flanks: this model does NOT yet explain the localised fork-front profile. This is distinct from the history-driven multi-bridge calculation in `analysis/bridge_mechanics/`.
 
 A balanced force calibrated to the same mean distance has unchanged covariance, whereas bridge removal increases centred vector variance by 12.8% at that scale. This distinguishes the two stipulated harmonic models under fixed noise, not arbitrary biological mechanisms. Other-scale mean differences are less than one percentage point.
 
 **[Code and run commands](analysis/reproduction_bridge_tests/README.md)** · **[Source provenance](analysis/reproduction_bridge_tests/inputs/provenance.json)** · **[Numerical summaries](analysis/reproduction_bridge_tests/results/)**
 
-35 new tests pass locally. Another 14 source-update and 13 adversarial-control tests were rerun from their supplied archives. This is not a complete current-repository or hosted CI run. Large figures and profile tables regenerate from the commands below. Existing model and presentation files are not overwritten.
-
-## Reproduce this round
+The previous execution record reports 35 new tests and 27 checks rerun from supplied archives. These were not relabelled as newly executed in the 26 October update. Large figures and profile tables regenerate from the commands below.
 
 ```sh
 python -m pip install -r analysis/reproduction_bridge_tests/requirements.txt
@@ -26,7 +43,7 @@ OPENBLAS_NUM_THREADS=1 python analysis/reproduction_bridge_tests/run_bridge.py
 python analysis/reproduction_bridge_tests/plot_results.py
 ```
 
-The seven figures use dark backgrounds, the Okabe–Ito palette, no decorative images and no chart gridlines. The code writes only within its own module. Computation is in reduced units; no biological time calibration is claimed.
+The figures use dark backgrounds, the Okabe–Ito palette, no decorative images and no chart gridlines. Computation is in reduced units; no biological time calibration is claimed.
 
 ## Research question
 
@@ -47,7 +64,7 @@ Earlier statements that no structural profiles were accessible are superseded by
 
 ## Presentation artifacts
 
-[Dark presentation and report release — 24 October](releases/2026-10-24-dark/README.md). The visual deck predates the scientific revisions and has NOT been silently replaced. See the latest results report for the revised 480-second narrative; the older claim that opposite speed trends uniquely distinguish mechanisms is superseded.
+[Dark presentation and report release — 24 October](releases/2026-10-24-dark/README.md). The visual deck predates the scientific revisions and has NOT been silently replaced. See the results reports for the revised 480-second narrative; the older claim that opposite speed trends uniquely distinguish mechanisms is superseded.
 
 ## Licensing and evidence boundaries
 
