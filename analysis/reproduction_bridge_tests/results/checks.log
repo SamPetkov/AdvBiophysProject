@@ -1,0 +1,40 @@
+test_anisotropic_quadrature_convergence (test_results.NetworkTests.test_anisotropic_quadrature_convergence) ... ok
+test_bad_inputs (test_results.NetworkTests.test_bad_inputs) ... ok
+test_compensation_is_broad (test_results.NetworkTests.test_compensation_is_broad) ... ok
+test_compensation_transition (test_results.NetworkTests.test_compensation_transition) ... ok
+test_covariance_change_psd (test_results.NetworkTests.test_covariance_change_psd) ... ok
+test_equilibrium_lyapunov (test_results.NetworkTests.test_equilibrium_lyapunov) ... ok
+test_fixed_endpoints (test_results.NetworkTests.test_fixed_endpoints) ... ok
+test_force_balance_and_covariance (test_results.NetworkTests.test_force_balance_and_covariance) ... ok
+test_independent_brownian_bridge_formula (test_results.NetworkTests.test_independent_brownian_bridge_formula) ... ok
+test_isotropic_formula (test_results.NetworkTests.test_isotropic_formula) ... ok
+test_matched_force_one_scale_not_covariance (test_results.NetworkTests.test_matched_force_one_scale_not_covariance) ... ok
+test_mean_not_rms (test_results.NetworkTests.test_mean_not_rms) ... ok
+test_quench_covariance_positive (test_results.NetworkTests.test_quench_covariance_positive) ... ok
+test_quench_initial_state (test_results.NetworkTests.test_quench_initial_state) ... ok
+test_quench_long_time (test_results.NetworkTests.test_quench_long_time) ... ok
+test_quench_stationary (test_results.NetworkTests.test_quench_stationary) ... ok
+test_rank_one_fresh_assembly (test_results.NetworkTests.test_rank_one_fresh_assembly) ... ok
+test_rank_one_radial (test_results.NetworkTests.test_rank_one_radial) ... ok
+test_single_anchor_no_compression (test_results.NetworkTests.test_single_anchor_no_compression) ... ok
+test_soft_transverse_confinement (test_results.NetworkTests.test_soft_transverse_confinement) ... ok
+test_tension_generates_opposite_signs (test_results.NetworkTests.test_tension_generates_opposite_signs) ... ok
+test_zero_polar_extension_no_compression (test_results.NetworkTests.test_zero_polar_extension_no_compression) ... ok
+test_ahead_100kb_reproduction (test_results.ReproductionTests.test_ahead_100kb_reproduction) ... ok
+test_all_published_numbers (test_results.ReproductionTests.test_all_published_numbers) ... ok
+test_completion_mask (test_results.ReproductionTests.test_completion_mask) ... ok
+test_direct_status_reproduction (test_results.ReproductionTests.test_direct_status_reproduction) ... ok
+test_fast_boundary (test_results.ReproductionTests.test_fast_boundary) ... ok
+test_input_contract (test_results.ReproductionTests.test_input_contract) ... ok
+test_insufficient (test_results.ReproductionTests.test_insufficient) ... ok
+test_integral_calibration (test_results.ReproductionTests.test_integral_calibration) ... ok
+test_negative_entries_have_negative_amplitudes (test_results.ReproductionTests.test_negative_entries_have_negative_amplitudes) ... ok
+test_nonuniform_exponential_direct_fit (test_results.ReproductionTests.test_nonuniform_exponential_direct_fit) ... ok
+test_published_completion_are_not_assumed_equal (test_results.ReproductionTests.test_published_completion_are_not_assumed_equal) ... ok
+test_slow_boundary (test_results.ReproductionTests.test_slow_boundary) ... ok
+test_sparse_sampling (test_results.ReproductionTests.test_sparse_sampling) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.172s
+
+OK

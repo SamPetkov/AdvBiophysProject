@@ -1,0 +1,24 @@
+{
+  "entries_reproduced": 58,
+  "max_table_error_min": 1.7195134205394424e-12,
+  "negative_rate_time_entries": 3,
+  "counts_by_points": {
+    "4": 46,
+    "5": 12
+  },
+  "fit_status": {
+    "published": {
+      "finite": 33,
+      "fast_boundary": 22,
+      "slow_boundary": 3
+    },
+    "completion": {
+      "fast_boundary": 30,
+      "finite": 19,
+      "insufficient": 9
+    }
+  },
+  "inferred_means_not_direct_measurements": true,
+  "raw_hdf5_reverified_this_round": false,
+  "ahead_100kb_t30_to75_mean": -0.05384446899741187
+}

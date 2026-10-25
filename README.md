@@ -1,97 +1,56 @@
 # AdvBiophysProject
 
-Advanced biophysics project on the dynamic organisation of a replicating bacterial chromosome, based on Harju *et al.* and the accompanying supplementary material.
+Advanced biophysics project on the dynamic organisation of a replicating bacterial chromosome, based on Harju et al. and its supplementary material.
 
-## Uploaded-source revision — 25 October 2026
+## Latest executed results — 25 October 2026
 
-**[Inherited binding, measured GapR mechanics and the most useful next tests](docs/uploaded_sources_revision_20261025.md)**
+**[Source reproduction and finite 3D bridge-eviction tests](docs/reproduction_and_bridge_results_20261025.md)**
 
-The newly supplied Arias-Cartin main text shows that its replication–eviction model inherits a binding gradient across cycles. Our earlier equal-initial-occupancy result does not exclude that mechanism. A new independent first-moment implementation reproduces the inherited-gradient effect with conservative bookkeeping, synthesis and history-erasure controls; it is not the authors' Code EV2.
+An earlier project notebook containing exported Harju model means has been recovered and independently re-executed. All 58 supplementary Table S2 estimates reproduce within 1.72e-12 minutes. The recovered 100-kb ahead-window profiles give mean relative compression of 5.3844% over both arms at 30–75 min. These are derived inferred-model exports, not newly acquired raw data; the original HDF5 has not been re-downloaded or rehashed.
 
-The uploaded Wei Table S1 now replaces hypothetical mechanics inputs with source-traceable numerical values. In a conditional free-chain limit, measured stiffening outweighs contour shortening; this is not a chromosome deformation fit. The audit also separates spontaneous dissociation, rebinding, competitor exchange and geometric relaxation, and preserves unresolved source-table discrepancies.
+A new finite 3D Gaussian-chain calculation tests bridge eviction using mean Euclidean segment distance. Under tension, bridge removal can produce local extension and neighbouring compression without prescribing either deformation. At an illustrative setting: +10.0068% in the released span, -1.5507% outside. The compression disappears without prestretch and is broad on both flanks: this model does NOT yet explain the localised fork-front profile.
 
-**[Code, numerical audit and reproduction instructions](analysis/source_grounded_revision/README.md)** · **[Execution record](analysis/source_grounded_revision/EXECUTION.md)**
+A balanced force calibrated to the same mean distance has unchanged covariance, whereas bridge removal increases centred vector variance by 12.8% at that scale. This distinguishes the two stipulated harmonic models under fixed noise, not arbitrary biological mechanisms. Other-scale mean differences are less than one percentage point.
 
-Fourteen new tests passed locally. The original paper PDFs and complete workbook are not redistributed. Old model outputs and slides were not overwritten. Existing test suites and hosted CI were not claimed rerun.
+**[Code and run commands](analysis/reproduction_bridge_tests/README.md)** · **[Source provenance](analysis/reproduction_bridge_tests/inputs/provenance.json)** · **[Numerical summaries](analysis/reproduction_bridge_tests/results/)**
 
-## Methods and supplement follow-up — 25 October 2026
+35 new tests pass locally. Another 14 source-update and 13 adversarial-control tests were rerun from their supplied archives. This is not a complete current-repository or hosted CI run. Large figures and profile tables regenerate from the commands below. Existing model and presentation files are not overwritten.
 
-**[Deeper source review, supplement audit and force/rest-strain identifiability](docs/deep_literature_supplement_audit_20261025.md)**
-
-The [additional reading/access ledger](literature/deep_reading_20261025/READING_AND_ACCESS.md) records actual methods, inline appendices and Extended Data inspected, as well as exact supplements that remain inaccessible. It does not relabel the earlier 23-work review as complete cover-to-cover reading. The uploaded-source revision above supersedes its access gaps where new files have now been supplied.
-
-A new [finite harmonic-network control](analysis/linear_source_equivalence/README.md) shows that prescribed preferred link shifts and suitable balanced forces can have identical distributions and dynamics at fixed stiffness, boundaries and noise. Nine tests pass locally. Changing stiffness can affect covariance, but interpreting that in living cells requires testing noise and linearisation assumptions. The project must compare restricted physical hypotheses, not claim that unrestricted force and remodelling labels are distinguishable from geometry alone. No source data were fitted in that pass; prior models and slides were not overwritten.
-
-## Earlier literature assessment — 25 October 2026
-
-**[Literature-informed assessment: does the moving mechanical alternative make sense?](docs/literature_review_wake_20261025.md)**
-
-The review covers **23 distinct research works (22 beyond the supplied Harju preprint)**, with paper-by-paper evidence, limitations and reading depth in the **[annotated ledger](literature/replication_wake_20261025/READING_LEDGER.md)** and an accompanying **[BibTeX bibliography](literature/replication_wake_20261025/references.bib)**. Abstract-only screening is explicitly excluded from this count.
-
-The previously local **[moving-deformation null model](analysis/wake_null_model/README.md)** is now versioned here. Its 13 retained tests and 13 new literature-driven tests all pass locally. The new checks address 3D orientation, force/reaction balance, signed sources and multiscale observation identities. No Harju profile or experimental parameter was fitted.
-
-**Current conclusion:** the alternative is a useful falsifiable null, not an established biological mechanism. Opposing speed trends do not identify two molecular processes. Uniform restoring forces, source direction/reaction and the conversion to mean 3D distance need explicit justification. NAPs can generate chromosome mechanics; compare transmitted deformation with local constitutive remodelling rather than presenting them as mutually exclusive biological categories.
-
-## Presentation release
-
-**[Dark presentation, report, figures and reproducible sources — 24 October 2026](releases/2026-10-24-dark/README.md)**
-
-The presentation release contains a native Google Slides deck and editable PowerPoint with 9 main slides timed to 480 seconds plus 6 backup slides, a scientific report in Google Docs/PDF/DOCX, a dark figure booklet, and a source/results bundle on Drive. These presentation artifacts predate the latest literature assessment. The new mathematical limitations supersede any stronger mechanistic interpretation in older slides; the deck was not rewritten in these literature passes.
-
-## Scientific question
-
-Do the fork-associated changes in mean segment distance require local material remodelling, or are they consistent with transmitted displacement under a physically specified force balance and a correct 3D observation model?
-
-The research programme remains broader than the eight-minute talk. Conservative NAP kinetics, topology-sensitive feedback, mechanical response, inference robustness and local-to-global effects remain separate, testable branches. No branch is the presentation winner merely because it was implemented first.
-
-## Repository map
-
-- `analysis/source_grounded_revision/`: inherited-cycle RE control, traceable Table S1 values, arithmetic audit, 14 tests and dark figure builder.
-- `docs/uploaded_sources_revision_20261025.md`: latest source-based corrections and research priorities.
-- `literature/deep_reading_20261025/`: additional source/supplement access ledger and targeted upload list.
-- `docs/deep_literature_supplement_audit_20261025.md`: methods review and new identifiability proof.
-- `analysis/linear_source_equivalence/`: finite harmonic equivalence, nine tests and example.
-- `literature/replication_wake_20261025/`: 23-work reading ledger and bibliography.
-- `docs/literature_review_wake_20261025.md`: earlier evidence-based assessment, derivations and model-comparison plan.
-- `analysis/wake_null_model/`: analytical mechanical alternative, 3D observation/source controls, 26 tests and regenerable figures/tables.
-- `analysis/mechanism_discrimination/`: retained single-field, background and spatial-window diagnostics.
-- `analysis/nap_binding_checked/`: checked Part 6 source and audit runners.
-- `analysis/coupled_front/`: conservative NAP–load pilot, controls and tests.
-- `analysis/steering/`: earlier scientific explorations, retained result tables and release checks.
-- `docs/math_audit_and_status.md`: earlier mathematical audit and execution ledger.
-- `paper/report.tex` and `presentation/build_dark_deck.js`: earlier report and presentation sources.
-
-## Reproduce the uploaded-source calculations
+## Reproduce this round
 
 ```sh
-python -m pip install -r analysis/source_grounded_revision/requirements.txt
-python -m unittest discover -s analysis/source_grounded_revision -p 'test*.py' -v
-python analysis/source_grounded_revision/run.py
-python analysis/source_grounded_revision/make_figures.py
+python -m pip install -r analysis/reproduction_bridge_tests/requirements.txt
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s analysis/reproduction_bridge_tests -p 'test*.py' -v
+OPENBLAS_NUM_THREADS=1 python analysis/reproduction_bridge_tests/reproduce.py
+OPENBLAS_NUM_THREADS=1 python analysis/reproduction_bridge_tests/run_bridge.py
+python analysis/reproduction_bridge_tests/plot_results.py
 ```
 
-Earlier harmonic-equivalence calculations:
+The seven figures use dark backgrounds, the Okabe–Ito palette, no decorative images and no chart gridlines. The code writes only within its own module. Computation is in reduced units; no biological time calibration is claimed.
 
-```sh
-python -m pip install -r analysis/linear_source_equivalence/requirements.txt
-python -m unittest discover -s analysis/linear_source_equivalence -p 'test*.py' -v
-python analysis/linear_source_equivalence/run_example.py
-```
+## Research question
 
-Earlier wake calculations:
+Can replication-induced changes in binding generate the observed structural response through a specified mechanical action, and which observations distinguish that action from transmitted forcing or topological remodelling?
 
-```sh
-python -m pip install -r analysis/wake_null_model/requirements.txt
-python -m unittest discover -s analysis/wake_null_model -p 'test*.py' -v
-python analysis/wake_null_model/run_checks.py
-python analysis/wake_null_model/literature_checks.py
-python analysis/wake_null_model/make_figures.py
-```
+The research programme remains broader than the eight-minute talk. The immediate story is: reproduce a source result, derive a deformation rather than prescribe it, test a competing explanation, and state the failed prediction. NAPs can generate mechanics; they are not a mutually exclusive alternative to mechanical explanations.
 
-New scripts write inside their own modules and do not overwrite the NAP or presentation outputs. Each execution record specifies which suites were actually rerun. No hosted CI success is claimed.
+## Earlier work and reading
+
+- [Adversarial review and prior-art assessment](docs/adversarial_review_20261025.md), with [force-conditioned WLC and observable controls](analysis/presentation_adversarial_controls/).
+- [Uploaded-source revision](docs/uploaded_sources_revision_20261025.md), with [history-aware replication–eviction and measured-mechanics controls](analysis/source_grounded_revision/).
+- [Methods/supplement review](docs/deep_literature_supplement_audit_20261025.md), with [force/preferred-strain equivalence](analysis/linear_source_equivalence/).
+- [23-work literature synthesis](docs/literature_review_wake_20261025.md), [annotated reading ledger](literature/replication_wake_20261025/READING_LEDGER.md) and [additional access ledger](literature/deep_reading_20261025/READING_AND_ACCESS.md).
+- [Moving-deformation null](analysis/wake_null_model/), [single-field and background controls](analysis/mechanism_discrimination/), [conservative NAP audit](analysis/nap_binding_checked/), [coupled NAP–load pilot](analysis/coupled_front/) and [earlier explorations](analysis/steering/).
+- [Earlier mathematical execution audit](docs/math_audit_and_status.md).
+
+Earlier statements that no structural profiles were accessible are superseded by recovery of the old notebook exports. Full HDF5 verification, additional genomic spans and orientation/configuration diagnostics still require the original summary and sampled configurations. Source-version reconciliation beyond the supplied April 2025 main paper remains open.
+
+## Presentation artifacts
+
+[Dark presentation and report release — 24 October](releases/2026-10-24-dark/README.md). The visual deck predates the scientific revisions and has NOT been silently replaced. See the latest results report for the revised 480-second narrative; the older claim that opposite speed trends uniquely distinguish mechanisms is superseded.
 
 ## Licensing and evidence boundaries
 
-Code and computational workflows: Apache-2.0. Original documentation, figures and presentation material: CC BY 4.0. Third-party papers, data and assets are not relicensed; see `THIRD_PARTY_NOTICES.md`. The literature review links primary texts rather than redistributing them. Selected factual numbers retain source provenance and are not represented as new experimental measurements.
+Code and workflows: Apache-2.0. Original documentation and figures: CC BY 4.0. Third-party papers and data are not relicensed; see `THIRD_PARTY_NOTICES.md`. Source numbers are attributed and are not new experimental measurements.
 
-The completed examples are analytical and numerical mechanism tests, **not a quantitative biological fit, an explicit twist–writhe simulation or proof of a unique molecular mechanism**. The first structural comparison still requires the authors' processed `Full_MaxEnt_correct_oridist_fast.h5`; orientation/ensemble diagnostics additionally require sampled configurations. The source-paper basis remains the supplied 8 April 2025 version and supplement.
+The completed results are source-statistic reproductions and conditional mechanism tests, not a rerun of the full MaxEnt inference, a whole-chromosome MD experiment, an explicit twist–writhe simulation, an experimental validation or a novelty certification.
