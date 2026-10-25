@@ -1,0 +1,47 @@
+{
+  "status": "Analytical observation/source controls; no biological fitting.",
+  "orientation_examples": [
+    {
+      "orientation_concentration": 0.0,
+      "polarisation": 0.0,
+      "mean_distance_change_for_shift_minus_0p1": 0.0033333333333331883,
+      "mean_distance_change_for_shift_plus_0p1": 0.0033333333333331883
+    },
+    {
+      "orientation_concentration": 0.25,
+      "polarisation": 0.08298816507359685,
+      "mean_distance_change_for_shift_minus_0p1": -0.004962662550380803,
+      "mean_distance_change_for_shift_plus_0p1": 0.01160183398320358
+    },
+    {
+      "orientation_concentration": 1.0,
+      "polarisation": 0.31303528549933146,
+      "mean_distance_change_for_shift_minus_0p1": -0.028111415587247834,
+      "mean_distance_change_for_shift_plus_0p1": 0.034373834380960755
+    },
+    {
+      "orientation_concentration": 4.0,
+      "polarisation": 0.7506711504016825,
+      "mean_distance_change_for_shift_minus_0p1": -0.07307587252221326,
+      "mean_distance_change_for_shift_plus_0p1": 0.07683946260517627
+    }
+  ],
+  "force_dipole": {
+    "offsets_kb": [-5.0, 5.0],
+    "relative_strengths": [1.0, -1.0],
+    "net_force": 0.0,
+    "ahead_amplitude": -0.0036783289136986786,
+    "behind_amplitude": 0.001328320230629896,
+    "same_sign_tail_condition": false
+  },
+  "no_bulk_restoring_term": "A decaying two-sided stationary solution requires zero net force when kappa=0.",
+  "isotropic_example": {
+    "relative_shift": 0.1,
+    "relative_extension": 0.0033333333333334103
+  },
+  "correlated_affine_control": {
+    "axial_strain": -0.1,
+    "mean_distance_change": -0.032636764882303604
+  },
+  "interpretation": "Polarisation is not fitted. The independent-shift restriction does not cover correlated affine strain, which can compress an isotropic segment ensemble."
+}

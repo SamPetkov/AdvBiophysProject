@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-25",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "original_derivation_source_head": "291dbd959c20d0d8a87ea43df30ea96e8c7d7303",
+  "repo_head_before_literature_revision": "2fbda90d7a50cdb7332d5ebc8ff62ec7903eafc9",
+  "biological_fit": false,
+  "new_whole_chromosome_MD": false,
+  "parameters": {"D": 2000.0, "k": 0.3, "v": 26.0, "U0": 8.0, "c": 1.0},
+  "compact_source_offsets_kb": [-6.0, 9.0],
+  "compact_source_weights": [0.2, 0.8],
+  "zero_crossing_slope": -0.4687919898835022,
+  "holdout_max_error_kb": 3.375077994860476e-13,
+  "notes": [
+    "All outputs are illustrative null-model calculations.",
+    "Held-out scales are synthetic, not experimental validation.",
+    "Boundary-value finite differences independently check the closed form.",
+    "No subagents, paid API calls, or formal proof checker used.",
+    "Processed HDF5 acquisition was retried and failed; no empirical data are imputed."
+  ]
+}

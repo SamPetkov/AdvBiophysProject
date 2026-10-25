@@ -1,0 +1,31 @@
+test_affine_small_strain_derivative (test_literature_checks.TestLiteratureRestrictions.test_affine_small_strain_derivative) ... ok
+test_correlated_affine_strain_can_compress_isotropic_segments (test_literature_checks.TestLiteratureRestrictions.test_correlated_affine_strain_can_compress_isotropic_segments) ... ok
+test_dipole_tail_signs_block_crossing_formula (test_literature_checks.TestLiteratureRestrictions.test_dipole_tail_signs_block_crossing_formula) ... ok
+test_first_derivative_is_polarisation (test_literature_checks.TestLiteratureRestrictions.test_first_derivative_is_polarisation) ... ok
+test_isotropic_exact_vs_independent_quadrature (test_literature_checks.TestLiteratureRestrictions.test_isotropic_exact_vs_independent_quadrature) ... ok
+test_kinematic_multiscale_identity (test_literature_checks.TestLiteratureRestrictions.test_kinematic_multiscale_identity) ... ok
+test_oriented_segment_can_compress (test_literature_checks.TestLiteratureRestrictions.test_oriented_segment_can_compress) ... ok
+test_positive_source_crossing_still_exact (test_literature_checks.TestLiteratureRestrictions.test_positive_source_crossing_still_exact) ... ok
+test_reject_invalid_inputs (test_literature_checks.TestLiteratureRestrictions.test_reject_invalid_inputs) ... ok
+test_second_derivative_is_orientation_weighted (test_literature_checks.TestLiteratureRestrictions.test_second_derivative_is_orientation_weighted) ... ok
+test_signed_area_for_local_displacement (test_literature_checks.TestLiteratureRestrictions.test_signed_area_for_local_displacement) ... ok
+test_source_sink_force_balance (test_literature_checks.TestLiteratureRestrictions.test_source_sink_force_balance) ... ok
+test_symmetric_orientation_cannot_compress (test_literature_checks.TestLiteratureRestrictions.test_symmetric_orientation_cannot_compress) ... ok
+test_both_width_trends_in_one_field (test_model.TestMovingForceNull.test_both_width_trends_in_one_field) ... ok
+test_independent_bvp_refines (test_model.TestMovingForceNull.test_independent_bvp_refines) ... ok
+test_invalid_inputs (test_model.TestMovingForceNull.test_invalid_inputs) ... ok
+test_matched_peak_ratio (test_model.TestMovingForceNull.test_matched_peak_ratio) ... ok
+test_memory_formula_against_independent_quadrature (test_model.TestMovingForceNull.test_memory_formula_against_independent_quadrature) ... ok
+test_positive_readout_keeps_sign_and_front_length (test_model.TestMovingForceNull.test_positive_readout_keeps_sign_and_front_length) ... ok
+test_signed_segment_distance_and_zero (test_model.TestMovingForceNull.test_signed_segment_distance_and_zero) ... ok
+test_source_shape_does_not_change_zero_shift_slope (test_model.TestMovingForceNull.test_source_shape_does_not_change_zero_shift_slope) ... ok
+test_strain_signed_area_cancels (test_model.TestMovingForceNull.test_strain_signed_area_cancels) ... ok
+test_tail_equations_and_flux_jump (test_model.TestMovingForceNull.test_tail_equations_and_flux_jump) ... ok
+test_tail_invariants_and_inversion (test_model.TestMovingForceNull.test_tail_invariants_and_inversion) ... ok
+test_total_load (test_model.TestMovingForceNull.test_total_load) ... ok
+test_zero_shift_survives_positive_baseline_and_origin_offset (test_model.TestMovingForceNull.test_zero_shift_survives_positive_baseline_and_origin_offset) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.125s
+
+OK
