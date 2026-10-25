@@ -1,0 +1,17 @@
+test_01_ode_and_source_jump (test_null_models.NullModelChecks.test_01_ode_and_source_jump) ... ok
+test_02_one_field_has_both_speed_trends (test_null_models.NullModelChecks.test_02_one_field_has_both_speed_trends) ... ok
+test_03_tail_invariants_random_parameters (test_null_models.NullModelChecks.test_03_tail_invariants_random_parameters) ... ok
+test_04_independent_finite_difference_boundary_value_solver (test_null_models.NullModelChecks.test_04_independent_finite_difference_boundary_value_solver) ... ok
+test_05_mechanical_filter_against_independent_quadrature (test_null_models.NullModelChecks.test_05_mechanical_filter_against_independent_quadrature) ... ok
+test_06_positive_filter_cannot_create_sign_change (test_null_models.NullModelChecks.test_06_positive_filter_cannot_create_sign_change) ... ok
+test_07_initial_baseline_can_create_apparent_two_sided_signs (test_null_models.NullModelChecks.test_07_initial_baseline_can_create_apparent_two_sided_signs) ... ok
+test_08_double_ratio_removes_only_shared_scale (test_null_models.NullModelChecks.test_08_double_ratio_removes_only_shared_scale) ... ok
+test_09_length_recovery_without_background_or_gain (test_null_models.NullModelChecks.test_09_length_recovery_without_background_or_gain) ... ok
+test_10_cumulative_conversion_and_unidentifiable_limits (test_null_models.NullModelChecks.test_10_cumulative_conversion_and_unidentifiable_limits) ... ok
+test_11_positive_mixture_gives_log_convex_differences (test_null_models.NullModelChecks.test_11_positive_mixture_gives_log_convex_differences) ... ok
+test_12_mechanical_delay_changes_rear_not_ahead_tail (test_null_models.NullModelChecks.test_12_mechanical_delay_changes_rear_not_ahead_tail) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.039s
+
+OK

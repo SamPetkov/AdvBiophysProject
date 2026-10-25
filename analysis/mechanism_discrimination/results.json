@@ -1,0 +1,32 @@
+{
+  "status": "Synthetic counterexamples and exact reduced-model tests; no biological fit.",
+  "parameters": {
+    "D_kb2_min": 2000,
+    "removal_per_min": 0.3,
+    "speed_kb_min": 26,
+    "mechanical_delay_min": 10,
+    "common_scale": 0.9,
+    "local_gain": 0.6
+  },
+  "baseline_counterexample": {
+    "ahead_0_100_kb": -0.06337447326766539,
+    "behind_minus100_0_kb": 0.04348938574981545,
+    "corrected_response_nonnegative": true
+  },
+  "single_exponential_window_test": {
+    "background": -0.04,
+    "amplitude": -0.12,
+    "true_length_kb": 80,
+    "start_kb": 30,
+    "width_kb": 50,
+    "recovered_length_kb": 80.00000000000006
+  },
+  "changes_to_previous_work": "The single-field length invariants existed in analysis/steering/explore.py. This pass checks their implications, adds mechanical-filter/background counterexamples and window diagnostics.",
+  "empirical_status": "Processed HDF5 not acquired. Public binary download failed; no comparison to observed profiles is claimed.",
+  "execution": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "tests": 12
+  }
+}
