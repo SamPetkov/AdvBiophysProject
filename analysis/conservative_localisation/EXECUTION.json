@@ -1,0 +1,21 @@
+{
+  "release_date": "2026-10-26",
+  "code_commit": "669e1e6a36e1aa120f454d4f91a71b9c57018753",
+  "verified_python_blobs": {
+    "analysis/bridge_mechanics/model.py": "5c9ae2204aee0dd6a603480c5512d277e26d640d",
+    "analysis/bridge_mechanics/run.py": "559796c90900b438cb739095733d538e4740cd75",
+    "analysis/bridge_mechanics/test_model.py": "5663e4ede9e896f8dcdac852b317b14eb7cd6848",
+    "analysis/harju_figure_reproduction/reproduce.py": "db44126e039648b941ef3a5d4f3b6d2759c4929f",
+    "analysis/harju_figure_reproduction/test_reproduction.py": "57dc578e6917f9a583feaa6028ba16574ff18bda",
+    "analysis/conservative_localisation/localisation.py": "bc19c00c21c01bef59f54f7a8edc149f25ebf212",
+    "analysis/conservative_localisation/run.py": "705a28e84c8401a08f9f8a6fc6344e4c96c1c936",
+    "analysis/conservative_localisation/test_localisation.py": "c3001f8b1a0c75964ea6078331ff1d087c7f43eb",
+    "analysis/conservative_localisation/make_figures.py": "a3f095d964a081c3532d03614b0380ca5d1e88b3"
+  },
+  "local_tests": {"conservative_localisation": 16, "bridge_mechanics": 22, "harju_figure_reproduction": 8, "total": 46},
+  "executed_experiments": ["45-case conservative allocation scan", "81/161/321-node network refinement", "800/1600/3200-cell allocation refinement"],
+  "not_claimed": ["complete live repository suite", "hosted CI success", "biological profile fit", "full MaxEnt rerun", "explicit twist/writhe dynamics"],
+  "drive_folder": "https://drive.google.com/drive/folders/1U1sLobzYpQ2zij317rJi1K4bRUpa2M3T",
+  "native_document": "https://docs.google.com/document/d/1LNOUIqiOGy5YaHzvDvolrYv2Q8FcbrZSsT0eOIjE5Y4/edit",
+  "scope": "Incremental release package; not a full GitHub repository clone."
+}

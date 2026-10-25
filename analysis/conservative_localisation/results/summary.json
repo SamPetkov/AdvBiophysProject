@@ -1,0 +1,27 @@
+{
+  "scope": "Quasi-static conservative redistribution sensitivity; not kinetic supercoiling or a fit",
+  "scan_cases": 45,
+  "nonzero_bias_cases": 36,
+  "sign_pattern_cases": 45,
+  "localised_sign_pattern_cases": 18,
+  "max_relative_mass_error": 1.776356886020142e-16,
+  "example_settings": {"width": 0.05, "bias": 2.0, "mobile": 0.5},
+  "controls": [
+    {"case": "no_recruitment", "behind": 0.08307753007034545, "ahead": -0.0583233281242513, "far_ahead": -0.0791085375995315, "localisation_contrast": 0.020785209475280203},
+    {"case": "immobile_pool", "behind": 0.08307753007034545, "ahead": -0.0583233281242513, "far_ahead": -0.0791085375995315, "localisation_contrast": 0.020785209475280203},
+    {"case": "uniform_preference", "behind": 0.08307753007034545, "ahead": -0.0583233281242513, "far_ahead": -0.0791085375995315, "localisation_contrast": 0.020785209475280203},
+    {"case": "local_recruitment", "behind": 0.07974452719817475, "ahead": -0.08038823813569544, "far_ahead": -0.06858016454410333, "localisation_contrast": -0.011808073591592111}
+  ],
+  "network_refinement": [
+    {"nodes": 81, "max_profile_change": null, "behind": 0.07974452719817475, "ahead": -0.08038823813569544, "far_ahead": -0.06858016454410333, "localisation_contrast": -0.011808073591592111},
+    {"nodes": 161, "max_profile_change": 0.00011396605121749559, "behind": 0.07981610998246796, "ahead": -0.08043697419838554, "far_ahead": -0.06863700209595905, "localisation_contrast": -0.01179997210242649},
+    {"nodes": 321, "max_profile_change": 2.8878012899857808e-05, "behind": 0.07983435372492882, "ahead": -0.08044944419619747, "far_ahead": -0.06865150400608909, "localisation_contrast": -0.01179794019010838}
+  ],
+  "allocation_refinement": [
+    {"cells": 800, "max_profile_change": null, "behind": 0.07974361306867529, "ahead": -0.08039459358111498, "far_ahead": -0.06858082974269115, "localisation_contrast": -0.011813763838423821},
+    {"cells": 1600, "max_profile_change": 1.3267162515706588e-05, "behind": 0.07974452719817475, "ahead": -0.08038823813569544, "far_ahead": -0.06858016454410333, "localisation_contrast": -0.011808073591592111},
+    {"cells": 3200, "max_profile_change": 3.3166393711425712e-06, "behind": 0.07974475572105132, "ahead": -0.08038664931565756, "far_ahead": -0.06857999821343166, "localisation_contrast": -0.011806651102225896}
+  ],
+  "limitations": ["Preference profile is hypothesised, not inferred", "No explicit twist/writhe or kinetic coupling", "No excluded volume; fixed one-arm geometry", "No Harju structural fit; reduced units and unknown time calibration"],
+  "elapsed_seconds": 0.41988754600004086
+}
