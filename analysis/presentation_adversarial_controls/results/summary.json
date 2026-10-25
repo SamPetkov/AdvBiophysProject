@@ -1,0 +1,41 @@
+{
+  "status": "conditional model controls; not chromosome fits or new experiments",
+  "observation": "finite WLC mean axial projection at fixed force; free tangent endpoints",
+  "input_sha256": "dd1a69955fbca8ed435d82a087d44938eb52aa60be61d4b3d05e24bf63f094ef",
+  "input_source": "Wei et al. 2026 Table S1 Fig.3 block; previous source extraction; raw=arithmetic listed replicate means",
+  "parameters_nm": {
+    "bare": [39.44096023540474, 3290.942747142857],
+    "modified": [71.6007967061024, 3005.1771519999998]
+  },
+  "kbt_pN_nm": 4.114,
+  "crossover_pN_raw": 0.371065945037138,
+  "crossover_pN_reported": 0.4294331065121998,
+  "crossover_pN_64_modes": 0.37106594503713847,
+  "raw_free_long_chain_mean_norm_ratio": 1.2875380226539148,
+  "high_force_projected_ratio_limit": 0.9131660387009302,
+  "at_forces": {
+    "0.1": 1.1874000069277248,
+    "0.25": 1.0305557243847299,
+    "0.5": 0.9837976017022887,
+    "1.0": 0.9587231671780203,
+    "5.5": 0.9305802999215289
+  },
+  "sensitivity_box": {
+    "definition": "independent +/- one sample SEM for four group means, not a confidence interval",
+    "cases": 16,
+    "roots_found": 12,
+    "root_range_pN": [0.1135199567628003, 1.0170084921705211],
+    "no_crossing_cases": [[-1,-1,-1,1],[-1,-1,1,1],[1,-1,-1,1],[1,-1,1,1]]
+  },
+  "matched_mean_gaussians": {
+    "target_mean_ratio": 1.1,
+    "force_mean_mu_in_sigma0": 0.7863242077673515,
+    "matched_mean_norm": 1.755346033766304,
+    "force_centered_vector_variance": 1.0,
+    "softening_centered_vector_variance": 1.2100000000000002,
+    "force_radial_variance": 0.5370660614618585,
+    "softening_radial_variance": 0.5487603017409062,
+    "radial_variance_ratio": 1.0217743050961303
+  },
+  "software": {"python":"3.13.5","numpy":"2.3.5","scipy":"1.17.0"}
+}

@@ -1,0 +1,18 @@
+test_angular_convergence (test_model.Controls.test_angular_convergence) ... ok
+test_bounds_and_monotonicity (test_model.Controls.test_bounds_and_monotonicity) ... ok
+test_crossing (test_model.Controls.test_crossing) ... ok
+test_derivative (test_model.Controls.test_derivative) ... ok
+test_equal_parameters (test_model.Controls.test_equal_parameters) ... ok
+test_force_reversal (test_model.Controls.test_force_reversal) ... ok
+test_gaussian_central (test_model.Controls.test_gaussian_central) ... ok
+test_gaussian_match (test_model.Controls.test_gaussian_match) ... ok
+test_gaussian_quadrature (test_model.Controls.test_gaussian_quadrature) ... ok
+test_input_errors (test_model.Controls.test_input_errors) ... ok
+test_long_chain (test_model.Controls.test_long_chain) ... ok
+test_weak_force (test_model.Controls.test_weak_force) ... ok
+test_zero_force (test_model.Controls.test_zero_force) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.022s
+
+OK
