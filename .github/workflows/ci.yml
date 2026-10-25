@@ -16,6 +16,8 @@ jobs:
         run: |
           pip install -r analysis/nap_binding_checked/requirements.txt
           pip install -r analysis/steering/requirements.txt
+      - name: Test force versus preferred-strain identifiability
+        run: python -m unittest discover -s analysis/linear_source_equivalence -p 'test*.py' -v
       - name: Test mechanical null and literature-driven restrictions
         run: python -m unittest discover -s analysis/wake_null_model -p 'test*.py' -v
       - name: Reproduce Part 6 audit

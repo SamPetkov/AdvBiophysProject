@@ -1,0 +1,21 @@
+{
+  "status": "Exact finite harmonic model; uncalibrated dimensionless illustration",
+  "assumptions": [
+    "fixed graph",
+    "fixed linear stiffness for force/rest-shift equivalence",
+    "identical boundaries and noise",
+    "deterministic prescribed sources"
+  ],
+  "force_rest_shift_mean_max_error": 0.0,
+  "force_rest_shift_covariance_max_error": 0.0,
+  "net_equivalent_force": 0.0,
+  "stiffness_control_mean_max_error": 1.3877787807814457e-17,
+  "stiffness_control_covariance_relative_frobenius_change": 0.06870600770605155,
+  "node_count": 12,
+  "changed_links": [
+    4,
+    5,
+    6
+  ],
+  "stiffness_multiplier": 1.8
+}

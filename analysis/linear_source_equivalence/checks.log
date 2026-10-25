@@ -1,0 +1,14 @@
+test_energy_difference_is_constant (test_model.EquivalenceTests.test_energy_difference_is_constant) ... ok
+test_force_is_internally_balanced (test_model.EquivalenceTests.test_force_is_internally_balanced) ... ok
+test_full_equilibrium_distribution_matches (test_model.EquivalenceTests.test_full_equilibrium_distribution_matches) ... ok
+test_independent_finite_difference_gradient (test_model.EquivalenceTests.test_independent_finite_difference_gradient) ... ok
+test_invalid_inputs (test_model.EquivalenceTests.test_invalid_inputs) ... ok
+test_same_lag_covariance (test_model.EquivalenceTests.test_same_lag_covariance) ... ok
+test_stiffness_can_preserve_mean_but_change_covariance (test_model.EquivalenceTests.test_stiffness_can_preserve_mean_but_change_covariance) ... ok
+test_thermal_covariance_for_nonscalar_mobility (test_model.EquivalenceTests.test_thermal_covariance_for_nonscalar_mobility) ... ok
+test_time_dependent_source_same_noise_same_path (test_model.EquivalenceTests.test_time_dependent_source_same_noise_same_path) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.041s
+
+OK

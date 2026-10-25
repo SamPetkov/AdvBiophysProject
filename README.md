@@ -2,7 +2,15 @@
 
 Advanced biophysics project on the dynamic organisation of a replicating bacterial chromosome, based on Harju *et al.* and the accompanying supplementary material.
 
-## Latest research — 25 October 2026
+## Methods and supplement follow-up — 25 October 2026
+
+**[Deeper source review, supplement audit and force/rest-strain identifiability](docs/deep_literature_supplement_audit_20261025.md)**
+
+The [additional reading/access ledger](literature/deep_reading_20261025/READING_AND_ACCESS.md) records actual methods, inline appendices and Extended Data inspected, as well as exact supplements that remain inaccessible. It does not relabel the earlier 23-work review as complete cover-to-cover reading.
+
+A new [finite harmonic-network control](analysis/linear_source_equivalence/README.md) shows that prescribed preferred link shifts and suitable balanced forces can have identical distributions and dynamics at fixed stiffness, boundaries and noise. Nine tests pass locally. Changing stiffness can affect covariance, but interpreting that in living cells requires testing noise and linearisation assumptions. The project must compare restricted physical hypotheses, not claim that unrestricted force and remodelling labels are distinguishable from geometry alone. No source data were fitted in this pass; prior models and slides were not overwritten.
+
+## Earlier literature assessment — 25 October 2026
 
 **[Literature-informed assessment: does the moving mechanical alternative make sense?](docs/literature_review_wake_20261025.md)**
 
@@ -26,8 +34,11 @@ The research programme remains broader than the eight-minute talk. Conservative 
 
 ## Repository map
 
+- `literature/deep_reading_20261025/`: additional source/supplement access ledger and targeted upload list.
+- `docs/deep_literature_supplement_audit_20261025.md`: methods review and new identifiability proof.
+- `analysis/linear_source_equivalence/`: finite harmonic equivalence, nine tests and example.
 - `literature/replication_wake_20261025/`: 23-work reading ledger and bibliography.
-- `docs/literature_review_wake_20261025.md`: current evidence-based assessment, derivations and model-comparison plan.
+- `docs/literature_review_wake_20261025.md`: earlier evidence-based assessment, derivations and model-comparison plan.
 - `analysis/wake_null_model/`: analytical mechanical alternative, 3D observation/source controls, 26 tests and regenerable figures/tables.
 - `analysis/mechanism_discrimination/`: retained single-field, background and spatial-window diagnostics.
 - `analysis/nap_binding_checked/`: checked Part 6 source and audit runners.
@@ -39,6 +50,14 @@ The research programme remains broader than the eight-minute talk. Conservative 
 ## Reproduce the new calculations
 
 ```sh
+python -m pip install -r analysis/linear_source_equivalence/requirements.txt
+python -m unittest discover -s analysis/linear_source_equivalence -p 'test*.py' -v
+python analysis/linear_source_equivalence/run_example.py
+```
+
+Earlier wake calculations:
+
+```sh
 python -m pip install -r analysis/wake_null_model/requirements.txt
 python -m unittest discover -s analysis/wake_null_model -p 'test*.py' -v
 python analysis/wake_null_model/run_checks.py
@@ -46,7 +65,7 @@ python analysis/wake_null_model/literature_checks.py
 python analysis/wake_null_model/make_figures.py
 ```
 
-The new scripts write inside their own module and do not overwrite the NAP or presentation outputs. See each module's README for the earlier experiments. The new CI step runs the 26-test module; hosted CI success is not claimed.
+The new scripts write inside their own module and do not overwrite the NAP or presentation outputs. Earlier test suites were not rerun in the methods/supplement follow-up. No hosted CI success is claimed.
 
 ## Licensing and evidence boundaries
 
