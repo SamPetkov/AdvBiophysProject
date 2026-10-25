@@ -1,0 +1,36 @@
+name: Conservative localisation controls
+on:
+  push:
+    paths:
+      - 'analysis/conservative_localisation/**'
+      - 'analysis/bridge_mechanics/**'
+      - 'analysis/harju_figure_reproduction/**'
+      - '.github/workflows/conservative-localisation.yml'
+  pull_request:
+    paths:
+      - 'analysis/conservative_localisation/**'
+      - 'analysis/bridge_mechanics/**'
+      - 'analysis/harju_figure_reproduction/**'
+  workflow_dispatch:
+jobs:
+  numerical-checks:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r analysis/conservative_localisation/requirements.txt
+      - run: python -m unittest discover -s analysis/bridge_mechanics -p 'test*.py' -v
+      - run: python -m unittest discover -s analysis/harju_figure_reproduction -p 'test*.py' -v
+      - run: python -m unittest discover -s analysis/conservative_localisation -p 'test*.py' -v
+      - run: python analysis/conservative_localisation/run.py
+      - run: python analysis/conservative_localisation/make_figures.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: conservative-localisation-results
+          path: |
+            analysis/conservative_localisation/results/
+            analysis/conservative_localisation/figures/

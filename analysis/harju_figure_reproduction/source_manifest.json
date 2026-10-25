@@ -1,0 +1,14 @@
+{
+  "source": "Harju et al. supplied main PDF posted 2025-04-08; page 7, Figure 4C",
+  "pdf_sha256": "422c4edb4c92953421b06f70fa026c692e32352a82f630003f5a939e78af4011",
+  "upstream_commit": "65451b795a580943b25b64ca4b839de5ad0ebd6e",
+  "upstream_plot_file": "src/Plots.jl",
+  "upstream_plot_blob": "0d5363a8ae2fab0c40a972e07e49809adcb79c75",
+  "curvefit_version": "0.6.1",
+  "curvefit_tree": "d2190fa1164b0eded41d9631852225e632d1f84a",
+  "curvefit_expsum_blob": "b17c99c611ec892425304c32d1fc9ae352b625f9",
+  "fit_call": "expsum_fit(t,y,1; m=1,withconst=true)",
+  "points": "six vector marker centres; first two excluded from post-replication fit",
+  "authors_raw_data_retrieved": false,
+  "pdfs_redistributed": false
+}
