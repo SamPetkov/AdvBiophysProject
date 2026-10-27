@@ -1,0 +1,22 @@
+{
+  "interpretation": "descriptive contrast of inferred model means; no biological CI",
+  "near_band_kb": [30, 100],
+  "far_band_kb": [200, 300],
+  "nominal_included_profiles": 6,
+  "nominal_near_more_compressed": 6,
+  "registration_sensitivity_cases": 30,
+  "registration_cases_with_negative_contrast": 30,
+  "contrast_range_pp": [-7.666393807417496, -0.22374099730836927],
+  "excluded_nominal_profiles": [
+    {"time_min":75,"arm":"right","reason":"insufficient_unreplicated_length"},
+    {"time_min":75,"arm":"left","reason":"insufficient_unreplicated_length"}
+  ],
+  "nominal_results": [
+    {"time_min":30,"arm":"right","near_mean":-0.04958596014596379,"far_mean":-0.03929883274121898,"contrast_pp":-1.0287127404744807},
+    {"time_min":30,"arm":"left","near_mean":-0.050675544906888366,"far_mean":-0.01749482069323006,"contrast_pp":-3.318072421365831},
+    {"time_min":45,"arm":"right","near_mean":-0.07624657525856034,"far_mean":-0.002406683880911659,"contrast_pp":-7.383989137764868},
+    {"time_min":45,"arm":"left","near_mean":-0.07478044490518705,"far_mean":-0.03743177267384478,"contrast_pp":-3.734867223134227},
+    {"time_min":60,"arm":"right","near_mean":-0.0511753273147333,"far_mean":0.014818413842008134,"contrast_pp":-6.599374115674143},
+    {"time_min":60,"arm":"left","near_mean":-0.054944432698764666,"far_mean":-0.02302297159359753,"contrast_pp":-3.1921461105167137}
+  ]
+}

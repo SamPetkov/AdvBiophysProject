@@ -1,0 +1,14 @@
+{
+  "notebook_sha256": "c08c2c35035d9f5427d041d3c07ea01bf37dadfe4c6d6fa2a18dd0fe8bf5083c",
+  "embedded_csv_sha256": {
+    "relative_extension": "79396dd2924dbc4cff3524834840ebdb5d1c065c8f9ca330a763153d1bbc913f",
+    "fork_positions": "d9a47542ca90d95747153c92fe2a00fc4207563fb692fa3a1f5ccc1f4eadf595"
+  },
+  "output_sha256": "68ca5ccb92afdff63f71328e6b7b40d4332d8fbd529d08a0be02e66318b1f0c8",
+  "source_kind": "recovered exported inferred-model means; not raw Hi-C",
+  "source_analysis_commit": "65451b795a580943b25b64ca4b839de5ad0ebd6e",
+  "original_hdf5_retrieved_this_round": false,
+  "bin_spacing_kb": 10,
+  "segment_halfwidth_kb": 20,
+  "row_count": 10
+}

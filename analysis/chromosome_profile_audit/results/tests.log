@@ -1,0 +1,17 @@
+Executed 2026-10-27 with Python 3.13.5 and NumPy 2.3.5.
+Command: python -m unittest discover -s analysis/chromosome_profile_audit -p 'test*.py' -v
+
+test_75_minutes_excluded_not_truncated ... ok
+test_constant_field_has_zero_contrast ... ok
+test_executed_summary ... ok
+test_incomplete_band_rejected ... ok
+test_linear_field_independent_expected_contrast ... ok
+test_non_grid_shift_rejected ... ok
+test_results_from_independent_slice_means ... ok
+test_source_dimensions ... ok
+test_straddling_band_rejected ... ok
+test_uniform_offset_cancels ... ok
+
+Ran 10 tests. OK.
+This record is a compact transcription of the local test output, not a hosted CI log.
+No earlier repository test suite is claimed rerun.
