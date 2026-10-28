@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-28",
+  "git_baseline": "eb112cc66e94eab24ea9b0202f7410a346685416",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "tests_new": 31,
+  "tests_retained_source": 10,
+  "full_repository_suite_run": false,
+  "hosted_ci_verified": false,
+  "raw_hdf5_newly_retrieved": false,
+  "source_input_sha256": "68ca5ccb92afdff63f71328e6b7b40d4332d8fbd529d08a0be02e66318b1f0c8",
+  "source_sha256": {
+    "kinetics.py": "aa82c8f4f1c53ef1183ded82e20a096a17aec0e53121000f101817a7596b90ae",
+    "profile_robustness.py": "f70e004b886cc7fea29c366e4663d50636a476eb99e0b51cff655723744e77bd",
+    "run_controls.py": "f68d76f42862f0b73dfc817b78d220f9ef979fd630597060d4774ed1c926e6d5",
+    "test_progress.py": "e82b70ae260586134b82b22de257166b60ae3fff24d9555d40693f4862337e46",
+    "make_figures.py": "8c726a496b9e09769f784e04d23e74ab0e3115aa5250ce11c787b94f5e10f413"
+  },
+  "full_execution_record": "Companion ZIP includes verbatim test logs, numerical CSVs, control caches and detailed execution hashes."
+}
