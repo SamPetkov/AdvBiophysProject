@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-29",
+  "baseline_commit": "4b472e5d8bb360f3c8b720e0a28903208e8d20a5",
+  "baseline_kinetics_blob": "f505fdc104cc43373ca8c592e70671713e8b7171",
+  "tests": {"new": 27, "retained_kinetic_robustness": 31, "retained_profiles": 10, "total": 68},
+  "environment": {"python": "3.13.5", "numpy": "2.3.5", "scipy": "1.17.0", "numba": "0.65.1", "matplotlib": "3.10.8"},
+  "executed_case_sets": {"channel_feedback": 6, "common_birth_interventions": 6, "refinements": 16, "exchange": 8, "matched_no_recognition": 4},
+  "source_sha256": {
+    "analysis/kinetic_channels/channels.py": "e2122ec5d9b2fb43803c1e8eb1870238212eba247f85816365b5f659763efddb",
+    "analysis/kinetic_channels/expand.py": "c3a2badaa53ae29eada198bd458723a86bd2433a84ba1ec0d112fd67e00ac840",
+    "analysis/kinetic_channels/fast_step.py": "e00589d5a6bce749cc55dc30d2d4ea40db5fdbac064906a49f8f9f1a0d43eb48",
+    "analysis/kinetic_channels/make_figures.py": "06aeb9e46baf4f1796fa2a76ebd4cd62c12995360ae1802f7cadd7b4e90d88a4",
+    "analysis/kinetic_channels/run.py": "7a016a2feefb77a7333e711e43f8996e0482d9755e7c52aaa16de83167d0249f",
+    "analysis/kinetic_channels/test_channels.py": "3221e4b0786c700c562842b397e1702b7e0383581c2ed4ac17d32f25b3c7d2d3"
+  },
+  "full_repository_suite": false,
+  "hosted_ci_verified": false,
+  "original_hdf5_acquired": false,
+  "limitations": ["occupancy not geometry", "rates and load law uncalibrated", "daughter load fate unresolved", "no explicit twist/writhe", "refinement differences are not certified errors"],
+  "execution_note": "High-resolution run completed in bounded chunks after an execution timeout; every declared case was subsequently completed. expand.py reproduces the full case set without chunking."
+}

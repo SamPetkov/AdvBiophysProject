@@ -1,0 +1,152 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.35cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\title{Topology-sensitive recruitment at a replication fork:\\
+\large Equal affinity does not determine the kinetic response}
+\author{Samuil Vladimirov Petkov\\\small Advanced biophysics project; collaborator authorship to be agreed}
+\date{29 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend the existing conservative nucleoid-associated-protein (NAP) model by comparing enhanced association, suppressed dissociation and intermediate kinetic routes with the same hypothetical equilibrium affinity. A finite-pool calculation proves that their clamped-load equilibrium profiles are identical, whereas exact pulse responses and moving-fork simulations differ. In the finest declared moving-fork calculation, local occupancy contrasts are 0.704 and 0.840 percentage points for retention and association routes respectively. Both preserve enrichment in the tested family. This is a sensitivity analysis of a mechanistic hypothesis, not a calibration of GapR kinetics or a prediction of chromosome extension. The result identifies a missing kinetic measurement while retaining the source paper's distinction between protein redistribution and geometric deformation.
+\end{abstract}
+
+\section{Question and source constraints}
+Harju et al. infer extension behind and compaction ahead of replication forks using time-course Hi-C and microscopy \cite{harju}. Their structural observable is
+\begin{equation}
+E_n(i,t)=\frac{\mathbb E\lvert\mathbf r_{i+n}-\mathbf r_{i-n}\rvert_t}{\mathbb E\lvert\mathbf r_{i+n}-\mathbf r_{i-n}\rvert_0}-1.
+\end{equation}
+The usual endpoints are 40 kb apart. NAP unbinding and positive supercoiling are proposed explanations, and their coupling is explicitly discussed. The present note does not compute this geometric observable; it tests the protein-recruitment component that would precede such a calculation.
+
+Arias-Cartin et al. motivate replication eviction, rebinding over available DNA copies, synthesis and inherited distributions \cite{arias}. Guo et al. motivate recognition of overtwisted DNA and stimulation of topoisomerases \cite{guo}. These observations do not determine whether an effective recognition factor should change association or dissociation. Wei et al. report slow washout and competitor-assisted exchange, and explicitly leave quantitative competition kinetics open \cite{wei}. Their caution about nonclassical binding kinetics also means that an apparent titration constant cannot simply calibrate our two-state model.
+
+All numerical rates, the load scale and its recognition law below are illustrative. The aim is a controlled comparison of two implementations consistent with the same assumed affinity, not a claim that either is the measured GapR mechanism. The supplied April 2025 Harju version is retained as the source basis; later-version reconciliation remains separate.
+
+\section{An exactly matched-affinity family}
+Let $a_i\geq1$ be a local recognition factor and define
+\begin{equation}\label{eq:rates}
+k_{+,i}=k_+a_i^\alpha,\qquad
+k_{-,i}=k_-a_i^{\alpha-1},\qquad 0\leq\alpha\leq1.
+\end{equation}
+Here association is multiplied by free concentration $F/V$. The cases $\alpha=1$ and $\alpha=0$ change association only and dissociation only, respectively. Every route gives
+\begin{equation}
+K_{d,i}=\frac{k_{-,i}}{k_{+,i}}=\frac{k_-}{k_+a_i}.
+\end{equation}
+This split is our construction, not a source-derived molecular transition-state model.
+
+\subsection{Finite-pool equilibrium is independent of the kinetic route}
+For fixed capacities $C_i>0$, fixed $a_i>0$, total protein $N\geq0$, and positive basal rates, a stationary state satisfies
+\begin{equation}
+B_i^*(F)=C_i\frac{k_+a_iF}{k_-V+k_+a_iF},\qquad
+G(F):=F+\sum_iB_i^*(F)=N.
+\end{equation}
+The split parameter cancels. Moreover,
+\begin{equation}
+G'(F)=1+\sum_i C_i\frac{k_+a_i k_-V}{(k_-V+k_+a_iF)^2}>0.
+\end{equation}
+Since $G(0)=0$ and $G(N)\geq N$, there is a unique root in $[0,N]$. Thus the entire bound profile and the common free pool are independent of $\alpha$. Three independent stiff-ODE integrations reproduce this equilibrium to about $7\times10^{-17}$ in the declared example; this is a numerical consistency check, not an interval error certificate.
+
+\subsection{A finite exposure distinguishes the routes}
+At clamped free concentration, set $u=k_+c$ and $v=k_-$. Start at basal equilibrium $\theta_b=u/(u+v)$ and apply a constant factor $a>1$ for duration $T>0$. Then
+\begin{align}
+\theta_\infty&=\frac{au}{au+v}, &
+\lambda_\alpha&=a^\alpha(u+v/a),\\
+\theta_\alpha(T)&=\theta_\infty-(\theta_\infty-\theta_b)e^{-\lambda_\alpha T}.
+\end{align}
+The equilibrium is common, but $\lambda_1=a\lambda_0$. In particular,
+\begin{equation}
+1\leq\frac{\theta_1(T)-\theta_b}{\theta_0(T)-\theta_b}
+=\frac{1-e^{-a\lambda_0T}}{1-e^{-\lambda_0T}}\leq a.
+\end{equation}
+The lower bound follows by monotonicity; the upper bound follows from the concavity of $1-e^{-x}$ and its zero value at the origin. These bounds require the stated clamped-concentration model. They are not transferred to the moving finite pool without proof.
+
+For $u=0.015$, $v=0.03$ min$^{-1}$, $a=7$ and $T=4$ min, all routes start at $1/3$ and share sustained-pulse equilibrium $7/9$. At the pulse end, occupancy is 0.36633 for retention, 0.41539 for the split route and 0.51878 for association. Four minutes and these rates are hypothetical, not extracted experimental times.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{../analysis/kinetic_channels/figures/01_matched_affinity_pulse.pdf}
+\caption{Exact controlled pulse. The shaded interval is the imposed four-minute affinity change; afterward all routes return to identical basal rates. The dotted horizontal reference is the limit for sustained exposure, not the actual equilibrium after the pulse.}
+\end{figure}
+
+\section{Embedding in the moving-fork model}
+The retained model evolves counts $B_i$, capacities $C_i$, a globally mixed free pool $F$, and effective parent-arm load $s_i$. Replication doubles site capacity and transfers evicted proteins to $F$. Synthesis, volume growth, equal division and multicycle inheritance are included. The current recognition law is
+\begin{equation}
+a_i=1+g\frac{s_i}{h+s_i},
+\end{equation}
+with $g=6$ and $h=0.02$ in the reference case. Load is generated at the fork, diffuses with $D=1000$ kb$^2$/min and is removed at rate $0.08+0.4\theta_i$ min$^{-1}$. The source injects 0.02 normalised load units per replicated kb. Basal binding parameters are $k_+=3$ and $k_-=0.03$ in the model's concentration/time units; initial total protein is 0.3 of the one-copy capacity. The arm is 2000 kb, and the imposed speed is 25 kb/min. These are not fitted to Harju's profiles.
+
+We retain the source-inspired G1/S/G2 fractions 0.3/0.6/0.1, synthesis that doubles protein per cycle, and volume growth from one to two reference volumes. Finite saturation and nonzero dissociation are our extensions to the original replication--eviction algorithm. Each periodic state is iterated until a declared tolerance is reached.
+
+The implicit binding step is
+\begin{equation}
+B_i^{n+1}=\frac{B_i^n+\Delta t\,k_{+,i}F^{n+1}C_i/V}
+ {1+\Delta t\,k_{-,i}+\Delta t\,k_{+,i}F^{n+1}/V},
+\end{equation}
+with $F^{n+1}$ fixed by protein accounting. Its scalar balance function is strictly increasing for admissible states; the update preserves nonnegativity and capacities without clipping. Load uses a tridiagonal backward-Euler step. Replication events and observation times are hit explicitly.
+
+Optional compiled acceleration implements the same equations and is checked against the reference SciPy solver, including a complete 80-cell cycle. Load exiting the parent interval is recorded as transferred; its fate on daughters is not resolved. This is not explicit twist--writhe, precatenation or linking-number dynamics.
+
+\section{Results}
+At 45 min, define the occupancy contrast as its mean 30--100 kb ahead minus the mean 200--300 kb ahead. These windows match a retained diagnostic, but the ordinate remains \emph{occupancy}, not $E_n$.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Kinetic route & No feedback & Feedback & Fine-grid feedback\\
+ & 160 cells & 160 cells & 2560 cells\\
+\midrule
+Retention ($\alpha=0$) & 1.05274 & 0.65852 & 0.70421\\
+Split ($\alpha=1/2$) & 1.17234 & 0.70610 & not run\\
+Association ($\alpha=1$) & 1.32594 & 0.76467 & 0.84044\\
+\bottomrule
+\end{tabular}
+\end{center}
+All values are occupancy percentage points. The production time step is 0.0125 min and the finest-grid step is 0.00625 min. Both extreme routes retain local enrichment; feedback weakens it. The effect of the kinetic choice is not a sign reversal in this tested family.
+
+To check inheritance as a confound, the six main cases were also run from the same no-recognition periodic birth distribution. Their contrasts differ from the separately inherited cases by less than 0.000064 percentage points. This is evidence for these cases, not initial-state independence in general.
+
+\subsection{Independent spatial and temporal refinement}
+At fixed $\Delta t=0.00625$ min, increasing 1280 to 2560 cells changes retention from 0.69882 to 0.70421 pp and association from 0.83221 to 0.84044 pp, changes of about 0.77\% and 0.99\%. Halving the time step at 1280 cells changes the two results by about 0.43\% and 0.50\%. These empirical differences are smaller than the 0.13624-pp channel difference, but do not certify a continuum error bound. Further spatial dependence remains.
+
+The largest protein-accounting residual in the additional controls is below $5\times10^{-13}$ normalised units; the load-ledger residual is below $6\times10^{-12}$ load-kb. Conservation alone is not used as evidence of discretisation accuracy.
+
+\subsection{Exchange speed and inherited background}
+Multiplying both basal binding rates by the same factor leaves their affinity unchanged. Four factors, 0.1, 1, 10 and 100, were tested at 320 cells for both extreme routes. Each comparison subtracts its own no-recognition baseline. This is important: at factor 0.1 the inherited baseline alone gives 1.77348 pp, versus 0.02544 pp at factor one.
+
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+Rate multiplier & Retention increment (pp) & Association increment (pp)\\
+\midrule
+0.1 & 0.07794 & 0.27467\\
+1 & 0.65094 & 0.77085\\
+10 & 3.57146 & 4.26189\\
+100 & 7.97624 & 8.37084\\
+\bottomrule
+\end{tabular}
+\end{center}
+This is a finite illustrative scan, not a monotonicity theorem or a washout-time calibration. In particular, no rate was set equal to the reported 110-minute FRAP timescale.
+
+\section{Interpretation and a discriminating measurement}
+The robust statement is conditional: the pilot's local recruitment survives changing the kinetic channel, while its amplitude depends on that choice. Equilibrium preference alone is insufficient to infer finite-exposure recruitment. The source papers motivate recognition, but do not identify the missing kinetic split.
+
+A useful measurement would record binding approach during a controlled finite exposure, with free concentration and topology controlled, rather than only an eventual binding level. Within the two-state model, simultaneous knowledge of relaxation rate $\lambda$ and limiting occupancy gives $k_+c=\lambda\theta_\infty$ and $k_-=\lambda(1-\theta_\infty)$. In a cell, the changing free pool and active turnover must additionally be constrained. A mechanical readout alone is not a direct bound-protein measurement.
+
+For the project presentation, this result can occupy one mechanistic-control slide after a reproduction of Harju. It should not replace the central task of explaining mean chromosome distances. The geometry map, transferred-load dynamics and uncertainty in inferred structure remain unresolved. Existing force, crosslink and identifiability controls are preserved; they were not all rerun here.
+
+\paragraph{Execution and scope.}
+Twenty-seven new tests, 31 retained kinetic/robustness tests and ten retained profile tests pass locally. Executed cases include six channel/feedback models, six common-birth interventions, sixteen independent refinements, eight exchange cases and four matched no-recognition controls. Source hashes and logs are retained. No hosted CI result, full-repository run, new biological fit, wet-lab validation, whole-chromosome MD or novelty certification is claimed. The original HDF5 could not be downloaded in this pass.
+
+\begin{thebibliography}{9}
+\bibitem{harju} J. Harju et al., \emph{Learning the dynamic organization of a replicating bacterial chromosome from time-course Hi-C data}, bioRxiv (2025), supplied 8 April version and supplement. DOI: 10.1101/2025.04.03.647011.
+\bibitem{arias} R. Arias-Cartin et al., \emph{Replication fork passage drives asymmetric dynamics of a critical nucleoid-associated protein in Caulobacter}, EMBO J. (2017), Fig. 8 and Model simulations. DOI: 10.15252/embj.201695513.
+\bibitem{guo} M. S. Guo et al., \emph{A bacterial chromosome structuring protein binds overtwisted DNA to stimulate type II topoisomerases and enable DNA replication}, Cell (2018), Figs. 3 and 7. DOI: 10.1016/j.cell.2018.08.029.
+\bibitem{wei} X. Wei et al., \emph{GapR stiffens AT-rich and overtwisted DNA leading to differential effects on transcription based on gene context}, Nucleic Acids Res. (2026), kinetic Methods, Fig. 6 and Discussion. DOI: 10.1093/nar/gkag729.
+\end{thebibliography}
+\end{document}

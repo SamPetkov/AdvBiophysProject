@@ -1,0 +1,53 @@
+{
+  "pulse_at_4min": {"0.0": 0.3663299586334157, "0.5": 0.4153865937130122, "1.0": 0.5187785545004491},
+  "pulse_equilibrium": 0.7777777777777778,
+  "pulse_initial": 0.3333333333333333,
+  "clamped_pool_equilibrium": {
+    "bound": [0.0652984573529163, 0.10489495403554233, 0.1271184225131963],
+    "free": 0.00268816609834507,
+    "checks": [
+      {"alpha": 0.0, "equilibrium_residual": 2.168404344971009e-19, "integrated_error": 6.938893903907228e-17},
+      {"alpha": 0.5, "equilibrium_residual": 5.421010862427522e-19, "integrated_error": 2.7755575615628914e-17},
+      {"alpha": 1.0, "equilibrium_residual": 1.3010426069826053e-18, "integrated_error": 2.7755575615628914e-17}
+    ]
+  },
+  "periodic_45min": {
+    "alpha0_feedback0": {"alpha": 0.0, "feedback": 0.0, "periodic_contrast_pp": 1.052735139911376, "common_birth_contrast_pp": 1.0527822836231826},
+    "alpha0.5_feedback0": {"alpha": 0.5, "feedback": 0.0, "periodic_contrast_pp": 1.1723422802411843, "common_birth_contrast_pp": 1.1723960611634776},
+    "alpha1_feedback0": {"alpha": 1.0, "feedback": 0.0, "periodic_contrast_pp": 1.3259435065242353, "common_birth_contrast_pp": 1.326006714667155},
+    "alpha0_feedback0.4": {"alpha": 0.0, "feedback": 0.4, "periodic_contrast_pp": 0.6585193539524303, "common_birth_contrast_pp": 0.6585502462860382},
+    "alpha0.5_feedback0.4": {"alpha": 0.5, "feedback": 0.4, "periodic_contrast_pp": 0.7060972212670102, "common_birth_contrast_pp": 0.7061322807758064},
+    "alpha1_feedback0.4": {"alpha": 1.0, "feedback": 0.4, "periodic_contrast_pp": 0.7646738047956181, "common_birth_contrast_pp": 0.7647147933689813}
+  },
+  "refinements": [
+    {"alpha": 0.0, "cells": 80, "dt_min": 0.0125, "contrast_pp": 0.6494550220663309, "free": 0.014413954838265892, "periodic_error": 7.005918484237483e-09, "protein_error": 4.829470157119431e-14, "load_error": 4.817479748453479e-12},
+    {"alpha": 0.0, "cells": 160, "dt_min": 0.025, "contrast_pp": 0.663890970875558, "free": 0.012309612344774915, "periodic_error": 6.999212043279357e-09, "protein_error": 5.362377208939506e-14, "load_error": 1.2434497875801753e-12},
+    {"alpha": 0.0, "cells": 160, "dt_min": 0.00625, "contrast_pp": 0.6558238714172215, "free": 0.012260170282801313, "periodic_error": 6.958324749728462e-09, "protein_error": 7.227551890309769e-14, "load_error": 5.375255796025158e-12},
+    {"alpha": 0.0, "cells": 320, "dt_min": 0.0125, "contrast_pp": 0.6763832297439765, "free": 0.011370915300877733, "periodic_error": 6.9521903511837735e-09, "protein_error": 4.618527782440651e-14, "load_error": 4.597211500367848e-12},
+    {"alpha": 0.0, "cells": 640, "dt_min": 0.0125, "contrast_pp": 0.6923146526996327, "free": 0.010963313645078196, "periodic_error": 6.94503961284898e-09, "protein_error": 4.207745263329343e-14, "load_error": 4.320099833421409e-12},
+    {"alpha": 1.0, "cells": 80, "dt_min": 0.0125, "contrast_pp": 0.726834681018701, "free": 0.014595095202160183, "periodic_error": 7.109071872846151e-09, "protein_error": 6.050715484207103e-14, "load_error": 4.774847184307873e-12},
+    {"alpha": 1.0, "cells": 160, "dt_min": 0.025, "contrast_pp": 0.7718397458509552, "free": 0.012384451332114988, "periodic_error": 7.100617802069387e-09, "protein_error": 5.051514762044462e-14, "load_error": 1.2185807918285718e-12},
+    {"alpha": 1.0, "cells": 160, "dt_min": 0.00625, "contrast_pp": 0.7610836263975573, "free": 0.012332578952337426, "periodic_error": 7.057663065079822e-09, "protein_error": 8.693046282814976e-14, "load_error": 5.364597654988756e-12},
+    {"alpha": 1.0, "cells": 320, "dt_min": 0.0125, "contrast_pp": 0.7962921805860668, "free": 0.011401597029460803, "periodic_error": 7.048704397938366e-09, "protein_error": 7.993605777301127e-14, "load_error": 4.583000645652646e-12},
+    {"alpha": 1.0, "cells": 640, "dt_min": 0.0125, "contrast_pp": 0.821685993771798, "free": 0.01097571393972575, "periodic_error": 7.039617361259687e-09, "protein_error": 1.3911094498553211e-13, "load_error": 4.312994406063808e-12}
+  ],
+  "evidence": "illustrative kinetic occupancy controls; not fitted geometry or calibrated GapR rates",
+  "fine_refinements": [
+    {"alpha": 0.0, "cells": 1280.0, "dt_min": 0.0125, "contrast_pp": 0.7018638516213982, "protein_error": 7.704947790898586e-14, "load_error": 3.893774191965349e-12, "periodic_error": 6.942432254075648e-09},
+    {"alpha": 0.0, "cells": 1280.0, "dt_min": 0.00625, "contrast_pp": 0.6988179925820404, "protein_error": 1.3933298959045715e-13, "load_error": 5.030642569181509e-12, "periodic_error": 6.928835144526246e-09},
+    {"alpha": 0.0, "cells": 2560.0, "dt_min": 0.00625, "contrast_pp": 0.7042071026459096, "protein_error": 2.1926904736346842e-13, "load_error": 5.051958851254312e-12, "periodic_error": 6.927731791006586e-09},
+    {"alpha": 1.0, "cells": 1280.0, "dt_min": 0.0125, "contrast_pp": 0.8363637275335234, "protein_error": 6.183942247162122e-14, "load_error": 3.815614491031738e-12, "periodic_error": 7.03646516053702e-09},
+    {"alpha": 1.0, "cells": 1280.0, "dt_min": 0.00625, "contrast_pp": 0.8322130127546346, "protein_error": 1.27675647831893e-13, "load_error": 5.115907697472721e-12, "periodic_error": 7.022196643613476e-09},
+    {"alpha": 1.0, "cells": 2560.0, "dt_min": 0.00625, "contrast_pp": 0.8404421633312342, "protein_error": 1.8995915951336428e-13, "load_error": 5.10880227011512e-12, "periodic_error": 7.020654890776967e-09}
+  ],
+  "exchange_scan": [
+    {"exchange_scale": 0.1, "alpha": 0.0, "contrast_pp": 1.8514172019318043, "free": 0.050023281078819176, "periodic_error": 5.224985764884504e-07, "protein_error": 1.1513012765362873e-13, "no_recognition_contrast_pp": 1.7734817935862512, "increment_over_no_recognition_pp": 0.07793540834555301},
+    {"exchange_scale": 0.1, "alpha": 1.0, "contrast_pp": 2.0481553468152836, "free": 0.05003357389686602, "periodic_error": 5.193991579888202e-07, "protein_error": 1.219024881038422e-13, "no_recognition_contrast_pp": 1.7734817935862512, "increment_over_no_recognition_pp": 0.2746735532290323},
+    {"exchange_scale": 1.0, "alpha": 0.0, "contrast_pp": 0.6763832297439765, "free": 0.011370915300877733, "periodic_error": 6.9521903511837735e-09, "protein_error": 4.618527782440651e-14, "no_recognition_contrast_pp": 0.025443269409508584, "increment_over_no_recognition_pp": 0.6509399603344679},
+    {"exchange_scale": 1.0, "alpha": 1.0, "contrast_pp": 0.7962921805860668, "free": 0.011401597029460803, "periodic_error": 7.048704397938366e-09, "protein_error": 7.993605777301127e-14, "no_recognition_contrast_pp": 0.025443269409508584, "increment_over_no_recognition_pp": 0.7708489111765582},
+    {"exchange_scale": 10.0, "alpha": 0.0, "contrast_pp": 3.571455140513974, "free": 0.00836571187512742, "periodic_error": 4.184153024056059e-14, "protein_error": 2.5135449277513544e-13, "no_recognition_contrast_pp": -5.551115123125783e-15, "increment_over_no_recognition_pp": 3.5714551405139794},
+    {"exchange_scale": 10.0, "alpha": 1.0, "contrast_pp": 4.261890443371458, "free": 0.008534354177847314, "periodic_error": 5.4817261840867104e-14, "protein_error": 1.8313128791191957e-13, "no_recognition_contrast_pp": -5.551115123125783e-15, "increment_over_no_recognition_pp": 4.261890443371463},
+    {"exchange_scale": 100.0, "alpha": 0.0, "contrast_pp": 7.976239953859265, "free": 0.00865405557828363, "periodic_error": 2.1024848528838902e-14, "protein_error": 2.5157653738006047e-13, "no_recognition_contrast_pp": 0.0, "increment_over_no_recognition_pp": 7.976239953859265},
+    {"exchange_scale": 100.0, "alpha": 1.0, "contrast_pp": 8.370842613867241, "free": 0.008718628228251129, "periodic_error": 1.9498291869979312e-14, "protein_error": 4.64628335805628e-13, "no_recognition_contrast_pp": 0.0, "increment_over_no_recognition_pp": 8.370842613867241}
+  ]
+}
