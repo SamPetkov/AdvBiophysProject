@@ -1,0 +1,123 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\title{Identifying NAP binding kinetics requires a specified release protocol}
+\author{Advanced Biophysics Project}
+\date{30 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend the matched-affinity kinetic control for the chromosome-replication project to a finite protein pool and distinguish three interventions: affinity reset, protein washout, and their combination. A common affinity plateau admits an exact kinetic equivalence after rescaling the unknown basal rate. Protein washout at unchanged affinity preserves that equivalence, whereas controlled affinity reset can separate the candidates. Numerical controls include finite unperturbed background populations and a gradual affinity reset. These are measurement-design calculations, not experimental GapR rates or predictions of chromosome extension.
+\end{abstract}
+\section{The source and the intervention}
+The Harju preprint infers mean chromosome-segment distances and proposes NAP redistribution and supercoiling as candidate causes of the fork-associated structural response~\cite{harju}. GapR recognition and topoisomerase coupling motivate our kinetic model~\cite{guo}, but do not determine how its effective affinity changes association and dissociation separately.
+
+The experimental procedure must be specified. Wei et al. remove free protein in washout experiments and examine DNA at specified linking numbers and tensions; their loading comparison uses separate binding and washout stages~\cite{wei}. This is not the ideal operation ``return the affinity factor to one while retaining free protein.'' Their stronger BLI signal loss in the presence of competing DNA also cautions against interpreting every washout trace as a single intrinsic off-rate. We do not reproduce or fit those assays here.
+
+\section{A finite pool does not necessarily remove the ambiguity}
+Let $B_i$ be bound counts, $C_i$ capacities, $F$ the free count, and $V$ volume. At fixed site capacities,
+\begin{equation}
+ \dot B_i=q_\alpha k_+ a^\alpha (F/V)(C_i-B_i)
+          -q_\alpha k_-a^{\alpha-1}B_i,
+ \qquad F+\sum_iB_i=N.
+\end{equation}
+The channel parameter $\alpha\in[0,1]$ splits an affinity change between slower dissociation and faster association. During a common plateau $a=A>1$, choose
+\begin{equation}
+ q_\alpha=A^{1-\alpha}.
+\end{equation}
+Then both effective rates agree exactly:
+\begin{equation}
+ q_\alpha k_+A^\alpha=k_+A,\qquad
+ q_\alpha k_-A^{\alpha-1}=k_-.
+\end{equation}
+Thus the entire bound/free trajectory is identical from a common state, even with nonlinear depletion of a finite pool. The basal ratio and pre-pulse equilibrium also agree. The candidates differ in an unknown basal time scale. This is a structural ambiguity in the declared model, not a new general principle of binding.
+
+\section{Different release protocols give different answers}
+For an ideal protein-free sink at unchanged $A$,
+\begin{equation}
+ B_i(T+u)=B_i(T)e^{-k_-u},
+\end{equation}
+independently of $\alpha$. All detached proteins are exported; a closed chamber initially depleted of free protein would permit rebinding and is a different experiment.
+
+For an affinity reset $a\to1$ with the finite pool retained, the whole reaction vector field is instead multiplied by $q_\alpha$. From the same switch state, recovery is time-rescaled:
+\begin{equation}
+ B_{i,\alpha}(T+u)=B_{i,1}(T+q_\alpha u).
+\end{equation}
+It is generally nonlinear, so the earlier clamped-concentration inverse formula must not be applied directly.
+
+\begin{center}
+\small
+\begin{tabular}{p{5.5cm}p{3.3cm}p{4.2cm}}
+\toprule
+Intervention & Free protein & Matched-candidate response\\
+\midrule
+Washout; affinity remains high & Removed; no rebinding & Identical\\
+Affinity reset & Pool retained & Can separate\\
+Washout and affinity reset & Removed; no rebinding & Can separate\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Executed controls}
+We use unit total site capacity and volume, initial occupancy $1/3$, initial free-to-bound ratio one, $k_-=0.03\,\mathrm{min}^{-1}$, and a basal association rate chosen to make the initial state stationary. The hypothetical gain is $A=7$ for four minutes. No replication, synthesis or cell growth is included in this isolated measurement control.
+
+Every candidate reaches occupancy $0.4706928$ at the switch. The maximum differences between $\alpha=0$ and $1$, on a declared $0.1$-minute grid over $0$--$40$ minutes, are:
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Protocol & Difference (occupancy percentage points)\\
+\midrule
+Sustained affinity & $0$ (exact)\\
+Washout at unchanged affinity & $0$ (exact)\\
+Affinity reset, pool retained & $8.6406$\\
+Combined reset & $29.1703$\\
+Affinity decays over 2 minutes & $7.7891$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are not biological effect sizes or optimised measurement times. The combined protocol is not automatically preferable because its illustrative difference is larger.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{../analysis/kinetic_channels/figures/release_protocols_20261030/02_affinity_reset.pdf}
+\caption{Identical recruitment, different recovery after a controlled affinity reset. The protein pool is finite and retained; the plotted quantity is occupancy, not chromosome extension.}
+\end{figure}
+
+\section{Limits of the exact statement}
+If only some sites have affinity $A$ while a background remains at one, the background rates differ between candidates. Exchange with the shared free pool can then break the matching. We tested 20 declared combinations of perturbed-site fraction (5, 25, 50, 100\%) and initial free-to-bound ratio (0.1, 0.3, 1, 3, 10). Exact matching holds for the homogeneous cases. The largest rising-phase difference in the heterogeneous grid is 3.7730 percentage points. At 25\% perturbed sites and free-to-bound ratio one it is 0.15583 points. This does not establish detectability: no measurement-noise model is fitted.
+
+A gradual reset, $a(t)=1+(A-1)e^{-(t-T)/\tau_a}$, can delay and suppress the separation. For the hypothetical $\tau_a=100$ minutes, the largest difference within the 40-minute observation window is 0.08695 points. Stopping a source is not equivalent to demonstrating that the affinity has returned to baseline. The input history and observation conditions must be known.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{../analysis/kinetic_channels/figures/release_protocols_20261030/01_washout_same_affinity.pdf}
+\caption{Counterexample: washout at maintained high affinity supplies no new channel information in the matched homogeneous model. This is not a reproduction of Wei's experiment, which has its own substrate and readout conditions.}
+\end{figure}
+
+\section{Independent mathematical and numerical checks}
+For one site class with unit capacity and volume, a constant-rate closed pool obeys the Riccati equation
+\begin{equation}
+ \dot B=k_+(N-B)(1-B)-k_-B=k_+(B-r_-)(B-r_+).
+\end{equation}
+Writing $d=k_+(r_+-r_-)$ and
+$w(t)=[(B_0-r_-)/(B_0-r_+)]e^{-dt}$ gives the independent reference
+\begin{equation}
+ B(t)=\frac{r_- -w(t)r_+}{1-w(t)}.
+\end{equation}
+Tests also cover the exact washout exponential, time rescaling, bounds, export accounting, and a heterogeneous-background counterexample. DOP853 and Radau agree to at most $1.93\times10^{-9}$ occupancy over eight checks. The maximum relative protein-budget discrepancy in the declared production comparisons is below $4.55\times10^{-16}$.
+
+There are 22 new tests and 91 retained tests passing locally with runtime warnings treated as errors. This is not a full-repository or hosted-CI result. The spatial moving-fork solver is unchanged, and the finest spatial simulations were not rerun here.
+
+\section{Consequence for the presentation}
+Retain one coherent progression: reproduce Harju's inferred structural response, construct conservative recruitment, then show one explicit discriminating perturbation. Replace the generic word ``release'' with the actual intervention. Controlled affinity reset can separate these candidates; protein washout at unchanged affinity cannot. Neither result identifies the mechanism of the chromosome wake. Harju's mean Euclidean segment distance remains a different observable requiring a justified mechanical map.
+
+\begin{thebibliography}{9}
+\bibitem{harju} J. Harju et al., \emph{Learning the dynamic organization of a replicating bacterial chromosome from time-course Hi-C data}. DOI: 10.1101/2025.04.03.647011. Supplied 8 April 2025 main text, Eqs. 3--4 and Fig. 4; supplied supplement section 7. The later linked version has not been reconciled here.
+\bibitem{guo} M. S. Guo et al., \emph{A bacterial chromosome structuring protein binds overtwisted DNA to stimulate type II topoisomerases and enable DNA replication}. Cell (2018). DOI: 10.1016/j.cell.2018.08.029.
+\bibitem{wei} X. Wei et al., \emph{GapR stiffens AT-rich and overtwisted DNA leading to differential effects on transcription based on gene context}. Nucleic Acids Research 54, gkag729 (2026). DOI: 10.1093/nar/gkag729. Supplied Methods pp. 3--4 and kinetic discussion/Fig. 6, pp. 11--13.
+\bibitem{arias} R. Arias-Cartin et al., \emph{Replication fork passage drives asymmetric dynamics of a critical nucleoid-associated protein in Caulobacter}. EMBO J. (2017). DOI: 10.15252/embj.201695513. Fig. 7: FRAP recovery is not a direct rebinding-rate measurement.
+\end{thebibliography}
+\end{document}

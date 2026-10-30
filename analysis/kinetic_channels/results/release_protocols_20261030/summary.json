@@ -1,0 +1,69 @@
+{
+  "baseline_commit": "005622e9a78e0a749899d2949700ba6eec167d6a",
+  "scope": "Synthetic finite-pool measurement design; NOT chromosome distances or measured GapR rates",
+  "parameters": {
+    "initial_occupancy": 0.3333333333333333,
+    "free_to_bound": 1.0,
+    "affinity": 7.0,
+    "duration_min": 4.0,
+    "end_min": 40.0,
+    "target_fraction": 1.0,
+    "basal_off_per_min": 0.03,
+    "affinity_decay_min": 2.0
+  },
+  "protocol_comparisons": [
+    {
+      "protocol": "affinity_reset",
+      "rise_max_difference_pp": 0.0,
+      "full_max_difference_pp": 8.640625787954303,
+      "time_of_grid_max_min": 8.6,
+      "shared_target_occupancy_at_switch": 0.47069279297268896,
+      "end_occupancy_alpha0": 0.33333333426031797,
+      "end_occupancy_alpha1": 0.3433334219394236
+    },
+    {
+      "protocol": "protein_washout",
+      "rise_max_difference_pp": 0.0,
+      "full_max_difference_pp": 0.0,
+      "time_of_grid_max_min": 0.0,
+      "shared_target_occupancy_at_switch": 0.47069279297268896,
+      "end_occupancy_alpha0": 0.15984516644834876,
+      "end_occupancy_alpha1": 0.15984516644834876
+    },
+    {
+      "protocol": "combined_reset",
+      "rise_max_difference_pp": 0.0,
+      "full_max_difference_pp": 29.170302413562677,
+      "time_of_grid_max_min": 14.8,
+      "shared_target_occupancy_at_switch": 0.47069279297268896,
+      "end_occupancy_alpha0": 0.0002451722234530779,
+      "end_occupancy_alpha1": 0.15984516644834876
+    },
+    {
+      "protocol": "affinity_decay",
+      "rise_max_difference_pp": 0.0,
+      "full_max_difference_pp": 7.789076430569364,
+      "time_of_grid_max_min": 14.8,
+      "shared_target_occupancy_at_switch": 0.47069279297268896,
+      "end_occupancy_alpha0": 0.33333348290881487,
+      "end_occupancy_alpha1": 0.34835209143432977
+    },
+    {
+      "protocol": "sustained",
+      "rise_max_difference_pp": 0.0,
+      "full_max_difference_pp": 0.0,
+      "time_of_grid_max_min": 0.0,
+      "shared_target_occupancy_at_switch": 0.47069279297268896,
+      "end_occupancy_alpha0": 0.5501407306044321,
+      "end_occupancy_alpha1": 0.5501407306044321
+    }
+  ],
+  "heterogeneity_cases": 20,
+  "independent_integrator_cases": 8,
+  "affinity_decay_cases": 5,
+  "max_relative_budget_error": 4.54182146437564e-16,
+  "max_integrator_difference": 1.9276059082251606e-09,
+  "common_state_identifiability": "Uniform affinity plateau only; heterogeneous background can break exact equivalence",
+  "plotted_washout": "Ideal continuous sink at unchanged affinity; not a reproduction of Wei assay",
+  "source_protein_units": "Normalized to total site capacity; volume=1; no molecular concentration calibration"
+}
