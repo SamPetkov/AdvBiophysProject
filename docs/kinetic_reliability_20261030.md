@@ -19,6 +19,10 @@ to the binding equations, load source, eviction, synthesis or geometry assumptio
 The compiled path uses a compensated positive sum and rejects root nonconvergence.
 The public binding step also rejects over-capacity inputs even at tiny amount scales.
 
+The pulse control also uses non-positive exponents and `expm1`, avoiding
+an overflowing unused branch for long pulses. A warning-as-error regression
+checks this limit.
+
 The cycle iterator validates its iteration limit and tolerance, and by default
 raises an error rather than returning an unconverged inherited state as though
 it were periodic. `require_converged=False` explicitly requests diagnostics only.
@@ -42,7 +46,7 @@ Two 160-cell, 0.0125-minute-step inherited-cycle runs were repeated after the fi
 Thus the correction leaves these previous conclusions unchanged to rounding.
 The 2560-cell refinement was not rerun in this update.
 
-Ninety local tests pass: 27 retained channel tests, 22 new reliability/design
+Ninety-one local tests pass: 27 retained channel tests, 23 new reliability/design
 tests, 31 retained progress tests and ten retained profile tests. This is not
 all repository modules, a formal numerical error bound, or hosted CI verification.
 

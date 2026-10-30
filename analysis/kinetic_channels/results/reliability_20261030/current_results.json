@@ -46,8 +46,9 @@
     "numpy": "2.3.5",
     "scipy": "1.17.0"
   },
-  "tests_passed": 90,
+  "tests_passed": 91,
   "old_scaled_root_relative_error": 0.5304821114766196,
   "max_corrected_unit_test_relative_error": 4.440892098500626e-16,
-  "independent_ode_comparisons": 12
+  "independent_ode_comparisons": 12,
+  "runtime_warnings_treated_as_errors": true
 }

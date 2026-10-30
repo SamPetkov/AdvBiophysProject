@@ -113,9 +113,12 @@ def pulse_response(t, a=7., association=.015, dissociation=.03, alpha=1., exposu
     on,off=binding_rates(a,association,dissociation,alpha)
     theta0=association/(association+dissociation)
     eq=on/(on+off); rate=on+off
-    peak=eq+(theta0-eq)*np.exp(-rate*exposure)
-    return np.where(t<=exposure,eq+(theta0-eq)*np.exp(-rate*t),
-                    theta0+(peak-theta0)*np.exp(-(association+dissociation)*(t-exposure)))
+    # Both exponents are non-positive; np.where would evaluate an overflowing
+    # unused release branch when exposure is much greater than the sample time.
+    on_time=np.minimum(t,exposure)
+    off_time=np.maximum(t-exposure,0.)
+    return theta0+(eq-theta0)*(-np.expm1(-rate*on_time))*np.exp(
+        -(association+dissociation)*off_time)
 
 
 def cycle(p, B=None, F=None, record=True):

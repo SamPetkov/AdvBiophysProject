@@ -4,7 +4,7 @@ import numpy as np
 from numpy.testing import assert_allclose
 from scipy.integrate import solve_ivp
 from scipy.optimize import minimize_scalar
-from channels import step, clamped_equilibrium, Parameters, periodic, base
+from channels import step, clamped_equilibrium, Parameters, periodic, pulse_response, base
 from fast_step import advance
 from observation_design import Pulse,match_rising_trace,infer_alpha,most_separated_delay,sensitivities
 
@@ -103,5 +103,15 @@ class MeasurementDesignTests(unittest.TestCase):
             with self.assertRaises(ValueError):p.values([0.,1.])
     def test_negative_times(self):
         with self.assertRaises(ValueError):Pulse().values([-1.])
+    def test_extreme_pulse_does_not_evaluate_overflowing_unused_branch(self):
+        with np.errstate(over='raise',invalid='raise'):
+            for alpha in (0.,.5,1.):
+                y=pulse_response(np.array([0.,1e-10,1e5,1e6,2e6]),
+                                 alpha=alpha,exposure=1e6)
+                self.assertTrue(np.isfinite(y).all())
+                self.assertAlmostEqual(y[0],1/3)
+                self.assertAlmostEqual(y[2],7/9)
+                self.assertAlmostEqual(y[-1],1/3)
+
 
 if __name__=='__main__':unittest.main()

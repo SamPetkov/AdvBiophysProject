@@ -1,11 +1,11 @@
 {
   "date": "2026-10-30",
   "tests": {
-    "kinetic_channels_including_22_new": 49,
+    "kinetic_channels_including_23_new": 50,
     "retained_progress": 31,
     "retained_profiles": 10,
-    "total": 90,
-    "passed": 90
+    "total": 91,
+    "passed": 91
   },
   "independent_ode_comparisons": 12,
   "production_reruns": 2,
@@ -13,8 +13,8 @@
   "hosted_CI_verified": false,
   "source_files": {
     "channels.py": {
-      "sha256": "253d02f4d650661613e492e2d6b3652820342ed2ba54385c961adfbdc3d028b0",
-      "git_blob": "932a6a9ef661a7e07797f451d0c7315b8f6d2daa"
+      "sha256": "6100a956031de5ff4c68f6297692141bde199dc7d39194d6be527da81cba25a1",
+      "git_blob": "f8613f5720ab256070dd63bb75fabec0a4aa5191"
     },
     "fast_step.py": {
       "sha256": "fc930426013c3ee41fea6cecd1a6580e9d01ec8f9c1b8deee7dee8b240d3c211",
@@ -25,8 +25,8 @@
       "git_blob": "cc9d64168b055137323efb619edd8f9a7c40311e"
     },
     "test_reliability.py": {
-      "sha256": "54e04f6d3c008ee4ca62ed2a1f968a3490574c0bb4e6688a633ff6c8fe48e1ff",
-      "git_blob": "adb25268321e1dbb61b6c1678db25a8fef98f136"
+      "sha256": "19533c53636b4c7f60e2bac1d4e9e6b08f5ad2902b3abe2bb79494d41d96376c",
+      "git_blob": "5d0587a640d345493d30dce3a51a44eef8986970"
     },
     "verify_release.py": {
       "sha256": "c5392acbc5e304718971b7f8478d0d77f85d2867c9da11c10a9779a32951a04e",
@@ -36,5 +36,6 @@
       "sha256": "2c1eaedda0ecf6402e191eb3daff8679c1f9e8b8bb7b96c23e6f519128db6d12",
       "git_blob": "1f24cb9c27a7f59d60057a81c44039f9df9ed0d2"
     }
-  }
+  },
+  "runtime_warnings_treated_as_errors": true
 }
