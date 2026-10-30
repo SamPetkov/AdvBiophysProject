@@ -47,17 +47,40 @@ def step(B, C, F, dt, on, off, volume=1., supply=0.):
     """
     B,C = np.asarray(B,float),np.asarray(C,float)
     on,off = np.broadcast_to(np.asarray(on,float),B.shape),np.broadcast_to(np.asarray(off,float),B.shape)
-    if B.ndim!=1 or C.shape!=B.shape or np.any(B<0) or np.any(B>C+1e-12) or np.any(C<=0):
+    if B.ndim!=1 or C.shape!=B.shape or np.any(B<0) or np.any(B>C) or np.any(C<=0):
         raise ValueError('invalid counts/capacities')
     if not np.isfinite(np.r_[B,C,on,off,F,dt,volume,supply]).all() or min(F,dt,supply)<0 or volume<=0 or np.any(on<0) or np.any(off<0):
         raise ValueError('invalid rates/pool/time')
     total = float(F+B.sum()+supply)
-    if total==0: return B.copy(),0.
+    if not np.isfinite(total):
+        raise ValueError('total protein overflows floating-point range')
+    if dt == 0:
+        return B.copy(), float(F+supply)
+    if total == 0:
+        return B.copy(), 0.
+    # Solve for the dimensionless fraction x=F_new/total. Absolute tolerances
+    # in protein units otherwise make results depend on the arbitrary unit.
     rate = dt*on/volume
-    def bound(f): return (B+rate*f*C)/(1+dt*off+rate*f)
-    def balance(f): return f+bound(f).sum()-total
-    f=brentq(balance,0.,total,xtol=5e-15,rtol=1e-13) if balance(0.)<0 else 0.
-    return bound(f),float(f)
+    den0 = 1+dt*off
+    rtotal = rate*total
+    rcap = rate*C
+    bfrac = B/total
+    if not np.isfinite(np.r_[rate,den0,rtotal,rcap]).all():
+        raise ValueError('binding coefficients overflow; rescale time/rate units')
+    def fractions(x):
+        return (bfrac+rcap*x)/(den0+rtotal*x)
+    def balance(x):
+        return x+fractions(x).sum()-1.
+    if balance(0.) >= 0:
+        x = 0.
+    else:
+        x = brentq(balance, 0., 1., xtol=4*np.finfo(float).eps,
+                   rtol=4*np.finfo(float).eps)
+    new_B = total*fractions(x)
+    new_F = total*float(x)
+    if abs((new_B.sum()+new_F)/total-1.) > 256*np.finfo(float).eps:
+        raise RuntimeError('binding solve failed its relative conservation check')
+    return new_B, new_F
 
 
 def clamped_equilibrium(capacity, total, affinity, kon, koff, volume=1.):
@@ -65,9 +88,17 @@ def clamped_equilibrium(capacity, total, affinity, kon, koff, volume=1.):
     C,a=np.asarray(capacity,float),np.asarray(affinity,float)
     if C.shape!=a.shape or C.ndim!=1 or np.any(C<=0) or np.any(a<=0) or total<0 or min(kon,koff,volume)<=0 or not np.isfinite(np.r_[C,a,total,kon,koff,volume]).all():
         raise ValueError('invalid equilibrium parameters')
-    def b(f): return C*kon*a*f/(koff*volume+kon*a*f)
-    f=brentq(lambda f:f+b(f).sum()-total,0.,total,xtol=1e-14) if total else 0.
-    return b(f),float(f)
+    if total == 0:
+        return np.zeros_like(C), 0.
+    # An equilibrium solve needs the same dimensionless-root treatment.
+    k = kon*a/(koff*volume)
+    kc, kt = k*C, k*total
+    if not np.isfinite(np.r_[k,kc,kt]).all():
+        raise ValueError('equilibrium coefficients overflow')
+    def fractions(x): return kc*x/(1+kt*x)
+    x = brentq(lambda x: x+fractions(x).sum()-1., 0., 1.,
+               xtol=4*np.finfo(float).eps, rtol=4*np.finfo(float).eps)
+    return total*fractions(x), float(total*x)
 
 
 def pulse_response(t, a=7., association=.015, dissociation=.03, alpha=1., exposure=4.):
@@ -138,7 +169,12 @@ def cycle(p, B=None, F=None, record=True):
         injected_load=source,removed_load=removed,transferred_load=transfer,steps=steps)
 
 
-def periodic(p,max_cycles=25,tol=2e-6):
+def periodic(p,max_cycles=25,tol=2e-6,require_converged=True):
+    """Iterate inherited birth states; fail rather than silently use a transient."""
+    if type(max_cycles) is not int or max_cycles < 1:
+        raise ValueError("max_cycles must be a positive integer")
+    if not np.isfinite(tol) or tol <= 0:
+        raise ValueError("periodic tolerance must be finite and positive")
     if not p.synthesis: raise ValueError('periodic cycling requires replacement synthesis')
     B,F=base.initial(p); history=[]
     for _ in range(max_cycles):
@@ -146,6 +182,8 @@ def periodic(p,max_cycles=25,tol=2e-6):
         delta=max(float(np.max(abs(Bn-B))*p.cells),abs(Fn-F))
         history.append(delta); B,F=Bn,Fn
         if delta<tol: break
+    if require_converged and history[-1] >= tol:
+        raise RuntimeError(f'Birth distribution did not converge after {max_cycles} cycles; residual={history[-1]:.6g}')
     r=cycle(p,B,F,record=True)
     r.update(cycle_iterations=len(history),periodic_error=history[-1],
         periodic_converged=history[-1]<tol,periodic_history=history,parameters=asdict(p),

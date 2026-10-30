@@ -1,5 +1,33 @@
 # Matched-affinity kinetic-channel controls
 
+## Reliability update — 30 October 2026
+
+Read [the current numerical and scientific assessment](../../docs/kinetic_reliability_20261030.md)
+and [the focused presentation storyboard](../../presentation/focused_story_20261030.md).
+
+The binding and equilibrium roots now use a dimensionless free-pool fraction,
+preventing an absolute-tolerance failure when protein/volume units change.
+The accelerated solver is checked independently; periodic-state iteration now
+fails explicitly when it has not converged (diagnostics can opt out).
+The physical equations and declared parameters are unchanged.
+
+```sh
+python -m unittest discover -s analysis/kinetic_channels -p 'test*.py' -v
+python analysis/kinetic_channels/verify_release.py
+python analysis/kinetic_channels/make_design_figure.py
+```
+
+`results/reliability_20261030/` contains the NEW execution record. Older October
+29 tables and hashes below remain historical records, not falsely relabelled
+outputs from the corrected solver. Two production cases were rerun and agree
+to rounding precision. No hosted CI or full repository run is claimed.
+
+`observation_design.py` shows an exact limitation of the preceding pulse
+comparison: with an unknown basal rate, the entire rising curve can be matched
+by every channel. Post-release recovery separates the declared candidates.
+This is an illustrative clamped-pool measurement test, not a fit to GapR data
+or an inference formula for the full time-varying finite pool.
+
 Read [the scientific note](../../docs/kinetic_channels_20261029.md) or the typeset [paper source](../../paper/kinetic_channels.tex).
 
 This extends the pinned 28 October finite-pool chromosome model. It does not contain structural-arch/FEM code, a polymer-distance fit, or explicit DNA twist/writhe. It compares association enhancement and dissociation suppression at the same hypothetical equilibrium affinity.

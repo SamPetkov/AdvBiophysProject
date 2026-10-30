@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-30",
+  "base_commit": "339cfe1c89f153111d13c7d1acc8411491209e7d",
+  "model": "existing finite-pool NAP/effective-load model; no new biological mechanism",
+  "production_rerun": [
+    {
+      "alpha": 0.0,
+      "contrast_pp": 0.6585193539523915,
+      "mass_error": 6.505906924303417e-14,
+      "load_error": 4.568789790937444e-12,
+      "periodic_error": 6.9719066631002136e-09,
+      "periodic_converged": true
+    },
+    {
+      "alpha": 1.0,
+      "contrast_pp": 0.7646738047955515,
+      "mass_error": 2.6867397195928788e-14,
+      "load_error": 4.554578936222242e-12,
+      "periodic_error": 7.071925059443096e-09,
+      "periodic_converged": true
+    }
+  ],
+  "pulse": {
+    "initial": 0.3333333333333333,
+    "affinity": 7.0,
+    "duration": 4.0,
+    "biased_rate": 0.135,
+    "candidate_basal_rates": {
+      "0.0": 0.31500000000000006,
+      "0.5": 0.11905880899790658,
+      "1.0": 0.045000000000000005
+    },
+    "maximum_difference_delay_min": 7.2070746261307885,
+    "maximum_difference_pp": 11.492623603191948,
+    "rank_rise_only": 1,
+    "rank_rise_release": 2
+  },
+  "limitations": [
+    "illustrative rates, not measured GapR kinetics",
+    "clamped free concentration and known affinity for exact identification",
+    "adaptive ODE checks a fixed-domain interval, not an independent whole-cycle solver",
+    "no Harju structural fit, no new MD, no hosted CI verification"
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "tests_passed": 90,
+  "old_scaled_root_relative_error": 0.5304821114766196,
+  "max_corrected_unit_test_relative_error": 4.440892098500626e-16,
+  "independent_ode_comparisons": 12
+}

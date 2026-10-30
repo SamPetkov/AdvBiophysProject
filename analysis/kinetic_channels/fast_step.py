@@ -32,26 +32,34 @@ def advance(B,C,F,s,copied,dt,dx,volume,supply,kon,koff,gain,half_load,
         for j in range(m):removed+=dt*dx*k[j]*new_s[copied+j]
     total=F+supply
     for i in range(n):total+=B[i]
-    rate=np.empty(n);den0=np.empty(n)
+    if total == 0.:
+        return B.copy(),0.,new_s,injected,removed
+    rate=np.empty(n);den0=np.empty(n);bfrac=np.empty(n)
+    rcap=np.empty(n);rtotal=np.empty(n)
     for i in range(n):
         a=1.+gain*new_s[i]/(half_load+new_s[i])
         rate[i]=dt*kon*a**alpha/volume
         den0[i]=1.+dt*koff*a**(alpha-1.)
-    lo=0.;hi=total;f=min(F+supply,total)
+        bfrac[i]=B[i]/total;rcap[i]=rate[i]*C[i];rtotal[i]=rate[i]*total
+    # Root in free-pool FRACTION, with a compensated positive sum.
+    lo=0.;hi=1.;x=min((F+supply)/total,1.);converged=False
     for _ in range(100):
-        h=f-total;hp=1.
+        bound=0.;correction=0.;hp=1.
         for i in range(n):
-            den=den0[i]+rate[i]*f
-            h+=(B[i]+rate[i]*f*C[i])/den
+            den=den0[i]+rtotal[i]*x
+            value=(bfrac[i]+rcap[i]*x)/den
+            y=value-correction;tmp=bound+y;correction=(tmp-bound)-y;bound=tmp
             hp+=rate[i]*(C[i]*den0[i]-B[i])/(den*den)
-        if abs(h)<2e-16:break
-        if h>0:hi=f
-        else:lo=f
-        new=f-h/hp
+        h=x+bound-1.
+        if abs(h)<=8*np.finfo(np.float64).eps:
+            converged=True;break
+        if h>0:hi=x
+        else:lo=x
+        new=x-h/hp
         if new<=lo or new>=hi:new=.5*(lo+hi)
-        if abs(new-f)<2e-16:
-            f=new;break
-        f=new
+        x=new
+    if not converged:
+        raise RuntimeError('dimensionless fast binding root did not converge')
     new_B=np.empty(n)
-    for i in range(n):new_B[i]=(B[i]+rate[i]*f*C[i])/(den0[i]+rate[i]*f)
-    return new_B,f,new_s,injected,removed
+    for i in range(n):new_B[i]=total*(bfrac[i]+rcap[i]*x)/(den0[i]+rtotal[i]*x)
+    return new_B,total*x,new_s,injected,removed
