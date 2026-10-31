@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-31",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "new_local_tests_passed": 22,
+  "prior_repo_tests_rerun": false,
+  "hosted_ci_verified": false,
+  "files": {
+    "model.py": "82829d4c6137ea763477d73d7794cd85ce360af517ac219306d893f1ade0ebf6",
+    "run.py": "0b2c69aee211fef934a2c3cfa0791fec6a4b6ebb3f508c5c9f46839e28624661",
+    "make_figures.py": "24032523c093deabe742dcaf019ee70114bfde859e19bb952de57bd6d1ecd131",
+    "test_model.py": "86cd5b690bf6021f2cfd80e7410cd2e86787d7cb199a2fef10e8748c48f19e15",
+    "requirements.txt": "b4d4671879d33d90228042687b851af90add9dc1d9433d2a161ac674b52c7dfb",
+    "README.md": "d98847e989a8c9a6774a01e423bae366b309a537f9bf1bfe961369ed805a74ee",
+    "results/summary.json": "48a1d7bfba66ec025b69158fd5e92d81ef7a468d3e1b8b9283c3169e5374e597",
+    "results/turnover_times.csv": "e87fa9d54a1958540b8eef732317257d0e92310ce0655320ccb87d69d435ed5c",
+    "results/depletion_step.csv": "730ae0d75b97adaf8837d5bbc68dcd9591d24702a7f48319adc05b0118c63f57",
+    "results/two_stage_release.csv": "7a778bb27526c11ebf963f3b1d725a91eb36fdea99e2c311907a54a93e69161d",
+    "results/rate_ratio_sensitivity.csv": "0c317bf235a68a2f59e56d01feda8b1f41ed839b2ffcbdb7d1baeebc2dd6e2dc"
+  }
+}

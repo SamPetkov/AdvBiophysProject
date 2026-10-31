@@ -1,5 +1,12 @@
 # AdvBiophysProject
 
+## Source-informed torsional-turnover control — 31 October 2026
+
+**[Derivation and conditional results](docs/topological_turnover_20261031.md)** · **[Executable code and 22 tests](analysis/topological_turnover/README.md)** · **[Drive report and figures](https://drive.google.com/drive/folders/1Blxa5yIYK4wAXsbUBsiQG7iXR_rqsSaq)**
+
+A fork progressing at 33 kb/min corresponds to about 52 potential helical turns per second, but the retained fraction, domain size, topoisomerase removal and export are distinct unknowns. At fixed domain and retained fraction, depletion increases steady retained stress only when clearance falls proportionally more than fork speed. The illustrative 12/33 speed ratio leads to *opposite* load changes for hypothetical twofold and fourfold reductions of total clearance. These are **conditional winding budgets**, not measured in-vivo supercoiling, chromosome extension, or a calibrated molecular mechanism. Source Guo 2018's enzyme stimulation factors cannot be equated with in-vivo total clearance factors. Tests and exact provenance are kept in the new module; the existing feedback and geometry calculations are unchanged.
+
+
 Advanced biophysics project on the dynamic organisation of a replicating *Caulobacter crescentus* chromosome, based on Harju et al. and the accompanying supplementary material.
 
 ## Current presentation and executed work — 31 October 2026
