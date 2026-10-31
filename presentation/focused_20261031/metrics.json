@@ -1,0 +1,19 @@
+{
+  "reproduction_all_six_markers_visible": true,
+  "tau_min": 15.963191042481673,
+  "kinetic_contrasts_pp": {
+    "no_recognition": 0.025409030663105625,
+    "no_feedback": 1.3591463740224228,
+    "full_feedback": 0.782465903338263
+  },
+  "mechanics": {
+    "local_percent": 0.41395318633777617,
+    "local_mc_se_pp": 0.02227054605125337,
+    "bend60_percent": -7.401190376702363,
+    "bend60_mc_se_pp": 0.11000085982498047,
+    "bend60_removal_percent": 7.99274894225015
+  },
+  "test_counts": {"chromosome_profile_audit":10,"chromosome_progress_20261028":31,"kinetic_channels":72,"nap_geometry_budget":40,"harju_figure_reproduction":8},
+  "hosted_ci_verified": false,
+  "full_repository_tests_run": false
+}
