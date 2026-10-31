@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-31",
+  "baseline_commit": "f60b104a75a3bdaa04ce2e0e81d1aca5820a1aa8",
+  "new_tests": 32,
+  "new_tests_passed": 32,
+  "clean_standalone_tests_passed": 32,
+  "clean_csv_reproduction_byte_identical": true,
+  "old_repository_suites_rerun": false,
+  "hosted_ci_verified": false,
+  "sources": {
+    "make_figures.py": "5e7ccc4892ec9d82353c9e174132cf771ca7e60234d8ae7d897ba7d8a26f94ed",
+    "model.py": "f2073f24344cd776d5b6ad40e45f8f446454d4cccecca0aa48ac137ba53f3394",
+    "run.py": "f665beca44f319c106e8102e5b7f599ae728726281ac2b48145b4405ea5b97be",
+    "test_model.py": "5b5b9a6b3672fea92bcd8cd26618840008c0b9c6fd27bad2cda0b015e37ed270"
+  }
+}

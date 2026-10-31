@@ -1,0 +1,129 @@
+{
+  "date": "2026-10-31",
+  "baseline_commit": "f60b104a75a3bdaa04ce2e0e81d1aca5820a1aa8",
+  "assumptions": {
+    "diffusion": 2000.0,
+    "removal": 0.1,
+    "unloaded_speed": 26.0,
+    "load_per_kb": 0.8,
+    "transfer": 1.0,
+    "motor": "exponential"
+  },
+  "counts": {
+    "analytic_grid_cases": 972,
+    "matched_selected_cases": 32,
+    "spatial_bvp_runs": 32,
+    "domain_bvp_runs": 8,
+    "transient_runs": 24,
+    "independent_integrator_runs": 4,
+    "equivalent_profile_cases": 5
+  },
+  "illustrative_comparison": [
+    {
+      "motor": "exponential",
+      "transfer": 1.0,
+      "removal_multiplier": 1.0,
+      "mode": "regulated",
+      "speed": 15.474587102821822,
+      "length_kb": 83.83057297770533,
+      "boundary_load": 0.5188974013691848,
+      "inventory": 43.4994664734211,
+      "source_rate": 12.379669682257457,
+      "removal_rate": 4.349946647342111,
+      "transfer_rate": 8.029723034915346,
+      "budget_residual": 0.0
+    },
+    {
+      "motor": "exponential",
+      "transfer": 1.0,
+      "removal_multiplier": 1.0,
+      "mode": "fixed_baseline_speed",
+      "speed": 15.474587102821822,
+      "length_kb": 83.83057297770533,
+      "boundary_load": 0.5188974013691848,
+      "inventory": 43.4994664734211,
+      "source_rate": 12.379669682257457,
+      "removal_rate": 4.349946647342111,
+      "transfer_rate": 8.029723034915346,
+      "budget_residual": 0.0
+    },
+    {
+      "motor": "exponential",
+      "transfer": 1.0,
+      "removal_multiplier": 0.1,
+      "mode": "regulated",
+      "speed": 12.663938357593805,
+      "length_kb": 142.00520854434066,
+      "boundary_load": 0.7193380829851134,
+      "inventory": 102.14975448818726,
+      "source_rate": 10.131150686075046,
+      "removal_rate": 1.0214975448818728,
+      "transfer_rate": 9.109653141193172,
+      "budget_residual": 0.0
+    },
+    {
+      "motor": "exponential",
+      "transfer": 1.0,
+      "removal_multiplier": 0.1,
+      "mode": "fixed_baseline_speed",
+      "speed": 15.474587102821822,
+      "length_kb": 119.94682503103851,
+      "boundary_load": 0.7424510366598938,
+      "inventory": 89.05464458835743,
+      "source_rate": 12.379669682257457,
+      "removal_rate": 0.8905464458835745,
+      "transfer_rate": 11.489123236373883,
+      "budget_residual": 0.0
+    },
+    {
+      "motor": "exponential",
+      "transfer": 1.0,
+      "removal_multiplier": 0.0,
+      "mode": "regulated",
+      "speed": 11.68255306704776,
+      "length_kb": 171.19545603788214,
+      "boundary_load": 0.8,
+      "inventory": 136.95636483030572,
+      "source_rate": 9.346042453638209,
+      "removal_rate": 0.0,
+      "transfer_rate": 9.346042453638209,
+      "budget_residual": 0.0
+    },
+    {
+      "motor": "exponential",
+      "transfer": 1.0,
+      "removal_multiplier": 0.0,
+      "mode": "fixed_baseline_speed",
+      "speed": 15.474587102821822,
+      "length_kb": 129.24415926000998,
+      "boundary_load": 0.8,
+      "inventory": 103.39532740800799,
+      "source_rate": 12.379669682257457,
+      "removal_rate": 0.0,
+      "transfer_rate": 12.379669682257457,
+      "budget_residual": 0.0
+    }
+  ],
+  "max_finest_speed_relative_error": 1.621616604530196e-05,
+  "max_finest_profile_relative_error": 2.0703212925895474e-05,
+  "max_relative_transient_budget_residual": 9.843471799705741e-15,
+  "max_independent_integrator_profile_difference": 2.3893820255693754e-10,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "elapsed_seconds": 2.306364991999999,
+  "source_hashes": {
+    "make_figures.py": "5e7ccc4892ec9d82353c9e174132cf771ca7e60234d8ae7d897ba7d8a26f94ed",
+    "model.py": "f2073f24344cd776d5b6ad40e45f8f446454d4cccecca0aa48ac137ba53f3394",
+    "run.py": "f665beca44f319c106e8102e5b7f599ae728726281ac2b48145b4405ea5b97be",
+    "test_model.py": "5b5b9a6b3672fea92bcd8cd26618840008c0b9c6fd27bad2cda0b015e37ed270"
+  },
+  "claims": {
+    "new_biological_fit": false,
+    "occupancy_simulated": false,
+    "geometry_simulated": false,
+    "explicit_twist_writhe": false,
+    "full_repository_tests": false,
+    "hosted_ci_verified": false
+  }
+}

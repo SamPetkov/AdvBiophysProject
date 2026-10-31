@@ -1,0 +1,19 @@
+name: Fork-speed feedback controls
+on:
+  push:
+    paths:
+      - 'analysis/fork_speed_feedback/**'
+      - '.github/workflows/fork-speed-feedback.yml'
+  pull_request:
+  workflow_dispatch:
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r analysis/fork_speed_feedback/requirements.txt
+      - run: python -W error::RuntimeWarning -m unittest discover -s analysis/fork_speed_feedback -p 'test*.py' -v
+      - run: python analysis/fork_speed_feedback/run.py
