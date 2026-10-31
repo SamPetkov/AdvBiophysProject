@@ -1,0 +1,23 @@
+{
+  "baseline_commit": "83862f7e45a379eb699fda57f3c4198e2d21f912",
+  "source_export_sha256": "79396dd2924dbc4cff3524834840ebdb5d1c065c8f9ca330a763153d1bbc913f",
+  "same_genome_templates_sha256": "4154f69aec43d388a9defc2aa742d1a9a5e7a7bd6dbe038fbd3d63f2157b39f3",
+  "fork_profiles_git_blob": "5dd57c0c96765b76d15ea4815e1b40f5de118ca3",
+  "original_hdf5_retrieved": false,
+  "local_segment_span_kb": 40,
+  "source_level": "retained model-summary means, not raw Hi-C",
+  "executed_dependencies": {
+    "analysis/kinetic_channels/channels.py": {
+      "git_blob": "f8613f5720ab256070dd63bb75fabec0a4aa5191",
+      "sha256": "6100a956031de5ff4c68f6297692141bde199dc7d39194d6be527da81cba25a1"
+    },
+    "analysis/kinetic_channels/fast_step.py": {
+      "git_blob": "2f1c4ac7c3e92bd76389a52666ef50a300bb1d6e",
+      "sha256": "fc930426013c3ee41fea6cecd1a6580e9d01ec8f9c1b8deee7dee8b240d3c211"
+    },
+    "analysis/chromosome_progress_20261028/kinetics.py": {
+      "git_blob": "f505fdc104cc43373ca8c592e70671713e8b7171",
+      "sha256": "aa82c8f4f1c53ef1183ded82e20a096a17aec0e53121000f101817a7596b90ae"
+    }
+  }
+}

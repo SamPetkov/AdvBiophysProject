@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-31",
+  "new_tests": 30,
+  "retained_tests": 113,
+  "total_tests": 143,
+  "tests_passed": 143,
+  "models_run": 12,
+  "frame_comparisons": 96,
+  "source_files": {
+    "benchmark.py": "d96ecb728bcf0014b10a47b225934899a3a86e4d6dce54cf83551080ef268322",
+    "make_figures.py": "f95b86551c4b8f83c0c8cc07f5ab9cb8aeeadce6a0bb827ad07b27953e95aa29",
+    "run.py": "427b88046dd382c33f87b5660c3676bccde5adf3b673ea97c466b4be36a43711",
+    "test_benchmark.py": "c668c13ef7c9719e18fc698fdfcebdcd2604e449a0db3bbb8077a456149aadad"
+  },
+  "python": "3.13.5",
+  "full_repository_suite": false,
+  "hosted_CI_verified": false
+}
