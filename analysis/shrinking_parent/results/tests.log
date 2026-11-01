@@ -1,0 +1,22 @@
+test_analytic_nosink (test_model.ShrinkingParent.test_analytic_nosink) ... ok
+test_budget (test_model.ShrinkingParent.test_budget) ... ok
+test_constant_domain (test_model.ShrinkingParent.test_constant_domain) ... ok
+test_different_rate_decomposition_same_sigma (test_model.ShrinkingParent.test_different_rate_decomposition_same_sigma) ... ok
+test_explicit_source (test_model.ShrinkingParent.test_explicit_source) ... ok
+test_initial_sigma (test_model.ShrinkingParent.test_initial_sigma) ... ok
+test_invalid (test_model.ShrinkingParent.test_invalid) ... ok
+test_invalid_time_vector (test_model.ShrinkingParent.test_invalid_time_vector) ... ok
+test_length (test_model.ShrinkingParent.test_length) ... ok
+test_numerical_refinement (test_model.ShrinkingParent.test_numerical_refinement) ... ok
+test_plateau_balance (test_model.ShrinkingParent.test_plateau_balance) ... ok
+test_plateau_ratio (test_model.ShrinkingParent.test_plateau_ratio) ... ok
+test_ratio_normalization (test_model.ShrinkingParent.test_ratio_normalization) ... ok
+test_start_at_initial_quasi_steady_monotone (test_model.ShrinkingParent.test_start_at_initial_quasi_steady_monotone) ... ok
+test_sweep_no_source (test_model.ShrinkingParent.test_sweep_no_source) ... ok
+test_total_density_independent_ode (test_model.ShrinkingParent.test_total_density_independent_ode) ... ok
+test_zero_speed (test_model.ShrinkingParent.test_zero_speed) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.683s
+
+OK

@@ -1,5 +1,12 @@
 # AdvBiophysProject
 
+## New: whole-parent versus fork-local topology (1 Nov 2026)
+
+**[Derivation and scope](docs/shrinking_parent_domains_20261101.md)** · **[Reproducible code and 17 new checks](analysis/shrinking_parent/README.md)** · **[Dark figures](analysis/shrinking_parent/figures/01_shrinking_vs_local.png)** · **[PDF and complete Drive release](https://drive.google.com/drive/folders/1_LVQP8OZfEb426yJdulPqj8kwI43-1Cj)**
+
+We added a conservative **two-fork, shrinking parental-domain** model as an adversarial control on the previous constant-length torsional model. At constant hypothetical rates, a globally mixed shrinking parent gives a 60/30-min excess-density ratio of 2.15–2.55 for two export assumptions, whereas a separate fixed-length 10-kb fork-window comparator gives 1.05. Exact moving-volume identities and 39 scoped tests (17 new, 22 retained rerun) were checked. **This is not a fit or prediction of the inferred chromosome mean-distance plateau**: local topology, stress transfer, protein binding and nonlinear mechanics remain unmeasured. The 8-minute main talk should not be lengthened merely to include this result; use it in backup to explain why domain choice matters.
+
+
 ## Source-informed torsional-turnover control — 31 October 2026
 
 **[Derivation and conditional results](docs/topological_turnover_20261031.md)** · **[Executable code and 22 tests](analysis/topological_turnover/README.md)** · **[Drive report and figures](https://drive.google.com/drive/folders/1Blxa5yIYK4wAXsbUBsiQG7iXR_rqsSaq)**

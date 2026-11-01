@@ -1,0 +1,27 @@
+test_build_time (test_model.ExactChecks.test_build_time) ... ok
+test_chemical_removal_export_ambiguity (test_model.ExactChecks.test_chemical_removal_export_ambiguity) ... ok
+test_domain_turns (test_model.ExactChecks.test_domain_turns) ... ok
+test_independent_ivp (test_model.ExactChecks.test_independent_ivp) ... ok
+test_initially_balanced_steady (test_model.ExactChecks.test_initially_balanced_steady) ... ok
+test_ledger (test_model.ExactChecks.test_ledger) ... ok
+test_ledger_with_preloaded (test_model.ExactChecks.test_ledger_with_preloaded) ... ok
+test_no_flux_infinite (test_model.ExactChecks.test_no_flux_infinite) ... ok
+test_piecewise_vs_partitioning (test_model.ExactChecks.test_piecewise_vs_partitioning) ... ok
+test_positivity_many (test_model.ExactChecks.test_positivity_many) ... ok
+test_pure_decay_routing (test_model.ExactChecks.test_pure_decay_routing) ... ok
+test_pure_generation (test_model.ExactChecks.test_pure_generation) ... ok
+test_retained_input_fraction_changes_threshold (test_model.ExactChecks.test_retained_input_fraction_changes_threshold) ... ok
+test_steady_divergence (test_model.ExactChecks.test_steady_divergence) ... ok
+test_steady_identity (test_model.ExactChecks.test_steady_identity) ... ok
+test_stress_ratio_two_routes (test_model.ExactChecks.test_stress_ratio_two_routes) ... ok
+test_threshold_criterion (test_model.ExactChecks.test_threshold_criterion) ... ok
+test_turns_rate_wt (test_model.ExactChecks.test_turns_rate_wt) ... ok
+test_two_stage_equal_rate_limit (test_model.ExactChecks.test_two_stage_equal_rate_limit) ... ok
+test_two_stage_symmetry (test_model.ExactChecks.test_two_stage_symmetry) ... ok
+test_two_stage_zero_and_limit (test_model.ExactChecks.test_two_stage_zero_and_limit) ... ok
+test_zero_time (test_model.ExactChecks.test_zero_time) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.010s
+
+OK

@@ -1,0 +1,97 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[a4paper,margin=1.75cm,top=1.8cm,bottom=1.8cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx,booktabs,array,xcolor}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\definecolor{accent}{HTML}{166D8C}
+\definecolor{muted}{HTML}{53657A}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\footnotesize Advanced biophysics | Chromosome replication}\fancyhead[R]{\footnotesize 1 November 2026}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0mm}{2.1ex plus .9ex minus .3ex}{.9ex}{\normalfont\Large\bfseries\color{accent}}}
+\makeatother
+\title{\vspace{-12mm}\textbf{Does a shrinking parental DNA interval sustain a constant torsional load?}\\[2mm]\large A two-fork accounting test and a short-domain comparator}
+\author{Advanced Biophysics Project | Harju et al. follow-up}
+\date{1 November 2026}
+\begin{document}
+\maketitle
+\vspace{-5mm}
+\begin{abstract}\noindent
+We audit a hidden assumption in our earlier model of replication-associated torsional stress: treating the parent DNA control volume as constant-length. A conservative two-fork model with a shrinking unreplicated interval is compared to a separate, fixed-length fork-local domain. With fixed retention and clearance, the large shared parent model builds increasing \emph{effective} excess-supercoiling density as replication progresses, whereas a local domain can approach steady state. The calculation does \emph{not} identify a biological topological domain, predict the chromosome mean-distance statistic, or fit the data. Its value is a precise test of which length-scale and export assumptions are being made.
+\end{abstract}
+\section{Source motivation and central distinction}
+Harju et al.\ infer local extension behind and compression ahead of replication forks from maximum-entropy ensembles constrained by time-course Hi-C and microscopy. Figure~4D of their 2025 preprint shows approximately constant \emph{mean-distance compression} ahead after early times; it does not measure local linking-number differences. Their supplementary model modifies spring parameters to represent unresolved NAP and supercoiling effects. Guo et al.\ (2018) demonstrate GapR involvement in replication and topoisomerase activity; those experiments do not provide the clearance parameters below. Postow et al.\ (2001) discuss topological barriers, positive parental supercoils and daughter precatenanes, motivating a necessary distinction between a shared global interval and local domains.
+
+The entire remaining unreplicated chromosome and a fork-local 10-kb compartment are \textbf{different hypotheses}. The latter size is illustrative, not a measured Caulobacter topological-domain length. Our model tracks excess \emph{turn-equivalents}, not the topologically invariant linking number of a complex branched molecule.
+\section{Exact effective-inventory equation}
+With two forks moving at genomic-coordinate speed $v$ each, the model parent length $L$ and effective inventory $T$ satisfy
+\begin{equation}
+L(t)=L_0-2vt>0,\qquad
+\dot T=\frac{2\alpha (1000v)}{h}-(k_T+k_X)T-\eta\frac{2v}{L(t)}T.
+\label{eq:turns}
+\end{equation}
+Here $L,v$ are in kb and kb/min; $h=10.5$ bp/turn; $\alpha\in[0,1]$ is the retained fraction of generated turns, $k_T$ is effective enzymatic removal, $k_X$ other export, and $\eta\in[0,1]$ specifies how much of the previous inventory is swept away with disappearing parent DNA. Each is a declared assumption. Separate cumulative variables $R,X,S,P$ satisfy
+\[
+\dot R=k_T T,\quad \dot X=k_XT,\quad\dot S=\eta(2v/L)T,\quad
+\dot P=2\alpha(1000v)/h,\qquad T+R+X+S=T(0)+P.
+\]
+This identity is exact for the model but \textbf{not} a conservation law for $Lk$ across a rotating replication junction.
+
+Defining the proxy density $s=hT/(1000L)$ and differentiating the quotient yields
+\begin{equation}
+\boxed{\displaystyle \dot s=\frac{2v}{L(t)}\big[\alpha+(1-\eta)s\big]-(k_T+k_X)s.}
+\label{eq:density}
+\end{equation}
+If $\eta=1$, sweeping DNA exports proportional previous inventory and cancels the geometric concentration term. If $\eta=0$, previously accumulated excess remains as the domain shrinks. For $k_T=k_X=0$ and constant $v$, Eq.\,\eqref{eq:density} integrates exactly to
+\[
+s(L)=\begin{cases}
+\left(s_0+\dfrac{\alpha}{1-\eta}\right)(L_0/L)^{1-\eta}-\dfrac{\alpha}{1-\eta},&\eta<1,\\[1ex]
+s_0+\alpha\log(L_0/L),&\eta=1.
+\end{cases}
+\]
+The singular termination limit is outside this model's scope.
+\section{Numerical test and a plateau condition}
+The implementation uses $L_0=4050$ kb and $v=25$ kb/min per fork, hence $L(30)=2550$ kb, $L(45)=1800$ kb and $L(60)=1050$ kb. With initial $s=0$, $\alpha=0.01$ and $k_T=0.1\,\mathrm{min}^{-1}$, all nominal profiles are normalized independently to their 30-min values.
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Hypothesis & $s(60)/s(30)$ & Interpretation\\\midrule
+Whole shrinking parent; $\eta=1$ & 2.147 & complete sweep export\\
+Whole shrinking parent; $\eta=0$ & 2.549 & previous inventory retained\\
+Local 10-kb constant window & 1.050 & steady approach with fixed rates\\\bottomrule
+\end{tabular}
+\end{center}
+\vspace{-1mm}
+\begin{figure}[ht]
+\centering\includegraphics[width=.86\textwidth]{../analysis/shrinking_parent/figures/01_shrinking_vs_local.png}
+\caption{Conditional stress-density histories, each normalized at 30 min. The curves are \emph{not} chromosome-distance measurements or mutually calibrated amplitudes.}
+\label{fig:profiles}
+\end{figure}
+For an instantaneously flat proxy $s=s_*>0$, Eq.\,\eqref{eq:density} requires
+\begin{equation}
+\boxed{k_T(t)+k_X(t)=\frac{2v}{L(t)}\left[\frac{\alpha}{s_*}+1-\eta\right].}
+\label{eq:balance}
+\end{equation}
+At fixed $v,\alpha,\eta,s_*$, this effective total clearance must increase as $L^{-1}$. Thus the required value at 60 min is exactly $2550/1050=\mathbf{2.429}$ times its 30-min value. This \emph{does not} estimate a real increase in the number or activity of Caulobacter topoisomerases.
+\begin{figure}[ht]
+\centering\includegraphics[width=.79\textwidth]{../analysis/shrinking_parent/figures/02_required_clearance.png}
+\caption{Instantaneous necessary balance for a hypothetical $s_*=0.02$. Changes in retention, domain boundaries or the structural readout modify this condition.}
+\end{figure}
+\section{Adversarial controls and biological interpretation}
+A direct numerical integration of Eq.\,\eqref{eq:turns} is compared with an independent integration of Eq.\,\eqref{eq:density}. All 17 tests pass, including the analytic no-sink limits, initial-condition and domain checks, and the budget $T+R+X+S=T(0)+P$. Across 12 declared $k,\eta$ cases, the computed $s(60)/s(30)$ ranges from 2.147 to 3.761. This is a bounded parameter sweep, not a probability distribution or a biological confidence interval. The maximum numerical turn-budget discrepancy in the scan was $1.82\times10^{-12}$ turn-equivalents.
+
+Under the restricted whole-parent assumption, constant turnover and retention do not naturally yield a flat positive excess load after an initial transient. A small local domain can approach a plateau. But \textbf{Harju's flat geometric compaction need not imply a flat load}: DNA could saturate mechanically, topoisomerase activities could vary, the retained fraction could fall, or the relevant topological domains could be neither limiting case. The observable that would test this conclusion is a direct stress/occupancy measurement combined with the mean \emph{3D Euclidean} segment distance, not an arbitrarily rescaled torsion field.
+
+\section{Project decision}
+This work is best retained as one \emph{backup} argument for the eight-minute talk, not added as an eighth competing mechanistic story. The core remains source reproduction, conservative protein recruitment, one explicit mechanical response, and the main unresolved link from occupancy/topology to Harju's mean segment-distance statistic. The new test prevents us from identifying a whole-chromosome length scale with a local stress-relaxation domain by default.
+
+\smallskip\noindent\textbf{Reproducibility:} \href{https://github.com/SamPetkov/AdvBiophysProject/tree/main/analysis/shrinking_parent}{GitHub implementation} and the accompanying Drive release. No source HDF5 or 3D configurations were acquired for this calculation, and no biological mechanism was fitted or identified.
+\vspace{2mm}
+\noindent\textbf{Primary sources:} Harju et al., bioRxiv (2025), \href{https://doi.org/10.1101/2025.04.03.647011}{10.1101/2025.04.03.647011}; Guo et al., \emph{Cell} (2018), \href{https://doi.org/10.1016/j.cell.2018.08.029}{10.1016/j.cell.2018.08.029}; Postow et al., \emph{PNAS} (2001), \href{https://doi.org/10.1073/pnas.111006998}{10.1073/pnas.111006998}.
+\end{document}

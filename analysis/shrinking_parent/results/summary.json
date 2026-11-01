@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-01",
+  "status": "conditional shrinking-parent model, not a Caulobacter fit",
+  "upstream_repository_commit": "7b6d22461eac6e047383ec3f33070abf65068061",
+  "source_level": "Harju 2025 inferred mean-distance plateau; no source torsion time series",
+  "declared_parameters": {
+    "length0_kb": 4050.0,
+    "speed_per_fork_kb_min": 25.0,
+    "retained_fraction": 0.01,
+    "k_topo_min": 0.1,
+    "k_other_export_min": 0.0,
+    "sweep_export_fraction": 1.0,
+    "initial_excess_sigma": 0.0
+  },
+  "parent_lengths_kb": {
+    "0": 4050.0,
+    "10": 3550.0,
+    "30": 2550.0,
+    "45": 1800.0,
+    "60": 1050.0
+  },
+  "nominal_shrinking_sigma_30": 0.0016198813363500323,
+  "nominal_shrinking_sigma_60": 0.00347720757539077,
+  "nominal_shrinking_ratio_60_30": 2.146581664571631,
+  "fixed_window_ratio_60_30": 1.0497870683678638,
+  "instantaneous_k_required_ratio_60_30": 2.4285714285714284,
+  "scan_ratio_range": [
+    2.146581664571631,
+    3.7613996876471303
+  ],
+  "max_mass_budget_error_turns": 1.8189894035458565e-12,
+  "limitations": [
+    "v=25 kb/min is a declared effective per-fork speed and t=0 is model replication initiation",
+    "well-mixed entire parent segment is a distinct hypothesis from local fork domains",
+    "sweep-fraction flux is bookkeeping, not measured precatenation or exact linking-number conservation",
+    "no strand geometry or predicted 40-kb end-to-end distance",
+    "Harju plateau is inferred structural response, not observed excess sigma",
+    "no source HDF5 or 3D configurations acquired for this calculation"
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5"
+}
