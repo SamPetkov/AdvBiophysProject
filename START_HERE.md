@@ -4,6 +4,12 @@
 
 [Editable Google Doc](https://docs.google.com/document/d/1WhX-XMfEfu4oqWMP2BmO91m2r2gvfSZab1Bm7W1Tinw/edit) · [Detailed task plan](docs/NEXT_STEPS.md) · [Full scientific assessment](docs/research_priorities_20261105.md)
 
+## Latest executed extension: explicit DNA contacts
+
+[New derivation and result](docs/explicit_loop_readout_20261105.md) · [Code and 26 new tests](analysis/explicit_loop_readout/README.md).
+
+The previous collective action was an effective mean-count law, not an actual loop size. An explicit Gaussian DNA-contact comparator now includes integer counts, loop overlap and the mean Euclidean norm. At the same numerical 6.77-kb action/span scale, the 60-minute local contrast is -0.304 pp rather than the old -1.513 pp; the retained source contrasts are -5.546 and -2.702 pp. No new parameter was fitted. This is a conditional architectural comparison, NOT a GapR mechanism or a general no-go result. Fifty scoped checks passed (26 new,24 retained). The original binding and torsional modules are unchanged.
+
 ## The decision
 
 Can a physically specified NAP–topology mechanism explain chromosome deformation without hiding missing physics in a freely fitted amplification coefficient?
@@ -16,11 +22,11 @@ Recommended direction: retain the replication–eviction baseline, choose **one*
 
 **Conservative recruitment.** Existing models include a finite free pool, synthesis, DNA-copy number, fork eviction and inherited occupancy. Recognition can generate enrichment under the tested assumptions. Occupancy is not extension, and the numerical rate laws are not experimental calibrations. See [kinetic implementation](analysis/kinetic_channels/README.md).
 
-**Physical amplitude.** The latest Gaussian effective-contour audit fits an illustrative action of 6.77 kb per expected complex at 45 minutes, reaching up to 79% training sequestration, yet still misses the later contrast. This is a requirement of that assumed readout, **not measured GapR loops**, a proof that compaction is impossible, or a no-go result for all NAP mechanisms. See [complete results](analysis/collective_capture/RESULTS.md).
+**Physical amplitude.** The Gaussian effective-contour audit fits an illustrative action of 6.77 kb per expected complex at 45 minutes, reaching up to 79% training sequestration, yet still misses the later contrast. This is a requirement of that assumed readout, **not measured GapR loops**, a proof that compaction is impossible, or a no-go result for all NAP mechanisms. See [earlier complete results](analysis/collective_capture/RESULTS.md) and the new explicit-contact comparison above.
 
 **Protocol logic.** Identical recruitment can conceal different kinetics. In the stipulated finite-pool model, affinity reset and protein washout are distinct interventions. Keep this as a controlled discriminator, not a measured biological protocol. See [derivation](docs/release_protocols_20261030.md).
 
-These statements summarise dated project results. The new handoff only changes documentation and input setup.
+These statements distinguish historical results from the new explicit-contact calculation; earlier execution counts are not claims of fresh reruns.
 
 ## How to respond to the original proposal
 
@@ -50,4 +56,4 @@ Do not claim biological identification, completed explicit topology, a fit of al
 
 ## Source basis
 
-Harju et al., DOI 10.1101/2025.04.03.647011, supplied April 2025 main text Eqs. 3–4, Fig. 4C and SI section 7. The originally linked revised version remains unreconciled. Arias-Cartin et al., DOI 10.15252/embj.201695513, model Methods, motivates replication–eviction; Guo et al., DOI 10.1016/j.cell.2018.08.029, Figs. 7/S7, motivates recognition/topoisomerase coupling. These sources do not calibrate our numerical functions or the Gaussian capture law.
+Harju et al., DOI 10.1101/2025.04.03.647011, supplied April 2025 main text Eqs.3–4, Fig.4C and SI section7. The originally linked revised version remains unreconciled. Arias-Cartin et al., DOI10.15252/embj.201695513, model Methods, motivates replication–eviction; Guo et al., DOI10.1016/j.cell.2018.08.029, Figs.7/S7, motivates recognition/topoisomerase coupling. These sources do not calibrate our numerical functions or the Gaussian capture law. Gaussian-contact mathematics in the new module follows established methods (Solf & Vilgis, arXiv:cond-mat/9608001).

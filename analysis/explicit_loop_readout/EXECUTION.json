@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-05",
+  "baseline_commit": "b1da0829f9d0e561a1894b38026007ffc7ddb348",
+  "scope": "conditional Gaussian DNA-crosslink/count control",
+  "new_tests_passed": 26,
+  "retained_tests_rerun": 24,
+  "scoped_tests_passed": 50,
+  "standalone_new_tests_passed": 26,
+  "full_repository_run": false,
+  "hosted_ci_verified": false,
+  "new_kinetic_integrations": 0,
+  "new_empirical_data": false,
+  "parameter_settings": 14,
+  "comparison_rows": 224,
+  "topology_draws_per_count_per_setting": 16384,
+  "independent_seed_batches": 16,
+  "maximum_count_in_sum": 28,
+  "largest_omitted_count_contrast_bound_pp": 1.3877787807814457e-11,
+  "repeated_csvs_identical": ["old_readout_count_control.csv", "conditional_moments.csv", "comparisons.csv", "profiles.csv"],
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "input_sha256": "1fe00738694856b186a2adccd019f49994c25e92620c5331b42e8667b8c64616",
+  "source_sha256": {
+    "model.py": "872f0e93f59aadc22eaf9f5d0316312a37fbacdac0692cc5f3b2bbe10ea19bfa",
+    "run.py": "0a173944eb5ea9a259c4e2e082c3de7d896734f3bec9e3e28f0d78af585d23ce",
+    "test_model.py": "28026487ead105d8930642ed7035cb9f2cbf7dd7d85de956aca1e86bdad2dc53",
+    "make_figures.py": "e79cca5a9631f99bcaaa1ec78317b6e080af43e46f714b9ec78b19af7801b0c8"
+  },
+  "release": "https://drive.google.com/file/d/11x5XTAFI6R79RrRcCwXbZW-Pik_eAzG8/view",
+  "note": "Full logs, conditional batch moments and output hashes are retained in the release; no biological uncertainty or source-HDF5 authentication is claimed."
+}
