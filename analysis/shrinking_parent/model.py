@@ -106,12 +106,13 @@ def analytic_no_sink_sigma(length_kb,p:Parameters):
     if p.k_topo_min!=0 or p.k_other_export_min!=0:
         raise ValueError('Only zero chemical and other-export rates')
     L=np.asarray(length_kb,float)
-    if np.any(L<=0) or np.any(L>p.length0_kb):raise ValueError('Invalid length')
-    eta=p.sweep_export_fraction
-    if abs(eta-1)<1e-15:
-        return p.initial_excess_sigma+p.retained_fraction*np.log(p.length0_kb/L)
-    q=1-eta
-    return (p.initial_excess_sigma+p.retained_fraction/q)*(p.length0_kb/L)**q-p.retained_fraction/q
+    if not np.isfinite(L).all() or np.any(L<=0) or np.any(L>p.length0_kb):raise ValueError('Invalid length')
+    # Stable complete-export limit: avoid subtraction of O(1/(1-eta)) terms.
+    z = np.log1p((p.length0_kb-L)/L)
+    q = 1-p.sweep_export_fraction
+    if q == 0:
+        return p.initial_excess_sigma+p.retained_fraction*z
+    return p.initial_excess_sigma*np.exp(q*z)+p.retained_fraction*np.expm1(q*z)/q
 
 
 def instantaneous_required_clearance(p: Parameters, t_min, target_sigma: float):
