@@ -1,5 +1,15 @@
 # Chromosome project: discussion brief
 
+## Illustrated discussion guide — 7 November 2026
+
+**[Research directions, strengths, limitations and next tests](docs/discussion_guide_20261107.md)** · **[13-page PDF with seven graphs](https://drive.google.com/file/d/1ksDPn_AzieD25kJg7LDG9--0Y553J4De/view)** · **[Editable document](https://docs.google.com/document/d/1Jwk1VcLaU-ZrQLHb0Z4Z07J8IkTFQ9ad/edit?rtpof=true)** · **[Complete reproducible package](https://drive.google.com/file/d/1gT-RPoOzp_4JiUaXYwh9niWu8NRJinFR/view)**
+
+Read this synthesis before the chronological records. A new exact error decomposition shows that arm asymmetry accounts for only 13.9% of the flat-model squared error at 60 min under the declared comparison; 83.8% of the retained explicit-contact model's squared error is still mismatch with the common profile. This is descriptive algebra on inferred means, not biological uncertainty or a forecast. The new code, both input CSVs and 13 tests are in [discussion_synthesis_20261107](analysis/discussion_synthesis_20261107/README.md). Twenty-six contact and eight figure-reproduction tests were also rerun: 47 scoped checks, not full CI. Existing production simulations and the slide deck were not rerun or replaced.
+
+Recommendation: retain the source reproduction and conservative NAP solver; choose one controlled topology-to-geometry comparison. Authenticate source data and endpoint scales in parallel. The guide covers every retained research branch, why it is useful, why it is insufficient, and a specific criterion for continuing or revising it. The source-version and original-HDF5 caveats remain open.
+
+---
+
 5 November 2026. Working proposal for group discussion, not a newly validated mechanism.
 
 [Editable Google Doc](https://docs.google.com/document/d/1WhX-XMfEfu4oqWMP2BmO91m2r2gvfSZab1Bm7W1Tinw/edit) · [Detailed task plan](docs/NEXT_STEPS.md) · [Full scientific assessment](docs/research_priorities_20261105.md)

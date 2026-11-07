@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-07",
+  "baseline_commit": "a62c0d882148c19bc37b22e3bc9f0b6e403eb77b",
+  "new_arm_tests": 13,
+  "retained_explicit_contact_tests_rerun": 26,
+  "retained_figure4c_tests_rerun": 8,
+  "total_scoped_tests": 47,
+  "runtime_warnings": "errors",
+  "full_repository_suite_run": false,
+  "hosted_ci_verified": false,
+  "new_kinetic_integrations": false,
+  "new_contact_production_sampling": false,
+  "original_hdf5_acquired": false,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "source_sha256": {
+    "arm_audit.py": "3823e3d935042dfaef054f6dd9ee6aad3e790448d633e38974f376b3e771b2da",
+    "make_figures.py": "4731595b28f5871b2cee519629fc7fc7a7a2e14be4185d0b425faa8b3cb62990",
+    "test_arm_audit.py": "e979f5a88f690c35dd3be0a70167ed730d4fb2815f59d135a8df826a275261e2"
+  },
+  "input_sha256": {
+    "domain_controls.csv": "2ca434e04b41280028b49a7badb0cbacf2ce94ef0ba57acecec1da657ffd29e8",
+    "explicit_loop_profiles.csv": "706292e574f46a427edcbb7686c07965920bedd0f97c60302532c6b7aaa1374a",
+    "figure4c.csv": "bd6358070f924d134ed6a103649f5046c83f3f83e58ff7eb000be3e19038895c",
+    "figure4c_fit.json": "429be809a29b0c65918c1a96ea24bf7bcd98e3b57ef13e02cc3517cbe08a4a6a",
+    "loop_span_comparison.csv": "69762b00eb592691421a947641cad24278622e05132f4d7291aac2568cb24c15",
+    "protocol_traces.csv": "449d0e8b8f0ad3dbec3e1224a02b985d0d446f1d77ffdd0912dcef56c932f25c",
+    "recruitment_320.json": "be3d25f7be2512dc8d08525bd94cbcfe637bf75e26110f490f03d5cba1af0d14",
+    "source_profiles.csv": "4f55546fb399c23549b43f01f000decef693be4fa62e1daa69f8aeb0e51b4a9e"
+  },
+  "packaging_note": "The small audit and its two input CSVs are committed. Full plotting inputs, make_figures.py, complete logs and document builder are in the linked Drive release. Hashes cover those archived assets as well."
+}
