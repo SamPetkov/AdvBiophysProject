@@ -4,6 +4,7 @@ Research on the replicating *Caulobacter crescentus* chromosome, based on Harju 
 
 ## Active work — 8 November 2026
 
+- **[CONTINUE_HERE.md](CONTINUE_HERE.md)** — durable handoff for interrupted or maximum-length conversations: current code, exact reproduction commands, science limits, source pins and the next genuine research milestones.
 - **[Reproduction/](Reproduction/README.md)** — figure-specific source audit folders (Figures 1–5, Figure 4C/4D and Supplementary Table S2). Figure 4C and 58 Table S2 entries are executable from retained inferred-model exports; unfinished original MaxEnt/MD work is explicitly marked.
 - **[Supercoiling/](Supercoiling/README.md)** — new testable SMC-loop/GapR-topoisomerase hypothesis, conservation-checked turn-equivalent solver, exact conditional Gaussian-chain mean Euclidean distance, five ablations, sensitivity grid and [short mechanics video](Supercoiling/results/gapr_smc_supercoiling.mp4). This is **not** a full topology-resolved 3D DNA simulation or a biological fit.
 - **[Extensions/](Extensions/README.md)** — index of preserved historical kinetic/topological/mechanical extensions, leaving existing module paths and CI intact.
