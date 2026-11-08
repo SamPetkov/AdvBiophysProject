@@ -8,7 +8,7 @@ Research on the replicating *Caulobacter crescentus* chromosome, based on Harju 
 - **[Supercoiling/](Supercoiling/README.md)** — new testable SMC-loop/GapR-topoisomerase hypothesis, conservation-checked turn-equivalent solver, exact conditional Gaussian-chain mean Euclidean distance, five ablations, sensitivity grid and [short mechanics video](Supercoiling/results/gapr_smc_supercoiling.mp4). This is **not** a full topology-resolved 3D DNA simulation or a biological fit.
 - **[Extensions/](Extensions/README.md)** — index of preserved historical kinetic/topological/mechanical extensions, leaving existing module paths and CI intact.
 
-The supercoiling module passed **31 local tests** including conservation, timestep refinement and author-HDF5-format adapter checks (the latter use synthetic arrays; no author trajectory has been downloaded). Replication/source provenance and strong limits are documented separately in each folder.
+The supercoiling module passed **32 local tests** including conservation, time/space refinement and author-HDF5-format adapter checks (the latter use synthetic arrays; no author trajectory has been downloaded). Replication/source provenance and strong limits are documented separately in each folder.
 
 ## Start here — 5 November 2026
 

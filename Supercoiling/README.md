@@ -23,6 +23,7 @@ python -m pip install -r Supercoiling/requirements.txt
 OPENBLAS_NUM_THREADS=1 python -W error::RuntimeWarning -m unittest discover -s Supercoiling -p 'test*.py' -v
 OPENBLAS_NUM_THREADS=1 python Supercoiling/run.py
 OPENBLAS_NUM_THREADS=1 python Supercoiling/sensitivity.py
+OPENBLAS_NUM_THREADS=1 python Supercoiling/refinement.py
 OPENBLAS_NUM_THREADS=1 python Supercoiling/animate.py
 ```
 
@@ -34,11 +35,11 @@ OPENBLAS_NUM_THREADS=1 python Supercoiling/animate.py
   results under [`results/`](results/).
 - [`sensitivity.py`](sensitivity.py): 48-row no-fitting grid over retained-turn
   fraction, SMC push/open gate, catalytic enhancement and contact assumption.
+- [`refinement.py`](refinement.py): 80/160/320-cell torsional field convergence,
+  including the sharper moving SMC interface.
 - [`animate.py`](animate.py): short [MP4 schematic](results/gapr_smc_supercoiling.mp4)
   using **calculated** stress and mean-distance curves; the arc is a cartoon,
   **not an MD trajectory**.
-
-![Video frame at 30 min — color-coded mechanistic controls](results/preview.png)
 - [`test_model.py`](test_model.py): source units, zero-flux/positivity,
   conservation, kinetics, first-order temporal convergence, exact Gaussian
   resistance and no-contact null tests.
@@ -47,6 +48,8 @@ OPENBLAS_NUM_THREADS=1 python Supercoiling/animate.py
   of a single continuously bound parental SMC leg from the **authors' real**
   `l_sites/r_sites/forks/ts` HDF5; the file is not available in this commit.
   Tests use synthetic format arrays, not author data.
+
+![Video frame at 30 min — color-coded mechanistic controls](results/preview.png)
 
 ## 1. What is inherited, and what is new?
 
@@ -212,6 +215,15 @@ chemical clearance changes the torsional field but **cannot** alter polymer
 mean distance; this null is asserted in a unit test. Thus a torsion-only
 model cannot predict the Harju observable without an independent geometric
 observation law.
+
+The [spatial-refinement receipt](results/refinement.json) compares 80, 160 and
+320 cells at 60 min. In the no-SMC control, common-grid RMS sigma differences
+drop from approximately `1.19e-4` (80 vs 160) to `2.2e-5` (160 vs 320).
+With the moving partial SMC barrier, they fall only from about `2.53e-4`
+to `1.63e-4`. The nearest-face interface approximation converges **more
+slowly**; that is a numerical limitation, not biological evidence for an
+SMC torsional boundary. The separate Gaussian-spring readout is **not**
+spatially renormalized and should not be treated as a continuum limit.
 
 ## 5. Provenance of parameters
 

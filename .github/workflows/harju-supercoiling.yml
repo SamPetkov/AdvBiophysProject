@@ -39,6 +39,7 @@ jobs:
         run: |
           python -W error::RuntimeWarning Supercoiling/run.py
           python -W error::RuntimeWarning Supercoiling/sensitivity.py
+          python -W error::RuntimeWarning Supercoiling/refinement.py
       - name: Source Figure 4C, Figure 4D and S2 checks
         run: |
           python -W error::RuntimeWarning Reproduction/Figure4C/run.py

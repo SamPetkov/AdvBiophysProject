@@ -1,0 +1,49 @@
+{
+  "scope": "torsional finite-volume field only, not Gaussian-polymer continuum",
+  "domain_kb": 320.0,
+  "duration_min": 60.0,
+  "comparison": "unweighted RMS on common 8..300kb grid; injection cell excluded",
+  "warning": "nearest-face moving SMC permeability reduces convergence order",
+  "cases": {
+    "transparent_no_smc": {
+      "n_cells": [
+        80,
+        160,
+        320
+      ],
+      "dt_min": [
+        0.01,
+        0.01,
+        0.005
+      ],
+      "stored_turns": [
+        183.41244151726067,
+        183.30828046501023,
+        183.39780738874535
+      ],
+      "max_abs_ledger_error_turns": 4.956746124662459e-10,
+      "L2_sigma_80_vs_160": 0.0001186569379900416,
+      "L2_sigma_160_vs_320": 2.1878903539381494e-05
+    },
+    "smc_push": {
+      "n_cells": [
+        80,
+        160,
+        320
+      ],
+      "dt_min": [
+        0.01,
+        0.01,
+        0.005
+      ],
+      "stored_turns": [
+        185.0899806139381,
+        186.2833961698471,
+        187.24748273661683
+      ],
+      "max_abs_ledger_error_turns": 4.943103704135865e-10,
+      "L2_sigma_80_vs_160": 0.0002529292275902184,
+      "L2_sigma_160_vs_320": 0.0001625913847444648
+    }
+  }
+}
