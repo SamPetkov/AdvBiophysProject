@@ -1,0 +1,47 @@
+name: Harju figure reproduction and supercoiling pilot
+
+on:
+  push:
+    paths:
+      - 'Supercoiling/**'
+      - 'Reproduction/**'
+      - 'analysis/reproduction_bridge_tests/**'
+      - '.github/workflows/harju-supercoiling.yml'
+  pull_request:
+    paths:
+      - 'Supercoiling/**'
+      - 'Reproduction/**'
+      - 'analysis/reproduction_bridge_tests/**'
+      - '.github/workflows/harju-supercoiling.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  numerical-audit:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install reproducibility dependencies
+        run: |
+          python -m pip install -r Supercoiling/requirements.txt
+          python -m pip install -r analysis/reproduction_bridge_tests/requirements.txt
+      - name: Supercoiling conservation, adapter, and exact-mean tests
+        run: python -W error::RuntimeWarning -m unittest discover -s Supercoiling -p 'test*.py' -v
+      - name: Regenerate five ablations and sensitivity grid
+        run: |
+          python -W error::RuntimeWarning Supercoiling/run.py
+          python -W error::RuntimeWarning Supercoiling/sensitivity.py
+      - name: Source Figure 4C, Figure 4D and S2 checks
+        run: |
+          python -W error::RuntimeWarning Reproduction/Figure4C/run.py
+          python -W error::RuntimeWarning Reproduction/Figure4D/run.py
+          python -W error::RuntimeWarning Reproduction/SupplementaryTableS2/run.py
+          python -W error::RuntimeWarning -m unittest discover -s analysis/reproduction_bridge_tests -p 'test*.py' -v
