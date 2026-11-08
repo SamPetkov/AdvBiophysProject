@@ -1,0 +1,373 @@
+{
+  "calibration": "none; all numerical rates and contacts illustrative",
+  "gapr_sources": [
+    "10.1016/j.cell.2018.08.029",
+    "10.1093/nar/gkag729"
+  ],
+  "geometry_parameters": {
+    "endpoint_separation_kb": 40.0,
+    "plectoneme_contact_span_cells": 4,
+    "plectoneme_half_sigma": 0.02,
+    "plectoneme_spring": 0.8,
+    "smc_spring": 1.5
+  },
+  "harju_paper_doi": "10.1101/2025.04.03.647011",
+  "interpretation": "Reflecting fork-comoving domain, fixed geometry and source turn retention. Writhe is free-energy allocation proxy. 40kb means are exact within phantom-Gaussian spring assumptions; contact law is unvalidated.",
+  "loop_source": "10.1038/s41594-022-00802-x",
+  "scenarios": {
+    "01_no_smc": {
+      "max_abs_ledger_error_turns": 8.685674401931465e-11,
+      "parameters": {
+        "basal_topo_per_min": 0.06,
+        "diffusion_kb2_min": 45.0,
+        "domain_kb": 320.0,
+        "dt_min": 0.02,
+        "duration_min": 60.0,
+        "fork_speed_kb_min": 25.0,
+        "gapr_binding_hill": 2.0,
+        "gapr_buckle_stiffening": 4.0,
+        "gapr_enabled": false,
+        "gapr_half_sigma": 0.02,
+        "gapr_max_occupancy": 0.8,
+        "gapr_preferred_overtwist": 0.015,
+        "gapr_relaxation_min": 0.7,
+        "gapr_topo_stimulation": 4.0,
+        "gapr_twist_stiffening": 1.0,
+        "initial_sigma": 0.0,
+        "n_cells": 80,
+        "retained_fraction": 0.015,
+        "sample_every_min": 0.5,
+        "sigma_buckle": 0.022,
+        "smc_enabled": false,
+        "smc_head_initial_kb": 24.0,
+        "smc_head_permeability": 0.08,
+        "smc_head_speed_kb_min": 1.0,
+        "smc_push_speed_kb_min": 5.0,
+        "smc_push_width_kb": 16.0,
+        "writhe_quadratic_modulus": 0.25
+      },
+      "snapshots": {
+        "0": {
+          "generated_turns": 0.0,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.0,
+          "max_sigma": 0.0,
+          "near_minus_far_extension_pp": 0.0,
+          "stored_turns": 0.0,
+          "topo_removed_turns": 0.0
+        },
+        "30": {
+          "generated_turns": 1071.4285714285447,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.14153606831730087,
+          "max_sigma": 0.19892008539662606,
+          "near_minus_far_extension_pp": -9.405665546463087,
+          "stored_turns": 496.5478519496859,
+          "topo_removed_turns": 574.8807194788818
+        },
+        "45": {
+          "generated_turns": 1607.1428571428792,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.14839979102677808,
+          "max_sigma": 0.2074997387834726,
+          "near_minus_far_extension_pp": -11.904351362958591,
+          "stored_turns": 554.9017395852517,
+          "topo_removed_turns": 1052.2411175575978
+        },
+        "60": {
+          "generated_turns": 2142.8571428572136,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.1507426646197273,
+          "max_sigma": 0.2104283307746591,
+          "near_minus_far_extension_pp": -12.685556696348193,
+          "stored_turns": 578.6266598257845,
+          "topo_removed_turns": 1564.2304830313421
+        }
+      }
+    },
+    "02_smc_open": {
+      "max_abs_ledger_error_turns": 8.685674401931465e-11,
+      "parameters": {
+        "basal_topo_per_min": 0.06,
+        "diffusion_kb2_min": 45.0,
+        "domain_kb": 320.0,
+        "dt_min": 0.02,
+        "duration_min": 60.0,
+        "fork_speed_kb_min": 25.0,
+        "gapr_binding_hill": 2.0,
+        "gapr_buckle_stiffening": 4.0,
+        "gapr_enabled": false,
+        "gapr_half_sigma": 0.02,
+        "gapr_max_occupancy": 0.8,
+        "gapr_preferred_overtwist": 0.015,
+        "gapr_relaxation_min": 0.7,
+        "gapr_topo_stimulation": 4.0,
+        "gapr_twist_stiffening": 1.0,
+        "initial_sigma": 0.0,
+        "n_cells": 80,
+        "retained_fraction": 0.015,
+        "sample_every_min": 0.5,
+        "sigma_buckle": 0.022,
+        "smc_enabled": true,
+        "smc_head_initial_kb": 24.0,
+        "smc_head_permeability": 1.0,
+        "smc_head_speed_kb_min": 1.0,
+        "smc_push_speed_kb_min": 0.0,
+        "smc_push_width_kb": 16.0,
+        "writhe_quadratic_modulus": 0.25
+      },
+      "snapshots": {
+        "0": {
+          "generated_turns": 0.0,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.0,
+          "max_sigma": 0.0,
+          "near_minus_far_extension_pp": 0.0,
+          "stored_turns": 0.0,
+          "topo_removed_turns": 0.0
+        },
+        "30": {
+          "generated_turns": 1071.4285714285447,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.14153606831730087,
+          "max_sigma": 0.19892008539662606,
+          "near_minus_far_extension_pp": -17.55083977520779,
+          "stored_turns": 496.5478519496859,
+          "topo_removed_turns": 574.8807194788818
+        },
+        "45": {
+          "generated_turns": 1607.1428571428792,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.14839979102677808,
+          "max_sigma": 0.2074997387834726,
+          "near_minus_far_extension_pp": -22.63209407637152,
+          "stored_turns": 554.9017395852517,
+          "topo_removed_turns": 1052.2411175575978
+        },
+        "60": {
+          "generated_turns": 2142.8571428572136,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.1507426646197273,
+          "max_sigma": 0.2104283307746591,
+          "near_minus_far_extension_pp": -28.280101300394012,
+          "stored_turns": 578.6266598257845,
+          "topo_removed_turns": 1564.2304830313421
+        }
+      }
+    },
+    "03_smc_push": {
+      "max_abs_ledger_error_turns": 8.503775461576879e-11,
+      "parameters": {
+        "basal_topo_per_min": 0.06,
+        "diffusion_kb2_min": 45.0,
+        "domain_kb": 320.0,
+        "dt_min": 0.02,
+        "duration_min": 60.0,
+        "fork_speed_kb_min": 25.0,
+        "gapr_binding_hill": 2.0,
+        "gapr_buckle_stiffening": 4.0,
+        "gapr_enabled": false,
+        "gapr_half_sigma": 0.02,
+        "gapr_max_occupancy": 0.8,
+        "gapr_preferred_overtwist": 0.015,
+        "gapr_relaxation_min": 0.7,
+        "gapr_topo_stimulation": 4.0,
+        "gapr_twist_stiffening": 1.0,
+        "initial_sigma": 0.0,
+        "n_cells": 80,
+        "retained_fraction": 0.015,
+        "sample_every_min": 0.5,
+        "sigma_buckle": 0.022,
+        "smc_enabled": true,
+        "smc_head_initial_kb": 24.0,
+        "smc_head_permeability": 0.08,
+        "smc_head_speed_kb_min": 1.0,
+        "smc_push_speed_kb_min": 5.0,
+        "smc_push_width_kb": 16.0,
+        "writhe_quadratic_modulus": 0.25
+      },
+      "snapshots": {
+        "0": {
+          "generated_turns": 0.0,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.0,
+          "max_sigma": 0.0,
+          "near_minus_far_extension_pp": 0.0,
+          "stored_turns": 0.0,
+          "topo_removed_turns": 0.0
+        },
+        "30": {
+          "generated_turns": 1071.4285714285447,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.1346665130821734,
+          "max_sigma": 0.19033314135271673,
+          "near_minus_far_extension_pp": -20.60458850317186,
+          "stored_turns": 496.54785194968673,
+          "topo_removed_turns": 574.8807194788827
+        },
+        "45": {
+          "generated_turns": 1607.1428571428792,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.14469957672578404,
+          "max_sigma": 0.20287447090723004,
+          "near_minus_far_extension_pp": -26.861039582271196,
+          "stored_turns": 554.9017395852518,
+          "topo_removed_turns": 1052.2411175575992
+        },
+        "60": {
+          "generated_turns": 2142.8571428572136,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.1488508588240511,
+          "max_sigma": 0.20806357353006388,
+          "near_minus_far_extension_pp": -30.108889011083452,
+          "stored_turns": 578.6266598257848,
+          "topo_removed_turns": 1564.230483031344
+        }
+      }
+    },
+    "04_gapr_binding": {
+      "max_abs_ledger_error_turns": 8.503775461576879e-11,
+      "parameters": {
+        "basal_topo_per_min": 0.06,
+        "diffusion_kb2_min": 45.0,
+        "domain_kb": 320.0,
+        "dt_min": 0.02,
+        "duration_min": 60.0,
+        "fork_speed_kb_min": 25.0,
+        "gapr_binding_hill": 2.0,
+        "gapr_buckle_stiffening": 4.0,
+        "gapr_enabled": true,
+        "gapr_half_sigma": 0.02,
+        "gapr_max_occupancy": 0.8,
+        "gapr_preferred_overtwist": 0.015,
+        "gapr_relaxation_min": 0.7,
+        "gapr_topo_stimulation": 0.0,
+        "gapr_twist_stiffening": 1.0,
+        "initial_sigma": 0.0,
+        "n_cells": 80,
+        "retained_fraction": 0.015,
+        "sample_every_min": 0.5,
+        "sigma_buckle": 0.022,
+        "smc_enabled": true,
+        "smc_head_initial_kb": 24.0,
+        "smc_head_permeability": 0.08,
+        "smc_head_speed_kb_min": 1.0,
+        "smc_push_speed_kb_min": 5.0,
+        "smc_push_width_kb": 16.0,
+        "writhe_quadratic_modulus": 0.25
+      },
+      "snapshots": {
+        "0": {
+          "generated_turns": 0.0,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.0,
+          "max_sigma": 0.0,
+          "near_minus_far_extension_pp": 0.0,
+          "stored_turns": 0.0,
+          "topo_removed_turns": 0.0
+        },
+        "30": {
+          "generated_turns": 1071.4285714285447,
+          "max_gapr_occupancy": 0.7912034421539105,
+          "max_plectoneme_proxy_sigma": 0.11171908463044937,
+          "max_sigma": 0.19033314135271673,
+          "near_minus_far_extension_pp": -17.333838792896934,
+          "stored_turns": 496.54785194968673,
+          "topo_removed_turns": 574.8807194788827
+        },
+        "45": {
+          "generated_turns": 1607.1428571428792,
+          "max_gapr_occupancy": 0.7922898747822866,
+          "max_plectoneme_proxy_sigma": 0.12269960173882845,
+          "max_sigma": 0.20287447090723004,
+          "near_minus_far_extension_pp": -19.97448679624062,
+          "stored_turns": 554.9017395852518,
+          "topo_removed_turns": 1052.2411175575992
+        },
+        "60": {
+          "generated_turns": 2142.8571428572136,
+          "max_gapr_occupancy": 0.7926821525988175,
+          "max_plectoneme_proxy_sigma": 0.12724467088488683,
+          "max_sigma": 0.20806357353006388,
+          "near_minus_far_extension_pp": -23.23928744514579,
+          "stored_turns": 578.6266598257848,
+          "topo_removed_turns": 1564.230483031344
+        }
+      }
+    },
+    "05_gapr_topo": {
+      "max_abs_ledger_error_turns": 6.775735528208315e-11,
+      "parameters": {
+        "basal_topo_per_min": 0.06,
+        "diffusion_kb2_min": 45.0,
+        "domain_kb": 320.0,
+        "dt_min": 0.02,
+        "duration_min": 60.0,
+        "fork_speed_kb_min": 25.0,
+        "gapr_binding_hill": 2.0,
+        "gapr_buckle_stiffening": 4.0,
+        "gapr_enabled": true,
+        "gapr_half_sigma": 0.02,
+        "gapr_max_occupancy": 0.8,
+        "gapr_preferred_overtwist": 0.015,
+        "gapr_relaxation_min": 0.7,
+        "gapr_topo_stimulation": 4.0,
+        "gapr_twist_stiffening": 1.0,
+        "initial_sigma": 0.0,
+        "n_cells": 80,
+        "retained_fraction": 0.015,
+        "sample_every_min": 0.5,
+        "sigma_buckle": 0.022,
+        "smc_enabled": true,
+        "smc_head_initial_kb": 24.0,
+        "smc_head_permeability": 0.08,
+        "smc_head_speed_kb_min": 1.0,
+        "smc_push_speed_kb_min": 5.0,
+        "smc_push_width_kb": 16.0,
+        "writhe_quadratic_modulus": 0.25
+      },
+      "snapshots": {
+        "0": {
+          "generated_turns": 0.0,
+          "max_gapr_occupancy": 0.0,
+          "max_plectoneme_proxy_sigma": 0.0,
+          "max_sigma": 0.0,
+          "near_minus_far_extension_pp": 0.0,
+          "stored_turns": 0.0,
+          "topo_removed_turns": 0.0
+        },
+        "30": {
+          "generated_turns": 1071.4285714285447,
+          "max_gapr_occupancy": 0.769411562522665,
+          "max_plectoneme_proxy_sigma": 0.03296502135237187,
+          "max_sigma": 0.09986328350530992,
+          "near_minus_far_extension_pp": -14.55350818413567,
+          "stored_turns": 181.3363791983034,
+          "topo_removed_turns": 890.0921922302695
+        },
+        "45": {
+          "generated_turns": 1607.1428571428792,
+          "max_gapr_occupancy": 0.7697433032368479,
+          "max_plectoneme_proxy_sigma": 0.03342168137218933,
+          "max_sigma": 0.10039554795093443,
+          "near_minus_far_extension_pp": -17.65525455260159,
+          "stored_turns": 184.36804491465915,
+          "topo_removed_turns": 1422.7748122282
+        },
+        "60": {
+          "generated_turns": 2142.8571428572136,
+          "max_gapr_occupancy": 0.7698108509181855,
+          "max_plectoneme_proxy_sigma": 0.03351423781184767,
+          "max_sigma": 0.10050343512007821,
+          "near_minus_far_extension_pp": -19.875639976025035,
+          "stored_turns": 184.85625551393287,
+          "topo_removed_turns": 1958.0008873432128
+        }
+      }
+    }
+  },
+  "scope": "illustrative 1D turn transport + conditional Gaussian-chain observation",
+  "source_45_60_min_status": "retrospective inspection; no source-profile data are fitted or loaded",
+  "source_author_simulation_repo": "PLSysGitHub/loop-extrusion_with_replication@dc4a0d00986ea15470a25f90b1d5ffd99da72902",
+  "status": "mechanistic hypothesis, NOT 3D torsion-resolved polymer MD or empirical prediction"
+}

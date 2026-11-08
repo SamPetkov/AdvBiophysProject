@@ -2,6 +2,14 @@
 
 Research on the replicating *Caulobacter crescentus* chromosome, based on Harju et al. and its supplementary material. This is the chromosome-biophysics project, not the separate structural-arch/FEM project.
 
+## Active work — 8 November 2026
+
+- **[Reproduction/](Reproduction/README.md)** — figure-specific source audit folders (Figures 1–5, Figure 4C/4D and Supplementary Table S2). Figure 4C and 58 Table S2 entries are executable from retained inferred-model exports; unfinished original MaxEnt/MD work is explicitly marked.
+- **[Supercoiling/](Supercoiling/README.md)** — new testable SMC-loop/GapR-topoisomerase hypothesis, conservation-checked turn-equivalent solver, exact conditional Gaussian-chain mean Euclidean distance, five ablations, sensitivity grid and [short mechanics video](Supercoiling/results/gapr_smc_supercoiling.mp4). This is **not** a full topology-resolved 3D DNA simulation or a biological fit.
+- **[Extensions/](Extensions/README.md)** — index of preserved historical kinetic/topological/mechanical extensions, leaving existing module paths and CI intact.
+
+The supercoiling module passed **31 local tests** including conservation, timestep refinement and author-HDF5-format adapter checks (the latter use synthetic arrays; no author trajectory has been downloaded). Replication/source provenance and strong limits are documented separately in each folder.
+
 ## Start here — 5 November 2026
 
 **[Research brief](START_HERE.md)** · **[Concrete next steps](docs/NEXT_STEPS.md)** · **[Editable discussion brief on Drive](https://docs.google.com/document/d/1WhX-XMfEfu4oqWMP2BmO91m2r2gvfSZab1Bm7W1Tinw/edit)**
