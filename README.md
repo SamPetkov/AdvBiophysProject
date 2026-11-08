@@ -6,10 +6,11 @@ Research on the replicating *Caulobacter crescentus* chromosome, based on Harju 
 
 - **[CONTINUE_HERE.md](CONTINUE_HERE.md)** — durable handoff for interrupted or maximum-length conversations: current code, exact reproduction commands, science limits, source pins and the next genuine research milestones.
 - **[Reproduction/](Reproduction/README.md)** — figure-specific source audit folders (Figures 1–5, Figure 4C/4D and Supplementary Table S2). Figure 4C and 58 Table S2 entries are executable from retained inferred-model exports; unfinished original MaxEnt/MD work is explicitly marked.
-- **[Supercoiling/](Supercoiling/README.md)** — new testable SMC-loop/GapR-topoisomerase hypothesis, conservation-checked turn-equivalent solver, exact conditional Gaussian-chain mean Euclidean distance, five ablations, sensitivity grid and [short mechanics video](Supercoiling/results/gapr_smc_supercoiling.mp4). This is **not** a full topology-resolved 3D DNA simulation or a biological fit.
+- **[Supercoiling mechanics](Supercoiling/MECHANICS.md)** — new dimensioned, signed-linking GapR controls: preferred twist versus stiffness, derivative-consistent torque/extension, passive loop-gate exchange, catalytic controls, 24-condition sensitivity and a [computed mechanics video](Supercoiling/results/mechanics/gapr_mechanics_sweep.mp4). This is a reduced in-vitro constitutive model, not a full 3D chromosome or a fit to Harju distances. The [earlier 1D/Gaussian pilot](Supercoiling/README.md) is preserved with its limitations.
+- **[Authentic author baseline](Supercoiling/author_baseline/README.md)** — an actual deposited Zenodo SMC trajectory acquired/audited, exact small fixtures, and two runs of unchanged pinned author 1D kernels. Time units, irregular sampling and reusable slot identity are now checked. Full Figure 5/3D reproduction remains open.
 - **[Extensions/](Extensions/README.md)** — index of preserved historical kinetic/topological/mechanical extensions, leaving existing module paths and CI intact.
 
-The supercoiling module passed **32 local tests** including conservation, time/space refinement and author-HDF5-format adapter checks (the latter use synthetic arrays; no author trajectory has been downloaded). Replication/source provenance and strong limits are documented separately in each folder.
+The current module passed **75 local tests**, plus **5 author-source/provenance tests**: independent phase minimization, thermodynamic derivatives, signed linking conservation, energy dissipation, old pilot regressions and actual deposited-data adapter checks. Hosted CI is not claimed green. See [the primary evidence ledger](Supercoiling/evidence/README.md) for missing Table S1 data and unresolved source-normalization issues.
 
 ## Start here — 5 November 2026
 
@@ -51,4 +52,4 @@ The brief is for selecting the next mechanism, inputs and division of work; owne
 
 Code: Apache-2.0. Original writing and figures: CC BY 4.0. Third-party content is not relicensed; see `THIRD_PARTY_NOTICES.md`.
 
-The intended revised paper version and original HDF5/configurations remain unresolved. Neither conserved protein nor a good fit identifies a biological mechanism. No complete chromosome MD, explicit twist–writhe simulation or novelty certification is claimed.
+The intended revised paper version and full original MaxEnt/3D configurations remain unresolved; one authentic 1D SMC HDF5 is now acquired and audited. Neither conserved protein nor a good fit identifies a biological mechanism. No complete chromosome MD, explicit twist–writhe simulation or novelty certification is claimed.

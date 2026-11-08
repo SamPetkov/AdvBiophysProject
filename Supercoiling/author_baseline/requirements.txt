@@ -1,0 +1,6 @@
+# Isolated Python 3.11/3.12 environment for the unchanged author Cython source.
+# numpy.float_t in the upstream .pyx requires NumPy 1.x.
+numpy==1.26.4
+Cython==3.0.12
+h5py==3.12.1
+setuptools>=68

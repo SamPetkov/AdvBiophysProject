@@ -13,18 +13,22 @@ from model import Parameters, simulate
 def main() -> None:
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--h5",type=Path,required=True,help="Author simulation_*.h5; never committed here")
-    parser.add_argument("--smc-index",type=int,required=True,help="Fixed column of continuously bound SMC")
+    parser.add_argument("--smc-index",type=int,required=True,help="Reusable SMC slot; not a molecular identity")
     parser.add_argument("--leg",choices=("left","right"),required=True)
     parser.add_argument("--fork-side",choices=("left","right"),required=True)
     parser.add_argument("--n-beads",type=int,default=1620)
     parser.add_argument("--genome-kb",type=float,default=4050.)
     parser.add_argument("--start-min",type=float,default=0.)
-    parser.add_argument("--max-step-speed",type=float,default=100.,
-                        help="Reject unnatural jump/reloading, kb/min ahead distance")
+    parser.add_argument("--duration-min",type=float,default=60.)
+    parser.add_argument("--dt-min",type=float,default=.02)
+    parser.add_argument("--sample-min",type=float,default=.5)
+    parser.add_argument("--max-step-speed",type=float,default=None,
+                        help="Optional jump screen in kb/min; cannot prove episode identity")
     parser.add_argument("--output",type=Path,
                         default=Path(__file__).resolve().parent/"results"/"author_head_control.json")
     args=parser.parse_args()
-    p=Parameters()
+    p=Parameters(duration_min=args.duration_min,dt_min=args.dt_min,
+                 sample_every_min=args.sample_min)
     path=load_author_h5(args.h5,smc_index=args.smc_index,leg=args.leg,
                         fork_side=args.fork_side,n_parent_beads=args.n_beads,
                         genome_kb=args.genome_kb,time_zero_min=args.start_min,
@@ -36,7 +40,8 @@ def main() -> None:
         "leg":args.leg,"fork_side":args.fork_side,
         "n_parent_beads":args.n_beads,"genome_kb":args.genome_kb,
         "time_zero_min":args.start_min,
-        "note":"one parental SMC leg only; author HDF5 indices assumed; not 3D MD",
+        "note":"one observed parental slot path; hidden detach/rebind unknown; not 3D MD",
+        "binding_episode_identity":"not_emitted_by_upstream",
         "max_ledger_error_turns":float(max(abs(t.ledger_error_turns))),
         "times_min":t.time_min.tolist(),
         "head_distance_ahead_fork_kb":t.smc_head_kb.tolist(),

@@ -1,5 +1,28 @@
 # Supercoiling — a mechanistic *hypothesis* with discriminating ablations
 
+## Latest continuation: dimensioned mechanics and real author data
+
+Start with **[MECHANICS.md](MECHANICS.md)** for the current GapR tests. The
+new `two_phase.py` derives signed linking allocation, torque and force-clamp
+extension from one free energy; `loop_gate.py` tests passive torque exchange
+and separate catalytic clearance. It has no invented GapR contact spring.
+The [primary evidence audit](evidence/README.md) corrects the earlier idea
+that GapR must raise the buckling width: the reported width relative to its
+shifted relaxed state is approximately constant. A concentration titration
+is not a calibrated torsional recruitment law.
+
+An **[actual deposited author trajectory](author_baseline/README.md)** is
+now acquired/audited, and two unchanged pinned author 1D kernels have run.
+The adapter is tested on real-data slices; a reusable slot is **not** a
+proven continuously bound molecule. This supersedes the historical
+"synthetic only / no HDF5 acquired" status below.
+
+The following sections preserve the **earlier phenomenological pilot** and
+its recorded outputs. Its arbitrary positive-only writhe allocation,
+reservoir recruitment, buckling penalty, imposed SMC motion, and Gaussian
+contact observation law are not the new dimensioned mechanics and have not
+been promoted to empirical laws. The old runs remain reproducible.
+
 **Status (8 November 2026):** executable, conservation-checked 1D
 fork-comoving torsion transport, moving SMC loop-head hypothesis,
 GapR-dependent topoisomerase stimulation, and a conditional exact
@@ -45,9 +68,9 @@ OPENBLAS_NUM_THREADS=1 python Supercoiling/animate.py
   resistance and no-contact null tests.
 - [`author_adapter.py`](author_adapter.py) and
   [`run_author_head.py`](run_author_head.py): optional format-checked ingestion
-  of a single continuously bound parental SMC leg from the **authors' real**
-  `l_sites/r_sites/forks/ts` HDF5; the file is not available in this commit.
-  Tests use synthetic format arrays, not author data.
+  of one observed parental SMC slot path from the **authors' real**
+  `l_sites/r_sites/forks/ts` HDF5. Authentic compact fixtures and source/data
+  receipts now live in `author_baseline/`; hidden detach/rebind is unresolved.
 
 ![Video frame at 30 min — color-coded mechanistic controls](results/preview.png)
 

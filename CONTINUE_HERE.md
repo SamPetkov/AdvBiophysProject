@@ -1,152 +1,173 @@
-# Harju project — durable handoff for the next conversation
+# Harju project — continue here, not from chat memory
 
-**Updated:** 8 November 2026. **Canonical project:**
-[`SamPetkov/AdvBiophysProject`](https://github.com/SamPetkov/AdvBiophysProject),
-branch `main`. Read this document, then
-[`Reproduction/README.md`](Reproduction/README.md) and
-[`Supercoiling/README.md`](Supercoiling/README.md). Work directly against
-the current GitHub `main`, **inspect its latest commit before making edits**,
-and commit verified changes back to the same repository. The separate
-`PLSysGitHub` repositories below are the authors' source, not our project.
+**Checkpoint:** 8 November 2026. Canonical project:
+[SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
+branch `main`. Inspect the latest GitHub head before changing anything.
+The active user direction is **supercoiling / SMC loops / GapR and
+topoisomerases**, with physical hypotheses, authentic inputs, and tests.
+The user wants implementation and GitHub checkpoints, not repeated tutorials.
 
-## Scientific objective agreed with the user
+Read [Supercoiling/MECHANICS.md](Supercoiling/MECHANICS.md),
+[author baseline](Supercoiling/author_baseline/README.md),
+[primary evidence](Supercoiling/evidence/README.md), and
+[Reproduction/README.md](Reproduction/README.md). Old analysis modules and
+figure-specific organization are preserved, not destructively moved.
 
-The active research direction is **supercoiling, SMC loop-extrusion/pushing,
-and GapR/topoisomerase coupling**, motivated by Harju et al.'s fork-associated
-changes in *Caulobacter crescentus* chromosome extension. Emphasize a
-**physical loop hypothesis backed by original literature/data and hard
-numerical tests**, not another unconstrained fitting gain or a simple story.
+## Current implementation and verified results
 
-Also **reproduce the paper systematically, organized figure by figure**,
-with code for each figure, separate `Extensions/` controls and the main
-`Supercoiling/` implementation. Provide a genuine GapR/SMC visualization,
-and ultimately adapt the authors' released 1D/3D code. Keep clear which
-results are reproductions versus exploratory hypotheses.
+### 1. New dimensioned GapR mechanics
 
-## Current verified checkpoint
+- `Supercoiling/two_phase.py`: convex stretched/plectonemic free energies
+  with approximate literature-range A, C, preferred-twist endpoints.
+  Signed excess linking is relative to the protein-conditioned natural
+  reference. Torque and axial extension are derivatives of the SAME energy.
+- Concentration Hill fit is a controlled preparation-response curve, **not
+  measured occupancy or a torsional binding law**. Materials are frozen
+  during gate trajectories. Finite protein pool/recruitment is not added.
+- Distinguishes bare, preferred-twist-only, A/C-stiffness-only,
+  combined-fixed-P, and combined-width-calibrated controls.
+- `P` inferred from eight-turn width at0.25pN is an explicit calibration;
+  matching that width is NOT independent validation. Missing TableS1 means
+  no full experimental fit or uncertainty propagation is claimed.
+- `loop_gate.py`: two fixed domains exchange linking down torque
+  differences. Implicit convex update conserves total turns and dissipates
+  energy. Closed/open gate is a proposed torsional-boundary role for SMC,
+  not a proven bacterial property or active motor-pushing law.
+- Optional positive-torque clearance targets the shifted relaxed reference.
+  It is continuous coarse relaxation, not quantized strand passage,
+  gyrase-driven negative setpoint, or a measured cellular rate.
+- `run_mechanics.py`: deterministic controls,24-condition sensitivity,
+  three temporal grids, two plots and a6.07-second concentration-sweep
+  [movie](Supercoiling/results/mechanics/gapr_mechanics_sweep.mp4).
+  The movie is NOT binding kinetics or MD.
+- All24 sensitivity combinations shorten the model axial extension at fixed
+  bare-reference0turns but lengthen it at+25turns after1400nM preparation.
+  This is a model-discrimination result, not a chromosome observation.
+- Gate ledger max error1.78e-14turns; each frozen-material run is
+  energy-dissipating. Detailed outputs in
+  `Supercoiling/results/mechanics/`.
 
-### Reproduction
+**Limits:** plectonemic phase linking is NOT geometric writhe. No3D centerline,
+melting phase, parent/daughter topology, or motor work. The0.25pN
+high-force approximation has expansion parameter0.49–0.64, so quantitative
+precision is not justified. Force-clamp axial extension is NOT Harju's
+mean Euclidean40kb segment distance. No free coupling of those observables.
 
-- `Reproduction/Figure4C/run.py` independently reruns the existing exact
-  integral estimator on checksum-checked inferred-model exports:
-  **15.963204046922463 min** versus the retained source **15.96320404692256**.
-  This is not a new raw-Hi-C/MaxEnt inversion. The separate PDF vector-marker
-  result is **approximately 15.963191 min**.
-- `Reproduction/Figure4D/run.py` gives **−5.3844468997%** for `t>10 min`
-  versus **−3.8832269273%** for `t>=10 min` using recovered 100-kb
-  ahead-of-fork exports. Overlap of t=75 windows matters.
-- `Reproduction/SupplementaryTableS2/run.py` reruns **all 58 entries**
-  including three negative fit times; maximum difference
-  `1.7195e−12 min` using the retained-export file hashes. An interrupted
-  later session obtained `8.3e−13 min` from a fresh copy of the authors'
-  released summaries but that fresh source archive is not in this repo.
-- Figure 1, Figure 2, Figure 3 and the original Figure 5 polymer simulation
-  have **honest pending-state folders**. A previously mentioned 336-entry
-  Figure 2B coordinate check was not committed as runnable code and should
-  not be advertised as a fresh reproduced result.
+### 2. Actual author data and actual unchanged-source runs
 
-### New mechanistic pilot
+- A bounded10MiB Range download from Zenodo15099820 extracted a complete
+  deposited `simulation_346.h5`,6,263,296bytes,
+  SHA256 `e96a5797c03cef89f1fe623198d06c6b99beb524e13501efa73c8d25d77b5555`.
+  Full2.38GB archive MD5/gzip trailer NOT checked. See acquisition receipt.
+- Deposited trajectory has4800frames,80slots, timestamps0.0174862114 to
+  89.0729923327min. Native fork0 decreases, fork1 increases; sorted forks
+  bound the unreplicated parent. No saved zero-time sample.
+- Sampling is irregular/event-triggered, not exactly1second. Do not replace
+  timestamps by frame number. Slot columns are reusable after detach/rebind;
+  no molecular episode IDs are emitted. Small/no observed jumps do not
+  establish one continuously bound SMC.
+- Ten exact source files pinned to
+  `dc4a0d00986ea15470a25f90b1d5ffd99da72902`, MIT license retained.
+  Pinned code is dated14May2026, deposit3April2025: NOT proven identical
+  generating revision. Deposited folder also suggests a different loading
+  condition than our source-baseline run.
+- Default unchanged1D Cython core executed at N=1620,M=40, original340min
+  burn-in and80min requested recording, one generation/no skip/no3D.
+  Actual end89.5284486min because of sampling behavior. Also a shortened
+  fork-bypass10/10min run completed.
+- Upstream calls `np.random.seed()` without argument at snapshots:
+  no seeded/bitwise rerun claimed. Retained bytes/receipts are auditable.
+- Raw HDF5 and dependencies/builds are ignored. Small authentic fixtures,
+  hashes, exact source, acquisition/rerun scripts and audits ARE committed.
+- `run_deposited_head_control.py` uses an exact60-frame slice (original
+  slot2 right leg), drives the old pilot for1min, ledger error1.56e-13.
+  This is observed-slot-position forcing, not a new3D reproduction.
 
-- `Supercoiling/model.py`: conservative 1D excess-turn field in a 320-kb
-  fixed, fork-comoving domain; diffusive flux, explicitly hypothetical
-  moving SMC pushing/permeability, saturable positive-torsion GapR binding,
-  topoisomerase removal, a convex equilibrium plectoneme proxy and an exact
-  turn-equivalent source/removal ledger. This is **not** exact Lk conservation
-  on a branched replicating chromosome and contains no explicit 3D writhe.
-- `Supercoiling/geometry.py`: optional SMC + *hypothetical* plectoneme
-  Gaussian-polymer contacts, giving **exact mean Euclidean distance** from
-  resistance in the graph Laplacian. This is a conditional observation law,
-  **not** an empirically established GapR crosslink mechanism or genuine MD.
-- `Supercoiling/run.py`: frozen five scenarios (no SMC, open SMC, SMC
-  pushing, passive GapR binding, GapR-enabled topo stimulation), plus
-  machine-readable results and a short animated
-  [`MP4`](Supercoiling/results/gapr_smc_supercoiling.mp4). The plotted DNA
-  arc in the movie is deliberately labeled schematic.
-- `Supercoiling/sensitivity.py`: 48-row source/SMC/chemistry/contact ablation
-  without fitting the paper. `Supercoiling/refinement.py`: 80/160/320-cell
-  torsion-field checks; the moving interface converges more slowly.
-- `Supercoiling/author_adapter.py`: strict parser for the authors' released
-  `l_sites`, `r_sites`, `forks`, `ts` HDF5 format, selecting a single
-  continuously bound parental SMC leg. Tested only on synthetic format
-  fixtures; **the actual HDF5 has not been acquired or run**. The source
-  `ts` units/indices and continuity need checking on real data.
-- **32 local unit tests passed** with RuntimeWarnings treated as errors;
-  three figure-specific rerunners executed successfully. Tests also check
-  source/turn units, null conditions, mass accounting, time/spatial
-  refinement and the Gaussian mean norm, but do not validate the biology.
+### 3. Evidence corrections
 
-## Reproduce this checkpoint
+See `Supercoiling/evidence/gapr_primary_ledger.json`.
+
+- Wei2026: A≈40→70nm; C≈90→120nm; preferred sigma shift≈+.015;
+  apparent concentration Kd475±30nM/Hill3.25±.35. The relative positive
+  buckling width is roughly8turns at.25pN and15turns at.5pN, approximately
+  constant/slightly decreasing, not strongly increasing.
+- Negative-stress/high-force melting invalidates a duplex-only model;
+  code rejects negative mechanical stress at>=.5pN unless explicitly
+  overridden for mathematical tests.
+- Bound fraction was not directly measured. Hour-scale wash stability
+  does not imply a known cellular residence/binding time.
+- Guo2018's roughly4xTopoIV/2xgyrase enhancement refers to gel-band-fraction
+  slopes under particular low-activity assays, not elementary rates.
+  The methods/caption concentration discrepancy remains unresolved.
+- Wei TableS1 was located but NOT acquired (download challenge/upstream
+  failure). Concentration-specific P,L and errors are absent.
+- The printed P-inversion equation has2*pi where our stated-turn
+  common-tangent derivation gives2*pi^2. Actual equation image checked;
+  this is an unresolved normalization/typesetting issue, NOT proof of an
+  error in the authors' analysis code. Forward/inverse consistency is tested.
+
+## Paper reproduction already retained
+
+- Figure4C source-summary rerunner:
+  **15.963204046922463min**, source15.96320404692256.
+  NOT a fresh Hi-C/MaxEnt inversion. Separate PDF-vector result≈15.963191.
+- All58 TableS2 retained-export entries, max discrepancy1.7195e-12min;
+  includes three negative fitted times.
+- Figure4D: t>10min contrast−5.3844468997%; t>=10−3.8832269273%;
+  t75 window-overlap caveat.
+- A historical interrupted fresh-summary run obtained8.3e-13 forS2 and
+  336Figure2B validation summaries; its runnable files are absent. Do NOT
+  call these fresh reproduced results.
+- Figure1/2/3 and full Figure5 remain pending. Figure5 now links the
+  actual1D source/data checkpoint, not a completed3D reproduction.
+
+## Run the current tests and controls
 
 ```bash
 python -m pip install -r Supercoiling/requirements.txt
-python -m pip install -r analysis/reproduction_bridge_tests/requirements.txt
 OPENBLAS_NUM_THREADS=1 python -W error::RuntimeWarning -m unittest discover -s Supercoiling -p 'test*.py' -v
-OPENBLAS_NUM_THREADS=1 python Supercoiling/run.py
-OPENBLAS_NUM_THREADS=1 python Supercoiling/sensitivity.py
-OPENBLAS_NUM_THREADS=1 python Supercoiling/refinement.py
+OPENBLAS_NUM_THREADS=1 python -W error::RuntimeWarning -m unittest discover -s Supercoiling/author_baseline -p 'test*.py' -v
+OPENBLAS_NUM_THREADS=1 python -W error::RuntimeWarning Supercoiling/run_mechanics.py --movie
+OPENBLAS_NUM_THREADS=1 python -W error::RuntimeWarning Supercoiling/run_deposited_head_control.py
 python Reproduction/Figure4C/run.py
 python Reproduction/Figure4D/run.py
 python Reproduction/SupplementaryTableS2/run.py
-python Supercoiling/animate.py
 ```
 
-The repo has `.github/workflows/harju-supercoiling.yml`, but GitHub Actions
-reported failure **before supplying any step information or job log**, the
-same symptom as older workflows on this private repository. The available
-evidence does not identify whether runner allocation/billing or something
-else prevented execution. Do **not** claim hosted CI has passed. Local tests
-and source reruns above did pass.
+**75 mechanics/pilot/adapter tests +5 source-provenance tests passed locally.**
+The movie requires ffmpeg; omit `--movie` otherwise.
+For the unchanged author core use the isolated NumPy1.x/Cython/h5py
+requirements and commands in its README, not the NumPy2.x main environment.
+Hosted GitHub Actions was previously failing before any step/log became
+available; local success is NOT hosted-CI success. Workflow now has both
+main tests and a separate unchanged-source CPU job. Check actual run state.
 
-## Authors' pinned starting points
+## Next work, in order
 
-- [Harju et al., bioRxiv v2 landing page](https://www.biorxiv.org/content/10.1101/2025.04.03.647011v2),
-  DOI `10.1101/2025.04.03.647011`. The *supplied April 8, 2025 main PDF*
-  and this v2 have **not** been reconciled. Retain version and hashes.
-- [Source 4D-MaxEnt analysis](https://github.com/PLSysGitHub/4D_MaxEnt_analysis/tree/65451b795a580943b25b64ca4b839de5ad0ebd6e):
-  `src/Analyze_ME.jl`, `src/Plots.jl` and original HDF5 summary outputs.
-- [Source 1D SMC + 3D OpenMM/Polychrom](https://github.com/PLSysGitHub/loop-extrusion_with_replication/tree/dc4a0d00986ea15470a25f90b1d5ffd99da72902):
-  `src/simulations_1D/replicating_bacterial_fork_bypass.py`,
-  `src/simulations_3D/replicating_smcs_edit_springs.py`. Released Fig. 5
-  spring factors are **phenomenological** and do not integrate torsion.
-- [Zenodo simulation data](https://doi.org/10.5281/zenodo.15099820),
-  record `15099820`, concept `15099819`; no original HDF5 downloaded here.
-- GapR positive-torsion sensing/Topo IV and gyrase stimulation:
-  [Guo et al. 2018](https://doi.org/10.1016/j.cell.2018.08.029).
-- GapR single-DNA overtwist, bending/twist stiffness and force-dependent
-  buckling: [Wei et al. 2026](https://doi.org/10.1093/nar/gkag729).
-- Condensin/plectoneme collection is shown in a *different system*:
-  [Kim et al. 2022](https://doi.org/10.1038/s41594-022-00802-x).
+1. Obtain authentic Wei TableS1 and reserve an independent observable/force
+   before fitting P. No circular eight-turn 'validation'.
+2. Instrument a separately labeled modified1D kernel with binding-episode
+   IDs and deterministic RNG; compare baseline statistics before adopting.
+3. Reconcile Harju versions and exact source/data configuration; execute
+   original3D/Polychrom baseline at matching conditions. Do not modify spring
+   laws before confirming the source control.
+4. Couple actual3D torsional degrees and a controlled closure/linking
+   convention. Add moving forks, parent/daughter linking, rotation and
+   catalytic strand passage with explicit work/accounting.
+5. Compare active SMC pushing against passive insulation and transparent
+   gates; predict the actual40kb mean-distance observable without arbitrary
+   per-time fitting gains. Frozen GapR concentration must eventually be
+   replaced by supported finite-pool/sequence/torque recruitment.
 
-## Next research tasks, in priority order
+## Canonical source pins and administration
 
-1. **Recover/authenticate original inputs:** get Zenodo HDF5 and paper v2
-   source, verify SHA-256/provenance, inspect frame timestamps and 1620-bead
-   indexing, recover full Figure 2 coordinate validation and all Figure 3/4
-   panels. Avoid interpreting a summary-export rerun as new inference.
-2. **Run the authors' actual simulation baseline** at reduced CPU/GPU
-   resolution; reproduce the published loop-extruder/Figure 5 behavior with
-   unchanged mechanics before modifying it. The full default can take a day
-   on a GPU; no such run is completed in this checkpoint.
-3. **Mechanistic extension that can fail:** implement true torsional degrees
-   of freedom, linking and writhe on closed/branched parent/daughters,
-   two moving replication forks, topo strand passage, and torque-dependent
-   SMC loop dynamics. The current imposed SMC pushing velocity is a control
-   hypothesis, **not** yet the microscopic law.
-4. **Couple measured GapR behavior carefully:** separate 2018 catalytic
-   stimulation from 2026 overwinding/stiffening and sequence binding;
-   integrate the repo's existing finite-pool NAP kinetics. Do not turn GapR
-   into a crosslinker by assumption.
-5. **One structural target and falsification:** calculate 40-kb mean
-   Euclidean segment distance with identical endpoints and baseline,
-   discriminate stationary genomic versus fork-attached effects, compare
-   spatial range/sign, test independent scales/conditions not already used
-   in 45/60-min retrospective checks. Report parameter and uncertainty
-   identifiability rather than unconstrained matching gains.
-
-## Collaboration/admin not completed
-
-The user also asked to add project people to GitHub. The connected GitHub
-API available during this checkpoint did **not** provide a collaborator-
-invitation operation, and the exact intended GitHub usernames/permissions
-were not recovered. **No invitations were sent.** Do not silently guess a
-recipient or claim teammates were added.
+- Analysis: `PLSysGitHub/4D_MaxEnt_analysis` at
+  `65451b795a580943b25b64ca4b839de5ad0ebd6e`.
+- 1D/3D source: `PLSysGitHub/loop-extrusion_with_replication` at
+  `dc4a0d00986ea15470a25f90b1d5ffd99da72902`.
+- Harju DOI10.1101/2025.04.03.647011; supplied April8,2025 PDF versus v2
+  not reconciled. Zenodo DOI10.5281/zenodo.15099820.
+- Model references: Wei10.1093/nar/gkag729; Guo10.1016/j.cell.2018.08.029;
+  Marko10.1103/PhysRevE.76.021926; Vanderlinden10.1093/pnasnexus/pgac268.
+- No collaborator invitations were sent: exact usernames/permissions and a
+  supported invitation operation remain unresolved. Do not guess recipients.

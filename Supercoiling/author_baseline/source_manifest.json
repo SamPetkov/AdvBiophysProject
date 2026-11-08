@@ -1,0 +1,67 @@
+{
+  "repository": "PLSysGitHub/loop-extrusion_with_replication",
+  "commit": "dc4a0d00986ea15470a25f90b1d5ffd99da72902",
+  "retrieved_utc": "2026-11-08",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 2468,
+      "git_blob_sha1": "98a9bff04e614e7326d440f9e8e04c4b5f55865e",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/README.md"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1097,
+      "git_blob_sha1": "2e050701465364baea266027159bbde1c155c6ed",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/LICENSE"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_fork_bypass.py",
+      "size": 5307,
+      "git_blob_sha1": "8d4d568a59bcae7a6e647dd9e5ceb221e0926809",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/src/simulations_1D/replicating_bacterial_fork_bypass.py"
+    },
+    {
+      "path": "src/bacterial_species.py",
+      "size": 6678,
+      "git_blob_sha1": "c9d7d4e664912af6ce7ea5728830377440e851ad",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/src/bacterial_species.py"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing_fork_bypassing.pyx",
+      "size": 34271,
+      "git_blob_sha1": "3877f3890a151f5c0914c3a390c6a1dd06344a59",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing_fork_bypassing.pyx"
+    },
+    {
+      "path": "replicating_smcs_edit_springs.py",
+      "size": 6069,
+      "git_blob_sha1": "47fecfde22efd68308bf02e4f39e79f28860562b",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/replicating_smcs_edit_springs.py"
+    },
+    {
+      "path": "src/simulations_3D/replicating_smcs_edit_springs.py",
+      "size": 22097,
+      "git_blob_sha1": "226aa4ccfdbcdca66d25d85e11333c2e83a297cd",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/src/simulations_3D/replicating_smcs_edit_springs.py"
+    },
+    {
+      "path": "looplib_bacterial/setup.py",
+      "size": 797,
+      "git_blob_sha1": "c6f09d8ef8f696814a8d4d600283fa191a354767",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/looplib_bacterial/setup.py"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_bypass.py",
+      "size": 5266,
+      "git_blob_sha1": "b66fe4c209bb30d2fb8a41dde85ce2d55023f4ba",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/src/simulations_1D/replicating_bacterial_bypass.py"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.pyx",
+      "size": 36814,
+      "git_blob_sha1": "1eab776af52103f516c082adde2c544b4d1d43b1",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.pyx"
+    }
+  ]
+}

@@ -1,7 +1,11 @@
 # Figure 5 — mechanistic polymer simulation
 
-**Status:** original released 1D/3D code identified and pinned, not rerun.
-Do not confuse the new `Supercoiling/` pilot with a source Figure 5 reproduction.
+**Status:** one actual deposited1D trajectory acquired/audited; two unchanged
+pinned author1D kernels run locally. **3D/Figure5 remains unreproduced**.
+See [source/data receipts](../../Supercoiling/author_baseline/README.md).
+Do not confuse either1D control or the new GapR reduced mechanics with a
+source Figure5 polymer reproduction. The pinned2026 code is later than the
+2025 deposited realization and matching source/configuration is not proved.
 
 Source: [PLSysGitHub/loop-extrusion_with_replication](https://github.com/PLSysGitHub/loop-extrusion_with_replication/tree/dc4a0d00986ea15470a25f90b1d5ffd99da72902).
 
@@ -13,8 +17,9 @@ Source: [PLSysGitHub/loop-extrusion_with_replication](https://github.com/PLSysGi
   explicit DNA twist, writhe, positive-supercoiling or GapR law.
 
 Full upstream defaults take ~one day for a replicating GPU simulation
-according to the authors' README. Next milestone: download their released
-trajectories from [Zenodo 15099820](https://doi.org/10.5281/zenodo.15099820),
-check metadata and chromosome indexing, rerun a reduced resolution baseline,
-then add a topology-specified force/torque model with independent conservation
-and numerical refinement controls.
+according to the authors' README. Actual1D timestamps/indexing have now been
+checked using [Zenodo15099820](https://doi.org/10.5281/zenodo.15099820).
+The next milestone is the original3D baseline with matching conditions,
+followed by a topology-specified force/torque extension with independent
+conservation and numerical refinement controls. SMC columns are reusable
+slots; an observed path does not establish one binding episode.

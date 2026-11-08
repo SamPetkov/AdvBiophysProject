@@ -1,22 +1,29 @@
 """Strict adapter for released Harju 1D loop-extrusion HDF5 snapshots.
 
 The author simulation writes ``l_sites``, ``r_sites``, ``forks``, ``ts``.
-This adapter selects ONE continuously tracked parental loop leg, registers
-it to the chosen fork, and feeds its physical distance to the 1D *hypothesis*
-in ``model.py``. It is NOT a 3D polymer input parser, and no HDF5 is bundled.
+This adapter selects ONE observed parental leg SLOT, registers it to the
+chosen fork, and feeds its physical distance to the 1D *hypothesis* in
+``model.py``. A slot can detach/rebind between saved frames; this format
+does NOT identify a continuously bound molecule. It is not a 3D parser.
 
 Assumed indexing (from src/simulations_3D/replicating_smcs_edit_springs.py):
 sorted fork[0] bounds the unreplicated interval on the left, fork[1] on the
 right. Sites <N are assigned to the parent; sites >=N are daughter segments.
-These assumptions MUST be checked against the downloaded HDF5/version.
+The indexing/time mapping was checked against pinned source and an actual
+Zenodo15099820 member; see author_baseline/. Small jumps or bound states in
+every saved frame still cannot establish one molecular binding episode.
 """
 from __future__ import annotations
 
 from pathlib import Path
+from numbers import Integral
 
 import numpy as np
 
-from model import HeadPath
+try:
+    from .model import HeadPath
+except ImportError:
+    from model import HeadPath
 
 
 def convert_arrays(
@@ -34,12 +41,15 @@ def convert_arrays(
     duration_min: float = 60.,
     max_step_speed_kb_min: float | None = None,
 ) -> HeadPath:
-    """Convert one intact HDF5 time series, rejecting unbinding/copy transitions.
+    """Convert an observed slot path, rejecting visible unbinding/copy changes.
 
     No imputation across missing motor states or fork crossings. The caller
-    chooses the SMC ID and whether the left/right leg is ahead of which fork.
+    chooses the SMC SLOT and whether the left/right leg is ahead of which fork.
     Time samples that bracket the requested interval are retained to permit
-    interpolation at its endpoints.
+    interpolation at its endpoints. Irregular timestamps are in minutes;
+    the first source sample is normally later than zero. An optional speed
+    screen is a user diagnostic, not proof of molecular identity: stochastic
+    stepping need not obey a sharp frame-to-frame deterministic speed bound.
     """
     t=np.asarray(time_min,dtype=float)
     left=np.asarray(l_sites)
@@ -53,7 +63,8 @@ def convert_arrays(
         raise ValueError("Select a valid fixed SMC column index")
     if leg not in ("left","right") or fork_side not in ("left","right"):
         raise ValueError("Specify left/right leg and left/right fork")
-    if (n_parent_beads<4 or not np.isfinite(genome_kb) or genome_kb<=0 or
+    if (not isinstance(n_parent_beads,Integral) or n_parent_beads<4 or
+        not np.isfinite(genome_kb) or genome_kb<=0 or
         not np.isfinite(duration_min) or duration_min<=0 or
         not np.isfinite(time_zero_min)):
         raise ValueError("Invalid genome bead mapping/time interval")
@@ -66,6 +77,8 @@ def convert_arrays(
     if not np.isfinite(s).all() or not np.isfinite(f).all() or (
             (s<0).any() or (s>=n_parent_beads).any()):
         raise ValueError("Unbound or daughter-assigned SMC leg in requested interval")
+    if np.any(s != np.floor(s)) or np.any(f != np.floor(f)):
+        raise ValueError("Author bead indices must be integers")
     if (f[:,0]<0).any() or (f[:,1]>=n_parent_beads).any() or (
             (f[:,0]>=f[:,1]).any()):
         raise ValueError("Fork positions do not define one valid parental interval")
@@ -79,7 +92,7 @@ def convert_arrays(
             raise ValueError("Maximum jump speed must be positive")
         step_vel=np.abs(np.diff(dist_kb)/np.diff(time_rel))
         if np.any(step_vel>max_step_speed_kb_min):
-            raise ValueError("Detected discontinuous SMC identity/position jump")
+            raise ValueError("Observed position jump exceeds requested diagnostic screen")
     return HeadPath(time_min=time_rel,head_kb=dist_kb)
 
 
