@@ -130,7 +130,7 @@ def analyze(source, output):
             writer.writeheader(); writer.writerows(rows)
     np.savez_compressed(output/'distributions.npz', separation=sep, head_position=heads,
                         separation_edges_kb=SEP_EDGES, head_edges_kb=HEAD_EDGES,
-                        requested_min=QUERY_MIN)
+                        requested_min=np.asarray(QUERY_MIN, dtype=np.int64))
     comparisons = []
     first = [m for m in metrics if m['requested_min'] == 0]
     for lineage in range(1,5):
