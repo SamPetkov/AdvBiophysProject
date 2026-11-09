@@ -50,6 +50,11 @@ jobs:
           python -W error::RuntimeWarning Reproduction/Figure4D/run.py
           python -W error::RuntimeWarning Reproduction/SupplementaryTableS2/run.py
           python -W error::RuntimeWarning -m unittest discover -s analysis/reproduction_bridge_tests -p 'test*.py' -v
+      - name: Dated raw-ensemble Figure 4 and conditional model diagnostics
+        run: |
+          python -W error::RuntimeWarning Reproduction/Figure4/run.py
+          python -W error::RuntimeWarning Supercoiling/compare_harju.py
+          python -W error::RuntimeWarning Supercoiling/check_wei_force.py
 
   author-source-baseline:
     runs-on: ubuntu-latest

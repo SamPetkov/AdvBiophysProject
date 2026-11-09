@@ -1,0 +1,152 @@
+{
+  "scope": "Fresh density histograms from deposited MaxEnt states, plus authenticated released MD panel inputs",
+  "records": [
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 0,
+      "max_abs_error": 6.730727086790012e-16,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 10,
+      "max_abs_error": 2.8449465006019636e-16,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 30,
+      "max_abs_error": 4.510281037539698e-16,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 45,
+      "max_abs_error": 2.740863092043355e-16,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 60,
+      "max_abs_error": 3.8510861166685117e-16,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 75,
+      "max_abs_error": 1.8388068845354155e-16,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 0,
+      "max_abs_error": 6.730727086790012e-16,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 10,
+      "max_abs_error": 2.706168622523819e-16,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 30,
+      "max_abs_error": 1.491862189340054e-16,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 45,
+      "max_abs_error": 2.463307335887066e-16,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 60,
+      "max_abs_error": 1.0581813203458523e-16,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 75,
+      "max_abs_error": 1.491862189340054e-16,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 0,
+      "max_abs_error": 7.216449660063518e-16,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 10,
+      "max_abs_error": 9.506284648352903e-16,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 30,
+      "max_abs_error": 3.5214886562329184e-16,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 45,
+      "max_abs_error": 4.128641872824801e-16,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 60,
+      "max_abs_error": 1.3183898417423734e-16,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 75,
+      "max_abs_error": 1.5612511283791264e-16,
+      "passed": true
+    }
+  ],
+  "panel_sources": [
+    {
+      "label": "ori_only",
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_b_50_wig_30_mass_25_fast.h5",
+      "git_blob_sha1": "7a3363446cd7b5dea82e1f52e35c13a055acf692",
+      "sha256": "9be8a841ce88404b80029b5f0aba73dddf7d9ce0aa4ebe8520b1d032d514ef8a",
+      "size_bytes": 1411800,
+      "cache_path": ".cache/author_inputs/7a3363446cd7b5dea82e1f52e35c13a055acf692.h5",
+      "source_level": "Released author MD ensemble summary; production ensemble not rerun here"
+    },
+    {
+      "label": "ori_smc",
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_caps_L_45.04_sps_3500_M_40_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_fast.h5",
+      "git_blob_sha1": "eab65a9066ac7ddb74ce775780f77840903b66ad",
+      "sha256": "6f5c2bdcb9b118272f110874cd05baf4fd5c31493a023943b0a20281cb06eb7f",
+      "size_bytes": 1500928,
+      "cache_path": ".cache/author_inputs/eab65a9066ac7ddb74ce775780f77840903b66ad.h5",
+      "source_level": "Released author MD ensemble summary; production ensemble not rerun here"
+    },
+    {
+      "label": "ori_extension",
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_240_fb_1.1_dla_40_fa_0.9_c_time_5_b_50_wig_30_mass_25_fast.h5",
+      "git_blob_sha1": "2a65fe8a67751f8a86675911c1fbc76fd86e69e3",
+      "sha256": "1dceb3552c9495fb7cc9aed6c69f16a380fc2e6d4af207a5fbf12500cf9f4c60",
+      "size_bytes": 1411800,
+      "cache_path": ".cache/author_inputs/2a65fe8a67751f8a86675911c1fbc76fd86e69e3.h5",
+      "source_level": "Released author MD ensemble summary; production ensemble not rerun here"
+    },
+    {
+      "label": "ori_smc_extension",
+      "source_path": "Stats/MolecularDynamics/N_1620_sph_cap_sps_3500_L_45.04_M_40_l_1200_cr_0.0075_trunc_5.0_nt_2_dlb_240_fb_1.1_dla_40_fa_0.9_ct_5_b_50_w_30_m_25_of_0.5_g1D_20_fast.h5",
+      "git_blob_sha1": "67e383457dbcd993ee0e0ddbe681338184237851",
+      "sha256": "9b4787e531645f6ff63123cc563b2b5735cf07cb17ce87f9303eaa0c794eb873",
+      "size_bytes": 1500928,
+      "cache_path": ".cache/author_inputs/67e383457dbcd993ee0e0ddbe681338184237851.h5",
+      "source_level": "Released author MD ensemble summary; production ensemble not rerun here"
+    }
+  ],
+  "all_density_checks_passed": true
+}

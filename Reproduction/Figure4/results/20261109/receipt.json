@@ -1,0 +1,10 @@
+{
+  "scope": "Fresh deposited-conformation postprocessing; not MaxEnt inference or direct biological distance data",
+  "table_entries": 58,
+  "max_window_error": 2.175733551657011e-14,
+  "max_table_tau_error_min": 4.459437263903965e-10,
+  "figure4c_tau_min": 15.963204046933734,
+  "ahead_strict_gt10_mean": -0.053844468997411035,
+  "t75_overlapping_windows": true,
+  "all_passed": true
+}

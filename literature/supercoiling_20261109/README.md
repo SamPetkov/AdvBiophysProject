@@ -20,7 +20,7 @@ metadata; full-text downloads remain in the ignored `.cache/papers/`.
 | [Ren et al., 2025](https://doi.org/10.1038/s41598-025-86946-4) — newly added | B. subtilis with excess DNA-binding proteins; full JATS text read | Adversarial control against assuming every NAP obstacle strongly slows SMC | Tested proteins and organism do not establish GapR-specific permeability; GEO GSE269767 |
 | [Janissen et al., 2024](https://doi.org/10.1126/sciadv.adt1832) — newly added | Eukaryotic SMC single-molecule twist measurements; full JATS text read | Motivates a distinct active twist-injection comparator and a work ledger | Reported approximately -0.6 linking turns per step cannot be assigned as a measured Caulobacter SMC parameter |
 | [Davidson et al., 2025](https://doi.org/10.1016/j.celrep.2025.115856) — newly added | Eukaryotic cohesin supercoiling and loop formation; primary abstract inspected | Keep motor-generated supercoiling distinct from passive insulation and topoisomerase relaxation | Full methods reading pending; no bacterial torque calibration follows |
-| [Maytin et al., 2026](https://doi.org/10.1002/pro.70604) — newly added | 543-kbp minimal-cell polymer simulation; primary abstract/data availability inspected | Additional implementation comparator for SMC, topoisomerases and segregation; [data/code](https://doi.org/10.5281/zenodo.19959420) | Different genome and absent ParABS; not a substitute for the Harju baseline or a GapR test. Full methods reading pending |
+| [Maytin et al., 2026](https://doi.org/10.1002/pro.70604) — newly added | 543-kbp minimal-cell polymer simulation; full JATS methods text read | Additional implementation comparator for SMC, topoisomerases and segregation; [data/code](https://doi.org/10.5281/zenodo.19959420) | Different genome and absent ParABS; not a substitute for the Harju baseline or a GapR test. Full methods text now checked: supercoiling omitted, softened excluded volume approximates strand passage, and an additional swelling equilibration counters compaction |
 
 ## Physical hypotheses retained for discrimination
 
@@ -44,3 +44,9 @@ Wei, Janissen and Ren XML. Guo XML returned HTTP 500. The PMC Wei supplement
 URL returned HTML, not a ZIP; no missing values were inferred from it.
 Scientific conclusions must identify which source text or retained ledger
 actually supports them. No claim of an exhaustive literature search is made.
+
+## Additional bacterial-specific sources found
+
+- [Rumyantseva et al., 2025](https://doi.org/10.1016/j.abb.2025.110641): primary abstract inspected. Ureaplasma parvum Smc-ScpAB extrudes loops in vitro in their assay, whereas the Bacillus subtilis homologue did not. This is direct reason to preserve species/assay dependence instead of assigning one universal bacterial motor law. Full text not acquired.
+- [SMC segment-capture simulations, 2026](https://doi.org/10.7554/eLife.106752): full JATS abstract acquired; methods reading pending. A bacterial SMC-kleisin structural simulation with 800-bp duplex predicts directional translocation through asymmetric segment capture. It does not supply a measured Caulobacter torsional injection rate.
+- [Klenin and Langowski, 2000](https://doi.org/10.1002/1097-0282%2820001015%2954%3A5%3C307%3A%3AAID-BIP20%3E3.0.CO%3B2-Y): primary abstract inspected as an algorithm reference for polygonal writhe. No implementation of its methods is claimed here.

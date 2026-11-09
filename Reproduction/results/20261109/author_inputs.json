@@ -73,6 +73,55 @@
       "cache_path": ".cache/author_inputs/70eee883b4fed6728cecf7575d43c05097a92bac.csv"
     },
     {
+      "source_path": "Stats/MD_Short_times/GPU_0_N_1620_caulobacter_sph_cap_tethered_r_7.5_L_45.04_sps_3500_num_smcs_40_loop_size_1200_colrate_0.0075_trunc_5.0_b_50_wig_30_mass_25.h5",
+      "git_blob_sha1": "157baba85d262837674fdab5e3097a9a806e61e1",
+      "sha256": "d707c5b9cdb877bfdd8ee1e515c141de44752fc3c819b905ef2258ab16572d68",
+      "size_bytes": 34048,
+      "cache_path": ".cache/author_inputs/157baba85d262837674fdab5e3097a9a806e61e1.h5"
+    },
+    {
+      "source_path": "Stats/MD_Short_times/GPU_1_N_1620_No_smcs_sph_cap_r_7.5_L_45.04_num_smcs_0_loop_size_0_colrate_0.0075_trunc_5.0_ter_size_800_ter_strength_100_sps_3500_b_50_wig_30_mass_25.h5",
+      "git_blob_sha1": "bfb65b21f7253287913300fb1b34dee72f23f5f8",
+      "sha256": "e0c56e42de61da6f9cb8c5d4cf80fb76ffdeade944daa99acd5500d0ff2f9f8c",
+      "size_bytes": 34048,
+      "cache_path": ".cache/author_inputs/bfb65b21f7253287913300fb1b34dee72f23f5f8.h5"
+    },
+    {
+      "source_path": "Stats/MD_Short_times/GPU_1_N_1620_No_smcs_sph_cap_tethered_r_7.5_L_45.04_num_smcs_0_loop_size_0_colrate_0.0075_trunc_5.0_ter_size_800_ter_strength_100_sps_3500_b_50_wig_30_mass_25.h5",
+      "git_blob_sha1": "4173ca0827105de12e56f92849e5df4c5474c375",
+      "sha256": "b6d6f04f2ca9162aa41222626cf8b677f0e979528e4d42a15dd3bbfb97eba1a0",
+      "size_bytes": 34048,
+      "cache_path": ".cache/author_inputs/4173ca0827105de12e56f92849e5df4c5474c375.h5"
+    },
+    {
+      "source_path": "Stats/MD_Short_times/GPU_1_N_1620_caulobacter_sph_cap_r_7.5_L_45.04_sps_3500_num_smcs_40_loop_size_1200_colrate_0.0075_trunc_5.0_b_50_wig_30_mass_25.h5",
+      "git_blob_sha1": "67229051fcbf6f67c8148859d352c3c23634063d",
+      "sha256": "2af6adcb7ce093f8d4bf895dbc16faac1b6d99fcc2f650964ca596c317f5edcb",
+      "size_bytes": 34048,
+      "cache_path": ".cache/author_inputs/67229051fcbf6f67c8148859d352c3c23634063d.h5"
+    },
+    {
+      "source_path": "Stats/MD_Short_times/GPU_1_N_404_No_smcs_sph_cap_r_2.5_L_15.013333333333334_num_smcs_0_loop_size_0_colrate_0.03_trunc_5.0_ter_size_800_ter_strength_100_sps_1500_b_150.0_wig_70.0_mass_100.0.h5",
+      "git_blob_sha1": "ab476d9eab783faca084d1ec0b888cb90394fe18",
+      "sha256": "dc4cf975825692588db6cd38618dd1fd20d163659dbac05482aa528148d404fe",
+      "size_bytes": 34048,
+      "cache_path": ".cache/author_inputs/ab476d9eab783faca084d1ec0b888cb90394fe18.h5"
+    },
+    {
+      "source_path": "Stats/MD_Short_times/GPU_1_N_4050_No_smcs_sph_cap_r_12.5_L_75.06666666666666_num_smcs_0_loop_size_0_colrate_0.003_trunc_5.0_ter_size_800_ter_strength_100_sps_5750_b_30.0_wig_15.0_mass_10.0.h5",
+      "git_blob_sha1": "1c6779e836622412a785d8b24c0829ffe984e031",
+      "sha256": "60810b996a8ec672721f90e1812c2bc8286bd1272fe57e9589eef165f856db15",
+      "size_bytes": 34048,
+      "cache_path": ".cache/author_inputs/1c6779e836622412a785d8b24c0829ffe984e031.h5"
+    },
+    {
+      "source_path": "Stats/MD_Short_times/GPU_3_N_1620_No_smcs_sph_cap_r_7.5_L_45.04_num_smcs_0_loop_size_0_colrate_0.0075_trunc_5.0_ter_size_800_ter_strength_100_sps_3500_b_50_wig_30_mass_25.h5",
+      "git_blob_sha1": "8cf7d5cd71cf6008cd4fcb2a5147ea44e1f131ac",
+      "sha256": "3140feaf8362b1bf0517203394793dc9d4bd075de2ea63d336067662be685928",
+      "size_bytes": 34048,
+      "cache_path": ".cache/author_inputs/8cf7d5cd71cf6008cd4fcb2a5147ea44e1f131ac.h5"
+    },
+    {
       "source_path": "Stats/MaxEnt/Full_MaxEnt_correct_oridist_10_kb_lengths.h5",
       "git_blob_sha1": "3667818acacace0ab08814376be6e6b192af5067",
       "sha256": "31153c3ad4bba5575b1b347b2a6c5b4a9dd5ae70bd85852e5d28e4c0109de0b9",
@@ -134,6 +183,349 @@
       "sha256": "ab3b0cb96461311d676ee3b485b44e71fbeff46945cd5e824489b76fba9816a7",
       "size_bytes": 2724533,
       "cache_path": ".cache/author_inputs/53ac4af07554ec390801d582d93a197765d9f774.h5"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_exponents_region_width_10.txt",
+      "git_blob_sha1": "7eecd7b0c25c97d334be0cd78fd579aab26387d6",
+      "sha256": "1170e93d60baef53cbbb0f640b7afe7b2f67c6175782483ac3e1b6f6e8caf144",
+      "size_bytes": 583,
+      "cache_path": ".cache/author_inputs/7eecd7b0c25c97d334be0cd78fd579aab26387d6.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_exponents_region_width_15.txt",
+      "git_blob_sha1": "8a0662f124168eb3b528f738628d80c4dd11cb9f",
+      "sha256": "ae527ffd976665c39b096689b1f2a348a40c611e313807c909b8cf79499daf72",
+      "size_bytes": 404,
+      "cache_path": ".cache/author_inputs/8a0662f124168eb3b528f738628d80c4dd11cb9f.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_exponents_region_width_20.txt",
+      "git_blob_sha1": "806087e4f61a62672662e2c20d8fcd255e2e132c",
+      "sha256": "46114a342c561cebc115fc63a5ffd44f0cfa54ca47bfe2bbabad4494d678b5cf",
+      "size_bytes": 264,
+      "cache_path": ".cache/author_inputs/806087e4f61a62672662e2c20d8fcd255e2e132c.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_exponents_region_width_25.txt",
+      "git_blob_sha1": "150ea4d3d2970b0d7f2f6c8217adcd0cafae2da4",
+      "sha256": "bc41b8452859e07a3ee5ea68666317de9ba8d0822f3384a90243231dc6de0430",
+      "size_bytes": 231,
+      "cache_path": ".cache/author_inputs/150ea4d3d2970b0d7f2f6c8217adcd0cafae2da4.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_exponents_region_width_5.txt",
+      "git_blob_sha1": "9e2acc2af13526f24e9df0cc3d25277eabb4689e",
+      "sha256": "867fbc68ba2dfcdbe350ef9a563efcf0d8f6e05137ee6b6ec5d204321bb7a60b",
+      "size_bytes": 1230,
+      "cache_path": ".cache/author_inputs/9e2acc2af13526f24e9df0cc3d25277eabb4689e.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_timescales_region_width_10.txt",
+      "git_blob_sha1": "7cf547d695d031ef4ff9a256bbfc59cb222f8cd7",
+      "sha256": "96aec611ee546a9ea58baf469fd3e854692543785aee53783f4a4137df200dd3",
+      "size_bytes": 557,
+      "cache_path": ".cache/author_inputs/7cf547d695d031ef4ff9a256bbfc59cb222f8cd7.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_timescales_region_width_15.txt",
+      "git_blob_sha1": "be893c2255087b875e8ec87b538afd9017e66dee",
+      "sha256": "98f32397dfed1d87be531b6eac39d57e29b150410529c06e41ba46e417c20b7c",
+      "size_bytes": 386,
+      "cache_path": ".cache/author_inputs/be893c2255087b875e8ec87b538afd9017e66dee.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_timescales_region_width_20.txt",
+      "git_blob_sha1": "090d93751b59041131626201f321914b068c5957",
+      "sha256": "108fa52e2796cb1b12184d458d9e6390424f2cd01df0cd313f39fcb875b1c71b",
+      "size_bytes": 259,
+      "cache_path": ".cache/author_inputs/090d93751b59041131626201f321914b068c5957.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_timescales_region_width_25.txt",
+      "git_blob_sha1": "e2397afe7f367b164279871084cfb84fbeb9fbc0",
+      "sha256": "d69750097486290ce50d777215945ea473620e1a78086c79ceb1b5b45281fa3c",
+      "size_bytes": 217,
+      "cache_path": ".cache/author_inputs/e2397afe7f367b164279871084cfb84fbeb9fbc0.txt"
+    },
+    {
+      "source_path": "Stats/MaxEnt_extension_time_scales/strain_timescales_region_width_5.txt",
+      "git_blob_sha1": "e3d3d6e30c39c4f4a9663ad28bfae658a0e01080",
+      "sha256": "735a59efc81e03006500b8b1c5bbcdd6c7e14a0e500a50919a31be60a96b6491",
+      "size_bytes": 1170,
+      "cache_path": ".cache/author_inputs/e3d3d6e30c39c4f4a9663ad28bfae658a0e01080.txt"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_cap_L_45.04_sps_3500_M_40_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_0_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_10_kb_lengths.h5",
+      "git_blob_sha1": "c508958be91b066f59caee6f7873c7461a75197a",
+      "sha256": "aaafdcb0aa1774ea9327096c0a95d39b6d1ff18cad952255205537100ce14df9",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/c508958be91b066f59caee6f7873c7461a75197a.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_cap_L_45.04_sps_3500_M_40_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_0_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_fast.h5",
+      "git_blob_sha1": "770882eae677263a92497855f0641704edd8efda",
+      "sha256": "6fdbb93ebae4adf242c899bfd1b523f33f2f447329bf7b1006293408bd94670e",
+      "size_bytes": 1500928,
+      "cache_path": ".cache/author_inputs/770882eae677263a92497855f0641704edd8efda.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_cap_L_45.04_sps_3500_M_40_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_0_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_hic_distances.h5",
+      "git_blob_sha1": "d7ae7b984fe0bb91b1d0c39d43cacd0424d3856f",
+      "sha256": "4342331992d4ee38a100e23ed74159d25cfc3304c241ca090a430e913d7c41c7",
+      "size_bytes": 1684165,
+      "cache_path": ".cache/author_inputs/d7ae7b984fe0bb91b1d0c39d43cacd0424d3856f.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_cap_L_45.04_sps_3500_M_60_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_10_kb_lengths.h5",
+      "git_blob_sha1": "194db9008e1f3f974052f47a1c98beb0adafdb62",
+      "sha256": "f4d99d71355a14ae0ad882f652488e1ea11de0f53769f9a2a0e4a3e15298a5b7",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/194db9008e1f3f974052f47a1c98beb0adafdb62.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_cap_L_45.04_sps_3500_M_60_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_fast.h5",
+      "git_blob_sha1": "c3b239ab1da29508f6d43402669461e1b72bdc06",
+      "sha256": "ef8a659abe73ef619b1ceb447c844495ce952c219c9f5c3fb117ab1ca6492ab1",
+      "size_bytes": 1500928,
+      "cache_path": ".cache/author_inputs/c3b239ab1da29508f6d43402669461e1b72bdc06.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_cap_L_45.04_sps_3500_M_60_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_hic_distances.h5",
+      "git_blob_sha1": "e418393965350c729e211e8b5dcd6e1284760515",
+      "sha256": "474f3a5c3717e2797a9fcca8599e792b2cc0ddd5a97cdaba71be07aa432e2958",
+      "size_bytes": 1529237,
+      "cache_path": ".cache/author_inputs/e418393965350c729e211e8b5dcd6e1284760515.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_caps_L_45.04_sps_3500_M_20_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_10_kb_lengths.h5",
+      "git_blob_sha1": "dc1b99fc0a300cf4fa98b9d49c77fadc7949ad0b",
+      "sha256": "820fe1ef49942c5f4806ca3ca8984b90d26cff6a106c29af97313160590d5801",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/dc1b99fc0a300cf4fa98b9d49c77fadc7949ad0b.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_caps_L_45.04_sps_3500_M_20_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_fast.h5",
+      "git_blob_sha1": "7175332996df1baf24f3c3f61b74eb4a4c90a9c2",
+      "sha256": "2a906c5826a255e881862a20f1f7221321f0609de7777acb0817867675980b9e",
+      "size_bytes": 1500928,
+      "cache_path": ".cache/author_inputs/7175332996df1baf24f3c3f61b74eb4a4c90a9c2.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_caps_L_45.04_sps_3500_M_20_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_hic_distances.h5",
+      "git_blob_sha1": "44f09cc28e767b105d0fbd7a24ab91a276c79945",
+      "sha256": "009fb61b2f199c44b92b56f28a432bd07e01591b368238a4a91ffe1e9532264e",
+      "size_bytes": 1684312,
+      "cache_path": ".cache/author_inputs/44f09cc28e767b105d0fbd7a24ab91a276c79945.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_caps_L_45.04_sps_3500_M_40_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_10_kb_lengths.h5",
+      "git_blob_sha1": "464ef0f3aa8a53b3e0894ba3bff559ac394052c5",
+      "sha256": "23b42c4c07d225d7ec8deb2761ba22ab3a146e28320797f9761f88cefe763bf5",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/464ef0f3aa8a53b3e0894ba3bff559ac394052c5.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_caps_L_45.04_sps_3500_M_40_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_fast.h5",
+      "git_blob_sha1": "eab65a9066ac7ddb74ce775780f77840903b66ad",
+      "sha256": "6f5c2bdcb9b118272f110874cd05baf4fd5c31493a023943b0a20281cb06eb7f",
+      "size_bytes": 1500928,
+      "cache_path": ".cache/author_inputs/eab65a9066ac7ddb74ce775780f77840903b66ad.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_caulobacter_sph_caps_L_45.04_sps_3500_M_40_loop_size_1200_colrate_0.0075_trunc_5.0_ter_strength_100_num_tethers_2_b_50_wig_30_mass_25_ori_frac_0.5_skip_gens_1D_20_t_trav_7_hic_distances.h5",
+      "git_blob_sha1": "4ccb037e05f2ef94411a5590c0f4a40ae1f20a82",
+      "sha256": "9c8c98418f602f6eccc813b867598418bfcfa9a257867f4fee785d2a642121a5",
+      "size_bytes": 1591647,
+      "cache_path": ".cache/author_inputs/4ccb037e05f2ef94411a5590c0f4a40ae1f20a82.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_sph_cap_sps_3500_L_45.04_M_30_l_1200_cr_0.0075_trunc_5.0_nt_2_dlb_240_fb_1.1_dla_40_fa_0.9_ct_5_b_50_w_30_m_25_of_0.5_g1D_20_10_kb_lengths.h5",
+      "git_blob_sha1": "36a38e14eca674d1ec61f119232092b643a56521",
+      "sha256": "f367c42e536e2ce9622d4120cf3fe475f7efbe10a15254f230a01867d9965cdb",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/36a38e14eca674d1ec61f119232092b643a56521.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_sph_cap_sps_3500_L_45.04_M_30_l_1200_cr_0.0075_trunc_5.0_nt_2_dlb_240_fb_1.1_dla_40_fa_0.9_ct_5_b_50_w_30_m_25_of_0.5_g1D_20_fast.h5",
+      "git_blob_sha1": "d14f6745cd8c60db6ec3a41c9106e6fb2b9034b1",
+      "sha256": "21b5f329ca7ed0ef4b932b8bbf9906207ad217819fb7a19612751f9d9205dd4e",
+      "size_bytes": 1500928,
+      "cache_path": ".cache/author_inputs/d14f6745cd8c60db6ec3a41c9106e6fb2b9034b1.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_sph_cap_sps_3500_L_45.04_M_30_l_1200_cr_0.0075_trunc_5.0_nt_2_dlb_240_fb_1.1_dla_40_fa_0.9_ct_5_b_50_w_30_m_25_of_0.5_g1D_20_hic_distances.h5",
+      "git_blob_sha1": "caaa3dc51136427a97857bc134bd10ec2fb1873b",
+      "sha256": "fc5181de70c483198d73bf6574d7b557905386bb05143a2998e8316ff1eaf93a",
+      "size_bytes": 1617651,
+      "cache_path": ".cache/author_inputs/caaa3dc51136427a97857bc134bd10ec2fb1873b.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_sph_cap_sps_3500_L_45.04_M_40_l_1200_cr_0.0075_trunc_5.0_nt_2_dlb_240_fb_1.1_dla_40_fa_0.9_ct_5_b_50_w_30_m_25_of_0.5_g1D_20_10_kb_lengths.h5",
+      "git_blob_sha1": "2f7a5d84e747a885d1389bda4898751734936d82",
+      "sha256": "934ca215d31f607aecd5f981ddda2b8b7b181354be1ef58c28dc3011464d872f",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/2f7a5d84e747a885d1389bda4898751734936d82.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_sph_cap_sps_3500_L_45.04_M_40_l_1200_cr_0.0075_trunc_5.0_nt_2_dlb_240_fb_1.1_dla_40_fa_0.9_ct_5_b_50_w_30_m_25_of_0.5_g1D_20_fast.h5",
+      "git_blob_sha1": "67e383457dbcd993ee0e0ddbe681338184237851",
+      "sha256": "9b4787e531645f6ff63123cc563b2b5735cf07cb17ce87f9303eaa0c794eb873",
+      "size_bytes": 1500928,
+      "cache_path": ".cache/author_inputs/67e383457dbcd993ee0e0ddbe681338184237851.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/N_1620_sph_cap_sps_3500_L_45.04_M_40_l_1200_cr_0.0075_trunc_5.0_nt_2_dlb_240_fb_1.1_dla_40_fa_0.9_ct_5_b_50_w_30_m_25_of_0.5_g1D_20_hic_distances.h5",
+      "git_blob_sha1": "ee13b51b526ae60b42483c1f85db84156b8dfc14",
+      "sha256": "7b8d678670bb73ff1cbc37e4f5f37278c2d09a726e8023f3aa6c45cf08d1b95c",
+      "size_bytes": 1707205,
+      "cache_path": ".cache/author_inputs/ee13b51b526ae60b42483c1f85db84156b8dfc14.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_0_b_50_wig_30_mass_25_10_kb_lengths.h5",
+      "git_blob_sha1": "e2885636d0bb2c065d602fefdfa2fb2a709f9544",
+      "sha256": "a1cc08f3d2a2f7adc46d4e64406696fbde877ca810b4a12860af6a6a08e11d9c",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/e2885636d0bb2c065d602fefdfa2fb2a709f9544.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_0_b_50_wig_30_mass_25_fast.h5",
+      "git_blob_sha1": "b073645184ee76ec21167a77687ba80d5fda9e79",
+      "sha256": "aa2d404aba11871a99042aea7beaaabc721d2a7d23fb10d459ca2d1b305b6a86",
+      "size_bytes": 1411800,
+      "cache_path": ".cache/author_inputs/b073645184ee76ec21167a77687ba80d5fda9e79.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_0_b_50_wig_30_mass_25_hic_distances.h5",
+      "git_blob_sha1": "63592c50c33c86ab22189751f493f69c3473f0d7",
+      "sha256": "f57fe4ac172b079cdd203b453304dc4a8cace89b33165d6ba70c01e0c886e9dd",
+      "size_bytes": 1851810,
+      "cache_path": ".cache/author_inputs/63592c50c33c86ab22189751f493f69c3473f0d7.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_b_50_wig_30_mass_25_10_kb_lengths.h5",
+      "git_blob_sha1": "d64f677067a6ca685dd0d439557f5b6da4817798",
+      "sha256": "db7f71c6d469a1d4cbab29cbf7ca52bd5a8a4a0108a418adc8190d3fe91cb616",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/d64f677067a6ca685dd0d439557f5b6da4817798.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_b_50_wig_30_mass_25_fast.h5",
+      "git_blob_sha1": "7a3363446cd7b5dea82e1f52e35c13a055acf692",
+      "sha256": "9be8a841ce88404b80029b5f0aba73dddf7d9ce0aa4ebe8520b1d032d514ef8a",
+      "size_bytes": 1411800,
+      "cache_path": ".cache/author_inputs/7a3363446cd7b5dea82e1f52e35c13a055acf692.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_b_50_wig_30_mass_25_hic_distances.h5",
+      "git_blob_sha1": "ee4e2e400b858390c93354aafec372f1d1a0c1f0",
+      "sha256": "64a32b89d9f56a0040002a6242bbfc48c51cf6508a023ae58748290c3c83cc1a",
+      "size_bytes": 1806052,
+      "cache_path": ".cache/author_inputs/ee4e2e400b858390c93354aafec372f1d1a0c1f0.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_0.0_fb_1.0_dla_40_fa_0.9_c_time_5_b_50_wig_30_mass_25_10_kb_lengths.h5",
+      "git_blob_sha1": "0633001adb06e8637a21136fd3b65a3153ea0aeb",
+      "sha256": "2ddbd8333d5d19f56e877b63a4eca5c50c5ebff3d515a9b0270f6e4fc7ac61bc",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/0633001adb06e8637a21136fd3b65a3153ea0aeb.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_0.0_fb_1.0_dla_40_fa_0.9_c_time_5_b_50_wig_30_mass_25_fast.h5",
+      "git_blob_sha1": "f1acbda51b85b24d308725faf70d73bb95fa4ccf",
+      "sha256": "eddda0cbf2e83e208f4de7f3b9bdf844039ee78e06cf1446fe8aef0bdf6c8255",
+      "size_bytes": 1411800,
+      "cache_path": ".cache/author_inputs/f1acbda51b85b24d308725faf70d73bb95fa4ccf.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_0.0_fb_1.0_dla_40_fa_0.9_c_time_5_b_50_wig_30_mass_25_hic_distances.h5",
+      "git_blob_sha1": "5fd8d4e8e0f3cdd8f862517f6301701e54b0b3b6",
+      "sha256": "d7c0a3c6584662a2d96bc5a9457db1652e90a95b8b46294ebeaa94aab94601ad",
+      "size_bytes": 1800990,
+      "cache_path": ".cache/author_inputs/5fd8d4e8e0f3cdd8f862517f6301701e54b0b3b6.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_240_fb_1.1_dla_0.0_fa_1.0_c_time_5_b_50_wig_30_mass_25_10_kb_lengths.h5",
+      "git_blob_sha1": "cbf618f7013cb15beacfd05a06e0275ac5321749",
+      "sha256": "d878bbf979b6d80375c87acfc20c2155490b8954439bf91c91ab9258e82f0c26",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/cbf618f7013cb15beacfd05a06e0275ac5321749.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_240_fb_1.1_dla_0.0_fa_1.0_c_time_5_b_50_wig_30_mass_25_fast.h5",
+      "git_blob_sha1": "15fee43191723a2e2b0ba6ba32d54aeaf05e7a32",
+      "sha256": "e933b7b39f1949c88227db993417988ac60be0c4855213a119f74d064c35fa4d",
+      "size_bytes": 1411800,
+      "cache_path": ".cache/author_inputs/15fee43191723a2e2b0ba6ba32d54aeaf05e7a32.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_240_fb_1.1_dla_0.0_fa_1.0_c_time_5_b_50_wig_30_mass_25_hic_distances.h5",
+      "git_blob_sha1": "b772c0b45b9a9cd952082ccd549c57e57e640454",
+      "sha256": "8754fc5b1e78a251d127a5b88d6bec5277aa023aff39e23477164d2b409c4523",
+      "size_bytes": 1747237,
+      "cache_path": ".cache/author_inputs/b772c0b45b9a9cd952082ccd549c57e57e640454.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_240_fb_1.1_dla_40_fa_0.9_c_time_5_b_50_wig_30_mass_25_10_kb_lengths.h5",
+      "git_blob_sha1": "16e94dc7b3521d87cbf3982e7477b8b11d0b3544",
+      "sha256": "a8ca2473c4b778c855b6cbe51c1a0944845917f530029f5a12bf68321fe060d6",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/16e94dc7b3521d87cbf3982e7477b8b11d0b3544.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_240_fb_1.1_dla_40_fa_0.9_c_time_5_b_50_wig_30_mass_25_fast.h5",
+      "git_blob_sha1": "2a65fe8a67751f8a86675911c1fbc76fd86e69e3",
+      "sha256": "1dceb3552c9495fb7cc9aed6c69f16a380fc2e6d4af207a5fbf12500cf9f4c60",
+      "size_bytes": 1411800,
+      "cache_path": ".cache/author_inputs/2a65fe8a67751f8a86675911c1fbc76fd86e69e3.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_1620_L_45.04_sps_3500_colrate_0.0075_trunc_5.0_num_tethers_2_dlb_240_fb_1.1_dla_40_fa_0.9_c_time_5_b_50_wig_30_mass_25_hic_distances.h5",
+      "git_blob_sha1": "aed838183958374a91fc6f88b8cb0f9c39a34da7",
+      "sha256": "bb0d9f1d1c2962b65143c3f0966662567ac7cec9d543c2aff796bb091137eec9",
+      "size_bytes": 1744002,
+      "cache_path": ".cache/author_inputs/aed838183958374a91fc6f88b8cb0f9c39a34da7.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_404_L_15.013333333333334_sps_1500_colrate_0.03_trunc_5.0_num_tethers_2_b_150.0_wig_70.0_mass_100.0_10_kb_lengths.h5",
+      "git_blob_sha1": "82575fb9834ae86304b405d02a517aeb08eed7e2",
+      "sha256": "a4386bcae7ef231b018422f132a6fb5a379c0f2ac20e4940e52a3be06d2c9fa5",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/82575fb9834ae86304b405d02a517aeb08eed7e2.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_404_L_15.013333333333334_sps_1500_colrate_0.03_trunc_5.0_num_tethers_2_b_150.0_wig_70.0_mass_100.0_fast.h5",
+      "git_blob_sha1": "a4bb6efb5f392dad0a69f9d753b5bcd33878f8c9",
+      "sha256": "3ba52cb9df2ecc7681cfba2fa74efdab4debfea8ded7259d7c1e5346d52fc491",
+      "size_bytes": 361176,
+      "cache_path": ".cache/author_inputs/a4bb6efb5f392dad0a69f9d753b5bcd33878f8c9.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_404_L_15.013333333333334_sps_1500_colrate_0.03_trunc_5.0_num_tethers_2_b_150.0_wig_70.0_mass_100.0_hic_distances.h5",
+      "git_blob_sha1": "751332018a53acf847b04511a68dc793ad09e943",
+      "sha256": "5019729fadf67b822af3555a23ee5145a65f38e152a3cb9e5f997f9a117fe39c",
+      "size_bytes": 2679136,
+      "cache_path": ".cache/author_inputs/751332018a53acf847b04511a68dc793ad09e943.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_4050_L_75.06666666666666_sps_5750_colrate_0.003_trunc_5.0_num_tethers_2_b_30.0_wig_15.0_mass_10.0_10_kb_lengths.h5",
+      "git_blob_sha1": "b817cd93583c16f17a8ee77a4f97d7cb4d7e3bf3",
+      "sha256": "56ade54bb18148358b7e10e41f4dca24c430493440b3e234ef81cc6850178d3b",
+      "size_bytes": 2240,
+      "cache_path": ".cache/author_inputs/b817cd93583c16f17a8ee77a4f97d7cb4d7e3bf3.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_4050_L_75.06666666666666_sps_5750_colrate_0.003_trunc_5.0_num_tethers_2_b_30.0_wig_15.0_mass_10.0_fast.h5",
+      "git_blob_sha1": "b71e0da765406a633c6a32f72a7c754dfc6cfb89",
+      "sha256": "8deee884ae51551bc2ef531f334763b16f2d6065b3c927a9f4ef5f46cc7af765",
+      "size_bytes": 3511320,
+      "cache_path": ".cache/author_inputs/b71e0da765406a633c6a32f72a7c754dfc6cfb89.h5"
+    },
+    {
+      "source_path": "Stats/MolecularDynamics/No_smcs_sph_cap_N_4050_L_75.06666666666666_sps_5750_colrate_0.003_trunc_5.0_num_tethers_2_b_30.0_wig_15.0_mass_10.0_hic_distances.h5",
+      "git_blob_sha1": "47e738e00078b643b3fec09c3f61a708e2f05ab9",
+      "sha256": "7b24233dcc7fce877342203605ac436c3c7f483f0497ed3b301e15a6060086f9",
+      "size_bytes": 1160840,
+      "cache_path": ".cache/author_inputs/47e738e00078b643b3fec09c3f61a708e2f05ab9.h5"
     },
     {
       "source_path": "Validation_stats/Experimental_validation_data/11_counts.txt",

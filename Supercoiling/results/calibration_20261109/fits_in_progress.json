@@ -1,0 +1,412 @@
+[
+  {
+    "scenario": "01_no_smc",
+    "parameters": {
+      "domain_kb": 320.0,
+      "n_cells": 80,
+      "duration_min": 60.0,
+      "dt_min": 0.02,
+      "sample_every_min": 0.5,
+      "fork_speed_kb_min": 25.0,
+      "retained_fraction": 0.015,
+      "initial_sigma": 0.0,
+      "diffusion_kb2_min": 199.99999999999974,
+      "basal_topo_per_min": 0.005000000000000006,
+      "smc_enabled": false,
+      "smc_head_initial_kb": 24.0,
+      "smc_head_speed_kb_min": 1.0,
+      "smc_push_speed_kb_min": 5.0,
+      "smc_push_width_kb": 16.0,
+      "smc_head_permeability": 0.08,
+      "gapr_enabled": false,
+      "gapr_max_occupancy": 0.8,
+      "gapr_half_sigma": 0.02,
+      "gapr_binding_hill": 2.0,
+      "gapr_relaxation_min": 0.7,
+      "gapr_topo_stimulation": 4.0,
+      "sigma_buckle": 0.022,
+      "writhe_quadratic_modulus": 0.25,
+      "gapr_twist_stiffening": 1.0,
+      "gapr_buckle_stiffening": 4.0,
+      "gapr_preferred_overtwist": 0.015
+    },
+    "geometry": {
+      "endpoint_separation_kb": 40.0,
+      "smc_spring": 1.5,
+      "plectoneme_spring": 0.05425498393368781,
+      "plectoneme_contact_span_cells": 4,
+      "plectoneme_half_sigma": 0.02
+    },
+    "training_rmse_pp": 3.4469379429759153,
+    "total_simulator_calls": 188,
+    "starts": [
+      {
+        "cost": 166.3393365581785,
+        "status": 4,
+        "nfev": 13
+      },
+      {
+        "cost": 166.3393365582776,
+        "status": 4,
+        "nfev": 13
+      },
+      {
+        "cost": 166.33933655825277,
+        "status": 4,
+        "nfev": 7
+      },
+      {
+        "cost": 166.33933655821386,
+        "status": 4,
+        "nfev": 8
+      }
+    ],
+    "fitted_parameter_order": [
+      "diffusion_kb2_min",
+      "basal_topo_per_min",
+      "plectoneme_spring"
+    ],
+    "near_bound": [
+      true,
+      true,
+      false
+    ],
+    "coarse_grid_evaluations": 24,
+    "jacobian_singular_values": [
+      13.693475194632695,
+      4.803548908513706,
+      0.08683958285466198
+    ],
+    "jacobian_rank": 3,
+    "max_ledger_error_turns": 9.140421752817929e-11,
+    "check_rmse_pp": 2.889806304333011
+  },
+  {
+    "scenario": "02_smc_open",
+    "parameters": {
+      "domain_kb": 320.0,
+      "n_cells": 80,
+      "duration_min": 60.0,
+      "dt_min": 0.02,
+      "sample_every_min": 0.5,
+      "fork_speed_kb_min": 25.0,
+      "retained_fraction": 0.015,
+      "initial_sigma": 0.0,
+      "diffusion_kb2_min": 199.99999999985124,
+      "basal_topo_per_min": 0.999999999998426,
+      "smc_enabled": true,
+      "smc_head_initial_kb": 24.0,
+      "smc_head_speed_kb_min": 1.0,
+      "smc_push_speed_kb_min": 0.0,
+      "smc_push_width_kb": 16.0,
+      "smc_head_permeability": 1.0,
+      "gapr_enabled": false,
+      "gapr_max_occupancy": 0.8,
+      "gapr_half_sigma": 0.02,
+      "gapr_binding_hill": 2.0,
+      "gapr_relaxation_min": 0.7,
+      "gapr_topo_stimulation": 4.0,
+      "sigma_buckle": 0.022,
+      "writhe_quadratic_modulus": 0.25,
+      "gapr_twist_stiffening": 1.0,
+      "gapr_buckle_stiffening": 4.0,
+      "gapr_preferred_overtwist": 0.015
+    },
+    "geometry": {
+      "endpoint_separation_kb": 40.0,
+      "smc_spring": 1.5,
+      "plectoneme_spring": 0.0050000000000489184,
+      "plectoneme_contact_span_cells": 4,
+      "plectoneme_half_sigma": 0.02
+    },
+    "training_rmse_pp": 11.40457517087585,
+    "total_simulator_calls": 84,
+    "starts": [
+      {
+        "cost": 1820.900687594439,
+        "status": 1,
+        "nfev": 5
+      },
+      {
+        "cost": 1820.9006875942941,
+        "status": 1,
+        "nfev": 4
+      },
+      {
+        "cost": 1820.900687594211,
+        "status": 1,
+        "nfev": 3
+      },
+      {
+        "cost": 1820.9006875947941,
+        "status": 1,
+        "nfev": 3
+      }
+    ],
+    "fitted_parameter_order": [
+      "diffusion_kb2_min",
+      "basal_topo_per_min",
+      "plectoneme_spring"
+    ],
+    "near_bound": [
+      true,
+      true,
+      true
+    ],
+    "coarse_grid_evaluations": 24,
+    "jacobian_singular_values": [
+      0.004810986708031077,
+      9.546480428386367e-10,
+      0.0
+    ],
+    "jacobian_rank": 2,
+    "max_ledger_error_turns": 3.0468072509393096e-11,
+    "check_rmse_pp": 8.73815427982484
+  },
+  {
+    "scenario": "03_smc_push",
+    "parameters": {
+      "domain_kb": 320.0,
+      "n_cells": 80,
+      "duration_min": 60.0,
+      "dt_min": 0.02,
+      "sample_every_min": 0.5,
+      "fork_speed_kb_min": 25.0,
+      "retained_fraction": 0.015,
+      "initial_sigma": 0.0,
+      "diffusion_kb2_min": 199.9999999998514,
+      "basal_topo_per_min": 0.9999999999984325,
+      "smc_enabled": true,
+      "smc_head_initial_kb": 24.0,
+      "smc_head_speed_kb_min": 1.0,
+      "smc_push_speed_kb_min": 5.0,
+      "smc_push_width_kb": 16.0,
+      "smc_head_permeability": 0.08,
+      "gapr_enabled": false,
+      "gapr_max_occupancy": 0.8,
+      "gapr_half_sigma": 0.02,
+      "gapr_binding_hill": 2.0,
+      "gapr_relaxation_min": 0.7,
+      "gapr_topo_stimulation": 4.0,
+      "sigma_buckle": 0.022,
+      "writhe_quadratic_modulus": 0.25,
+      "gapr_twist_stiffening": 1.0,
+      "gapr_buckle_stiffening": 4.0,
+      "gapr_preferred_overtwist": 0.015
+    },
+    "geometry": {
+      "endpoint_separation_kb": 40.0,
+      "smc_spring": 1.5,
+      "plectoneme_spring": 0.005000000000048829,
+      "plectoneme_contact_span_cells": 4,
+      "plectoneme_half_sigma": 0.02
+    },
+    "training_rmse_pp": 11.40457517883245,
+    "total_simulator_calls": 84,
+    "starts": [
+      {
+        "cost": 1820.900690135027,
+        "status": 1,
+        "nfev": 5
+      },
+      {
+        "cost": 1820.9006901350804,
+        "status": 1,
+        "nfev": 4
+      },
+      {
+        "cost": 1820.9006901349774,
+        "status": 1,
+        "nfev": 3
+      },
+      {
+        "cost": 1820.9006901356647,
+        "status": 1,
+        "nfev": 3
+      }
+    ],
+    "fitted_parameter_order": [
+      "diffusion_kb2_min",
+      "basal_topo_per_min",
+      "plectoneme_spring"
+    ],
+    "near_bound": [
+      true,
+      true,
+      true
+    ],
+    "coarse_grid_evaluations": 24,
+    "jacobian_singular_values": [
+      0.004794141531607666,
+      8.298077089221306e-10,
+      0.0
+    ],
+    "jacobian_rank": 2,
+    "max_ledger_error_turns": 3.035438567167148e-11,
+    "check_rmse_pp": 8.738154501837547
+  },
+  {
+    "scenario": "04_gapr_binding",
+    "parameters": {
+      "domain_kb": 320.0,
+      "n_cells": 80,
+      "duration_min": 60.0,
+      "dt_min": 0.02,
+      "sample_every_min": 0.5,
+      "fork_speed_kb_min": 25.0,
+      "retained_fraction": 0.015,
+      "initial_sigma": 0.0,
+      "diffusion_kb2_min": 177.92994329428535,
+      "basal_topo_per_min": 0.7254957389597014,
+      "smc_enabled": true,
+      "smc_head_initial_kb": 24.0,
+      "smc_head_speed_kb_min": 1.0,
+      "smc_push_speed_kb_min": 5.0,
+      "smc_push_width_kb": 16.0,
+      "smc_head_permeability": 0.08,
+      "gapr_enabled": true,
+      "gapr_max_occupancy": 0.8,
+      "gapr_half_sigma": 0.02,
+      "gapr_binding_hill": 2.0,
+      "gapr_relaxation_min": 0.7,
+      "gapr_topo_stimulation": 0.0,
+      "sigma_buckle": 0.022,
+      "writhe_quadratic_modulus": 0.25,
+      "gapr_twist_stiffening": 1.0,
+      "gapr_buckle_stiffening": 4.0,
+      "gapr_preferred_overtwist": 0.015
+    },
+    "geometry": {
+      "endpoint_separation_kb": 40.0,
+      "smc_spring": 1.5,
+      "plectoneme_spring": 0.00657171446984747,
+      "plectoneme_contact_span_cells": 4,
+      "plectoneme_half_sigma": 0.02
+    },
+    "training_rmse_pp": 11.404497993593054,
+    "total_simulator_calls": 52,
+    "starts": [
+      {
+        "cost": 1820.8760428021517,
+        "status": 1,
+        "nfev": 3
+      },
+      {
+        "cost": 1820.8760428021517,
+        "status": 1,
+        "nfev": 2
+      },
+      {
+        "cost": 1820.8760428021517,
+        "status": 1,
+        "nfev": 1
+      },
+      {
+        "cost": 1820.8760428021517,
+        "status": 1,
+        "nfev": 1
+      }
+    ],
+    "fitted_parameter_order": [
+      "diffusion_kb2_min",
+      "basal_topo_per_min",
+      "plectoneme_spring"
+    ],
+    "near_bound": [
+      false,
+      false,
+      false
+    ],
+    "coarse_grid_evaluations": 24,
+    "jacobian_singular_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "jacobian_rank": 0,
+    "max_ledger_error_turns": 2.9899638320785016e-11,
+    "check_rmse_pp": 8.73804353459887
+  },
+  {
+    "scenario": "05_gapr_topo",
+    "parameters": {
+      "domain_kb": 320.0,
+      "n_cells": 80,
+      "duration_min": 60.0,
+      "dt_min": 0.02,
+      "sample_every_min": 0.5,
+      "fork_speed_kb_min": 25.0,
+      "retained_fraction": 0.015,
+      "initial_sigma": 0.0,
+      "diffusion_kb2_min": 172.875225048752,
+      "basal_topo_per_min": 0.7596520566326241,
+      "smc_enabled": true,
+      "smc_head_initial_kb": 24.0,
+      "smc_head_speed_kb_min": 1.0,
+      "smc_push_speed_kb_min": 5.0,
+      "smc_push_width_kb": 16.0,
+      "smc_head_permeability": 0.08,
+      "gapr_enabled": true,
+      "gapr_max_occupancy": 0.8,
+      "gapr_half_sigma": 0.02,
+      "gapr_binding_hill": 2.0,
+      "gapr_relaxation_min": 0.7,
+      "gapr_topo_stimulation": 4.0,
+      "sigma_buckle": 0.022,
+      "writhe_quadratic_modulus": 0.25,
+      "gapr_twist_stiffening": 1.0,
+      "gapr_buckle_stiffening": 4.0,
+      "gapr_preferred_overtwist": 0.015
+    },
+    "geometry": {
+      "endpoint_separation_kb": 40.0,
+      "smc_spring": 1.5,
+      "plectoneme_spring": 0.008209777557116806,
+      "plectoneme_contact_span_cells": 4,
+      "plectoneme_half_sigma": 0.02
+    },
+    "training_rmse_pp": 11.404497993593054,
+    "total_simulator_calls": 48,
+    "starts": [
+      {
+        "cost": 1820.8760428021517,
+        "status": 1,
+        "nfev": 2
+      },
+      {
+        "cost": 1820.8760428021517,
+        "status": 1,
+        "nfev": 2
+      },
+      {
+        "cost": 1820.8760428021517,
+        "status": 1,
+        "nfev": 1
+      },
+      {
+        "cost": 1820.8760428021517,
+        "status": 1,
+        "nfev": 1
+      }
+    ],
+    "fitted_parameter_order": [
+      "diffusion_kb2_min",
+      "basal_topo_per_min",
+      "plectoneme_spring"
+    ],
+    "near_bound": [
+      false,
+      false,
+      false
+    ],
+    "coarse_grid_evaluations": 24,
+    "jacobian_singular_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "jacobian_rank": 0,
+    "max_ledger_error_turns": 7.09405867382884e-11,
+    "check_rmse_pp": 8.73804353459887
+  }
+]

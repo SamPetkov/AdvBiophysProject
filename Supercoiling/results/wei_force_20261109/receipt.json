@@ -1,0 +1,96 @@
+{
+  "source_doi": "10.1093/nar/gkag729",
+  "source_figures": "2-4; primary full text and retained evidence ledger",
+  "source_approximate_width_turns": {
+    "0.25_pN": 8,
+    "0.5_pN": 15
+  },
+  "calibration": "width_constrained mode uses the approximate eight-turn 0.25-pN width; fixed mode is a null",
+  "check": "0.5-pN positive buckling width is predicted without re-fitting P",
+  "quantitative_validation": false,
+  "missing": "Concentration-resolved Table S1 and uncertainties; no digitised width errors",
+  "assumptions": "No contour loss; approximate endpoint interpolation and force-independent P; concentration is preparation, not measured occupancy",
+  "model_limit": "First-order high-force expansion parameter is not very small. Treat force trends as qualitative.",
+  "checks": [
+    {
+      "bp": 11100.0,
+      "plectoneme_mode": "fixed",
+      "concentration_nM": 0.0,
+      "force_pN": 0.25,
+      "buckling_width_turns": 8.487529578047644,
+      "relaxed_shift_turns": 0.0,
+      "expansion_parameter": 0.641404708432983,
+      "plectoneme_stiffness_nm": 12.0
+    },
+    {
+      "bp": 11100.0,
+      "plectoneme_mode": "fixed",
+      "concentration_nM": 0.0,
+      "force_pN": 0.5,
+      "buckling_width_turns": 12.484085908002191,
+      "relaxed_shift_turns": 0.0,
+      "expansion_parameter": 0.45354161881794264,
+      "plectoneme_stiffness_nm": 12.0
+    },
+    {
+      "bp": 11100.0,
+      "plectoneme_mode": "fixed",
+      "concentration_nM": 1400.0,
+      "force_pN": 0.25,
+      "buckling_width_turns": 5.906405480454194,
+      "relaxed_shift_turns": 15.398149246505762,
+      "expansion_parameter": 0.48789203621173005,
+      "plectoneme_stiffness_nm": 12.0
+    },
+    {
+      "bp": 11100.0,
+      "plectoneme_mode": "fixed",
+      "concentration_nM": 1400.0,
+      "force_pN": 0.5,
+      "buckling_width_turns": 8.717662698974545,
+      "relaxed_shift_turns": 15.398149246505762,
+      "expansion_parameter": 0.3449917672922269,
+      "plectoneme_stiffness_nm": 12.0
+    },
+    {
+      "bp": 11100.0,
+      "plectoneme_mode": "width_constrained",
+      "concentration_nM": 0.0,
+      "force_pN": 0.25,
+      "buckling_width_turns": 7.999999999999999,
+      "relaxed_shift_turns": 0.0,
+      "expansion_parameter": 0.641404708432983,
+      "plectoneme_stiffness_nm": 10.91506443097605
+    },
+    {
+      "bp": 11100.0,
+      "plectoneme_mode": "width_constrained",
+      "concentration_nM": 0.0,
+      "force_pN": 0.5,
+      "buckling_width_turns": 11.790725284591167,
+      "relaxed_shift_turns": 0.0,
+      "expansion_parameter": 0.45354161881794264,
+      "plectoneme_stiffness_nm": 10.91506443097605
+    },
+    {
+      "bp": 11100.0,
+      "plectoneme_mode": "width_constrained",
+      "concentration_nM": 1400.0,
+      "force_pN": 0.25,
+      "buckling_width_turns": 8.0,
+      "relaxed_shift_turns": 15.398149246505762,
+      "expansion_parameter": 0.48789203621173005,
+      "plectoneme_stiffness_nm": 19.897017317672965
+    },
+    {
+      "bp": 11100.0,
+      "plectoneme_mode": "width_constrained",
+      "concentration_nM": 1400.0,
+      "force_pN": 0.5,
+      "buckling_width_turns": 11.756538185406884,
+      "relaxed_shift_turns": 15.398149246505762,
+      "expansion_parameter": 0.3449917672922269,
+      "plectoneme_stiffness_nm": 19.897017317672965
+    }
+  ]
+}

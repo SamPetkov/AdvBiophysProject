@@ -1,5 +1,45 @@
 # Harju figure-by-figure reproduction registry
 
+**Updated 9 November 2026.** See the [figure gallery](GALLERY.md),
+[raw-ensemble receipt](results/20261109/raw_ensembles/receipt.json),
+[model-comparison report](../docs/MODEL_COMPARISON_20261109.md) and
+[current progress](../docs/PROGRESS_20261109.md). The status below supersedes
+the earlier registry farther down this file; historical notes are retained.
+
+| Figure/panels | New runnable result | Remaining reproduction obligation |
+|---|---|---|
+| Figure 1 numerical contact maps | `Figure1/run.py`: fresh contacts from 83,000 deposited states; all six Full MaxEnt maps agree with source | New energy inference/Monte Carlo sampling from original Hi-C; original microscopy processing. One Hi-C-only zero-time control has a retained 0.00025 contact-frequency discrepancy in 50 symmetric cells |
+| Figure 2B validation | `Figure2/run.py`: raw microscopy coordinate processing and three deposited-ensemble validations; 1,488 values across 120 tables agree | Original-image segmentation and representative-image panel 2A have not been rerun; 2C is a definition/schematic |
+| Figure 3A,D | Fresh mean positions and strand-density histograms; 18 density conditions agree | B,C,E,F are redrawn from authenticated released MD ensemble summaries; their production ensembles have not been independently rerun |
+| Figure 4A,C,D and Table S2 | `Figure4/run.py`: fresh raw-ensemble 40-kb profiles, ahead windows and all 58 table entries | Full upstream inference and biological uncertainty remain separate. Panel B is conceptual; source 75-minute ahead windows overlap |
+| Figure 5A-C | Authenticated released spring-modification summaries redrawn; actual original CUDA 3D pilot completed | A new single-cycle control is running. Full source ensembles, all mechanism controls and numerical convergence remain pending; no explicit GapR/twist/writhe model is claimed |
+
+The full deposited MaxEnt archive has now been downloaded and its published
+MD5 verified. Fresh postprocessing covers all 83,000 conformations and all
+18 model/time conditions. This upgrades the old export-only evidence; it
+does **not** turn postprocessing into a fresh MaxEnt fit. The complete
+source paper's reproduction is still unfinished.
+
+```bash
+python Reproduction/source_inputs.py
+python Reproduction/acquire_maxent.py
+python Reproduction/recompute_ensembles.py
+python Reproduction/Figure1/run.py  # intentionally reports the Hi-C-only t0 discrepancy
+python Reproduction/Figure2/run.py
+python Reproduction/Figure3/run.py
+python Reproduction/Figure4/run.py
+python Reproduction/make_figures.py
+```
+
+`source_inputs.py` clones author Git objects without checkout when needed,
+avoiding Windows long-path and line-ending changes. Large originals and
+reoriented coordinates stay in `.cache/`; compact derived results and
+source/authentication receipts are committed.
+
+---
+
+## Earlier registry (8 November checkpoint)
+
 This is the entry point for **source reproduction**, deliberately separate from
 our new [Supercoiling model](../Supercoiling/README.md) and older
 [mechanistic extensions](../Extensions/README.md).

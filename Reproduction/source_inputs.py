@@ -9,13 +9,16 @@ PIN='65451b795a580943b25b64ca4b839de5ad0ebd6e'
 REPO=ROOT/'.cache/4D_MaxEnt_analysis'
 
 def acquire():
+    if not (REPO/'.git').exists():
+        REPO.parent.mkdir(parents=True,exist_ok=True)
+        subprocess.run(['git','clone','--no-checkout','https://github.com/PLSysGitHub/4D_MaxEnt_analysis.git',str(REPO)],check=True)
     dest=ROOT/'.cache/author_inputs';dest.mkdir(parents=True,exist_ok=True)
     tree=subprocess.check_output(['git','ls-tree','-r',PIN],cwd=REPO).decode().splitlines()
     entries=[]
     for line in tree:
         metadata,path=line.split('\t',1)
         _,kind,sha=metadata.split()
-        if kind!='blob' or not path.startswith(('Stats/MaxEnt/','Validation_stats/','Experimental_validation_data/','src/')):continue
+        if kind!='blob' or not path.startswith(('Stats/','Validation_stats/','Experimental_validation_data/','src/')):continue
         payload=subprocess.check_output(['git','cat-file','blob',sha],cwd=REPO)
         if hashlib.sha1(b'blob '+str(len(payload)).encode()+b'\0'+payload).hexdigest()!=sha:raise ValueError(path)
         suffix=Path(path).suffix

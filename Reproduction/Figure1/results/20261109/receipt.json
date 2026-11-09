@@ -1,0 +1,137 @@
+{
+  "scope": "Fresh contact maps from deposited lattice configurations, not new inference",
+  "source_commit": "65451b795a580943b25b64ca4b839de5ad0ebd6e",
+  "contact_cutoff_source_units": 0.5,
+  "integer_lattice_identity_checked": true,
+  "wall_seconds": 100.50825980002992,
+  "conditions": 18,
+  "records": [
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 0,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 10,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 30,
+      "samples": 6000,
+      "max_abs_error": 7.682743330406083e-14,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 45,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 60,
+      "samples": 5000,
+      "max_abs_error": 7.749356711883593e-14,
+      "passed": true
+    },
+    {
+      "model": "Full_MaxEnt_correct_oridist",
+      "time_min": 75,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 0,
+      "samples": 4000,
+      "max_abs_error": 0.00025,
+      "passed": false
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 10,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 30,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 45,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 60,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Hic_only",
+      "time_min": 75,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 0,
+      "samples": 6000,
+      "max_abs_error": 7.682743330406083e-14,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 10,
+      "samples": 6000,
+      "max_abs_error": 7.682743330406083e-14,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 30,
+      "samples": 6000,
+      "max_abs_error": 7.682743330406083e-14,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 45,
+      "samples": 6000,
+      "max_abs_error": 7.682743330406083e-14,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 60,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    },
+    {
+      "model": "Ori_only",
+      "time_min": 75,
+      "samples": 4000,
+      "max_abs_error": 8.237854842718662e-14,
+      "passed": true
+    }
+  ],
+  "all_passed": false
+}
