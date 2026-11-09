@@ -7,6 +7,12 @@ without the published 20-generation SMC warm-up or 200-trajectory ensemble.
 It is a source-code execution control; **full Figure 5 reproduction remains
 unfinished**. [Source details](../../Supercoiling/author_baseline/README.md).
 
+The subsequent [Procida inheritance control](../../docs/PROCIDA_INHERITANCE_RESULTS_20261109.md)
+completed all four lineages × 26 generations. Eight source-compatible inputs
+at generations 1/21 are prepared for future 3D comparisons. Initial head
+separation changes, but residual variation remains; this does not upgrade
+the existing first-generation 3D trajectory or establish equilibration.
+
 [Pinned author source](https://github.com/PLSysGitHub/loop-extrusion_with_replication/tree/dc4a0d00986ea15470a25f90b1d5ffd99da72902) ·
 [Completion/provenance receipt](results/20261109/source3d_fullcycle_persistent_20261109_receipt.json) ·
 [Movie](results/20261109/single_source_80min_trajectory.mp4) ·

@@ -1,0 +1,73 @@
+{
+  "replay_job_id": "68158",
+  "files": {
+    "metrics.csv": {
+      "local_sha256": "5f0c0138b957a02b9fb3bc410e624837c6ee22d48a1815c45f9888c28996a091",
+      "remote_sha256": "5f0c0138b957a02b9fb3bc410e624837c6ee22d48a1815c45f9888c28996a091",
+      "bytes_identical": true
+    },
+    "inherited_inputs.csv": {
+      "local_sha256": "3f1a49e78d0ad20beb823f4451de0a6ce2b69bf3891077377bbb61d0dc7316b1",
+      "remote_sha256": "3f1a49e78d0ad20beb823f4451de0a6ce2b69bf3891077377bbb61d0dc7316b1",
+      "bytes_identical": true
+    },
+    "input_hashes.json": {
+      "local_sha256": "c132c9e56f5a678906ab71a716f597a6678b2ece10a4273962173a6f8560fa7c",
+      "remote_sha256": "c132c9e56f5a678906ab71a716f597a6678b2ece10a4273962173a6f8560fa7c",
+      "bytes_identical": true
+    },
+    "summary.json": {
+      "local_sha256": "aef98b339fc2a4572cfbde15720f00bc3815e01427621ac6b533131db397c15e",
+      "remote_sha256": "aef98b339fc2a4572cfbde15720f00bc3815e01427621ac6b533131db397c15e",
+      "bytes_identical": true
+    },
+    "distributions.npz": {
+      "local_sha256": "a33a3ecee77bce2f346c4c61ee93e88a46f59ccf949e2fc97c1688746d3ab3ad",
+      "remote_sha256": "90995069d1c8ec98fcd57bd2824e81f55de6ef582be50088f4c3a3ba6b9de017",
+      "bytes_identical": false
+    }
+  },
+  "array_checks": {
+    "separation": {
+      "equal_values_and_dtype": true,
+      "dtype": "<f8",
+      "sha256_c_order_bytes": "6df17eb2d762a8616ffeb6a1c50252ab65afab5f340079b7c39ccdecc3da650c",
+      "max_abs_error": 0.0
+    },
+    "head_position": {
+      "equal_values_and_dtype": true,
+      "dtype": "<f8",
+      "sha256_c_order_bytes": "b961ea45cfc7bf30ceb3a7c7c54e5ba10b6b60dced4f51549aaa52599c7cb0f5",
+      "max_abs_error": 0.0
+    },
+    "separation_edges_kb": {
+      "equal_values_and_dtype": true,
+      "dtype": "<f8",
+      "sha256_c_order_bytes": "03b959f8ed509486636479cb7d1004d10df551fce7b26800d22f47e9aa77a8b9",
+      "max_abs_error": 0.0
+    },
+    "head_edges_kb": {
+      "equal_values_and_dtype": true,
+      "dtype": "<f8",
+      "sha256_c_order_bytes": "e4b8a17cabc791748656f92fef9054a429b0db93a1b577929b0646d51dce2623",
+      "max_abs_error": 0.0
+    },
+    "requested_min": {
+      "equal_values_and_dtype": true,
+      "dtype": "<i8",
+      "sha256_c_order_bytes": "cd73339cf6e5c4a739e87fdb799a3cd68ab1c6d38b9a0febf87d0c0607ef8183",
+      "max_abs_error": 0.0
+    }
+  },
+  "interpretation": "Saved-data replay only, not bitwise stochastic regeneration",
+  "earlier_replays": "68156 caught path separators; 68157 confirmed identical scientific outputs and caught platform-default query integer width. Both serialization choices are now explicit.",
+  "original_deployment_archive_repacked": {
+    "bytes_identical": true,
+    "sha256": "8523d8356e4554817d776d8362af5ddbcacf06135fda52a692ff08e330452d47"
+  },
+  "npz_serialization": {
+    "uncompressed_npy_members_all_byte_identical": true,
+    "local_zip_creator_system": 0,
+    "remote_zip_creator_system": 3
+  }
+}

@@ -116,3 +116,7 @@ simulated paths. Exploratory short-separation and origin-head fractions use
 fallback at zero, and distinguish inherited input from the saved frame after
 1-min burn-in. Validation accepts complete, valid, hash-verified data and
 replayable summaries; it does not require a desired effect or convergence.
+
+**Execution complete:** [104 native generations and cross-platform replay](PROCIDA_INHERITANCE_RESULTS_20261109.md).
+This closes the confirmed bounded inheritance experiment, not the open
+equilibrium, 3D production or calibrated GapR questions.

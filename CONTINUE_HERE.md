@@ -15,8 +15,13 @@ history; its missing-data status is superseded where the new report says so.
 **Procida addendum:** [remote execution, new baseline comparison and hypotheses](docs/HYPOTHESES_AND_PROCIDA_20261109.md).
 SSH alias `procida` works; use Slurm and an explicit standard PATH for jobs.
 Job 68149 completed 14 tests/four controls in 50 seconds. Source packages and
-receipts are in `compute/procida/`. A four-lineage SMC warm-up proposal is
-pending the brief checkpoint; do not mistake it for a submitted simulation.
+receipts are in `compute/procida/`. The confirmed four-lineage SMC warm-up
+experiment completed all 104 generations in 73 s (job 68155).
+[Results and next 3D inputs](docs/PROCIDA_INHERITANCE_RESULTS_20261109.md):
+initial mean head separation is 487.6 kb at generation 1 versus 433.5 kb at
+generations 21–26, with substantial residual variation. Procida/local
+analysis matches exactly; eight lossless 3D inputs are ready. No new 3D
+trajectory, equilibrium or GapR mechanism is claimed by this result.
 
 **Checkpoint:** 8 November 2026. Canonical project:
 [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),

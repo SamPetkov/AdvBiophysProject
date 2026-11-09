@@ -1,0 +1,20 @@
+test_exact_author_picker_majority_copy_and_padding (test_inheritance.InheritanceChecks.test_exact_author_picker_majority_copy_and_padding) ... ok
+test_invalid_mask_and_cross_copy_are_rejected (test_inheritance.InheritanceChecks.test_invalid_mask_and_cross_copy_are_rejected) ... ok
+test_source_parameters (test_inheritance.InheritanceChecks.test_source_parameters) ... ok
+test_strict_predecessor_and_first_frame_fallback (test_inheritance.InheritanceChecks.test_strict_predecessor_and_first_frame_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.100s
+
+OK
+In file included from /home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/.venv/lib/python3.12/site-packages/numpy/core/include/numpy/ndarraytypes.h:1929,
+                 from /home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/.venv/lib/python3.12/site-packages/numpy/core/include/numpy/ndarrayobject.h:12,
+                 from /home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/.venv/lib/python3.12/site-packages/numpy/core/include/numpy/arrayobject.h:5,
+                 from /home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/Supercoiling/author_baseline/.build/temp.linux-x86_64-cpython-312/home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/Supercoiling/author_baseline/upstream/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.c:1257:
+/home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/.venv/lib/python3.12/site-packages/numpy/core/include/numpy/npy_1_7_deprecated_api.h:17:2: warning: #warning "Using deprecated NumPy API, disable it with " "#define NPY_NO_DEPRECATED_API NPY_1_7_API_VERSION" [-Wcpp]
+ #warning "Using deprecated NumPy API, disable it with " \
+  ^~~~~~~
+/home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/Supercoiling/author_baseline/.build/temp.linux-x86_64-cpython-312/home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/Supercoiling/author_baseline/upstream/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.c: In function ‘__pyx_f_31replicating_bacterial_bypassing_do_event’:
+/home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/Supercoiling/author_baseline/.build/temp.linux-x86_64-cpython-312/home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/Supercoiling/author_baseline/upstream/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.c:31466:10: warning: ‘__pyx_v_status’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   return __pyx_r;
+          ^~~~~~~

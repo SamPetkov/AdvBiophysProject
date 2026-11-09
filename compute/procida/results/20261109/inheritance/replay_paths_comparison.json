@@ -1,0 +1,54 @@
+{
+  "replay_job_id": "68157",
+  "files": {
+    "metrics.csv": {
+      "local_sha256": "5f0c0138b957a02b9fb3bc410e624837c6ee22d48a1815c45f9888c28996a091",
+      "remote_sha256": "5f0c0138b957a02b9fb3bc410e624837c6ee22d48a1815c45f9888c28996a091",
+      "bytes_identical": true
+    },
+    "inherited_inputs.csv": {
+      "local_sha256": "3f1a49e78d0ad20beb823f4451de0a6ce2b69bf3891077377bbb61d0dc7316b1",
+      "remote_sha256": "3f1a49e78d0ad20beb823f4451de0a6ce2b69bf3891077377bbb61d0dc7316b1",
+      "bytes_identical": true
+    },
+    "input_hashes.json": {
+      "local_sha256": "c132c9e56f5a678906ab71a716f597a6678b2ece10a4273962173a6f8560fa7c",
+      "remote_sha256": "c132c9e56f5a678906ab71a716f597a6678b2ece10a4273962173a6f8560fa7c",
+      "bytes_identical": true
+    },
+    "summary.json": {
+      "local_sha256": "3c997c083d0771349579fd81dadb3b746d1e370591ee019601d1fe34d2c1fbb5",
+      "remote_sha256": "3c997c083d0771349579fd81dadb3b746d1e370591ee019601d1fe34d2c1fbb5",
+      "bytes_identical": true
+    },
+    "distributions.npz": {
+      "local_sha256": "f16882eb22f9f0fddc7d4c10c80c5b2e3a13f916388de8f86a84861e7abe07ca",
+      "remote_sha256": "90995069d1c8ec98fcd57bd2824e81f55de6ef582be50088f4c3a3ba6b9de017",
+      "bytes_identical": false
+    }
+  },
+  "array_checks": {
+    "separation": {
+      "equal": true,
+      "max_abs_error": 0.0
+    },
+    "head_position": {
+      "equal": true,
+      "max_abs_error": 0.0
+    },
+    "separation_edges_kb": {
+      "equal": true,
+      "max_abs_error": 0.0
+    },
+    "head_edges_kb": {
+      "equal": true,
+      "max_abs_error": 0.0
+    },
+    "requested_min": {
+      "equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "interpretation": "Saved-data replay only, not bitwise stochastic regeneration",
+  "earlier_replay_note": "Job 68156 exposed Windows versus Linux relative-path separators in the input-hash inventory. Final analysis uses POSIX relative paths. Scientific CSV readouts were already identical."
+}

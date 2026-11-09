@@ -53,8 +53,34 @@ than expecting the original compressed archive hash to match a repack.
 ## Scientific work queue
 
 [Hypothesis/data assessment](../../docs/HYPOTHESES_AND_PROCIDA_20261109.md) ·
-[Proposed source warm-up experiment](../../docs/PROCIDA_HYPOTHESES_BRIEF_20261109.md).
+[Confirmed source warm-up experiment](../../docs/PROCIDA_HYPOTHESES_BRIEF_20261109.md).
 
-The new four-lineage inheritance comparison is pending the brief checkpoint.
+The inheritance comparison completed in **job 68155, 73 s**: 104 generations,
+full native arrays, exact saved selections and source parameters.
+[Results and reproducible analysis](../../docs/PROCIDA_INHERITANCE_RESULTS_20261109.md).
+Initial mean head separation is 487.6 kb at generation 1 versus 433.5 kb at
+generations 21–26; late variation remains substantial. This does not prove
+equilibration or fit Harju's distances. Final replay on Procida (68158)
+matches local scientific tables and distribution arrays exactly. Eight
+lossless 3D inputs are prepared; no new 3D trajectory was launched.
+
+To generate new stochastic paths, choose a new archive path:
+
+```bash
+python compute/procida/pack_inheritance.py --revision 2600621 --output .cache/procida_inheritance_new.tar.gz
+```
+
+Transfer/extract into a new Procida directory, as above. Then:
+
+```bash
+export PATH=/home/petkov/.local/bin:/usr/local/bin:/usr/bin:/bin
+uv venv --python /home/petkov/.local/bin/python3.12 .venv
+uv pip install --python .venv/bin/python numpy==1.26.4 Cython==3.0.12 h5py==3.12.1 setuptools==84.2.1
+mkdir -p logs
+sbatch --parsable compute/procida/inheritance.sbatch
+```
+
+The kernel auto-seeds NumPy, so new trajectories will differ. Exact
+downstream replay uses retained arrays and `analyze_inheritance.py` instead.
 No 200-trajectory polymer campaign, paid compute or new calibrated GapR
 constitutive law was launched by this execution check.

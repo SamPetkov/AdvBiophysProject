@@ -1,0 +1,16 @@
+{
+  "job_id": "68158",
+  "git_source_commit": "e2780e9c6783a30d2408c83629a7fbd1de90a3f6",
+  "remote_directory": "/home/petkov/codex_runs/advbio_inheritance_replay_20261109_e2780e9_141526",
+  "submitted_utc": "2026-11-09T14:15:28.971331+00:00",
+  "resource_request": {
+    "cpus": 1,
+    "memory": "1G",
+    "walltime": "00:02:00",
+    "partition": "Short"
+  },
+  "input_native_directory": "/home/petkov/codex_runs/advbio_inheritance_20261109_2600621_140518/inheritance_results",
+  "jobscript_sha256": "8b04cfe21262687ee56724debd337c0df63f74cd584ec49968465040e8521933",
+  "archive_sha256": "6fe6fbfe8b0643e5728333e2ea146c9d57ffb9234fc2135a60bac1d9a6d29705",
+  "purpose": "Cross-platform replay of retained arrays; no new stochastic simulation"
+}

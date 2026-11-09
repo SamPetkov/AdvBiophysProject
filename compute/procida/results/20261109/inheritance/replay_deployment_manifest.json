@@ -1,0 +1,21 @@
+{
+  "git_source_commit": "e2780e9c6783a30d2408c83629a7fbd1de90a3f6",
+  "sha256": {
+    "Supercoiling/author_baseline/source_manifest.json": "8f283bf09e1ee1376f0893d8cc6344007393d7251a511e6bec8147b605a7d230",
+    "Supercoiling/author_baseline/run.py": "0037755370bb36504fcb05760c63baeb7527f2fc2bfae9ec6cd48865680c0f12",
+    "compute/procida/run_inheritance.py": "428383369e4b006d02c80ad4e0278c80fec47fe5fd18fc565c86b12459552474",
+    "compute/procida/inheritance.sbatch": "3deaa467b44ce8a66b7104e0ebadab1310e3970612d49e81a50f9b8fd0eb6c73",
+    "compute/procida/test_inheritance.py": "0b1386ad8a17082d8cdcdc643d577ea4e1e1e0c49ce04eb8d8153338b6bd407d",
+    "compute/procida/analyze_inheritance.py": "b6fb3a4160474126c585af43b79a202586abd589ffacdd4066d43e4800567e6a",
+    "Supercoiling/author_baseline/upstream/README.md": "79a6cf3dbac6235693ba56b656c0f6a9f4706436ef84396b91237e66ea7acda3",
+    "Supercoiling/author_baseline/upstream/LICENSE": "9f8b708d318150ca2d34abb732fca256dde2c18aeacfcb69ad0a38b87eb6bc19",
+    "Supercoiling/author_baseline/upstream/src/simulations_1D/replicating_bacterial_fork_bypass.py": "70e0348acd381250fa3e6c3953125faa79d31021c8a5d6be615e49a709262cd2",
+    "Supercoiling/author_baseline/upstream/src/bacterial_species.py": "faf289945260150407d9718cc630da022166a64efd3301205813bda4a87c16cb",
+    "Supercoiling/author_baseline/upstream/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing_fork_bypassing.pyx": "8f6ba3b5c2de1c456c357d844d25da87ac5694490403b95ff2e3f3ac758c3449",
+    "Supercoiling/author_baseline/upstream/replicating_smcs_edit_springs.py": "145ea47b5d73b9fc2e8e504a65f0fcbc0063b26a932217fe083659c81ab04271",
+    "Supercoiling/author_baseline/upstream/src/simulations_3D/replicating_smcs_edit_springs.py": "6e6128fd11a919c3ba56eff44e68ee9698b1ffa553ad7bf53d9ac8f13f7281a2",
+    "Supercoiling/author_baseline/upstream/looplib_bacterial/setup.py": "3ab06ce1a0c9cc2f9d66c1f3225f9740b1b8b19dbce0860234fd6f9aff590747",
+    "Supercoiling/author_baseline/upstream/src/simulations_1D/replicating_bacterial_bypass.py": "57f91bd7994b02e8d21ef822d6d8f7e814f1c608de4264f9c8275b6f788b74e6",
+    "Supercoiling/author_baseline/upstream/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.pyx": "71baf688d8565e3bcf49ca1ee5c59dc7e26dc4e7966d383c760315397e0b20ce"
+  }
+}

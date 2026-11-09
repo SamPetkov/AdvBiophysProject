@@ -1,0 +1,11 @@
+test_exact_author_picker_majority_copy_and_padding (test_inheritance.InheritanceChecks.test_exact_author_picker_majority_copy_and_padding) ... ok
+test_forged_inheritance_and_wrong_majority_are_rejected (test_inheritance.InheritanceChecks.test_forged_inheritance_and_wrong_majority_are_rejected) ... ok
+test_invalid_mask_and_cross_copy_are_rejected (test_inheritance.InheritanceChecks.test_invalid_mask_and_cross_copy_are_rejected) ... ok
+test_physical_readout_wraps_origin_and_projects_copy (test_inheritance.InheritanceChecks.test_physical_readout_wraps_origin_and_projects_copy) ... ok
+test_source_parameters (test_inheritance.InheritanceChecks.test_source_parameters) ... ok
+test_strict_predecessor_and_first_frame_fallback (test_inheritance.InheritanceChecks.test_strict_predecessor_and_first_frame_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.069s
+
+OK

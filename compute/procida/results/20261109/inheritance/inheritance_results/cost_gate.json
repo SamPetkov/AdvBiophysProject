@@ -1,0 +1,12 @@
+{
+  "pilot": {
+    "lineage": 1,
+    "generation": 1,
+    "simulation_wall_seconds": 3.4508778266608715,
+    "first_generation_included_in_experiment": true
+  },
+  "estimate_per_lineage_seconds": 89.72282349318266,
+  "remaining_seconds": 501.739474453032,
+  "method": "26 times measured initial 340-min-burnin generation; later burnin is only 1 min",
+  "passed": true
+}

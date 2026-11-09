@@ -1,0 +1,22 @@
+{
+  "status": "replayed_all_104_native_generations_descriptive_not_equilibrium",
+  "source_git_commit": "2600621771538a2648f4fc026c9315e8ca487450",
+  "analysis_code_sha256": "b1f10e63d30f2a0a3c42d1d7450691a5f972cd5aa9fe46a3d4f7c865b1bd66c3",
+  "native_npz_files": 104,
+  "native_arrays_verified": 832,
+  "inheritance_links_verified": 100,
+  "selections_verified": 104,
+  "source_validation": "All exact source Git blobs and wrapper SHA256 match. AST dump hash is Python-version-specific; it is not used as a cross-version byte identity check.",
+  "paired_masks": true,
+  "invalid_heads": 0,
+  "cross_copy_pairs": 0,
+  "first_snapshot_time_min_range": [
+    0.01669041298501961,
+    0.028032332976067664
+  ],
+  "last_snapshot_time_min_range": [
+    89.21302997340715,
+    89.93730065371427
+  ],
+  "endpoint_complete_count": 104
+}

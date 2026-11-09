@@ -161,6 +161,11 @@ python Supercoiling/check_baseline_hypotheses.py
 python Supercoiling/plot_baseline_hypotheses.py
 ```
 
-The proposed new warm-up experiment is pending the explicit brief checkpoint.
+The user confirmed the warm-up experiment. [All 104 generations completed
+on Procida](PROCIDA_INHERITANCE_RESULTS_20261109.md), with retained native
+arrays and matching cross-platform analysis. Initial mean head separation is
+487.6 kb at generation 1 versus 433.5 kb at generations 21–26. Residual
+variation prevents a convergence claim; this statistic does not measure
+Harju's Euclidean distances. Eight native 3D inputs are prepared.
 No multi-day original 3D ensemble or new calibrated GapR chromosome simulation
 has been launched.
