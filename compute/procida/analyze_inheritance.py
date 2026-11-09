@@ -77,7 +77,7 @@ def analyze(source, output):
             raise ValueError('Local authenticated source differs from recorded source')
         if local['completed_generations'] != 26 or len(local['records']) != 26:
             raise ValueError('Incomplete lineage')
-        inputs[str((folder/'receipt.json').relative_to(source))] = digest(folder/'receipt.json')
+        inputs[(folder/'receipt.json').relative_to(source).as_posix()] = digest(folder/'receipt.json')
         previous = None
         for generation, record in enumerate(local['records'], 1):
             if record['generation'] != generation:
@@ -85,7 +85,7 @@ def analyze(source, output):
             path = folder / record['filename']
             if digest(path) != record['sha256']:
                 raise ValueError('Native NPZ byte hash differs')
-            inputs[str(path.relative_to(source))] = record['sha256']
+            inputs[path.relative_to(source).as_posix()] = record['sha256']
             with np.load(path, allow_pickle=False) as archive:
                 arrays = {key:archive[key] for key in archive.files}
             if set(arrays) != set(record['arrays']):

@@ -39,11 +39,12 @@ def main(folder):
             hh=data['head_position'][:,indices,0,:].mean(axis=(0,1))
             se=data['separation_edges_kb']; he=data['head_edges_kb']
             axs[1,0].stairs(sh*100,se,color=color,ls=ls,lw=1.5,label=label)
-            axs[1,1].plot((he[:-1]+he[1:])/2000,hh*100,color=color,ls=ls,lw=1.1,label=label)
+            axs[1,1].step(he[1:]/1000,np.cumsum(hh)*100,where='post',
+                          color=color,ls=ls,lw=1.5,label=label)
     axs[1,0].set(title='C  Initial separation distributions',xlabel='Circular head separation (kb)',
                  ylabel='Bound pairs per bin (%)',xlim=(0,2025))
-    axs[1,1].set(title='D  Initial projected head profiles',xlabel='Genomic position from origin (Mb)',
-                 ylabel='Heads per 10-kb bin (%)',xlim=(0,4.05))
+    axs[1,1].set(title='D  Initial projected head distribution',xlabel='Genomic position from origin (Mb)',
+                 ylabel='Cumulative heads (10-kb bins, %)',xlim=(0,4.05),ylim=(0,100))
     axs[1,0].legend(fontsize=8)
     fig.text(.5,.018,'Native 1D control; first saved frame (~1–1.7 s), not inherited input. Late generations have equal weight.\n'
              'Four simulated paths; shaded generations are 21–26. Sampling variation is visible; no equilibrium or 3D/GapR validation.',
