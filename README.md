@@ -8,6 +8,9 @@ minutes on CUDA, with 80 finite saved configurations and a replayable movie.
 [Closed-domain geometry and energy controls](Supercoiling/CLOSED_DOMAIN.md)
 also pass their focused checks; sampling convergence remains unverified.
 Full figure reproduction and a validated GapR mechanism remain unfinished.
+[Procida execution and evidence-led hypotheses](docs/HYPOTHESES_AND_PROCIDA_20261109.md):
+14 remote checks and four controls completed; new baseline contrasts and
+competing mechanisms are recorded separately from biological validation.
 
 Research on the replicating *Caulobacter crescentus* chromosome, based on Harju et al. and its supplementary material. This is the chromosome-biophysics project, not the separate structural-arch/FEM project.
 

@@ -12,6 +12,12 @@ fails convergence diagnostics. The GitHub literature folder replaces
 Zotero at the user's request. The 8 November material below is retained
 history; its missing-data status is superseded where the new report says so.
 
+**Procida addendum:** [remote execution, new baseline comparison and hypotheses](docs/HYPOTHESES_AND_PROCIDA_20261109.md).
+SSH alias `procida` works; use Slurm and an explicit standard PATH for jobs.
+Job 68149 completed 14 tests/four controls in 50 seconds. Source packages and
+receipts are in `compute/procida/`. A four-lineage SMC warm-up proposal is
+pending the brief checkpoint; do not mistake it for a submitted simulation.
+
 **Checkpoint:** 8 November 2026. Canonical project:
 [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
 branch `main`. Inspect the latest GitHub head before changing anything.

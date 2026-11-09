@@ -1,0 +1,10 @@
+{
+  "git_source_commit": "cb59121c7668024226d447150830e4da1c04d3df",
+  "sha256": {
+    "Supercoiling/closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "Supercoiling/test_closed_domain.py": "6490551bfb633d59e4e66ce73bc74ca8878f0d6e9cd47d7021a2af7da7a999a5",
+    "Supercoiling/run_closed_domain.py": "ba03e2a917a044f11050c84eed0bb0f03ae7d1cb3d67f28476e3540d929b5ca3",
+    "compute/procida/existing_checks.sbatch": "1f4a697c96665c74076c1775a8cda80ccce177ceb3843f6349f90206f7925fa1",
+    "compute/procida/run_existing_checks.py": "58ca0bf4a23ec329ac23997046b7999f716a09b349af9e530b989f9a01e768b3"
+  }
+}

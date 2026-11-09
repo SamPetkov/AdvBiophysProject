@@ -1,0 +1,50 @@
+{
+  "scope": "Unfitted density/author-baseline checks against the common distance readout.\n\nRetrospective comparison of correlated inferred/source-model means; no\nbiological p-values, per-time gains or new mechanistic ensembles.\n",
+  "fitted_parameters": 0,
+  "source_level": "Fresh Full MaxEnt postprocessing versus released 200-trajectory author MD summaries; no fresh MD ensemble",
+  "target": "Mean Euclidean endpoint distance divided by same-system same-locus zero-time mean, minus one; primary copy",
+  "registration": "Each system own ensemble mean forks; interpolate its ratio profile on the common physical fork-distance grid",
+  "md_array_layout": "Julia [monomer,time,separation] is read by h5py/NPZ as [separation,time,monomer]; explicitly transpose to time,separation,monomer. Equal axis lengths alone do not authenticate axis meaning.",
+  "near_centres_kb": [
+    30,
+    150
+  ],
+  "far_centres_kb": [
+    200,
+    300
+  ],
+  "scales_kb": [
+    20,
+    40,
+    80
+  ],
+  "times_min": [
+    30,
+    45,
+    60
+  ],
+  "eligibility": "Entire endpoint segment stays on assigned arm/side; common eligible ahead/behind centres; no wrapping or extrapolation",
+  "density_null": {
+    "replication_time_min": 85,
+    "doubling_time_min": 125,
+    "equation": "rho/rho0=(1+t/85)*exp(-log(2)*t/125); d/d0=(rho/rho0)^(-1/3)",
+    "spatial_contrasts_identically_zero": true
+  },
+  "note": "The 30\u2013150-kb near band differs from the earlier reduced-pilot comparison using 30\u2013100 kb; do not mix its reported contrasts.",
+  "input_sha256": {
+    "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_0.npz": "d2a73469b90603a97baf3b302d2f61731c4f33fb6315d70ea9634af145afe22e",
+    "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_10.npz": "bf2ae03a3c5db915b34c7c9d69c9538951c8e2c66babcc39f54aa26f0fe3b686",
+    "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_30.npz": "db2943af3c9c9148397ad22262120a66cde3ccf8e1047d6e8db0dcb378b5583e",
+    "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_45.npz": "45af0412a1017426040204fefe202076a9c0e969a154804afc5fd8de7c8bb462",
+    "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_60.npz": "0eea3f066b144c9a24900cb28d6c5fb8d87e72a3467f684cdedc807cc1022dbf",
+    "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_75.npz": "87eec76fb87ae3d05fecae8ecd59e45b6b22cc64f4112e7e4fa0938f920a0867",
+    "Reproduction/Figure3/results/20261109/ori_only_author_summary.npz": "fa4d47a8a238507cdb9321062e82b9dc78efaad71a5d78a35fb31fd42fba42dd",
+    "Reproduction/Figure3/results/20261109/ori_smc_author_summary.npz": "5bb09a29b48dce42cdeee3a3755ff77f3f8d800a4a64f8c2c4f576ce60edc32a"
+  },
+  "exclusions": [],
+  "limitations": [
+    "Correlated inferred means, no biological covariance or confidence intervals",
+    "Author MD averages only; interpolation at mean forks does not recover per-realization registration",
+    "Uniform density law is a declared source scaling approximation, not a molecular compaction proof"
+  ]
+}

@@ -65,3 +65,14 @@ remain open rather than being silently resolved by the source defaults.
 - [Au, 2008](https://doi.org/10.3970/cmes.2008.029.151): full primary paper inspected, particularly the Gauss integral and spherical-quadrilateral interpretation. Our independently implemented segment-pair calculation is checked against direct Gauss-Legendre quadrature.
 - [Wardetzky, geometric aspects of discrete rods](https://ddg.math.uni-goettingen.de/pub/Rods_Oberwolfach.pdf): full three-page author note read. Material frames, parallel transport and holonomy motivate the independent ribbon check. Our tangent-difference bending discretisation is explicitly not a claim to implement the complete DER algorithm.
 - [van Oosterom and Strackee, 1983](https://doi.org/10.1109/TBME.1983.325207): primary bibliographic record verified for the solid-angle triangle formula; full original article not acquired. Near-crossing square-segment limits provide an independent analytical check of the implemented formula and branch.
+
+## Procida/hypothesis continuation
+
+- [Guo et al., 2021](https://elifesciences.org/articles/67236): primary magnetic-tweezer results inspected. GapR increases tether extension under positive supercoiling, motivating an explicit stress-buffer/redistribution comparator rather than a universal compaction law. Its in-vivo mapping experiments include E. coli and yeast; they do not directly measure Caulobacter fork-relative chromosome distances.
+- [Sathe and Chatterji, October 2026 preprint](https://arxiv.org/html/2610.03118v1): primary model, simulation and appendix sections inspected. Transient ParABS contacts and effective loops provide a new geometry comparator. The model permits strand crossings, lacks a verified absolute friction/time calibration, and has not been tested here against Harju's local-distance profiles. Polymer connectivity changes are not a DNA twist/writhe conservation model.
+
+The bibliography now has 20 entries with explicit reading status. Repeat
+full-text API attempts for Guo 2018 and Arias-Cartin 2017 returned HTTP 500;
+the earlier evidence ledgers remain the source for unrecovered full methods.
+[The new hypothesis/data report](../../docs/HYPOTHESES_AND_PROCIDA_20261109.md)
+separates source evidence, analytical sign controls and proposed mechanisms.

@@ -1,0 +1,47 @@
+{
+  "slurm_job_id": "68149",
+  "status": "completed",
+  "geometry_max_abs_difference": 1.0835776720341528e-13,
+  "geometry_within_1e_9": true,
+  "tests": 14,
+  "remote_cases": 4,
+  "cases": [
+    {
+      "vertices": 96,
+      "delta_lk": -2,
+      "seed": 17,
+      "remote_wall_seconds": 11.502378892153502,
+      "local_wall_seconds": 12.545658400049433,
+      "writhe_difference": -1.354472090042691e-14,
+      "accepted_move_difference": 0
+    },
+    {
+      "vertices": 96,
+      "delta_lk": -2,
+      "seed": 37,
+      "remote_wall_seconds": 11.134154208004475,
+      "local_wall_seconds": 13.347513099899516,
+      "writhe_difference": -6.8833827526759706e-15,
+      "accepted_move_difference": 0
+    },
+    {
+      "vertices": 96,
+      "delta_lk": 2,
+      "seed": 17,
+      "remote_wall_seconds": 11.693887561559677,
+      "local_wall_seconds": 12.44773570005782,
+      "writhe_difference": -8.43769498715119e-15,
+      "accepted_move_difference": 0
+    },
+    {
+      "vertices": 96,
+      "delta_lk": 2,
+      "seed": 37,
+      "remote_wall_seconds": 11.243888080120087,
+      "local_wall_seconds": 13.07849919993896,
+      "writhe_difference": -3.1086244689504383e-15,
+      "accepted_move_difference": 0
+    }
+  ],
+  "scope": "Deterministic geometry comparison and short stochastic execution; not an equilibrium or biological validation"
+}

@@ -1679,5 +1679,72 @@
     "URL": "https://ddg.math.uni-goettingen.de/pub/Rods_Oberwolfach.pdf",
     "type": "author-note",
     "reading_status": "Full three-page author note read; no unverified publication date assigned"
+  },
+  {
+    "DOI": "10.7554/eLife.67236",
+    "title": "High-resolution, genome-wide mapping of positive supercoiling in chromosomes",
+    "author": [
+      {
+        "given": "Monica S",
+        "family": "Guo"
+      },
+      {
+        "given": "Ryo",
+        "family": "Kawamura"
+      },
+      {
+        "given": "Megan L",
+        "family": "Littlehale"
+      },
+      {
+        "given": "John F",
+        "family": "Marko"
+      },
+      {
+        "given": "Michael T",
+        "family": "Laub"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8,
+          12
+        ]
+      ]
+    },
+    "container-title": "eLife",
+    "volume": "10",
+    "article-number": "e67236",
+    "URL": "https://elifesciences.org/articles/67236",
+    "reading_status": "Primary magnetic-tweezer results and limitations inspected; in-vivo mapping includes E. coli and yeast, not a calibrated Caulobacter fork profile"
+  },
+  {
+    "DOI": "10.48550/arXiv.2610.03118",
+    "title": "ParABS system induces topological modifications to spatio-temporally organize its mother and daughter chromosomes in the replicating C. crescentus cell",
+    "author": [
+      {
+        "given": "Shailesh",
+        "family": "Sathe"
+      },
+      {
+        "given": "Apratim",
+        "family": "Chatterji"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          2
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/html/2610.03118v1",
+    "version": "1",
+    "type": "preprint",
+    "reading_status": "Primary model, simulation and appendix sections inspected: soft crossing-permitting polymer, effective contacts and unverified absolute time mapping; no local-distance validation here"
   }
 ]

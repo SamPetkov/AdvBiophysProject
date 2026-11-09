@@ -1,0 +1,19 @@
+test_circle_bending_refinement (test_closed_domain.ClosedEnergy.test_circle_bending_refinement) ... ok
+test_dimensions_under_length_rescaling (test_closed_domain.ClosedEnergy.test_dimensions_under_length_rescaling) ... ok
+test_reference_and_null_limits (test_closed_domain.ClosedEnergy.test_reference_and_null_limits) ... ok
+test_torque_turn_radian_conversion (test_closed_domain.ClosedEnergy.test_torque_turn_radian_conversion) ... ok
+test_independent_quadrature_and_signs (test_closed_domain.ClosedGeometry.test_independent_quadrature_and_signs) ... ok
+test_integer_ribbon_link_and_material_twist (test_closed_domain.ClosedGeometry.test_integer_ribbon_link_and_material_twist) ... ok
+test_intersection_rejected (test_closed_domain.ClosedGeometry.test_intersection_rejected) ... ok
+test_near_crossing_solid_angle (test_closed_domain.ClosedGeometry.test_near_crossing_solid_angle) ... ok
+test_planar_zero (test_closed_domain.ClosedGeometry.test_planar_zero) ... ok
+test_polygon_subdivision_invariance (test_closed_domain.ClosedGeometry.test_polygon_subdivision_invariance) ... ok
+test_rigid_motion_and_scale (test_closed_domain.ClosedGeometry.test_rigid_motion_and_scale) ... ok
+test_segment_distance_limits (test_closed_domain.ClosedGeometry.test_segment_distance_limits) ... ok
+test_shallow_crossing (test_closed_domain.ClosedGeometry.test_shallow_crossing) ... ok
+test_sweep_and_reverse (test_closed_domain.ClosedGeometry.test_sweep_and_reverse) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.321s
+
+OK

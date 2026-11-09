@@ -78,3 +78,12 @@ or chromosome observation law. [Definitions, derivation and limits](../Supercoil
 ![Closed-domain geometry and energy checks](../Supercoiling/results/closed_domain_landscape_20261109/geometry_energy_checks.png)
 
 ![Seed, mesh and proposal controls](../Supercoiling/results/closed_domain_landscape_20261109/sampling_controls.png)
+
+## Unfitted density/origin/SMC baseline contrasts
+
+These new diagnostics compare the same normalized mean Euclidean readout
+using fresh inference summaries and released author MD means. They expose
+joint ahead/wake failures, without a fitted geometry gain or a new production
+ensemble. [Hypotheses and limitations](../docs/HYPOTHESES_AND_PROCIDA_20261109.md).
+
+![Baseline contrast diagnostics](../Supercoiling/results/baseline_hypotheses_20261109/baseline_contrasts.png)
