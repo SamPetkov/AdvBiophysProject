@@ -92,7 +92,27 @@ isolated project environment, single-thread BLAS and a unique output folder;
 leave the user's other jobs untouched. No paid compute or production ensemble.
 
 The proposed four-lineage source test would request at most four CPUs,
-4 GB and ten minutes, after a short cost measurement. Confirmation of this
-new biological comparison is needed before launching it. A major GapR/rod
+4 GB and ten minutes, after a short cost measurement. The user confirmed this
+new biological comparison on 9 November 2026 ("Cofnirm"). A major GapR/rod
 extension or multi-day 3D production needs its own concrete cost/validation
 checkpoint. Failure to support any hypothesis is an acceptable result.
+
+## Confirmed execution details
+
+Record all 104 generations, including the first lineage's cost measurement;
+the pilot is not discarded. Each lineage starts in a fresh Python process.
+Use source burn-in of 340 min initially and 1 min after exact inheritance,
+4800 recorded samples per generation, and all original rate parameters.
+The kernel's unused C-random helper does not supply event draws; NumPy
+auto-seeding prevents a promised bitwise stochastic rerun. Retain raw arrays,
+the random inheritance selections, parameter encodings and byte hashes.
+
+Compare first saved frames at generations 1, 11 and 21–26; also compare
+21–23 with 24–26 for residual drift. Histograms use fixed 50-kb head-separation
+bins (last edge 2025 kb) and 10-kb projected head-position bins. Summaries use
+equal generation weight within each lineage; four lineages remain four
+simulated paths. Exploratory short-separation and origin-head fractions use
+100-kb thresholds. Preserve source strict-predecessor timing with first-frame
+fallback at zero, and distinguish inherited input from the saved frame after
+1-min burn-in. Validation accepts complete, valid, hash-verified data and
+replayable summaries; it does not require a desired effect or convergence.
