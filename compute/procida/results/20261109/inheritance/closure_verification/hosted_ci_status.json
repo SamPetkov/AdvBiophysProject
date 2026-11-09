@@ -1,0 +1,40 @@
+{
+  "checked_utc": "2026-11-09T21:17:13.161869+00:00",
+  "commit": "4ca357b35554baa9b949e57c3a25cdf9d0851bae",
+  "checks": [
+    {
+      "id": 129444892852,
+      "name": "numerical-audit",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/SamPetkov/AdvBiophysProject/actions/runs/42700866881/job/129444892852",
+      "annotation_messages": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
+        "\"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748\""
+      ]
+    },
+    {
+      "id": 129444892326,
+      "name": "author-source-baseline",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/SamPetkov/AdvBiophysProject/actions/runs/42700866881/job/129444892326",
+      "annotation_messages": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
+        "\"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748\""
+      ]
+    },
+    {
+      "id": 129444892171,
+      "name": "audit",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/SamPetkov/AdvBiophysProject/actions/runs/42700866796/job/129444892171",
+      "annotation_messages": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
+        "\"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748\""
+      ]
+    }
+  ],
+  "interpretation": "Hosted job start must be distinguished from local clean-snapshot verification; billing settings were not changed"
+}

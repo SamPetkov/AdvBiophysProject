@@ -1,0 +1,10 @@
+test_exact_receipt_roundtrip (test_baseline.BaselineTests.test_exact_receipt_roundtrip) ... ok
+test_original_rates (test_baseline.BaselineTests.test_original_rates) ... ok
+test_retained_fixture_hashes_and_identity_scope (test_baseline.BaselineTests.test_retained_fixture_hashes_and_identity_scope) ... ok
+test_upstream_files_match_git_objects (test_baseline.BaselineTests.test_upstream_files_match_git_objects) ... ok
+test_zenodo_acquisition_boundary (test_baseline.BaselineTests.test_zenodo_acquisition_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.117s
+
+OK

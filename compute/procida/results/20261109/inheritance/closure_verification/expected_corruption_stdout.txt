@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\.cache\closure_clean_20261109\compute\procida\verify_inheritance.py", line 105, in <module>
+    verify(parser.parse_args().output.resolve())
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\.cache\closure_clean_20261109\compute\procida\verify_inheritance.py", line 59, in verify
+    analyze(REFERENCE/'inheritance_results', output/'analysis')
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\.cache\closure_clean_20261109\compute\procida\analyze_inheritance.py", line 87, in analyze
+    raise ValueError('Native NPZ byte hash differs')
+ValueError: Native NPZ byte hash differs

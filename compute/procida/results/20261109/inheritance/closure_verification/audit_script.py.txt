@@ -1,0 +1,78 @@
+from datetime import datetime, timezone
+import hashlib
+import io
+import json
+from pathlib import Path, PurePosixPath
+import shutil
+import subprocess
+import sys
+import tarfile
+
+root=Path(__file__).resolve().parents[1]
+cache=root/'.cache'
+commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()
+snapshot=cache/'closure_clean_20261109'
+output=cache/'closure_clean_verification_20261109'
+negative=cache/'closure_corruption_verification_20261109'
+assert all(p.resolve().is_relative_to(cache.resolve()) and not p.exists() for p in [snapshot,output,negative])
+snapshot.mkdir()
+archive=subprocess.check_output(['git','archive','--format=tar',commit],cwd=root)
+files=0
+with tarfile.open(fileobj=io.BytesIO(archive),mode='r:') as source:
+ for item in source:
+  relative=PurePosixPath(item.name)
+  if relative.is_absolute() or '..' in relative.parts or not(item.isfile() or item.isdir()):
+   raise ValueError('Unexpected archive member: '+item.name)
+  target=(snapshot/str(relative)).resolve()
+  if not target.is_relative_to(snapshot.resolve()):raise ValueError('Archive escape')
+  if item.isdir():target.mkdir(parents=True,exist_ok=True)
+  else:
+   target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(source.extractfile(item).read());files+=1
+print('Clean source snapshot extracted:',files,'files',flush=True)
+verifier=snapshot/'compute/procida/verify_inheritance.py'
+positive=subprocess.run([sys.executable,str(verifier),'--output',str(output)],cwd=snapshot,
+                        capture_output=True,text=True,encoding='utf-8',timeout=90)
+(cache/'closure_clean_stdout.txt').write_text(positive.stdout+positive.stderr,encoding='utf-8',newline='\n')
+if positive.returncode:raise RuntimeError(positive.stderr)
+print('Clean snapshot verified.',flush=True)
+target=snapshot/'compute/procida/results/20261109/inheritance/inheritance_results/lineage_02/generation_10.npz'
+assert target.resolve().is_relative_to(snapshot.resolve())
+original=target.read_bytes()
+corrupted=original[:-1]+bytes([original[-1]^1])
+try:
+ target.write_bytes(corrupted)
+ failure=subprocess.run([sys.executable,str(verifier),'--output',str(negative)],cwd=snapshot,
+                        capture_output=True,text=True,encoding='utf-8',timeout=90)
+finally:
+ target.write_bytes(original)
+assert target.read_bytes()==original
+rejection=json.loads((negative/'verification.json').read_text())
+if failure.returncode==0 or rejection['status']!='failed' or 'Native NPZ byte hash differs' not in rejection['error']:
+ raise ValueError('Corruption did not fail at the expected integrity gate')
+print('Single-byte corruption correctly rejected; snapshot restored.',flush=True)
+destination=root/'compute/procida/results/20261109/inheritance/closure_verification'
+destination.mkdir(exist_ok=False)
+for name in ['verification.json','tests_1.txt','tests_2.txt','tests_3.txt']:
+ shutil.copyfile(output/name,destination/name)
+(destination/'clean_replay_stdout.txt').write_text(positive.stdout+positive.stderr,encoding='utf-8',newline='\n')
+shutil.copyfile(negative/'verification.json',destination/'expected_corruption_failure.json')
+(destination/'expected_corruption_stdout.txt').write_text(failure.stdout+failure.stderr,encoding='utf-8',newline='\n')
+base=['ssh','-T','-o','BatchMode=yes','-o','ConnectTimeout=12','procida']
+script='export PATH=/usr/bin:/bin\nsacct -n -P -j 68155,68156,68157,68158 --format=JobID,State,ExitCode,Elapsed\nsqueue -h -j 68155,68156,68157,68158 -o "%i %T"\n'
+remote=subprocess.run([*base,'/bin/bash','-s'],input=script.encode(),capture_output=True,timeout=30)
+if remote.returncode:raise RuntimeError('Could not confirm Procida job closure')
+(destination/'slurm_final_status.txt').write_bytes(remote.stdout)
+record=dict(status='passed_clean_snapshot_and_expected_corruption_rejection',
+            generated_utc=datetime.now(timezone.utc).isoformat(),source_commit=commit,
+            source_archive_sha256=hashlib.sha256(archive).hexdigest(),source_files=files,
+            source='Exact git archive; no .git directory, ignored caches or local HDF5 inputs copied',
+            positive_returncode=positive.returncode,
+            negative_control=dict(returncode=failure.returncode,expected_failure=True,
+               changed_file=target.relative_to(snapshot).as_posix(),changed_byte='last byte XOR 1',
+               original_sha256=hashlib.sha256(original).hexdigest(),
+               corrupted_sha256=hashlib.sha256(corrupted).hexdigest(),restored_original=True,
+               error=rejection['error']),
+            files={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in destination.iterdir()},
+            scientific_status='Confirmed bounded inheritance stage complete; no new simulation, equilibrium or GapR validation')
+(destination/'closure.json').write_text(json.dumps(record,indent=2)+'\n',encoding='utf-8',newline='\n')
+print(json.dumps(record,indent=2),flush=True)

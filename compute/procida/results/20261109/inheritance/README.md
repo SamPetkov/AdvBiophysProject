@@ -17,6 +17,9 @@ Slurm 68155: four lineages × 26 generations, 73 s, four CPUs, 4 GB requested.
 - `three_d_input_receipt.json`: verified lossless export of all four lineages
   at generations 1 and 21. HDF5 containers are regenerable ignored files;
   original NPZ values/dtypes and export code are retained. No 3D run launched.
+- `closure_verification/`: clean-snapshot replay, 25 focused tests, eight
+  regenerated 3D inputs, expected rejection of a corrupted copy and final
+  Slurm job closure. See its README for the supported one-command verifier.
 
 Mean initial circular head separation is 487.6 kb at generation 1 versus
 433.5 kb at generations 21–26. Late variation remains substantial: no

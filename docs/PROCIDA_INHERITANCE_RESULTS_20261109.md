@@ -144,6 +144,12 @@ mapping to Harju's mean Euclidean observable remain unresolved. A new long
 
 ## Reproduce
 
+**Final interruption-recovery audit:** a clean Git snapshot passed all
+25 focused tests, the complete saved-data replay and all eight 3D exports.
+A single-byte corruption in an isolated copy was rejected as expected, and
+the copy was restored. All four Slurm jobs are confirmed complete.
+[Pinned snapshot, logs and negative-control evidence](../compute/procida/results/20261109/inheritance/closure_verification/README.md).
+
 One command runs all 25 focused geometry/provenance/inheritance tests,
 replays the retained analysis exactly and regenerates all eight native 3D
 inputs with original array hashes. It needs NumPy 1.26.4 and h5py 3.12.1:

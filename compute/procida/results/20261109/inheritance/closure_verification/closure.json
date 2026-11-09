@@ -1,0 +1,34 @@
+{
+  "status": "passed_clean_snapshot_and_expected_corruption_rejection",
+  "generated_utc": "2026-11-09T21:14:01.812565+00:00",
+  "source_commit": "4ca357b35554baa9b949e57c3a25cdf9d0851bae",
+  "source_archive_sha256": "4f012c3a5549d6eace8934372e3002d9591ce7aecea155df320fabcbf86f3abb",
+  "source_files": 876,
+  "source": "Exact git archive; no .git directory, ignored caches or local HDF5 inputs copied",
+  "positive_returncode": 0,
+  "negative_control": {
+    "returncode": 1,
+    "expected_failure": true,
+    "changed_file": "compute/procida/results/20261109/inheritance/inheritance_results/lineage_02/generation_10.npz",
+    "changed_byte": "last byte XOR 1",
+    "original_sha256": "35352738f2da199f24b3ab7697ccb83d2feeca1e12865d98fe6e3bf681a91f85",
+    "corrupted_sha256": "755e23ac03c1bbef96d7f4d0e075ebe4bfc404f14a8468be3420cb0c6b268959",
+    "restored_original": true,
+    "error": "ValueError('Native NPZ byte hash differs')"
+  },
+  "files": {
+    "audit_script.py.txt": "0bfd788e81f6b10d227226cc0197203a6f9651cd5e39619a9e64c51cd4511f19",
+    "clean_replay_stdout.txt": "541b53a7723af3175b0de2378b59881fd21a3f4c761eecbcf3050c39c0e20592",
+    "expected_corruption_failure.json": "2426758d15e6bc5212764edfb0c79e5cf225bb73846ee2dbaa9ede566285b6de",
+    "expected_corruption_stdout.txt": "f8c11fb157964afd0bee26688a9cb27c3a0b17fe9cfe1f308391972b79c43419",
+    "hosted_ci_status.json": "f624d864249aec4b1bf88c6d9659cfa1b55e9157256a57851298df678208adee",
+    "README.md": "71760db24190de5398b99cf9d47951d7d07f6f43b06d7222a0e18144a146116c",
+    "slurm_final_status.txt": "8272e3c95dd05c9630bceed670af474475758d1b3ee23ecd905de6e6fe20cfa4",
+    "tests_1.txt": "db84676a17db33c7f9b790fb3f75b8165521d31e22750032c252d6af7c389161",
+    "tests_2.txt": "0585556d1c5c7adf3041a3e3480294511cb192e1c94fb77f6d9dd9ac704d5964",
+    "tests_3.txt": "a4e8fa99d5a6ac19d4a0a4ea350368cd306fc6fcf74436241955efe888a1cbc0",
+    "verification.json": "fe0b63bea43a0c4c24a3d4539133ea7f8026850a6d26b21e2cc822a3866fba63"
+  },
+  "scientific_status": "Confirmed bounded inheritance stage complete; no new simulation, equilibrium or GapR validation",
+  "audit_harness": "Archived as audit_script.py.txt; originally executed from repository .cache, not from its archival location"
+}
