@@ -1,0 +1,14 @@
+{
+  "status": "interrupted_without_completion_receipt",
+  "last_reported_completed_loop_updates": 3026,
+  "last_source_clock_min_approx": 50.45,
+  "reported_cause": null,
+  "observations": [
+    "Python/WSL run process absent on inspection",
+    "GPU idle",
+    "No Python traceback or completion receipt",
+    "Original reporter had not flushed saved frames"
+  ],
+  "correction": "Incremental one-frame HDF5 persistence, OpenMM checkpoints, separately launched hidden process and explicit liveness monitoring",
+  "scope": "Short 62-frame 3D pilot remains completed; interrupted full run is not counted as a reproduction"
+}

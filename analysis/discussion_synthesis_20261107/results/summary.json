@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-07",
+  "scope": "retrospective descriptive identity; no new biology or kinetic integration",
+  "units": "MSE in squared percentage points; RMSE and means in percentage points",
+  "local_endpoint_separation_kb": 40,
+  "near_centres_kb": [
+    30,
+    150
+  ],
+  "far_reference_kb": [
+    200,
+    300
+  ],
+  "equal_arm_weight": true,
+  "interpretation": "Symmetric target oracle is not an independent prediction. No biological errors or p-values estimated.",
+  "records": [
+    {
+      "time_min": 30,
+      "predictor": "flat",
+      "n_loci": 13,
+      "source_right_mean_pp": -0.4408709570826085,
+      "source_left_mean_pp": -2.314197901954575,
+      "asymmetry_mse": 1.5556694968015379,
+      "shared_mismatch_mse": 3.3095529639150523,
+      "total_mse": 4.86522246071659,
+      "symmetric_oracle_rmse": 1.24726480620658,
+      "model_rmse": 2.205724928615667,
+      "asymmetry_fraction_of_error": 0.3197530039710468,
+      "identity_error": 4.440892098500626e-16
+    },
+    {
+      "time_min": 30,
+      "predictor": "symmetric_target_oracle",
+      "n_loci": 13,
+      "source_right_mean_pp": -0.4408709570826085,
+      "source_left_mean_pp": -2.314197901954575,
+      "asymmetry_mse": 1.5556694968015379,
+      "shared_mismatch_mse": 0.0,
+      "total_mse": 1.5556694968015379,
+      "symmetric_oracle_rmse": 1.24726480620658,
+      "model_rmse": 1.24726480620658,
+      "asymmetry_fraction_of_error": 1.0,
+      "identity_error": 0.0
+    },
+    {
+      "time_min": 45,
+      "predictor": "flat",
+      "n_loci": 13,
+      "source_right_mean_pp": -5.718241949350295,
+      "source_left_mean_pp": -2.302368088297514,
+      "asymmetry_mse": 4.9234366983024165,
+      "shared_mismatch_mse": 21.04360037688074,
+      "total_mse": 25.967037075183164,
+      "symmetric_oracle_rmse": 2.218881857671205,
+      "model_rmse": 5.095786207758638,
+      "asymmetry_fraction_of_error": 0.18960332994663343,
+      "identity_error": 7.105427357601002e-15
+    },
+    {
+      "time_min": 45,
+      "predictor": "symmetric_target_oracle",
+      "n_loci": 13,
+      "source_right_mean_pp": -5.718241949350295,
+      "source_left_mean_pp": -2.302368088297514,
+      "asymmetry_mse": 4.9234366983024165,
+      "shared_mismatch_mse": 0.0,
+      "total_mse": 4.9234366983024165,
+      "symmetric_oracle_rmse": 2.218881857671205,
+      "model_rmse": 2.218881857671205,
+      "asymmetry_fraction_of_error": 1.0,
+      "identity_error": 0.0
+    },
+    {
+      "time_min": 45,
+      "predictor": "retained_explicit_contacts",
+      "n_loci": 13,
+      "source_right_mean_pp": -5.718241949350295,
+      "source_left_mean_pp": -2.302368088297514,
+      "asymmetry_mse": 4.9234366983024165,
+      "shared_mismatch_mse": 16.50480205873386,
+      "total_mse": 21.428238757036276,
+      "symmetric_oracle_rmse": 2.218881857671205,
+      "model_rmse": 4.629064566090678,
+      "asymmetry_fraction_of_error": 0.22976394626393334,
+      "identity_error": 0.0
+    },
+    {
+      "time_min": 60,
+      "predictor": "flat",
+      "n_loci": 13,
+      "source_right_mean_pp": -5.546246368294434,
+      "source_left_mean_pp": -2.702262032069667,
+      "asymmetry_mse": 3.0508604322723785,
+      "shared_mismatch_mse": 18.886361990660504,
+      "total_mse": 21.937222422932884,
+      "symmetric_oracle_rmse": 1.7466712433289724,
+      "model_rmse": 4.683718866769533,
+      "asymmetry_fraction_of_error": 0.13907232070925485,
+      "identity_error": 0.0
+    },
+    {
+      "time_min": 60,
+      "predictor": "symmetric_target_oracle",
+      "n_loci": 13,
+      "source_right_mean_pp": -5.546246368294434,
+      "source_left_mean_pp": -2.702262032069667,
+      "asymmetry_mse": 3.0508604322723785,
+      "shared_mismatch_mse": 0.0,
+      "total_mse": 3.050860432272378,
+      "symmetric_oracle_rmse": 1.7466712433289724,
+      "model_rmse": 1.7466712433289724,
+      "asymmetry_fraction_of_error": 1.0000000000000002,
+      "identity_error": 4.440892098500626e-16
+    },
+    {
+      "time_min": 60,
+      "predictor": "retained_explicit_contacts",
+      "n_loci": 13,
+      "source_right_mean_pp": -5.546246368294434,
+      "source_left_mean_pp": -2.702262032069667,
+      "asymmetry_mse": 3.0508604322723785,
+      "shared_mismatch_mse": 15.790126756452317,
+      "total_mse": 18.84098718872469,
+      "symmetric_oracle_rmse": 1.7466712433289724,
+      "model_rmse": 4.340620599490894,
+      "asymmetry_fraction_of_error": 0.16192678237678296,
+      "identity_error": 5.329070518200751e-15
+    }
+  ]
+}

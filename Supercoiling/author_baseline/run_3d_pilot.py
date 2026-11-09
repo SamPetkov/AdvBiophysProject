@@ -60,10 +60,35 @@ def main():
     spec.loader.exec_module(custom);polychrom.forces=custom
     sys.path.insert(0,str(source))
     from src.bacterial_species import c_crescentus
-    from src.simulations_3D.replicating_smcs_edit_springs import run_simulation
+    import src.simulations_3D.replicating_smcs_edit_springs as upstream
+    run_simulation=upstream.run_simulation
     from polychrom.hdf5_format import list_URIs,load_URI
+    # Change only persistence: the source buffers the whole trajectory, so
+    # an external interruption otherwise loses every saved configuration.
+    # Force laws, integrator, source event schedule and RNG calls are intact.
+    original_reporter=upstream.HDF5Reporter
+    def incremental_reporter(*args,**kwargs):
+        kwargs['max_data_length']=1
+        return original_reporter(*args,**kwargs)
+    upstream.HDF5Reporter=incremental_reporter
+    original_block=upstream.Simulation.do_block
+    saved_count=0
+    def checkpointed_block(sim,*args,**kwargs):
+        nonlocal saved_count
+        result=original_block(sim,*args,**kwargs)
+        saved_count+=1
+        checkpoint=sim.context.createCheckpoint()
+        temporary=out/'latest_checkpoint.bin.partial'
+        temporary.write_bytes(checkpoint);temporary.replace(out/'latest_checkpoint.bin')
+        progress=dict(schema_version=2,saved_configurations=saved_count,checkpoint_sha256=hashlib.sha256(checkpoint).hexdigest(),
+                      saved_utc=datetime.now(timezone.utc).isoformat(),source_commit=PIN,
+                      nominal_source_time_min=(2+a.save_every*(saved_count-1))/60,
+                      checkpoint_scope='OpenMM checkpoint only; Python bond-updater reconstruction is additionally required for an exact restart')
+        (out/'progress.json').write_text(json.dumps(progress,indent=2)+'\n',encoding='utf-8',newline='\n')
+        return result
+    upstream.Simulation.do_block=checkpointed_block
     # Original 1620-bead driver values; factor=1 is the unedited mechanics
-    # control. One short trajectory replaces the full 200-trajectory campaign.
+    # control. One trajectory does not replace the 200-trajectory campaign.
     bacterium=c_crescentus(1620,50.,1200.,100.,.5)
     start=time.perf_counter()
     run_simulation(str(inputs),bacterium,.6,a.steps_per_sample,1.,.5,str(out),a.save_every,
@@ -83,17 +108,18 @@ def main():
                               mean_40kb_distance_nm=float(distances.mean()),
                               min_40kb_distance_nm=float(distances.min()),max_40kb_distance_nm=float(distances.max())))
     receipt=dict(generated_utc=datetime.now(timezone.utc).isoformat(),source_commit=PIN,source_files=source_files,
-                 status='completed_short_original_3D_execution_control_not_full_Figure5',
+                 status=('completed_single_80min_source_schedule_not_full_Figure5' if a.frames==4800 else 'completed_short_original_3D_execution_control_not_full_Figure5'),
                  input_sha256=hashlib.sha256(a.input.read_bytes()).hexdigest(),frames=a.frames,
                  input_time_min_range=[float(frame_times[0]),float(frame_times[-1])],
                  source_time_convention='Original nominal 1/60-min schedule and preceding-sample lookup, including first-sample fallback; not re-timed to irregular HDF5 timestamps',
                  steps_per_sample=a.steps_per_sample,save_every=a.save_every,source_burnin_steps=500*a.steps_per_sample,
                  monomers_per_copy=1620,copies=2,kb_per_monomer=2.5,monomer_size_nm=50,
                  platform=a.platform,wall_seconds=elapsed,seed=None,
-                 limitations=['Single short realization; no production statistics or convergence claim','Original source may allow chain crossings; no explicit twist/writhe','Nominal early-time source clock retained; full-cycle timing audit remains required','No zero-time saved polymer ensemble for relative-distance validation'],
+                 limitations=['Single realization; no production statistics or convergence claim','Original source may allow chain crossings; no explicit twist/writhe','Nominal source clock retained; 80 minutes is shorter than nominal 85-minute replication time','No zero-time saved polymer ensemble for relative-distance validation','Automatic source RNG seeds; not a bitwise-replay claim'],
                  packages={n:importlib.metadata.version(n) for n in ['openmm','polychrom','numpy','h5py']},snapshots=snapshots)
+    receipt['persistence_instrumentation']='One-frame HDF5 flush and OpenMM checkpoint after each saved frame; no force or integrator change'
     dest=ROOT/'Reproduction/Figure5/results/20261109';dest.mkdir(parents=True,exist_ok=True)
-    (dest/(out.name+'_receipt.json')).write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
+    (dest/(out.name+'_receipt.json')).write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps({k:v for k,v in receipt.items() if k!='source_files'},indent=2))
 
 if __name__=='__main__':main()

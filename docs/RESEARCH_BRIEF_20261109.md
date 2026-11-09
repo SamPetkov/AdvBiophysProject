@@ -15,7 +15,7 @@ Deliver: (1) an audited figure-by-figure reproduction status; (2) a primary-pape
 - Full MaxEnt inference, complete Figures 1–3, remaining Figure 4 panels, and Figure 5's full 3D simulation remain incomplete.
 - Current force-clamp mechanics has no 3D chromosome centreline. Its axial extension is not the source chromosome-distance observable. An SMC torsional boundary is a hypothesis. A mechanistic resolution has not been established.
 - Shared Drive: https://drive.google.com/drive/folders/1AEBeHSAHb-aeHWqXAqCNbd-jL-On-dMv . Latest folder: https://drive.google.com/drive/folders/1N3RedyAVqaEvztB77pKx34H2u7tWg70m . The latter currently lists one model-control video.
-- Zotero local API is reachable. Title/metadata searches for Harju and GapR returned no items; no dedicated project collection was listed. Proposed collection: Physics / Advanced Biophysics — Harju, GapR and supercoiling. Zotero was subsequently dropped at the user’s request; use literature/supercoiling_20261109/ on GitHub instead.
+- Zotero was explicitly dropped at the user's request. Use literature/supercoiling_20261109/ on GitHub; no Zotero collection is part of this work.
 
 ## Definitions, inputs and assumptions
 

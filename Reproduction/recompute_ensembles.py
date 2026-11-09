@@ -112,7 +112,13 @@ def main():
             if member.name.endswith('.zip'):ignored_zips.append(member.name);continue
             match=re.fullmatch(r'(lin_)?config_(\d+)\.txt',parts[-1])
             if not match:continue
-            data=np.fromstring(tar.extractfile(member).read().decode('ascii'),sep=' ',dtype=np.int16).reshape(-1,3)[::4]
+            payload=tar.extractfile(member).read().decode('ascii')
+            raw=np.fromstring(payload,sep=' ',dtype=np.float64)
+            if raw.size!=1620*3 or not np.all(np.isfinite(raw)) or not np.array_equal(raw,np.rint(raw)):
+                raise ValueError(('Expected 1620 finite integer-lattice coordinates',member.name))
+            if raw.min()<np.iinfo(np.int16).min or raw.max()>np.iinfo(np.int16).max:
+                raise ValueError(('Coordinate exceeds compact storage range',member.name))
+            data=raw.reshape(-1,3)[::4].astype(np.int16)
             if data.shape!=(405,3):raise ValueError(('Configuration shape',member.name,data.shape))
             key='/'.join([parts[-2],match[2]])
             role='l' if match[1] else 'r'

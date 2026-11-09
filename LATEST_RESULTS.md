@@ -1,4 +1,25 @@
-# Latest chromosome-project extension — 29 October 2026
+# Latest chromosome-project work — 9 November 2026
+
+[Current progress](docs/PROGRESS_20261109.md) ·
+[Numerical figure gallery](Reproduction/GALLERY.md) ·
+[GapR model comparisons](docs/MODEL_COMPARISON_20261109.md) ·
+[Approved closed-domain 3D brief](docs/NEXT_3D_BRIEF_20261109.md).
+
+Fresh postprocessing of 83,000 deposited conformations reproduces local-distance
+and organisation summaries in all 18 model/time conditions. Microscopy-table,
+strand-density and Figure 4/Table S2 checks pass. One Hi-C-only contact-map
+control retains a 0.00025 discrepancy; original inference and production
+mechanistic ensembles remain unfinished.
+
+The reduced GapR candidates fail the chosen profile test or lose parameter
+identifiability; a molecular explanation is not established. The original CUDA
+3D polymer is running separately from the newly approved closed-domain
+geometry/energy benchmarks. See dated receipts for actual completion status.
+
+The broader retained test sweep reports 577 tests with one Windows symlink
+skip. Hosted CI is blocked before execution by account billing/spending status.
+
+## Historical checkpoint — 29 October 2026
 
 **[Scientific report and derivations](docs/kinetic_channels_20261029.md)** · **[Code and reproduction commands](analysis/kinetic_channels/README.md)** · **[Typeset paper source](paper/kinetic_channels.tex)**
 

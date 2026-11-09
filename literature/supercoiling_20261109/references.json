@@ -1306,5 +1306,315 @@
     "URL": "http://dx.doi.org/10.1002/pro.70604",
     "publisher": "Wiley",
     "type": "journal-article"
+  },
+  {
+    "DOI": "10.1016/j.abb.2025.110641",
+    "title": "Ureaplasma parvum SMC-ScpAB complex is capable of loop extrusion and demonstrates properties that distinguish it from Bacillus subtilis homologue",
+    "author": [
+      {
+        "given": "Natalia A.",
+        "family": "Rumyantseva",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Antonina P.",
+        "family": "Sapozhnikova",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Aizilya A.",
+        "family": "Khasanova",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ekaterina Yu",
+        "family": "Zapryagaeva",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Maria A.",
+        "family": "Kudryavtseva",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Natalia E.",
+        "family": "Morozova",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4249-9837",
+        "authenticated-orcid": false,
+        "given": "Alexey D.",
+        "family": "Vedyaykin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": "Archives of Biochemistry and Biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "volume": "774",
+    "page": "110641",
+    "URL": "http://dx.doi.org/10.1016/j.abb.2025.110641",
+    "publisher": "Elsevier BV",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.7554/elife.106752",
+    "title": "SMC complex unidirectionally translocates DNA by coupling segment capture with an asymmetric kleisin path",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5123-3993",
+        "authenticated-orcid": true,
+        "given": "Masataka",
+        "family": "Yamauchi",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02kpeqv85",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Department of Biophysics, Graduate School of Science, Kyoto University, Kitashirakawa Oiwakecho",
+            "place": [
+              "Kyoto, Japan"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "methodology",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "software",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "validation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "visualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-original-draft",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3379-0187",
+        "authenticated-orcid": true,
+        "given": "Giovanni Bruno",
+        "family": "Brandani",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02kpeqv85",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Department of Biophysics, Graduate School of Science, Kyoto University, Kitashirakawa Oiwakecho",
+            "place": [
+              "Kyoto, Japan"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0151-1123",
+        "authenticated-orcid": true,
+        "given": "Tsuyoshi",
+        "family": "Terakawa",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02kpeqv85",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Department of Biophysics, Graduate School of Science, Kyoto University, Kitashirakawa Oiwakecho",
+            "place": [
+              "Kyoto, Japan"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5385-7217",
+        "authenticated-orcid": true,
+        "given": "Shoji",
+        "family": "Takada",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02kpeqv85",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Department of Biophysics, Graduate School of Science, Kyoto University, Kitashirakawa Oiwakecho",
+            "place": [
+              "Kyoto, Japan"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "project-administration",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "supervision",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      }
+    ],
+    "container-title": "eLife",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          22
+        ]
+      ]
+    },
+    "volume": "14",
+    "URL": "http://dx.doi.org/10.7554/eLife.106752",
+    "publisher": "eLife Sciences Publications, Ltd",
+    "type": "journal-article"
   }
 ]

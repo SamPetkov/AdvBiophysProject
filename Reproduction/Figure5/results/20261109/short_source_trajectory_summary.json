@@ -1,0 +1,19 @@
+{
+  "status": "source_schedule_completed",
+  "frames": 6,
+  "nominal_time_min_range": [
+    0.03333333333333333,
+    0.8666666666666667
+  ],
+  "finite_coordinates": true,
+  "finite_recorded_energies": true,
+  "source_length_nm_per_unit": 50,
+  "source_kb_per_bead": 2.5,
+  "statistic_scope": "Spatial average within one saved conformation, not an independent biological/model ensemble",
+  "topology": "No explicit DNA material frame, twist, geometric writhe or calibrated GapR coupling",
+  "completion_marker": true,
+  "biological_scope": "Source nominal clock; even an 80-minute schedule does not establish termination of the nominal 85-minute replication cycle",
+  "input_folder": "source3d_pilot_20261109",
+  "save_every": 10,
+  "source_counter_correction": "Frame count and nominal times reconstructed from actual HDF5 groups; initial progress.json step counter is not used"
+}

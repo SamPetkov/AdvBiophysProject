@@ -126,7 +126,7 @@ def inspect(path: Path, label: str, output_dir: Path, n: int = 1620) -> dict:
     }
     output_dir.mkdir(parents=True, exist_ok=True)
     fixture_path = output_dir / (label + "_adapter_fixture.json")
-    fixture_path.write_text(json.dumps(fixture, indent=2) + "\n")
+    fixture_path.write_text(json.dumps(fixture, indent=2) + "\n", encoding="utf-8", newline="\n")
     complete = np.flatnonzero(forks[:, 0] == forks[:, 1])
     report = {
         "label": label, "filename": path.name, "sha256": source_hash,
@@ -151,7 +151,7 @@ def inspect(path: Path, label: str, output_dir: Path, n: int = 1620) -> dict:
                     "sha256": hashlib.sha256(fixture_path.read_bytes()).hexdigest(),
                     "size_bytes": fixture_path.stat().st_size},
     }
-    (output_dir / (label + "_audit.json")).write_text(json.dumps(report, indent=2) + "\n")
+    (output_dir / (label + "_audit.json")).write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n")
     return report
 
 

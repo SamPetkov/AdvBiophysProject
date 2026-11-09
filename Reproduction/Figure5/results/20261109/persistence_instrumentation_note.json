@@ -1,0 +1,6 @@
+{
+  "run": "source3d_fullcycle_persistent_20261109",
+  "launched_runner_sha256": "9fbacf049d670bda5b429c6ba87fe5d5405466a584c69a19204a7a4769e9d62d",
+  "launched_runner_snapshot": ".cache\\source3d_fullcycle_persistent_20261109.launched_runner.py",
+  "counter_bug": "During this running execution progress.json mislabels Simulation.step (saved-block integration step count) as saved_configurations. Author HDF5 groups and frame/block records are the valid count. No force/integrator change; corrected final metadata must be computed from HDF5."
+}

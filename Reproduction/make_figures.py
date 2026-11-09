@@ -19,13 +19,21 @@ COLORS=['#182733','#0072B2','#009E73','#E69F00','#D55E00','#CC79A7']
 def style():
     plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11,'axes.spines.top':False,
                          'axes.spines.right':False,'legend.frameon':False,'svg.fonttype':'none',
-                         'axes.labelcolor':'#182733','text.color':'#182733','axes.titleweight':'bold'})
+                         'axes.labelcolor':'#182733','text.color':'#182733','axes.titleweight':'bold',
+                         'svg.hashsalt':'AdvBiophys20261109'})
+
+def tidy_svg(path):
+    text=path.read_text(encoding='utf-8')
+    path.write_text('\n'.join(line.rstrip() for line in text.splitlines())+'\n',encoding='utf-8',newline='\n')
 
 def save(fig,folder,name,note):
     folder.mkdir(parents=True,exist_ok=True)
     fig.text(.5,.012,note,ha='center',va='bottom',fontsize=9,color='#58636B')
     fig.tight_layout(rect=(0,.05,1,1),pad=1.3)
-    for ext in ['png','svg']:fig.savefig(folder/(name+'.'+ext),dpi=200,facecolor='white')
+    for ext in ['png','svg']:
+        target=folder/(name+'.'+ext)
+        fig.savefig(target,dpi=200,facecolor='white',metadata={'Date':None} if ext=='svg' else None)
+        if ext=='svg':tidy_svg(target)
     plt.close(fig)
 
 def figure1():
@@ -40,7 +48,7 @@ def figure1():
     fig.subplots_adjust(right=.88);cax=fig.add_axes([.91,.2,.015,.58]);fig.colorbar(im,cax=cax,label='Mean contact indicator')
     # Avoid tight_layout squeezing the dedicated colorbar onto the data.
     fig.text(.5,.018,'Fresh deposited MaxEnt ensemble postprocessing; original energy inference was not rerun.',ha='center',fontsize=9)
-    fig.savefig(path/'contact_maps.png',dpi=200,bbox_inches='tight');fig.savefig(path/'contact_maps.svg',bbox_inches='tight');plt.close(fig)
+    fig.savefig(path/'contact_maps.png',dpi=200,bbox_inches='tight');fig.savefig(path/'contact_maps.svg',bbox_inches='tight',metadata={'Date':None});tidy_svg(path/'contact_maps.svg');plt.close(fig)
 
 def figure2():
     path=ROOT/'Reproduction/Figure2/results/20261109';data=pd.read_csv(path/'coordinate_checks.csv')

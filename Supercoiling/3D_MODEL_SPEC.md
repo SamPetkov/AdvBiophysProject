@@ -1,7 +1,8 @@
 # Three-dimensional GapR / topology model: specification and evidence gates
 
-Status: research specification, not an implemented or validated torsional
-chromosome simulation. The original 3D polymer baseline is implemented in
+Status: research specification, not a validated torsional chromosome
+simulation. The user approved [closed-domain geometry/energy controls](CLOSED_DOMAIN.md),
+which are now implemented separately. The original 3D polymer baseline is implemented in
 `author_baseline/run_3d_pilot.py`; its source forces are separate from the
 new hypotheses below. See [current model tests](../docs/MODEL_COMPARISON_20261109.md).
 

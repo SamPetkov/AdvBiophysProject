@@ -173,7 +173,39 @@ JSON slices, receipts, source manifest, scripts, and source license suffice
 for lightweight provenance and adapter tests. Acquiring the larger member
 again is optional and requires network access to Zenodo.
 
+## Original 3D CUDA continuation (9 November)
+
+The pinned 3D polymer now executes in WSL with CUDA OpenMM 8.6.1 and Polychrom
+commit `11a870cac8a3b168a2e0e11995d2e899c3ceb657`. Source `forces.py` is loaded
+in memory exactly as required by upstream; source force laws are unchanged.
+The six-configuration short control completed in 320.63 seconds. A separate
+single 4,800-frame, approximately 80-minute source schedule is being executed;
+consult [dated receipts](../../Reproduction/Figure5/results/20261109) for status.
+It is not the 200-trajectory production ensemble or explicit torsional DNA.
+
+```bash
+bash Supercoiling/author_baseline/setup_3d_environment.sh
+OPENBLAS_NUM_THREADS=1 ~/.cache/advbiophys/venv/bin/python Supercoiling/author_baseline/run.py --variant default --burnin-min 340 --duration-min 80 --output-dir .cache/baseline1d_new
+OPENBLAS_NUM_THREADS=1 ~/.cache/advbiophys/venv/bin/python Supercoiling/author_baseline/run_3d_pilot.py --input .cache/baseline1d_new/source_run_1d.h5 --output .cache/source3d_new
+```
+
+The setup script requires Linux Python 3.11/3.12, venv, git, a compiler and a
+compatible NVIDIA driver. It does not install system packages or launch a
+simulation. The environment and source pins were exercised locally; the new
+bootstrap wrapper itself has been syntax checked, not independently installed
+in a second empty environment. The full-schedule options are `--frames 4800
+--save-every 60 --allow-full-cycle`; the Windows persistent launcher is
+`start_3d_background.ps1`. Choose a new output name for every run.
+
+After an unexplained interrupted process lost its buffered output, the runner
+was instrumented to flush each saved frame and write an OpenMM checkpoint.
+The checkpoint alone is not a complete restart: the Python bond-updater state
+must also be reconstructed. The first persistent run's progress counter used
+the wrong Polychrom attribute; actual HDF5 frame groups and final diagnostics
+are authoritative. The correction is recorded explicitly in its receipt note.
+No force, integrator or RNG call was changed by persistence instrumentation.
+
 Remaining scientific work: matching author ensembles/generations and published
 conditions, event-resolved binding-episode instrumentation in a separately
-labeled modified kernel, genuine 3D polymer baseline, and the proposed
+labelled modified kernel, production 3D ensemble/convergence, and the proposed
 torsion/GapR/topoisomerase extension. None is implied by this checkpoint.

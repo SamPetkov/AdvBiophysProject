@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-11-09T10:29:02.116453+00:00",
+  "generated_utc": "2026-11-09T11:42:46.926352+00:00",
   "archive_sha256": "c7586094596764f995b9e1bc4d30e3fd8bd40266e252c2fbe6fd2ae62507b96e",
   "upstream_commit": "65451b795a580943b25b64ca4b839de5ad0ebd6e",
-  "wall_seconds": 117.44843239989132,
+  "wall_seconds": 173.77832289994694,
   "records": [
     {
       "model": "Ori_only",
