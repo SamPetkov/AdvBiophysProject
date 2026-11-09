@@ -5,7 +5,7 @@
   "source_array_convention": "Checked against pinned calc_fast_stats Julia allocation [2N,time,n] and use [:,t,j]; NPZ is [n,time,2N]",
   "prior_reference": "analysis/discussion_synthesis_20261107/RESULTS.md; same 30\u2013150 / 200\u2013300-kb bands",
   "code_sha256": {
-    "Supercoiling\\check_baseline_hypotheses.py": "b271752decbc855991af4b959147d17f86d28a76bba59bda7be46ad3baa9a17e",
-    "Supercoiling\\plot_baseline_hypotheses.py": "21295c8ac530a5794d46dabd164f74bfaddbc1fcccd5a09b4c602fe90de28d2a"
+    "Supercoiling/check_baseline_hypotheses.py": "b271752decbc855991af4b959147d17f86d28a76bba59bda7be46ad3baa9a17e",
+    "Supercoiling/plot_baseline_hypotheses.py": "21295c8ac530a5794d46dabd164f74bfaddbc1fcccd5a09b4c602fe90de28d2a"
   }
 }

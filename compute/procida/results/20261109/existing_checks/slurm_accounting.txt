@@ -1,2 +1,2 @@
-68149         COMPLETED   00:00:50          1            
-68149.batch   COMPLETED   00:00:50          1            
+68149         COMPLETED   00:00:50          1
+68149.batch   COMPLETED   00:00:50          1
