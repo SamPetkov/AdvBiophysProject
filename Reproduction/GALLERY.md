@@ -57,3 +57,14 @@ the target; see [the scientific interpretation](../docs/MODEL_COMPARISON_2026110
 
 PNG and editable SVG outputs are retained in the corresponding dated result
 folders. All inferred-model means remain distinct from direct measurements.
+
+## Closed-domain 3D geometry and energy controls
+
+This new achiral reference-rod model is separate from the source chromosome.
+Independent geometry, linking and energy checks pass; short Monte Carlo
+trajectories have not established equilibrium. There is no calibrated GapR
+or chromosome observation law. [Definitions, derivation and limits](../Supercoiling/CLOSED_DOMAIN.md).
+
+![Closed-domain geometry and energy checks](../Supercoiling/results/closed_domain_landscape_20261109/geometry_energy_checks.png)
+
+![Seed, mesh and proposal controls](../Supercoiling/results/closed_domain_landscape_20261109/sampling_controls.png)

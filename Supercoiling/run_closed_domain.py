@@ -44,10 +44,10 @@ def geometry_benchmarks():
     return dict(circle_refinement=rows,material_frame_refinement=frames,independent_quadrature=quadrature,all_passed=bool(passed))
 
 
-def sample(n,delta_lk,seed,steps,deadline):
+def sample(n,delta_lk,seed,steps,deadline,angle_bound=.05):
     p=curve(n);p/=polygon(p)[2].sum();initial=p.copy();initial_lengths=polygon(p)[2]
     # Arbitrary reference length unit: L=1, L/A=10, C/A=2. Not fitted DNA.
-    A=.1;C=.2;L=initial_lengths.sum();radius=.0015;angle_bound=.05
+    A=.1;C=.2;L=initial_lengths.sum();radius=.0015
     if minimum_clearance(p)<=2*radius:raise ValueError('Initial geometry violates clearance')
     def energy(q,wr):
         return bending_energy_kbt(q,A)+(0. if delta_lk is None else twist_energy_kbt(L,C,delta_lk,wr))
@@ -59,6 +59,7 @@ def sample(n,delta_lk,seed,steps,deadline):
     completed=0
     for step in range(1,steps+1):
         if step%25==0 and time.perf_counter()>deadline:break
+        completed=step
         i,j=sorted(rng.choice(n,2,replace=False))
         if j-i<2:continue
         q=crankshaft_proposal(p,int(i),int(j),rng.uniform(-angle_bound,angle_bound),radius)
@@ -67,7 +68,6 @@ def sample(n,delta_lk,seed,steps,deadline):
             trial_wr=writhe(q,check_clearance=False);trial_e=energy(q,trial_wr)
             if np.log(rng.random())<min(0.,e-trial_e):
                 p=q;wr=trial_wr;e=trial_e;accepted+=1
-        completed=step
         if step%50==0:record(step)
     if rows[-1]['step']!=completed:record(completed)
     bond_error=float(np.max(abs(polygon(p)[2]-initial_lengths)))
@@ -86,9 +86,10 @@ def write_json(path,value):path.write_text(json.dumps(value,indent=2)+'\n',encod
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--sample',action='store_true')
     parser.add_argument('--steps',type=int,default=2000);parser.add_argument('--max-seconds',type=float,default=600)
+    parser.add_argument('--proposal-angle',type=float,default=.05)
     parser.add_argument('--output',type=Path,default=ROOT/'results/closed_domain_20261109')
     args=parser.parse_args()
-    if not 1<=args.steps<=10000 or not 1<=args.max_seconds<=600:raise ValueError('Initial benchmark cap exceeded')
+    if not 1<=args.steps<=10000 or not 1<=args.max_seconds<=600 or not 0<args.proposal_angle<=.5:raise ValueError('Initial benchmark cap exceeded')
     args.output.mkdir(parents=True,exist_ok=True);start=time.perf_counter()
     record=dict(started_utc=datetime.now(timezone.utc).isoformat(),status='geometry_energy_control_not_calibrated_DNA',
                 source_sha256={f:hashlib.sha256((ROOT/f).read_bytes()).hexdigest() for f in ['closed_domain.py','run_closed_domain.py']},
@@ -104,7 +105,7 @@ def main():
             for delta_lk in [-2,0,2,None]:
                 for seed in [17,37]:
                     if time.perf_counter()>deadline:break
-                    r=sample(n,delta_lk,seed,args.steps,deadline);name=f'n{n}_link{delta_lk}_seed{seed}'
+                    r=sample(n,delta_lk,seed,args.steps,deadline,args.proposal_angle);name=f'n{n}_link{delta_lk}_seed{seed}'
                     arrays[name+'_initial']=r.pop('initial');arrays[name+'_final']=r.pop('final')
                     trace.extend(dict(case=name,**row) for row in r.pop('rows'))
                     record['sample_runs'].append(r);record['wall_seconds']=time.perf_counter()-start

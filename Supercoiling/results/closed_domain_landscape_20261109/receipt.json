@@ -1,0 +1,102 @@
+{
+  "scope": "Prescribed smooth family with fixed total contour; variational upper bounds, not global minima, sampled equilibria or GapR predictions",
+  "reference": "Achiral rod with L=1, Lk0=0, A/L=0.1, C/L=0.2",
+  "shape": "r(t)=((1+a*cos(2t))*cos(t),(1+a*cos(2t))*sin(t),h*a*sin(2t)), then rescaled to polygon length 1",
+  "amplitudes": [
+    0,
+    0.6
+  ],
+  "handedness": [
+    -1,
+    1
+  ],
+  "mesh_vertices": [
+    64,
+    128,
+    256
+  ],
+  "summaries": [
+    {
+      "vertices": 64,
+      "delta_lk": -2,
+      "best_family_writhe": -0.7076638989315978,
+      "best_amplitude": 0.6,
+      "best_family_energy_kbt": 14.692311118641406,
+      "circle_energy_kbt": 17.76370299681109,
+      "energy_difference_kbt": -3.0713918781696847
+    },
+    {
+      "vertices": 64,
+      "delta_lk": 0,
+      "best_family_writhe": 0.0,
+      "best_amplitude": 0.0,
+      "best_family_energy_kbt": 1.9723359550681174,
+      "circle_energy_kbt": 1.9723359550681174,
+      "energy_difference_kbt": 0.0
+    },
+    {
+      "vertices": 64,
+      "delta_lk": 2,
+      "best_family_writhe": 0.7076638989315978,
+      "best_amplitude": 0.6,
+      "best_family_energy_kbt": 14.692311118641406,
+      "circle_energy_kbt": 17.76370299681109,
+      "energy_difference_kbt": -3.0713918781696847
+    },
+    {
+      "vertices": 128,
+      "delta_lk": -2,
+      "best_family_writhe": -0.7117600549653795,
+      "best_amplitude": 0.6,
+      "best_family_energy_kbt": 14.706665054815517,
+      "circle_energy_kbt": 17.764891595188402,
+      "energy_difference_kbt": -3.0582265403728854
+    },
+    {
+      "vertices": 128,
+      "delta_lk": 0,
+      "best_family_writhe": 0.0,
+      "best_amplitude": 0.0,
+      "best_family_energy_kbt": 1.973524553445428,
+      "circle_energy_kbt": 1.973524553445428,
+      "energy_difference_kbt": 0.0
+    },
+    {
+      "vertices": 128,
+      "delta_lk": 2,
+      "best_family_writhe": 0.7117600549653795,
+      "best_amplitude": 0.6,
+      "best_family_energy_kbt": 14.706665054815517,
+      "circle_energy_kbt": 17.764891595188402,
+      "energy_difference_kbt": -3.0582265403728854
+    },
+    {
+      "vertices": 256,
+      "delta_lk": -2,
+      "best_family_writhe": -0.7127863496098225,
+      "best_amplitude": 0.6,
+      "best_family_energy_kbt": 14.710332811723614,
+      "circle_energy_kbt": 17.765188834298634,
+      "energy_difference_kbt": -3.05485602257502
+    },
+    {
+      "vertices": 256,
+      "delta_lk": 0,
+      "best_family_writhe": 0.0,
+      "best_amplitude": 0.0,
+      "best_family_energy_kbt": 1.9738217925556598,
+      "circle_energy_kbt": 1.9738217925556598,
+      "energy_difference_kbt": 0.0
+    },
+    {
+      "vertices": 256,
+      "delta_lk": 2,
+      "best_family_writhe": 0.7127863496098225,
+      "best_amplitude": 0.6,
+      "best_family_energy_kbt": 14.710332811723614,
+      "circle_energy_kbt": 17.765188834298634,
+      "energy_difference_kbt": -3.05485602257502
+    }
+  ],
+  "interpretation": "A lower-energy trial shape demonstrates an allowed energetic route; it is not an equilibrium or stability proof."
+}

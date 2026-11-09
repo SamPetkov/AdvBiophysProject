@@ -30,15 +30,18 @@ def frames_from_hdf5(folder):
 def draw(ax,frame,time_min):
     ax.clear();pos=frame['pos']*.05;n=1620;left,right=frame['fork'].astype(int)
     # plot axes are x,y,z in micrometres; copy-2 inactive beads are omitted.
-    ax.plot(*pos[:n].T,color='#8b949b',lw=.65,alpha=.6)
+    ax.plot(*np.vstack([pos[:n],pos[0]]).T,color='#8b949b',lw=.65,alpha=.6)
     for lo,hi in [(0,left),(right+1,n)]:
         if hi>lo:
             ax.plot(*pos[lo:hi].T,color='#0072B2',lw=1)
             ax.plot(*pos[n+lo:n+hi].T,color='#D55E00',lw=1)
+    ax.plot(*pos[[n-1,0]].T,color='#0072B2',lw=1)
+    ax.plot(*pos[[2*n-1,n]].T,color='#D55E00',lw=1)
     for a,b in frame['SMCs']:
         ax.plot(*pos[[a,b]].T,color='#009E73',lw=.35,alpha=.4)
     ax.scatter(*pos[[0,n]].T,color=['#0072B2','#D55E00'],s=22)
     ax.set(xlim=(-.5,.5),ylim=(-.5,.5),zlim=(-1.9,1.9),xlabel='x (µm)',ylabel='y (µm)',zlabel='z (µm)',title=f'Source clock: {time_min:.2f} min')
+    ax.set_xticks([-.4,.4]);ax.set_yticks([-.4,.4]);ax.set_zticks([-1,0,1]);ax.tick_params(labelsize=8,pad=0)
     ax.set_box_aspect((1,1,3.8));ax.view_init(elev=12,azim=45);ax.grid(False)
 
 def main():
@@ -68,7 +71,7 @@ def main():
     if not selected:selected=list(dict.fromkeys([0,len(frames)-1]))
     fig=plt.figure(figsize=(4*len(selected),6))
     for j,i in enumerate(selected):draw(fig.add_subplot(1,len(selected),j+1,projection='3d'),frames[i],times[i])
-    fig.text(.5,.03,'Actual coarse-grained polymer configurations; one realization. Grey: parental region; blue/orange: replicated copies; green: SMC contacts.',ha='center',fontsize=10)
+    fig.text(.5,.03,'Actual coarse-grained polymer configurations; one realization.\nGrey: parental region; blue/orange: replicated copies; green: SMC contacts.',ha='center',fontsize=10)
     fig.savefig(out/(label+'_snapshots.png'),dpi=180,bbox_inches='tight');plt.close(fig)
     if a.movie:
         executable=shutil.which('ffmpeg')

@@ -92,3 +92,50 @@ invariance, reversible sweep screening and torque derivatives. The second
 retains numerical receipts, seed-labelled traces and actual configurations.
 Neither validates chromosome compaction or a GapR mechanism. There is no
 protein binding, SMC, fork, confinement or topoisomerase in this model.
+
+## Executed controls and observed limits
+
+Fourteen focused tests pass. Independent direct quadrature agrees with the
+solid-angle result within the declared `1e-10` tolerance. Circle bending and
+the nonplanar material-frame residual show approximately second-order mesh
+convergence. The nonplanar `Lk-Tw-Wr` residual is about `1.2e-4` turns at
+512 vertices; it is not silently rounded to zero.
+
+Both 16-case, 2,000-move campaigns completed: proposal bounds 0.05 and 0.25
+rad took 131.02 and 147.31 seconds respectively. Maximum absolute bond-length
+drift was below `2e-15` in the reference L=1 unit. An additional crowded-curve
+audit checked 45 proposals: 13 accepted and 32 rejected. Forward/reverse
+screening agreed in every case, and accepted sweeps passed an independent
+33-angle rotation check. This supplements the conservative bound with
+numerical evidence; it is not a floating-point topology proof.
+
+The short runs **fail an equilibrium/convergence claim**. At 96 vertices and
+DeltaLk=-2, the 0.05-rad runs end near zero writhe, whereas the 0.25-rad runs
+end at -1.86 and -1.52 turns. Both meshes, both seeds and both proposal bounds
+are retained. Move counts cannot be compared as equal physical time.
+
+The prescribed, fixed-contour deformation family supplies an independent
+energy check: mirrored curves have opposite writhe and equal bending cost;
+opposite linking selects opposite handedness. Lower-energy trial states
+exist for ±2 turns in this chosen model. These are variational upper bounds,
+not global minima or a buckling threshold. The nicked comparator has no twist
+penalty and retains its lowest tested energy at the ring.
+
+The homogeneous energy has an exact reference degeneracy: increasing both
+DeltaLk and the natural linking shift by the same amount leaves the energy
+of **every** centreline unchanged. Shape data alone cannot identify those
+two contributions in this model. The identity is not an empirical statement
+that GapR changes linking.
+
+```bash
+python Supercoiling/closed_domain_landscape.py
+python Supercoiling/run_closed_domain.py --sample --steps 2000 --proposal-angle .25 --output Supercoiling/results/closed_domain_angle025_20261109
+python Supercoiling/audit_closed_sweeps.py
+python Supercoiling/make_closed_domain_figures.py
+```
+
+![Geometry and energy checks](results/closed_domain_landscape_20261109/geometry_energy_checks.png)
+
+![Finite-sampling controls](results/closed_domain_landscape_20261109/sampling_controls.png)
+
+![Actual preliminary rod configurations](results/closed_domain_landscape_20261109/last_configurations.png)
