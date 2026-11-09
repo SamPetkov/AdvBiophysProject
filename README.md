@@ -1,5 +1,11 @@
 # AdvBiophysProject
 
+**9 November continuation:** [latest verified progress](docs/PROGRESS_20261109.md),
+[GitHub reading collection](literature/supercoiling_20261109/README.md), and
+[83,000-conformation reproduction receipt](Reproduction/results/20261109/raw_ensembles/receipt.json).
+The actual 3D baseline has started; full figure reproduction and a validated
+GapR mechanism remain active work, with incomplete stages explicitly tracked.
+
 Research on the replicating *Caulobacter crescentus* chromosome, based on Harju et al. and its supplementary material. This is the chromosome-biophysics project, not the separate structural-arch/FEM project.
 
 ## Active work — 8 November 2026

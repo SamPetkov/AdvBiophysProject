@@ -31,3 +31,15 @@ presentation/slides.pdf
 Thumbs.db
 .vscode/
 .idea/
+
+# Local source checkouts and research downloads
+.cache/
+*.h5
+*.hdf5
+*.pyd
+*.so
+*.c
+*.cpp
+
+# Cython compilation cache
+.build/

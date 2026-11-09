@@ -1,0 +1,98 @@
+{
+  "started_utc": "2026-11-09T10:17:01.261563+00:00",
+  "git_head": "19d4e43cb766d7273a42a4aedfd56f0612d4f15c",
+  "python": "3.11.15 (main, Jun 23 2026, 15:20:37) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "h5py": "3.12.1"
+  },
+  "source_level": "Retained inferred-model exports and pinned source fixtures; not fresh MaxEnt inference",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "Supercoiling",
+        "-p",
+        "test*.py",
+        "-q"
+      ],
+      "returncode": 0,
+      "wall_seconds": 3.139640900073573,
+      "log": "check_1.txt"
+    },
+    {
+      "command": [
+        "python",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "Supercoiling/author_baseline",
+        "-p",
+        "test*.py",
+        "-q"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.4042414000723511,
+      "log": "check_2.txt"
+    },
+    {
+      "command": [
+        "python",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/reproduction_bridge_tests",
+        "-p",
+        "test*.py",
+        "-q"
+      ],
+      "returncode": 0,
+      "wall_seconds": 2.228919499902986,
+      "log": "check_3.txt"
+    },
+    {
+      "command": [
+        "python",
+        "Reproduction/Figure4C/run.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 1.262550299987197,
+      "log": "check_4.txt"
+    },
+    {
+      "command": [
+        "python",
+        "Reproduction/Figure4D/run.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.7730519999749959,
+      "log": "check_5.txt"
+    },
+    {
+      "command": [
+        "python",
+        "Reproduction/SupplementaryTableS2/run.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 1.316977999988012,
+      "log": "check_6.txt"
+    }
+  ],
+  "all_passed": true
+}

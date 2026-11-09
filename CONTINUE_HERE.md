@@ -1,5 +1,14 @@
 # Harju project — continue here, not from chat memory
 
+**New checkpoint — 9 November 2026:** read
+[PROGRESS_20261109.md](docs/PROGRESS_20261109.md) first. The complete deposited
+MaxEnt archive is now checksum-verified; 83,000 conformations across 18
+conditions were freshly postprocessed with source-summary agreement. All
+115 focused tests pass. A short actual CUDA 3D baseline completed and one
+full-cycle realization is in progress. The GitHub literature folder replaces
+Zotero at the user's request. The 8 November material below is retained
+history; its missing-data status is superseded where the new report says so.
+
 **Checkpoint:** 8 November 2026. Canonical project:
 [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
 branch `main`. Inspect the latest GitHub head before changing anything.

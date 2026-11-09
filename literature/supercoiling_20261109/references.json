@@ -1,0 +1,1310 @@
+[
+  {
+    "DOI": "10.1101/2025.04.03.647011",
+    "title": "Learning the dynamic organization of a replicating bacterial chromosome from time-course Hi-C data",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9696-5453",
+        "authenticated-orcid": false,
+        "given": "Janni",
+        "family": "Harju",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Physics and Astronomy, Vrije Universiteit Amsterdam, 1081 HV Amsterdam, The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7986-4527",
+        "authenticated-orcid": false,
+        "given": "Joris J.B.",
+        "family": "Messelink",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Arnold Sommerfeld Center for Theoretical Physics and Center for NanoScience, Department of Physics, Ludwig-Maximilian-University Munich, Theresienstr. 37, D-80333 Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lucas",
+        "family": "Tröger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Arnold Sommerfeld Center for Theoretical Physics and Center for NanoScience, Department of Physics, Ludwig-Maximilian-University Munich, Theresienstr. 37, D-80333 Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Grzegorz",
+        "family": "Gradziuk",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Arnold Sommerfeld Center for Theoretical Physics and Center for NanoScience, Department of Physics, Ludwig-Maximilian-University Munich, Theresienstr. 37, D-80333 Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Imesha",
+        "family": "Rathnayaka",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Junior research group Prokaryotic Cell Biology, Department Microbial Interactions, Institute of Microbiology, Friedrich-Schiller-Universität, Jena, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maria",
+        "family": "Billini",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Biology, University of Marburg, 35043 Marburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1303-1442",
+        "authenticated-orcid": false,
+        "given": "Martin",
+        "family": "Thanbichler",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Biology, University of Marburg, 35043 Marburg, Germany"
+          },
+          {
+            "name": "Max Planck Fellow Group Bacterial Cell Biology, Max Planck Institute for Terrestrial Microbiology, 35043 Marburg, Germany"
+          },
+          {
+            "name": "Center for Synthetic Microbiology (SYNMIKRO), 35043 Marburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8297-2481",
+        "authenticated-orcid": false,
+        "given": "Muriel C.F.",
+        "family": "van Teeseling",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Junior research group Prokaryotic Cell Biology, Department Microbial Interactions, Institute of Microbiology, Friedrich-Schiller-Universität, Jena, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7283-3704",
+        "authenticated-orcid": false,
+        "given": "Chase P.",
+        "family": "Broedersz",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Physics and Astronomy, Vrije Universiteit Amsterdam, 1081 HV Amsterdam, The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          8
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.1101/2025.04.03.647011",
+    "publisher": "openRxiv",
+    "type": "posted-content"
+  },
+  {
+    "DOI": "10.1093/nar/gkag729",
+    "title": "GapR stiffens AT-rich and overtwisted DNA leading to differential effects on transcription based on gene context",
+    "author": [
+      {
+        "given": "Xinjue",
+        "family": "Wei",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Northwestern University, Department of Physics and Astronomy , Evanston, IL 60208 ,",
+            "place": [
+              "United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lucy M",
+        "family": "Kwiatkowski",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Washington, Department of Microbiology , Seattle, WA 98195 ,",
+            "place": [
+              "United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0426-5789",
+        "authenticated-orcid": false,
+        "given": "Ryo",
+        "family": "Kawamura",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Northwestern University, Department of Molecular Biosciences , Evanston, IL 60208 ,",
+            "place": [
+              "United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4151-9530",
+        "authenticated-orcid": false,
+        "given": "John F",
+        "family": "Marko",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Northwestern University, Department of Physics and Astronomy , Evanston, IL 60208 ,",
+            "place": [
+              "United States"
+            ]
+          },
+          {
+            "name": "Northwestern University, Department of Molecular Biosciences , Evanston, IL 60208 ,",
+            "place": [
+              "United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6720-2323",
+        "authenticated-orcid": false,
+        "given": "Monica S",
+        "family": "Guo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Washington, Department of Microbiology , Seattle, WA 98195 ,",
+            "place": [
+              "United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Nucleic Acids Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          17
+        ]
+      ]
+    },
+    "volume": "54",
+    "issue": "14",
+    "URL": "http://dx.doi.org/10.1093/nar/gkag729",
+    "publisher": "Oxford University Press (OUP)",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1016/j.cell.2018.08.029",
+    "title": "A Bacterial Chromosome Structuring Protein Binds Overtwisted DNA to Stimulate Type II Topoisomerases and Enable DNA Replication",
+    "author": [
+      {
+        "given": "Monica S.",
+        "family": "Guo",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Diane L.",
+        "family": "Haakonsen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wenjie",
+        "family": "Zeng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maria A.",
+        "family": "Schumacher",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael T.",
+        "family": "Laub",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          10
+        ]
+      ]
+    },
+    "volume": "175",
+    "issue": "2",
+    "page": "583-597.e23",
+    "URL": "http://dx.doi.org/10.1016/j.cell.2018.08.029",
+    "publisher": "Elsevier BV",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.15252/embj.201695513",
+    "title": "Replication fork passage drives asymmetric dynamics of a critical nucleoid‐associated protein in Caulobacter",
+    "author": [
+      {
+        "given": "Rodrigo",
+        "family": "Arias‐Cartin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Genevieve S",
+        "family": "Dobihal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Manuel",
+        "family": "Campos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ivan V",
+        "family": "Surovtsev",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bradley",
+        "family": "Parry",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0980-5334",
+        "authenticated-orcid": false,
+        "given": "Christine",
+        "family": "Jacobs‐Wagner",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "The EMBO Journal"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          12,
+          23
+        ]
+      ]
+    },
+    "volume": "36",
+    "issue": "3",
+    "page": "301-318",
+    "URL": "https://doi.org/10.15252/embj.201695513",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1128/mbio.00448-20",
+    "title": "The Nucleoid-Associated Protein GapR Uses Conserved Structural Elements To Oligomerize and Bind DNA",
+    "author": [
+      {
+        "given": "Rogério F.",
+        "family": "Lourenço",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Developmental Biology, Stanford University School of Medicine, Stanford, California, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Saumya",
+        "family": "Saurabh",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Developmental Biology, Stanford University School of Medicine, Stanford, California, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jonathan",
+        "family": "Herrmann",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Structural Biology, Stanford University School of Medicine, Stanford, California, USA"
+          },
+          {
+            "name": "Bioscience Division, SLAC National Accelerator Laboratory, Menlo Park, California, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Soichi",
+        "family": "Wakatsuki",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Structural Biology, Stanford University School of Medicine, Stanford, California, USA"
+          },
+          {
+            "name": "Bioscience Division, SLAC National Accelerator Laboratory, Menlo Park, California, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lucy",
+        "family": "Shapiro",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Developmental Biology, Stanford University School of Medicine, Stanford, California, USA"
+          },
+          {
+            "name": "Chan Zuckerberg Biohub, San Francisco, California, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "mBio"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          6,
+          30
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "URL": "https://doi.org/10.1128/mbio.00448-20",
+    "publisher": "American Society for Microbiology",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1103/physreve.76.021926",
+    "title": "Torque and dynamics of linking number relaxation in stretched supercoiled DNA",
+    "author": [
+      {
+        "given": "John F.",
+        "family": "Marko",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Physical Review E",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          8,
+          29
+        ]
+      ]
+    },
+    "volume": "76",
+    "issue": "2",
+    "URL": "http://dx.doi.org/10.1103/PhysRevE.76.021926",
+    "publisher": "American Physical Society (APS)",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1093/pnasnexus/pgac268",
+    "title": "DNA fluctuations reveal the size and dynamics of topological domains",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-2900-8087",
+        "authenticated-orcid": false,
+        "given": "Willem",
+        "family": "Vanderlinden",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Physics and Center for NanoScience (CeNS), LMU Munich , Amalienstrasse 54, 80799 Munich , Germany"
+          },
+          {
+            "name": "Department of Physics and Debye Institute for Nanomaterials Science, Utrecht University , Princetonplein 1, 3584 CC Utrecht , The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3568-0272",
+        "authenticated-orcid": false,
+        "given": "Enrico",
+        "family": "Skoruppa",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Soft Matter and Biophysics, Department of Physics and Astronomy, KU Leuven , Celestijnenlaan 200D, 3001 Leuven , Belgium"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Pauline J",
+        "family": "Kolbeck",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Physics and Center for NanoScience (CeNS), LMU Munich , Amalienstrasse 54, 80799 Munich , Germany"
+          },
+          {
+            "name": "Department of Physics and Debye Institute for Nanomaterials Science, Utrecht University , Princetonplein 1, 3584 CC Utrecht , The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8266-1096",
+        "authenticated-orcid": false,
+        "given": "Enrico",
+        "family": "Carlon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Soft Matter and Biophysics, Department of Physics and Astronomy, KU Leuven , Celestijnenlaan 200D, 3001 Leuven , Belgium"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3613-7896",
+        "authenticated-orcid": false,
+        "given": "Jan",
+        "family": "Lipfert",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Physics and Center for NanoScience (CeNS), LMU Munich , Amalienstrasse 54, 80799 Munich , Germany"
+          },
+          {
+            "name": "Department of Physics and Debye Institute for Nanomaterials Science, Utrecht University , Princetonplein 1, 3584 CC Utrecht , The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": "PNAS Nexus",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          11,
+          1
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "5",
+    "URL": "http://dx.doi.org/10.1093/pnasnexus/pgac268",
+    "publisher": "Oxford University Press (OUP)",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1038/s41467-024-49039-w",
+    "title": "Loop-extruders alter bacterial chromosome topology to direct entropic forces for segregation",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9696-5453",
+        "authenticated-orcid": false,
+        "given": "Janni",
+        "family": "Harju",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Muriel C. F.",
+        "family": "van Teeseling",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7283-3704",
+        "authenticated-orcid": false,
+        "given": "Chase P.",
+        "family": "Broedersz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          30
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "1",
+    "URL": "http://dx.doi.org/10.1038/s41467-024-49039-w",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1038/s41467-025-62596-y",
+    "title": "Replisomes restrict SMC translocation in vivo",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-1212-4134",
+        "authenticated-orcid": false,
+        "given": "Qin",
+        "family": "Liao",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5496-0638",
+        "authenticated-orcid": false,
+        "given": "Hugo B.",
+        "family": "Brandão",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhongqing",
+        "family": "Ren",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6458-180X",
+        "authenticated-orcid": false,
+        "given": "Xindan",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          4
+        ]
+      ]
+    },
+    "volume": "16",
+    "issue": "1",
+    "URL": "http://dx.doi.org/10.1038/s41467-025-62596-y",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1038/s41598-025-86946-4",
+    "title": "SMC translocation is unaffected by an excess of nucleoid associated proteins in vivo",
+    "author": [
+      {
+        "given": "Zhongqing",
+        "family": "Ren",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lindsey E.",
+        "family": "Way",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xindan",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          19
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "1",
+    "URL": "http://dx.doi.org/10.1038/s41598-025-86946-4",
+    "publisher": "Springer Science and Business Media LLC",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1126/sciadv.adt1832",
+    "title": "All eukaryotic SMC proteins induce a twist of −0.6 at each DNA loop extrusion step",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-0901-3433",
+        "authenticated-orcid": true,
+        "given": "Richard",
+        "family": "Janissen",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Bionanoscience, Kavli Institute of Nanoscience Delft, Delft University of Technology, Delft, 2629HZ, Netherlands."
+          },
+          {
+            "name": "BITZ Transformation Lab, Deggendorf Institute of Technology, Oberschneiding, 94363, Germany."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5602-1164",
+        "authenticated-orcid": true,
+        "given": "Roman",
+        "family": "Barth",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Bionanoscience, Kavli Institute of Nanoscience Delft, Delft University of Technology, Delft, 2629HZ, Netherlands."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4945-6415",
+        "authenticated-orcid": true,
+        "given": "Iain F.",
+        "family": "Davidson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Research Institute of Molecular Pathology, Vienna BioCenter, Vienna, 1030, Austria."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2820-3195",
+        "authenticated-orcid": true,
+        "given": "Jan-Michael",
+        "family": "Peters",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Research Institute of Molecular Pathology, Vienna BioCenter, Vienna, 1030, Austria."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6273-071X",
+        "authenticated-orcid": true,
+        "given": "Cees",
+        "family": "Dekker",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Bionanoscience, Kavli Institute of Nanoscience Delft, Delft University of Technology, Delft, 2629HZ, Netherlands."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Science Advances"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          13
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "50",
+    "URL": "https://doi.org/10.1126/sciadv.adt1832",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1016/j.celrep.2025.115856",
+    "title": "Cohesin supercoils DNA during loop extrusion",
+    "author": [
+      {
+        "given": "Iain F.",
+        "family": "Davidson",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roman",
+        "family": "Barth",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kota",
+        "family": "Nagasaka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wen",
+        "family": "Tang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gordana",
+        "family": "Wutz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sabrina",
+        "family": "Horn",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Richard",
+        "family": "Janissen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roman R.",
+        "family": "Stocsits",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emilia",
+        "family": "Chlosta",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Benedikt W.",
+        "family": "Bauer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cees",
+        "family": "Dekker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2820-3195",
+        "authenticated-orcid": false,
+        "given": "Jan-Michael",
+        "family": "Peters",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Cell Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6
+        ]
+      ]
+    },
+    "volume": "44",
+    "issue": "6",
+    "page": "115856",
+    "URL": "http://dx.doi.org/10.1016/j.celrep.2025.115856",
+    "publisher": "Elsevier BV",
+    "type": "journal-article"
+  },
+  {
+    "DOI": "10.1002/pro.70604",
+    "title": "Chromosome segregation in a minimal bacterial cell driven by\n                    <scp>SMC</scp>\n                    protein complexes",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0001-3647-0798",
+        "authenticated-orcid": false,
+        "given": "Andrew K.",
+        "family": "Maytin",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Physics University of Illinois at Urbana Champaign  Urbana Illinois USA"
+          },
+          {
+            "name": "Science and Technology Center for Quantitative Cell Biology University of Illinois at Urbana Champaign  Urbana Illinois USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Benjamin R.",
+        "family": "Gilbert",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Science and Technology Center for Quantitative Cell Biology University of Illinois at Urbana Champaign  Urbana Illinois USA"
+          },
+          {
+            "name": "Department of Chemistry University of Illinois at Urbana Champaign  Urbana Illinois USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zaida",
+        "family": "Luthey‐Schulten",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Physics University of Illinois at Urbana Champaign  Urbana Illinois USA"
+          },
+          {
+            "name": "Science and Technology Center for Quantitative Cell Biology University of Illinois at Urbana Champaign  Urbana Illinois USA"
+          },
+          {
+            "name": "Department of Chemistry University of Illinois at Urbana Champaign  Urbana Illinois USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Protein Science",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          5
+        ]
+      ]
+    },
+    "volume": "35",
+    "issue": "6",
+    "URL": "http://dx.doi.org/10.1002/pro.70604",
+    "publisher": "Wiley",
+    "type": "journal-article"
+  }
+]

@@ -1,0 +1,46 @@
+# GapR, replication and loop extrusion: working literature folder
+
+This folder is the GitHub reading collection. Zotero was explicitly dropped
+at the user's request. `references.json` contains DOI-resolved bibliographic
+metadata; full-text downloads remain in the ignored `.cache/papers/`.
+
+## Evidence matrix and reading priorities
+
+| Source | System and evidence | Constraint on our model | Boundary of the evidence |
+|---|---|---|---|
+| [Harju et al., v1/v2](https://doi.org/10.1101/2025.04.03.647011) | Caulobacter time-course Hi-C, microscopy, inferred polymer ensembles | Compare the source mean Euclidean distance at 40-kb separation with identical normalisation | Inferred distances are not direct measurements of DNA twist or writhe. API verifies v1: 8 Apr 2025; v2: 5 May 2026. Full-text version reconciliation remains pending |
+| [Wei et al., 2026](https://doi.org/10.1093/nar/gkag729) | Magnetic tweezers and biolayer interferometry; full JATS text read | Separate preferred twist, stiffness, contour length, sequence preference and catalytic effects. Reserve another force or postbuckling slope for validation | Apparent concentration response is not occupancy. Tether extension is not chromosome distance. Table S1 has not been retrieved; the downloaded HTML challenge is not data |
+| [Guo et al., 2018](https://doi.org/10.1016/j.cell.2018.08.029) | Caulobacter GapR structure and topoisomerase assays; retained primary-source audit | Motivates overtwist recognition and a separately controlled catalytic route | In-vitro band-fraction slopes do not identify a cellular first-order rate. Current full-text retrieval failed; retain the previous evidence ledger rather than inventing new readings |
+| [Arias-Cartin et al.](https://doi.org/10.15252/embj.201695513) | Caulobacter GapR and replication-associated redistribution; retained source audit | Finite protein pool, fork eviction and rebinding are alternatives to a prescribed enrichment profile | Protein localisation does not provide a geometry constitutive law; requires renewed full-text reading |
+| [Lourenco et al.](https://doi.org/10.1128/mBio.00448-20) | GapR bridging assays; retained source audit | Keep crosslinking as a conditional comparator with assay-specific support | Do not assume a universal in-vivo crosslink stiffness or reconcile conflicting assays by assertion |
+| [Marko, 2007](https://doi.org/10.1103/PhysRevE.76.021926) | Stretched supercoiled DNA theory | Common-tangent mechanics, force/linking conventions and relaxation controls | A force-clamped tether is a different ensemble from confined, branched replicated DNA |
+| [Vanderlinden et al.](https://doi.org/10.1093/pnasnexus/pgac268) | DNA fluctuations and topological domains | Domain permeability and domain lifetime should be explicit test parameters | Does not establish that bacterial SMC is a perfect torsional insulator |
+| [Harju et al., 2024](https://doi.org/10.1038/s41467-024-49039-w) | Replicating bacterial chromosome polymer model | Prior baseline for geometry, topology, origin pulling and segregation | Segregation success does not validate a GapR compaction mechanism |
+| [Liao et al., 2025](https://doi.org/10.1038/s41467-025-62596-y) — newly added | Bacillus subtilis: controlled SMC/replisome collisions, ChIP-seq, Hi-C and replication profiling; published primary text inspected | Include blocking/release and occasional bypass as alternative collision rules | Different bacterium; collision behaviour is not a measurement of torsional insulation. Code: hbbrandao/bacterialSMCtrajectories; GEO GSE282455 |
+| [Ren et al., 2025](https://doi.org/10.1038/s41598-025-86946-4) — newly added | B. subtilis with excess DNA-binding proteins; full JATS text read | Adversarial control against assuming every NAP obstacle strongly slows SMC | Tested proteins and organism do not establish GapR-specific permeability; GEO GSE269767 |
+| [Janissen et al., 2024](https://doi.org/10.1126/sciadv.adt1832) — newly added | Eukaryotic SMC single-molecule twist measurements; full JATS text read | Motivates a distinct active twist-injection comparator and a work ledger | Reported approximately -0.6 linking turns per step cannot be assigned as a measured Caulobacter SMC parameter |
+| [Davidson et al., 2025](https://doi.org/10.1016/j.celrep.2025.115856) — newly added | Eukaryotic cohesin supercoiling and loop formation; primary abstract inspected | Keep motor-generated supercoiling distinct from passive insulation and topoisomerase relaxation | Full methods reading pending; no bacterial torque calibration follows |
+| [Maytin et al., 2026](https://doi.org/10.1002/pro.70604) — newly added | 543-kbp minimal-cell polymer simulation; primary abstract/data availability inspected | Additional implementation comparator for SMC, topoisomerases and segregation; [data/code](https://doi.org/10.5281/zenodo.19959420) | Different genome and absent ParABS; not a substitute for the Harju baseline or a GapR test. Full methods reading pending |
+
+## Physical hypotheses retained for discrimination
+
+1. GapR changes preferred twist and local elastic properties without changing
+   total linking in a closed domain. Its effect can depend on the initial
+   linking constraint and need not be compaction.
+2. GapR changes catalytic relaxation, independently of its passive mechanics.
+3. SMC acts as a transparent, leaky or closed torsional gate. This is a
+   hypothesis to test, not a bacterial measurement.
+4. SMC actively injects twist or transports a torsional field. That route needs
+   explicit motor work, a declared topological convention and organism-specific
+   parameter uncertainty.
+5. Finite-pool NAP redistribution can explain some transients without the
+   above torsional mechanisms. Use it as a comparator, not an imposed source.
+
+## Acquisition limitations
+
+The bioRxiv API supplies versions and abstracts, but both observed JATS URLs
+returned HTTP 403 in this session. The EPMC full-text API supplied authentic
+Wei, Janissen and Ren XML. Guo XML returned HTTP 500. The PMC Wei supplement
+URL returned HTML, not a ZIP; no missing values were inferred from it.
+Scientific conclusions must identify which source text or retained ledger
+actually supports them. No claim of an exhaustive literature search is made.
