@@ -17,7 +17,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--revision',default='HEAD');p.add_argument('--output',type=Path,required=True);a=p.parse_args()
     if a.output.exists():raise FileExistsError('Choose a new output path')
     commit=subprocess.check_output(['git','rev-parse',a.revision+'^{commit}'],cwd=ROOT,text=True).strip()
-    payloads={name:subprocess.check_output(['git','show',commit+':'+name],cwd=ROOT) for name in FILES}
+    payloads={name:subprocess.check_output(['git','cat-file','blob',commit+':'+name],cwd=ROOT) for name in FILES}
     manifest=dict(git_source_commit=commit,sha256={n:hashlib.sha256(data).hexdigest() for n,data in payloads.items()})
     payloads['deployment_manifest.json']=(json.dumps(manifest,indent=2)+'\n').encode()
     stream=io.BytesIO()
