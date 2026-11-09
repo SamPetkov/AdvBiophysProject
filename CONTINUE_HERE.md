@@ -23,6 +23,14 @@ generations 21–26, with substantial residual variation. Procida/local
 analysis matches exactly; eight lossless 3D inputs are ready. No new 3D
 trajectory, equilibrium or GapR mechanism is claimed by this result.
 
+**Interruption-safe verification:**
+`python compute/procida/verify_inheritance.py --output .cache/verify_inheritance_new`
+runs 25 focused tests, rechecks all saved native observations and reproduces
+the scientific outputs, then regenerates eight 3D inputs. No cluster, GPU,
+source compilation or new stochastic simulation is needed. The GitHub
+workflow now includes these checks; hosted execution is tracked separately
+from local verification.
+
 **Checkpoint:** 8 November 2026. Canonical project:
 [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
 branch `main`. Inspect the latest GitHub head before changing anything.

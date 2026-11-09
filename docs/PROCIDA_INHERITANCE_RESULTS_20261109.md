@@ -144,6 +144,19 @@ mapping to Harju's mean Euclidean observable remain unresolved. A new long
 
 ## Reproduce
 
+One command runs all 25 focused geometry/provenance/inheritance tests,
+replays the retained analysis exactly and regenerates all eight native 3D
+inputs with original array hashes. It needs NumPy 1.26.4 and h5py 3.12.1:
+
+```bash
+python compute/procida/verify_inheritance.py --output .cache/verify_inheritance_new
+```
+
+The output contains a verification receipt and test logs; no SSH, GPU or new
+stochastic simulation is used. This verification is also included in the
+source-baseline GitHub Actions job. Hosted CI status is separate from the
+local and Procida checks recorded above.
+
 Use new output paths; scripts refuse overwrite:
 
 ```bash

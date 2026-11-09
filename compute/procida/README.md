@@ -1,5 +1,16 @@
 # Bounded Procida execution
 
+To verify the completed inheritance study without submitting any simulation:
+
+```bash
+python compute/procida/verify_inheritance.py --output .cache/verify_inheritance_new
+```
+
+With the pinned NumPy/h5py environment this runs 25 focused tests, replays all
+native observations and scientific outputs, and regenerates the eight 3D
+inputs. Choose a new output path. Test logs and a final pass/fail receipt are
+written there; no cluster or GPU is needed.
+
 The user explicitly authorized trying this project on Procida. Its existing
 SSH alias uses the configured bastion; keys and credentials are never copied
 into the repository. Noninteractive logins on this account have a PATH

@@ -1,5 +1,14 @@
 # Chromosome project: discussion brief
 
+**Current checkpoint — 9 November 2026:** start with
+[verified progress](docs/PROGRESS_20261109.md) and the completed
+[Procida inheritance study](docs/PROCIDA_INHERITANCE_RESULTS_20261109.md).
+All 104 generations and eight lossless inputs for future 3D controls are
+retained. Verify the saved results with
+`python compute/procida/verify_inheritance.py --output .cache/verify_inheritance_new`.
+Use a new output directory. The discussion guides below are historical
+context; full mechanistic production and a validated GapR explanation remain open.
+
 ## Illustrated discussion guide — 7 November 2026
 
 **[Research directions, strengths, limitations and next tests](docs/discussion_guide_20261107.md)** · **[13-page PDF with seven graphs](https://drive.google.com/file/d/1ksDPn_AzieD25kJg7LDG9--0Y553J4De/view)** · **[Editable document](https://docs.google.com/document/d/1Jwk1VcLaU-ZrQLHb0Z4Z07J8IkTFQ9ad/edit?rtpof=true)** · **[Complete reproducible package](https://drive.google.com/file/d/1gT-RPoOzp_4JiUaXYwh9niWu8NRJinFR/view)**

@@ -5,12 +5,14 @@ on:
     paths:
       - 'Supercoiling/**'
       - 'Reproduction/**'
+      - 'compute/procida/**'
       - 'analysis/reproduction_bridge_tests/**'
       - '.github/workflows/harju-supercoiling.yml'
   pull_request:
     paths:
       - 'Supercoiling/**'
       - 'Reproduction/**'
+      - 'compute/procida/**'
       - 'analysis/reproduction_bridge_tests/**'
       - '.github/workflows/harju-supercoiling.yml'
   workflow_dispatch:
@@ -71,6 +73,15 @@ jobs:
           python-version: '3.11'
       - name: Install isolated unmodified-source dependencies
         run: python -m pip install -r Supercoiling/author_baseline/requirements.txt
+      - name: Verify retained inheritance study and regenerate eight 3D inputs
+        run: python compute/procida/verify_inheritance.py --output "$RUNNER_TEMP/inheritance_verification"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inheritance-verification
+          path: |
+            ${{ runner.temp }}/inheritance_verification/verification.json
+            ${{ runner.temp }}/inheritance_verification/tests_*.txt
       - name: Authenticate source and run one original-rate 1D generation
         run: |
           python Supercoiling/author_baseline/run.py --verify-only

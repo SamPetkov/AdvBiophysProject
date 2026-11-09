@@ -9,8 +9,13 @@ minutes on CUDA, with 80 finite saved configurations and a replayable movie.
 also pass their focused checks; sampling convergence remains unverified.
 Full figure reproduction and a validated GapR mechanism remain unfinished.
 [Procida execution and evidence-led hypotheses](docs/HYPOTHESES_AND_PROCIDA_20261109.md):
-14 remote checks and four controls completed; new baseline contrasts and
-competing mechanisms are recorded separately from biological validation.
+14 remote checks/four controls and the subsequent **104-generation SMC
+inheritance study** completed. [Results and verified inputs for the next 3D
+controls](docs/PROCIDA_INHERITANCE_RESULTS_20261109.md) are retained on GitHub.
+Run the complete saved-data verification and regenerate all eight 3D inputs
+with `python compute/procida/verify_inheritance.py --output .cache/verify_inheritance_new`.
+This checks 25 focused tests, all native arrays and exact scientific outputs;
+it does not launch a new stochastic simulation or establish convergence.
 
 Research on the replicating *Caulobacter crescentus* chromosome, based on Harju et al. and its supplementary material. This is the chromosome-biophysics project, not the separate structural-arch/FEM project.
 

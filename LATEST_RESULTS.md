@@ -5,6 +5,13 @@
 [GapR model comparisons](docs/MODEL_COMPARISON_20261109.md) ·
 [Approved closed-domain 3D brief](docs/NEXT_3D_BRIEF_20261109.md).
 
+**Completed Procida inheritance control:** all four lineages × 26 generations
+are retained and independently replayable. [Scientific report and next 3D
+inputs](docs/PROCIDA_INHERITANCE_RESULTS_20261109.md). The one-command
+`compute/procida/verify_inheritance.py` runs 25 focused tests, checks all
+104 native generations/832 arrays and regenerates eight lossless 3D inputs.
+The earlier 591-test sweep below is a separate recorded verification.
+
 Fresh postprocessing of 83,000 deposited conformations reproduces local-distance
 and organisation summaries in all 18 model/time conditions. Microscopy-table,
 strand-density and Figure 4/Table S2 checks pass. One Hi-C-only contact-map
