@@ -45,6 +45,16 @@ mechanism. The separate new CUDA run is documented under Figure 5 results.
 
 ![Figure 5 author-summary panels](Figure5/results/20261109/figure5_author_summaries.png)
 
+## Newly executed original 3D source trajectory
+
+One approximately 80-minute source schedule completed on CUDA, saving 80
+finite configurations. These are actual coordinates, not a production
+ensemble. Blue/orange show replicated copies; grey shows the parental region;
+green shows SMC contacts. No DNA twist/writhe is represented.
+[Movie and exact replay commands](Figure5/README.md).
+
+![Original CUDA polymer trajectory](Figure5/results/20261109/single_source_80min_trajectory_snapshots.png)
+
 ## GapR candidate calibration and checks
 
 Three nuisance parameters were fitted once per candidate, using one

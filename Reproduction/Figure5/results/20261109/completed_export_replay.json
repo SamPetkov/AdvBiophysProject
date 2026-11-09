@@ -1,0 +1,17 @@
+{
+  "compact_3d_export": "single_source_80min_trajectory.npz",
+  "returncode": 0,
+  "original_png_sha256": "7d91484cac171a91bc9347cc8ac5b55f2eb372bdc7b0b7b98375f907c5a33278",
+  "replayed_png_sha256": "7d91484cac171a91bc9347cc8ac5b55f2eb372bdc7b0b7b98375f907c5a33278",
+  "png_identical": true,
+  "reconstructed_1d_dataset_values_and_dtypes_match": {
+    "l_sites": true,
+    "r_sites": true,
+    "forks": true,
+    "ts": true
+  },
+  "scope": "3D figure/movie regenerated from compact data; original 1D logical inputs reconstructed. No stochastic trajectory replay claim",
+  "renderer_git_ref": "74b5681",
+  "historical_renderer_proof": true,
+  "current_renderer_proof": "final_renderer_replay.json"
+}

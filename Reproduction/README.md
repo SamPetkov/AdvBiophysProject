@@ -12,7 +12,7 @@ the earlier registry farther down this file; historical notes are retained.
 | Figure 2B validation | `Figure2/run.py`: raw microscopy coordinate processing and three deposited-ensemble validations; 1,488 values across 120 tables agree | Original-image segmentation and representative-image panel 2A have not been rerun; 2C is a definition/schematic |
 | Figure 3A,D | Fresh mean positions and strand-density histograms; 18 density conditions agree | B,C,E,F are redrawn from authenticated released MD ensemble summaries; their production ensembles have not been independently rerun |
 | Figure 4A,C,D and Table S2 | `Figure4/run.py`: fresh raw-ensemble 40-kb profiles, ahead windows and all 58 table entries | Full upstream inference and biological uncertainty remain separate. Panel B is conceptual; source 75-minute ahead windows overlap |
-| Figure 5A-C | Authenticated released spring-modification summaries redrawn; actual original CUDA 3D pilot completed | A new single-cycle control is running. Full source ensembles, all mechanism controls and numerical convergence remain pending; no explicit GapR/twist/writhe model is claimed |
+| Figure 5A-C | Authenticated released spring-modification summaries redrawn; original CUDA short control and one approximately 80-minute source schedule completed, with replayable compact data/movie | The single source replay does not replace full ensembles, published warm-up/calibration, mechanism controls or convergence. The separate closed-domain model has no calibrated GapR coupling |
 
 The full deposited MaxEnt archive has now been downloaded and its published
 MD5 verified. Fresh postprocessing covers all 83,000 conformations and all

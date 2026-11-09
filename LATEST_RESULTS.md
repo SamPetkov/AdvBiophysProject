@@ -13,11 +13,14 @@ mechanistic ensembles remain unfinished.
 
 The reduced GapR candidates fail the chosen profile test or lose parameter
 identifiability; a molecular explanation is not established. The original CUDA
-3D polymer is running separately from the newly approved closed-domain
-geometry/energy benchmarks. See dated receipts for actual completion status.
+3D polymer completed one approximately 80-minute source schedule, with 80
+finite saved configurations and a movie. It remains separate from the newly
+approved closed-domain geometry/energy benchmarks and has no explicit DNA twist.
 
-The broader retained test sweep reports 577 tests with one Windows symlink
-skip. Hosted CI is blocked before execution by account billing/spending status.
+The current retained test sweep reports 591 tests with one Windows symlink
+skip, reproduced from a clean checkout. Hosted CI is blocked before execution
+by account billing/spending status. Closed-domain sampling still fails its
+convergence diagnostics; a molecular GapR explanation is not established.
 
 ## Historical checkpoint — 29 October 2026
 

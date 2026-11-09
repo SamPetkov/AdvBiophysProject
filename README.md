@@ -3,12 +3,15 @@
 **9 November continuation:** [latest verified progress](docs/PROGRESS_20261109.md),
 [GitHub reading collection](literature/supercoiling_20261109/README.md), and
 [83,000-conformation reproduction receipt](Reproduction/results/20261109/raw_ensembles/receipt.json).
-The actual 3D baseline has started; full figure reproduction and a validated
-GapR mechanism remain active work, with incomplete stages explicitly tracked.
+One original approximately 80-minute 3D source schedule completed in 52.4
+minutes on CUDA, with 80 finite saved configurations and a replayable movie.
+[Closed-domain geometry and energy controls](Supercoiling/CLOSED_DOMAIN.md)
+also pass their focused checks; sampling convergence remains unverified.
+Full figure reproduction and a validated GapR mechanism remain unfinished.
 
 Research on the replicating *Caulobacter crescentus* chromosome, based on Harju et al. and its supplementary material. This is the chromosome-biophysics project, not the separate structural-arch/FEM project.
 
-## Active work — 8 November 2026
+## Earlier checkpoint — 8 November 2026
 
 - **[CONTINUE_HERE.md](CONTINUE_HERE.md)** — durable handoff for interrupted or maximum-length conversations: current code, exact reproduction commands, science limits, source pins and the next genuine research milestones.
 - **[Reproduction/](Reproduction/README.md)** — figure-specific source audit folders (Figures 1–5, Figure 4C/4D and Supplementary Table S2). Figure 4C and 58 Table S2 entries are executable from retained inferred-model exports; unfinished original MaxEnt/MD work is explicitly marked.

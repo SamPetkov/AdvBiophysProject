@@ -1,0 +1,16 @@
+{
+  "single_source_80min_trajectory": {
+    "returncode": 0,
+    "raw_hdf5_vs_compact_export_png_identical": true,
+    "png_sha256": "460d037350923ecb921372aacd6dfd9877b82c56af8f9acb23ef927d9a2406b7",
+    "movie_bytes_identical": true,
+    "renderer_sha256": "cdf70decf928cc7c6d2749f91270eecdab0bbf5152e99e9a6a34925ec47babb0"
+  },
+  "short_source_trajectory": {
+    "returncode": 0,
+    "raw_hdf5_vs_compact_export_png_identical": true,
+    "png_sha256": "4f5cf6d932fbe27a7f8ba5cb5e8faf85a677aa5f9e944d38c7e64881657966f1",
+    "movie_bytes_identical": true,
+    "renderer_sha256": "cdf70decf928cc7c6d2749f91270eecdab0bbf5152e99e9a6a34925ec47babb0"
+  }
+}

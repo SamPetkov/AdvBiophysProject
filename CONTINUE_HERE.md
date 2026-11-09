@@ -4,8 +4,11 @@
 [PROGRESS_20261109.md](docs/PROGRESS_20261109.md) first. The complete deposited
 MaxEnt archive is now checksum-verified; 83,000 conformations across 18
 conditions were freshly postprocessed with source-summary agreement. All
-115 focused tests pass. A short actual CUDA 3D baseline completed and one
-full-cycle realization is in progress. The GitHub literature folder replaces
+591 local tests ran successfully with one Windows symlink skip, including a
+clean-checkout replay. One approximately 80-minute original CUDA source
+schedule completed with 80 finite configurations and a replayable movie.
+The approved closed-domain geometry/energy controls pass; sampling still
+fails convergence diagnostics. The GitHub literature folder replaces
 Zotero at the user's request. The 8 November material below is retained
 history; its missing-data status is superseded where the new report says so.
 

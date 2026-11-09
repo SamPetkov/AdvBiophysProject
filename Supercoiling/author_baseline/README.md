@@ -179,7 +179,8 @@ The pinned 3D polymer now executes in WSL with CUDA OpenMM 8.6.1 and Polychrom
 commit `11a870cac8a3b168a2e0e11995d2e899c3ceb657`. Source `forces.py` is loaded
 in memory exactly as required by upstream; source force laws are unchanged.
 The six-configuration short control completed in 320.63 seconds. A separate
-single 4,800-frame, approximately 80-minute source schedule is being executed;
+single 4,800-frame, approximately 80-minute source schedule completed in 52.4
+minutes with 80 finite configurations;
 consult [dated receipts](../../Reproduction/Figure5/results/20261109) for status.
 It is not the 200-trajectory production ensemble or explicit torsional DNA.
 

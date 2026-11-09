@@ -53,7 +53,7 @@ def draw(ax,frame,time_min):
         ax.plot(*pos[[a,b]].T,color='#009E73',lw=.35,alpha=.4)
     ax.scatter(*pos[[0,n]].T,color=['#0072B2','#D55E00'],s=22)
     ax.set(xlim=(-.5,.5),ylim=(-.5,.5),zlim=(-1.9,1.9),xlabel='x (µm)',ylabel='y (µm)',zlabel='z (µm)',title=f'Source clock: {time_min:.2f} min')
-    ax.set_xticks([-.4,.4]);ax.set_yticks([-.4,.4]);ax.set_zticks([-1,0,1]);ax.tick_params(labelsize=8,pad=0)
+    ax.set_xticks([-.4,0]);ax.set_yticks([-.4,0]);ax.set_zticks([-1,0,1]);ax.tick_params(labelsize=8,pad=0)
     ax.set_box_aspect((1,1,3.8));ax.view_init(elev=12,azim=45);ax.grid(False)
 
 def main():

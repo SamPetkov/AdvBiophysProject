@@ -13,7 +13,7 @@
   "topology": "No explicit DNA material frame, twist, geometric writhe or calibrated GapR coupling",
   "completion_marker": true,
   "biological_scope": "Source nominal clock; even an 80-minute schedule does not establish termination of the nominal 85-minute replication cycle",
-  "input_folder": "short_source_trajectory.npz",
+  "input_folder": "source3d_pilot_20261109",
   "save_every": 10,
   "compact_export": "Coordinates, forks, ragged SMC contacts, energies and clocks retained without pickle; PNG/movie can be regenerated from the committed NPZ",
   "source_counter_correction": "Frame count and nominal times reconstructed from actual HDF5 groups; initial progress.json step counter is not used"
