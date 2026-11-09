@@ -22,7 +22,8 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,default=ROOT/'Reproduction/results/20261109/project_tests')
     args=parser.parse_args();args.output.mkdir(parents=True,exist_ok=True)
-    directories=sorted({p.parent for parent in [ROOT/'analysis',ROOT/'Supercoiling'] for p in parent.rglob('test*.py') if '.cache' not in p.parts and 'upstream' not in p.parts})
+    directories=sorted({p.parent for parent in [ROOT/'analysis',ROOT/'Supercoiling'] for p in parent.rglob('test*.py') if '.cache' not in p.relative_to(ROOT).parts and 'upstream' not in p.relative_to(ROOT).parts})
+    if not directories:raise ValueError('No research test directories found')
     record=dict(started_utc=datetime.now(timezone.utc).isoformat(),git_head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
                 python=sys.version,packages={n:importlib.metadata.version(n) for n in ['numpy','scipy','pandas','matplotlib','h5py','numba']},
                 scope='All retained research test directories; no new full inference/production or statistical validation claim',directories=[])
