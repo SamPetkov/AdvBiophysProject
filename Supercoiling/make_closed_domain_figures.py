@@ -51,6 +51,16 @@ def main():
             if col==0:ax.set_ylabel('Geometric writhe (turns)')
     axes[0,0].legend(fontsize=8)
     save(fig,out/'sampling_controls','Same energy, different proposal bounds and mesh. Short, seeded trajectories have not established stationarity or equilibrium; moves have no biological time.')
+    long_path=ROOT/'results/closed_domain_longer_20261109/traces.csv'
+    if long_path.exists():
+        data=pd.read_csv(long_path);fig,axes=plt.subplots(1,2,figsize=(12,4.8),sharey=True)
+        for ax,n in zip(axes,[48,96]):
+            for link,color in [(-2,'#0072B2'),(2,'#D55E00')]:
+                for seed,ls in [(17,'-'),(37,'--')]:
+                    v=data[data['case']==f'n{n}_link{link}_seed{seed}'];ax.plot(v.step,v.writhe,color=color,ls=ls,label=f'ΔLk={link}, seed {seed}')
+            ax.set(xlabel='Proposed Monte Carlo moves',title=f'{n} vertices; proposal bound 0.25 rad')
+        axes[0].set_ylabel('Geometric writhe (turns)');axes[0].legend(fontsize=8)
+        save(fig,out/'longer_sampling_controls','10,000-move extensions reproduce every shared seeded prefix exactly. Split-chain diagnostics still fail the 1.05 gate; equilibrium is not established.')
     arrays=np.load(ROOT/'results/closed_domain_angle025_20261109/configurations.npz')
     fig=plt.figure(figsize=(9,5))
     for j,(link,color) in enumerate([(-2,'#0072B2'),(2,'#D55E00')]):

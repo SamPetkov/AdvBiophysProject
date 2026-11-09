@@ -87,6 +87,8 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--sample',action='store_true')
     parser.add_argument('--steps',type=int,default=2000);parser.add_argument('--max-seconds',type=float,default=600)
     parser.add_argument('--proposal-angle',type=float,default=.05)
+    parser.add_argument('--vertices',type=int,nargs='+',choices=[48,96,192],default=[48,96])
+    parser.add_argument('--links',nargs='+',choices=['-2','0','2','nicked'],default=['-2','0','2','nicked'])
     parser.add_argument('--output',type=Path,default=ROOT/'results/closed_domain_20261109')
     args=parser.parse_args()
     if not 1<=args.steps<=10000 or not 1<=args.max_seconds<=600 or not 0<args.proposal_angle<=.5:raise ValueError('Initial benchmark cap exceeded')
@@ -101,8 +103,9 @@ def main():
     arrays={};trace=[]
     if args.sample:
         deadline=start+args.max_seconds
-        for n in [48,96]:
-            for delta_lk in [-2,0,2,None]:
+        for n in args.vertices:
+            for link in args.links:
+                delta_lk=None if link=='nicked' else int(link)
                 for seed in [17,37]:
                     if time.perf_counter()>deadline:break
                     r=sample(n,delta_lk,seed,args.steps,deadline,args.proposal_angle);name=f'n{n}_link{delta_lk}_seed{seed}'
@@ -115,7 +118,7 @@ def main():
         if trace:
             with (args.output/'traces.csv').open('w',encoding='utf-8',newline='') as f:
                 writer=csv.DictWriter(f,list(trace[0]),lineterminator='\n');writer.writeheader();writer.writerows(trace)
-        record['all_requested_pilots_completed']=len(record['sample_runs'])==16 and all(x['completed_steps']==args.steps for x in record['sample_runs'])
+        record['all_requested_pilots_completed']=len(record['sample_runs'])==len(args.vertices)*len(args.links)*2 and all(x['completed_steps']==args.steps for x in record['sample_runs'])
     record['wall_seconds']=time.perf_counter()-start
     write_json(args.output/'receipt.json',record)
     print(json.dumps({k:v for k,v in record.items() if k not in ['geometry','sample_runs']},indent=2))

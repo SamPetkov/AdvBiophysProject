@@ -139,3 +139,20 @@ python Supercoiling/make_closed_domain_figures.py
 ![Finite-sampling controls](results/closed_domain_landscape_20261109/sampling_controls.png)
 
 ![Actual preliminary rod configurations](results/closed_domain_landscape_20261109/last_configurations.png)
+
+Eight 10,000-move extensions subsequently completed in 232.14 seconds. Their
+shared saved prefixes reproduce the corresponding 2,000-move runs exactly
+(zero writhe/energy difference in all eight comparisons). The first half is
+discarded for a limited two-seed split-chain diagnostic. Writhe Rhat spans
+1.09–1.46 and energy Rhat 1.17–2.21, failing the declared 1.05 diagnostic
+threshold. These longer controls strengthen the evidence that equilibrium
+has **not** been established; no effective sample size or biological error
+bar is claimed. Actual recorded step indices are retained without imputation.
+
+```bash
+python Supercoiling/run_closed_domain.py --sample --steps 10000 --proposal-angle .25 --links -2 2 --max-seconds 600 --output Supercoiling/results/closed_domain_longer_20261109
+python Supercoiling/check_closed_sampling.py
+python Supercoiling/make_closed_domain_figures.py
+```
+
+![Longer sampling controls](results/closed_domain_landscape_20261109/longer_sampling_controls.png)

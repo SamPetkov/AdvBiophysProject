@@ -1,0 +1,104 @@
+{
+  "scope": "Seeded prefix replay and limited 2-chain split diagnostics; not an equilibrium certificate",
+  "prefix_checks": [
+    {
+      "case": "n48_link-2_seed17",
+      "matching_saved_steps": 39,
+      "max_seeded_prefix_error": 0.0
+    },
+    {
+      "case": "n48_link-2_seed37",
+      "matching_saved_steps": 39,
+      "max_seeded_prefix_error": 0.0
+    },
+    {
+      "case": "n48_link2_seed17",
+      "matching_saved_steps": 39,
+      "max_seeded_prefix_error": 0.0
+    },
+    {
+      "case": "n48_link2_seed37",
+      "matching_saved_steps": 39,
+      "max_seeded_prefix_error": 0.0
+    },
+    {
+      "case": "n96_link-2_seed17",
+      "matching_saved_steps": 41,
+      "max_seeded_prefix_error": 0.0
+    },
+    {
+      "case": "n96_link-2_seed37",
+      "matching_saved_steps": 40,
+      "max_seeded_prefix_error": 0.0
+    },
+    {
+      "case": "n96_link2_seed17",
+      "matching_saved_steps": 41,
+      "max_seeded_prefix_error": 0.0
+    },
+    {
+      "case": "n96_link2_seed37",
+      "matching_saved_steps": 40,
+      "max_seeded_prefix_error": 0.0
+    }
+  ],
+  "all_prefixes_exact": true,
+  "diagnostics": [
+    {
+      "vertices": 48,
+      "delta_lk": -2,
+      "seed_count": 2,
+      "retained_record_counts": [
+        97,
+        93
+      ],
+      "post_half_mean_writhe": -1.454274563915909,
+      "split_rhat_writhe": 1.2355781819848901,
+      "split_rhat_energy": 2.2062948210444215
+    },
+    {
+      "vertices": 48,
+      "delta_lk": 2,
+      "seed_count": 2,
+      "retained_record_counts": [
+        98,
+        99
+      ],
+      "post_half_mean_writhe": 1.3330397966740177,
+      "split_rhat_writhe": 1.4632899546915172,
+      "split_rhat_energy": 1.1668085107131339
+    },
+    {
+      "vertices": 96,
+      "delta_lk": -2,
+      "seed_count": 2,
+      "retained_record_counts": [
+        99,
+        96
+      ],
+      "post_half_mean_writhe": -1.459460650920524,
+      "split_rhat_writhe": 1.1956283380409494,
+      "split_rhat_energy": 1.314945148486159
+    },
+    {
+      "vertices": 96,
+      "delta_lk": 2,
+      "seed_count": 2,
+      "retained_record_counts": [
+        100,
+        99
+      ],
+      "post_half_mean_writhe": 1.7261243372588972,
+      "split_rhat_writhe": 1.0930844760364116,
+      "split_rhat_energy": 1.656590369700956
+    }
+  ],
+  "diagnostic_threshold": 1.05,
+  "all_split_rhat_below_threshold": false,
+  "trace_convention": "Saved approximately every 50 proposals; the initial wrapper omits a scheduled record for some null adjacent-endpoint proposals. Actual step indices are retained; no interpolation/imputation.",
+  "limitations": [
+    "Only two seeds and a short retained tail",
+    "No effective sample size or biological confidence interval claimed",
+    "Mesh/proposal and initial-state convergence remain required"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "started_utc": "2026-11-09T12:02:55.510080+00:00",
+  "status": "geometry_energy_control_not_calibrated_DNA",
+  "source_sha256": {
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_closed_domain.py": "ba03e2a917a044f11050c84eed0bb0f03ae7d1cb3d67f28476e3540d929b5ca3"
+  },
+  "model": "Homogeneous achiral inextensible polygon with fast-equilibrated twist; reference Lk0=0",
+  "sampling_scope": "Metropolis move count has no biological time; bounded execution and invariants only, no equilibrium/convergence claim",
+  "geometry": {
+    "circle_refinement": [
+      {
+        "vertices": 16,
+        "circle_bending_kbt": 3.121445152258054,
+        "circle_bending_error": 0.020147501331738926,
+        "circle_wr": 0.0
+      },
+      {
+        "vertices": 32,
+        "circle_bending_kbt": 3.136548490545943,
+        "circle_bending_error": 0.005044163043850247,
+        "circle_wr": 0.0
+      },
+      {
+        "vertices": 64,
+        "circle_bending_kbt": 3.1403311569547805,
+        "circle_bending_error": 0.0012614966350126267,
+        "circle_wr": 0.0
+      },
+      {
+        "vertices": 128,
+        "circle_bending_kbt": 3.141277250932827,
+        "circle_bending_error": 0.0003154026569660573,
+        "circle_wr": 0.0
+      },
+      {
+        "vertices": 256,
+        "circle_bending_kbt": 3.1415138011442068,
+        "circle_bending_error": 7.885244558636373e-05,
+        "circle_wr": 0.0
+      },
+      {
+        "vertices": 512,
+        "circle_bending_kbt": 3.141572940367353,
+        "circle_bending_error": 1.9713222440209677e-05,
+        "circle_wr": 0.0
+      }
+    ],
+    "material_frame_refinement": [
+      {
+        "vertices": 32,
+        "writhe": -0.3750437006479462,
+        "material_twist": 0.34776874963781007,
+        "linking": 1.4135798584282297e-16,
+        "link_twist_writhe_residual": 0.027274951010136272
+      },
+      {
+        "vertices": 64,
+        "writhe": -0.3971446222081032,
+        "material_twist": 0.3897163676809787,
+        "linking": -1.2015428796639952e-15,
+        "link_twist_writhe_residual": 0.007428254527123257
+      },
+      {
+        "vertices": 128,
+        "writhe": -0.40282602361036546,
+        "material_twist": 0.4009283258609403,
+        "linking": -3.3219126673063397e-15,
+        "link_twist_writhe_residual": 0.0018976977494218339
+      },
+      {
+        "vertices": 256,
+        "writhe": -0.4042563067407995,
+        "material_twist": 0.4037793011311936,
+        "linking": 6.714504327534091e-15,
+        "link_twist_writhe_residual": 0.00047700560961261296
+      },
+      {
+        "vertices": 512,
+        "writhe": -0.4046145009848422,
+        "material_twist": 0.40449508760297165,
+        "linking": 2.191048780563756e-15,
+        "link_twist_writhe_residual": 0.00011941338187271278
+      }
+    ],
+    "independent_quadrature": [
+      {
+        "order": 4,
+        "value": -0.38552827041468823,
+        "error": 4.3274056393816096e-07
+      },
+      {
+        "order": 8,
+        "value": -0.3855287031551468,
+        "error": 1.0536016503692736e-13
+      },
+      {
+        "order": 16,
+        "value": -0.3855287031552514,
+        "error": 7.771561172376096e-16
+      },
+      {
+        "order": 32,
+        "value": -0.385528703155251,
+        "error": 1.1657341758564144e-15
+      }
+    ],
+    "all_passed": true
+  },
+  "sample_runs": [
+    {
+      "vertices": 48,
+      "delta_lk": -2,
+      "linking_ensemble": "fixed_integer_linking_reference_Lk0_zero",
+      "seed": 17,
+      "requested_steps": 10000,
+      "completed_steps": 10000,
+      "accepted": 7931,
+      "sweep_rejections": 866,
+      "wall_seconds": 16.987190900021233,
+      "max_bond_length_error": 2.175343238874916e-15,
+      "A_over_L": 0.1,
+      "C_over_L": 0.2,
+      "radius_over_L": 0.0015,
+      "proposal_angle_bound_rad": 0.25,
+      "initial_writhe": 0.0,
+      "final_writhe": -1.7439563414804606
+    },
+    {
+      "vertices": 48,
+      "delta_lk": -2,
+      "linking_ensemble": "fixed_integer_linking_reference_Lk0_zero",
+      "seed": 37,
+      "requested_steps": 10000,
+      "completed_steps": 10000,
+      "accepted": 8077,
+      "sweep_rejections": 613,
+      "wall_seconds": 17.55707719991915,
+      "max_bond_length_error": 3.2751579226442118e-15,
+      "A_over_L": 0.1,
+      "C_over_L": 0.2,
+      "radius_over_L": 0.0015,
+      "proposal_angle_bound_rad": 0.25,
+      "initial_writhe": 0.0,
+      "final_writhe": -1.942208112239368
+    },
+    {
+      "vertices": 48,
+      "delta_lk": 2,
+      "linking_ensemble": "fixed_integer_linking_reference_Lk0_zero",
+      "seed": 17,
+      "requested_steps": 10000,
+      "completed_steps": 10000,
+      "accepted": 7853,
+      "sweep_rejections": 857,
+      "wall_seconds": 17.911015399964526,
+      "max_bond_length_error": 1.8735013540549517e-15,
+      "A_over_L": 0.1,
+      "C_over_L": 0.2,
+      "radius_over_L": 0.0015,
+      "proposal_angle_bound_rad": 0.25,
+      "initial_writhe": 0.0,
+      "final_writhe": 1.8284646247136211
+    },
+    {
+      "vertices": 48,
+      "delta_lk": 2,
+      "linking_ensemble": "fixed_integer_linking_reference_Lk0_zero",
+      "seed": 37,
+      "requested_steps": 10000,
+      "completed_steps": 10000,
+      "accepted": 8188,
+      "sweep_rejections": 508,
+      "wall_seconds": 17.309942200081423,
+      "max_bond_length_error": 2.546574062733953e-15,
+      "A_over_L": 0.1,
+      "C_over_L": 0.2,
+      "radius_over_L": 0.0015,
+      "proposal_angle_bound_rad": 0.25,
+      "initial_writhe": 0.0,
+      "final_writhe": 1.3844575126880088
+    },
+    {
+      "vertices": 96,
+      "delta_lk": -2,
+      "linking_ensemble": "fixed_integer_linking_reference_Lk0_zero",
+      "seed": 17,
+      "requested_steps": 10000,
+      "completed_steps": 10000,
+      "accepted": 7888,
+      "sweep_rejections": 554,
+      "wall_seconds": 34.59005260001868,
+      "max_bond_length_error": 3.5041414214731503e-15,
+      "A_over_L": 0.1,
+      "C_over_L": 0.2,
+      "radius_over_L": 0.0015,
+      "proposal_angle_bound_rad": 0.25,
+      "initial_writhe": 0.0,
+      "final_writhe": -1.657020434279432
+    },
+    {
+      "vertices": 96,
+      "delta_lk": -2,
+      "linking_ensemble": "fixed_integer_linking_reference_Lk0_zero",
+      "seed": 37,
+      "requested_steps": 10000,
+      "completed_steps": 10000,
+      "accepted": 8241,
+      "sweep_rejections": 269,
+      "wall_seconds": 40.90011529996991,
+      "max_bond_length_error": 2.9524993561125257e-15,
+      "A_over_L": 0.1,
+      "C_over_L": 0.2,
+      "radius_over_L": 0.0015,
+      "proposal_angle_bound_rad": 0.25,
+      "initial_writhe": 0.0,
+      "final_writhe": -1.4749275662408334
+    },
+    {
+      "vertices": 96,
+      "delta_lk": 2,
+      "linking_ensemble": "fixed_integer_linking_reference_Lk0_zero",
+      "seed": 17,
+      "requested_steps": 10000,
+      "completed_steps": 10000,
+      "accepted": 7956,
+      "sweep_rejections": 572,
+      "wall_seconds": 50.45983549999073,
+      "max_bond_length_error": 2.6506574712925612e-15,
+      "A_over_L": 0.1,
+      "C_over_L": 0.2,
+      "radius_over_L": 0.0015,
+      "proposal_angle_bound_rad": 0.25,
+      "initial_writhe": 0.0,
+      "final_writhe": 1.8760173923326402
+    },
+    {
+      "vertices": 96,
+      "delta_lk": 2,
+      "linking_ensemble": "fixed_integer_linking_reference_Lk0_zero",
+      "seed": 37,
+      "requested_steps": 10000,
+      "completed_steps": 10000,
+      "accepted": 7570,
+      "sweep_rejections": 1109,
+      "wall_seconds": 35.40146179997828,
+      "max_bond_length_error": 2.2776919239575477e-15,
+      "A_over_L": 0.1,
+      "C_over_L": 0.2,
+      "radius_over_L": 0.0015,
+      "proposal_angle_bound_rad": 0.25,
+      "initial_writhe": 0.0,
+      "final_writhe": 1.8706973901713158
+    }
+  ],
+  "wall_seconds": 232.14343389996793,
+  "all_requested_pilots_completed": true
+}

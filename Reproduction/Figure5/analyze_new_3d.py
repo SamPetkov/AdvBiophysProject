@@ -24,8 +24,20 @@ def frames_from_hdf5(folder):
             for key in f:
                 if not key.isdigit() or 'pos' not in f[key]:continue
                 group=f[key]
+                if int(key) in frames:raise ValueError('Duplicate source block identifier')
                 frames[int(key)]={**{k:group[k][()] for k in group},**dict(group.attrs)}
     return [frames[k] for k in sorted(frames)]
+
+
+def frames_from_export(path):
+    with np.load(path,allow_pickle=False) as f:
+        frames=[]
+        for i in range(len(f['pos'])):
+            lo,hi=f['smc_offsets'][i:i+2]
+            frames.append(dict(pos=f['pos'][i],fork=f['forks'][i],SMCs=f['smcs'][lo:hi],
+                               kineticEnergy=f['energies_kbt_per_particle'][i,0],potentialEnergy=f['energies_kbt_per_particle'][i,1],
+                               time=f['integrator_time_ps'][i]))
+        return frames,f['nominal_source_time_min'].copy(),int(f['save_every']),bool(f['source_completion_marker'])
 
 def draw(ax,frame,time_min):
     ax.clear();pos=frame['pos']*.05;n=1620;left,right=frame['fork'].astype(int)
@@ -46,17 +58,29 @@ def draw(ax,frame,time_min):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--input',type=Path,required=True);p.add_argument('--save-every',type=int,default=60)
+    p.add_argument('--limit-frames',type=int)
     p.add_argument('--partial',action='store_true');p.add_argument('--movie',action='store_true');a=p.parse_args()
     if a.save_every<1:raise ValueError('save-every must be positive')
     folder=a.input.resolve()
-    if not a.partial and not (folder/'sim_done.txt').exists():raise ValueError('Missing source completion marker; use --partial to label a partial export')
-    frames=frames_from_hdf5(folder)
+    if folder.is_file():frames,times,a.save_every,complete=frames_from_export(folder)
+    else:
+        complete=(folder/'sim_done.txt').exists();frames=frames_from_hdf5(folder)
+        times=(2+np.arange(len(frames))*a.save_every)/60
+    if not a.partial and not complete:raise ValueError('Missing source completion marker; use --partial to label a partial export')
+    if a.limit_frames is not None:
+        if not a.partial or a.limit_frames<1:raise ValueError('A frame limit requires --partial and a positive count')
+        frames=frames[:a.limit_frames];times=times[:a.limit_frames]
     if not frames:raise ValueError('No saved 3D frames')
-    positions=np.stack([f['pos'] for f in frames]);forks=np.stack([f['fork'] for f in frames]);times=(2+np.arange(len(frames))*a.save_every)/60
+    positions=np.stack([f['pos'] for f in frames]);forks=np.stack([f['fork'] for f in frames])
     if positions.shape[1:]!=(3240,3) or not np.isfinite(positions).all():raise ValueError('Non-finite or wrong-sized source positions')
     out=Path(__file__).resolve().parent/'results/20261109';out.mkdir(parents=True,exist_ok=True)
     label='partial_source_trajectory' if a.partial else ('single_source_80min_trajectory' if len(frames)==80 and a.save_every==60 else 'short_source_trajectory')
-    np.savez_compressed(out/(label+'.npz'),pos=positions,forks=forks,nominal_source_time_min=times)
+    if folder.is_dir():
+        offsets=np.r_[0,np.cumsum([len(f['SMCs']) for f in frames])]
+        np.savez_compressed(out/(label+'.npz'),pos=positions,forks=forks,nominal_source_time_min=times,
+                            smcs=np.concatenate([f['SMCs'] for f in frames],axis=0).astype(np.int32),smc_offsets=offsets,
+                            energies_kbt_per_particle=np.array([[f['kineticEnergy'],f['potentialEnergy']] for f in frames]),
+                            integrator_time_ps=np.array([f['time'] for f in frames]),save_every=a.save_every,source_completion_marker=complete)
     rows=[]
     for i,(f,t) in enumerate(zip(frames,times)):
         pos=f['pos'][:1620].astype(float)*50
@@ -87,9 +111,10 @@ def main():
                  finite_coordinates=True,finite_recorded_energies=bool(all(np.isfinite([r['kinetic_energy_per_particle'],r['potential_energy_per_particle']]).all() for r in rows)),
                  source_length_nm_per_unit=50,source_kb_per_bead=2.5,statistic_scope='Spatial average within one saved conformation, not an independent biological/model ensemble',
                  topology='No explicit DNA material frame, twist, geometric writhe or calibrated GapR coupling',
-                 completion_marker=(folder/'sim_done.txt').exists(),
+                 completion_marker=complete,
                  biological_scope='Source nominal clock; even an 80-minute schedule does not establish termination of the nominal 85-minute replication cycle',
                  input_folder=folder.name,save_every=a.save_every,
+                 compact_export='Coordinates, forks, ragged SMC contacts, energies and clocks retained without pickle; PNG/movie can be regenerated from the committed NPZ',
                  source_counter_correction='Frame count and nominal times reconstructed from actual HDF5 groups; initial progress.json step counter is not used')
     (out/(label+'_summary.json')).write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps(summary,indent=2))

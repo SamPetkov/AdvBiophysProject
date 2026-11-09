@@ -45,6 +45,15 @@ URL returned HTML, not a ZIP; no missing values were inferred from it.
 Scientific conclusions must identify which source text or retained ledger
 actually supports them. No claim of an exhaustive literature search is made.
 
+The supplied **34-page Harju supplement** was subsequently recovered from
+the shared Drive. Model/scale methods, resolution correction, local-extension
+controls, S14–S16 captions and Table S2 were read. All 58 PDF table values
+match the retained table exactly and the new raw-ensemble recomputation
+within tolerance. The supplement lists Maria Billini while the supplied
+main PDF does not; its version remains unverified. [Specific calibration,
+dimensional and source/paper issues](../../docs/SOURCE_METHODS_AUDIT_20261109.md)
+remain open rather than being silently resolved by the source defaults.
+
 ## Additional bacterial-specific sources found
 
 - [Rumyantseva et al., 2025](https://doi.org/10.1016/j.abb.2025.110641): primary abstract inspected. Ureaplasma parvum Smc-ScpAB extrudes loops in vitro in their assay, whereas the Bacillus subtilis homologue did not. This is direct reason to preserve species/assay dependence instead of assigning one universal bacterial motor law. Full text not acquired.

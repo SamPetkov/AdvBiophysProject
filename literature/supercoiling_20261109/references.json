@@ -1616,5 +1616,68 @@
     "URL": "http://dx.doi.org/10.7554/eLife.106752",
     "publisher": "eLife Sciences Publications, Ltd",
     "type": "journal-article"
+  },
+  {
+    "DOI": "10.3970/cmes.2008.029.151",
+    "title": "The Geometric Interpretation of Linking Number, Writhe and Twist for a Ribbon",
+    "author": [
+      {
+        "given": "C. K.",
+        "family": "Au"
+      }
+    ],
+    "container-title": "Computer Modeling in Engineering & Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "29",
+    "issue": "3",
+    "page": "151-162",
+    "URL": "https://www.techscience.com/CMES/v29n3/25147",
+    "reading_status": "Full primary paper inspected; Gauss/spherical-quadrilateral section used"
+  },
+  {
+    "DOI": "10.1109/TBME.1983.325207",
+    "title": "The solid angle of a plane triangle",
+    "author": [
+      {
+        "given": "A.",
+        "family": "van Oosterom"
+      },
+      {
+        "given": "J.",
+        "family": "Strackee"
+      }
+    ],
+    "container-title": "IEEE Transactions on Biomedical Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          1983,
+          2
+        ]
+      ]
+    },
+    "volume": "30",
+    "issue": "2",
+    "page": "125-126",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6832789/",
+    "reading_status": "Primary bibliographic record verified; original full article not acquired"
+  },
+  {
+    "title": "Geometric aspects of discrete elastic rods",
+    "author": [
+      {
+        "given": "Max",
+        "family": "Wardetzky"
+      }
+    ],
+    "URL": "https://ddg.math.uni-goettingen.de/pub/Rods_Oberwolfach.pdf",
+    "type": "author-note",
+    "reading_status": "Full three-page author note read; no unverified publication date assigned"
   }
 ]
