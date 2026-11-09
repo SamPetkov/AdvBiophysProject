@@ -2,6 +2,7 @@
 import unittest
 import numpy as np
 from run_inheritance import preceding_index, source_tools, validate_arrays
+from analyze_inheritance import check_selection, frame_metrics
 
 
 class InheritanceChecks(unittest.TestCase):
@@ -41,6 +42,23 @@ class InheritanceChecks(unittest.TestCase):
         right[0, 0] = 1620
         with self.assertRaisesRegex(ValueError, 'same copy'):
             validate_arrays(left, right, forks, ts)
+
+    def test_physical_readout_wraps_origin_and_projects_copy(self):
+        metrics, sep, heads = frame_metrics(np.array([1610, 1620, -1]), np.array([10, 1624, -1]))
+        self.assertEqual(metrics['mean_separation_kb'], 30)  # 50 kb across origin, 10 kb on copy 2
+        self.assertEqual(metrics['origin_head_fraction'], 1)
+        self.assertEqual(metrics['bound_pairs'], 2)
+        self.assertEqual(sep.sum(), 1)
+        self.assertEqual(heads.sum(), 1)
+
+    def test_forged_inheritance_and_wrong_majority_are_rejected(self):
+        a = np.r_[np.arange(41), 1620+np.arange(39)]
+        b = a+1
+        check_selection(a,b,np.arange(40),np.arange(1,41))
+        with self.assertRaisesRegex(ValueError, 'majority-copy'):
+            check_selection(a,b,np.r_[np.arange(39),90],np.r_[np.arange(1,40),91])
+        with self.assertRaisesRegex(ValueError, 'majority-copy'):
+            check_selection(a,b,np.r_[np.arange(39),-1],np.r_[np.arange(1,40),-1])
 
 
 if __name__ == '__main__':

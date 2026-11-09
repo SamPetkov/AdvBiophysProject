@@ -8,7 +8,7 @@ import pack_existing
 base = 'Supercoiling/author_baseline/'
 pack_existing.FILES = [base + 'source_manifest.json', base + 'run.py',
                        'compute/procida/run_inheritance.py', 'compute/procida/inheritance.sbatch',
-                       'compute/procida/test_inheritance.py']
+                       'compute/procida/test_inheritance.py', 'compute/procida/analyze_inheritance.py']
 # Authenticate the manifest through git too, not a possibly edited working copy.
 import json
 import subprocess
