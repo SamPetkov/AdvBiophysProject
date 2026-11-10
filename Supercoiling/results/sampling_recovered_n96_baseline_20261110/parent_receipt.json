@@ -1,0 +1,1770 @@
+{
+  "started_utc": "2026-11-10T18:18:25.374119+00:00",
+  "base_commit": "364e2fe5fd6d5b5df01fc88ac12aee5f57ca13b3",
+  "command": [
+    "Supercoiling/run_sampling_campaign.py",
+    "--output",
+    "Supercoiling/results/sampling_material_controls_20261110",
+    "--vertices",
+    "48",
+    "96",
+    "--conditions",
+    "baseline",
+    "preferred_twist",
+    "stiffness",
+    "combined",
+    "--chains",
+    "4",
+    "--prepare",
+    "5000",
+    "--warmup",
+    "30000",
+    "--production",
+    "100000",
+    "--stride",
+    "50",
+    "--chunk",
+    "1000",
+    "--max-depth",
+    "6",
+    "--max-seconds",
+    "600",
+    "--workers",
+    "4"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "source_sha256": {
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56"
+  },
+  "parameters": {
+    "chains": 4,
+    "prepare": 5000,
+    "warmup": 30000,
+    "production": 100000,
+    "stride": 50,
+    "chunk": 1000,
+    "max_depth": 6,
+    "angle_scale": 1.0,
+    "radius": 0.0015,
+    "max_seconds": 600.0,
+    "workers": 4
+  },
+  "vertices": [
+    48,
+    96
+  ],
+  "conditions": [
+    "baseline",
+    "preferred_twist",
+    "stiffness",
+    "combined"
+  ],
+  "compile_seconds": 0.20221120999985942,
+  "runs": [
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "chain": 3,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026115803,
+      "production_seed": 2026215803,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3664,
+        531
+      ],
+      "warmup_counters": [
+        23025,
+        1516
+      ],
+      "production_counters": [
+        77036,
+        5091
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 8.218078995092526e-14,
+        "final_clearance": 0.019399877078743757,
+        "final_reference_writhe": 1.151910837388263,
+        "final_reference_energy": 52.45964251959519,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 8.526512829121202e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 18.619518076000077,
+      "npz_sha256": "ee7f1a1aefe43de33b87f7427309a6b9f14da332fe51eec581b1ea1f1c015c90"
+    },
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "chain": 2,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026115802,
+      "production_seed": 2026215802,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3795,
+        282
+      ],
+      "warmup_counters": [
+        23240,
+        1431
+      ],
+      "production_counters": [
+        76802,
+        4977
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 6.065634106100504e-14,
+        "final_clearance": 0.020833333333279584,
+        "final_reference_writhe": 1.3169201687332186,
+        "final_reference_energy": 55.85666823637311,
+        "reference_writhe_error": 1.5543122344752192e-15,
+        "reference_energy_error": 1.5631940186722204e-13
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 18.88130484899989,
+      "npz_sha256": "2161a7ee1aa95df9e809b04970a4961d7a92508c4618ed405c4cbf3b6ff4528f"
+    },
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "chain": 0,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026115800,
+      "production_seed": 2026215800,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3983,
+        123
+      ],
+      "warmup_counters": [
+        23352,
+        1359
+      ],
+      "production_counters": [
+        76871,
+        5156
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 4.319808399877445e-14,
+        "final_clearance": 0.010832394247132691,
+        "final_reference_writhe": 1.502405713088767,
+        "final_reference_energy": 62.955073580204534,
+        "reference_writhe_error": 2.4424906541753444e-15,
+        "reference_energy_error": 7.105427357601002e-15
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.047307500999977,
+      "npz_sha256": "2ad2b11050918206d930c8129b2306b95f971d2eabe9e5f6a3666cfb92c7a107"
+    },
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "chain": 1,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026115801,
+      "production_seed": 2026215801,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        4074,
+        3
+      ],
+      "warmup_counters": [
+        23249,
+        1247
+      ],
+      "production_counters": [
+        77226,
+        4654
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 7.879460972581853e-14,
+        "final_clearance": 0.003185039683145207,
+        "final_reference_writhe": 1.5770342148785192,
+        "final_reference_energy": 52.26579697802382,
+        "reference_writhe_error": 3.3306690738754696e-15,
+        "reference_energy_error": 4.973799150320701e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.15334189700002,
+      "npz_sha256": "962a6976aa18ab2207ea952905dfa8877298a20001544196dd23594b36846ab7"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "chain": 0,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026115800,
+      "production_seed": 2026315800,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3983,
+        123
+      ],
+      "warmup_counters": [
+        24194,
+        125
+      ],
+      "production_counters": [
+        80725,
+        371
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 6.60894949877644e-14,
+        "final_clearance": 0.020833333333267215,
+        "final_reference_writhe": 0.2213021350354111,
+        "final_reference_energy": 42.278585064216074,
+        "reference_writhe_error": 1.6653345369377348e-16,
+        "reference_energy_error": 2.1316282072803006e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.269143892000102,
+      "npz_sha256": "591a8f5e53d390496d004211381ea23214fc912fd4561c0f27a17e0d0ec76366"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "chain": 1,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026115801,
+      "production_seed": 2026315801,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        4074,
+        3
+      ],
+      "warmup_counters": [
+        24311,
+        127
+      ],
+      "production_counters": [
+        81007,
+        406
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 4.689304500260505e-14,
+        "final_clearance": 0.019013172023308943,
+        "final_reference_writhe": -0.4642680023936791,
+        "final_reference_energy": 59.54365360637223,
+        "reference_writhe_error": 1.6653345369377348e-16,
+        "reference_energy_error": 4.263256414560601e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.58457894900016,
+      "npz_sha256": "ab0645fcf3e205f33b871c9e9d2fb92f5bca84223dc0c8cf4665f9eda05e77a1"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "chain": 2,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026115802,
+      "production_seed": 2026315802,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3795,
+        282
+      ],
+      "warmup_counters": [
+        24158,
+        147
+      ],
+      "production_counters": [
+        80924,
+        442
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 3.4101194090752074e-14,
+        "final_clearance": 0.0205875493377236,
+        "final_reference_writhe": 0.14685057197973794,
+        "final_reference_energy": 47.37949092189095,
+        "reference_writhe_error": 1.3877787807814457e-16,
+        "reference_energy_error": 7.105427357601002e-15
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.430755482999984,
+      "npz_sha256": "a0ecbb47b8548cb0a820d66b217c6356528aeacf41b222b3746b9335c577d7ff"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "chain": 3,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026115803,
+      "production_seed": 2026315803,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3664,
+        531
+      ],
+      "warmup_counters": [
+        24278,
+        147
+      ],
+      "production_counters": [
+        81038,
+        562
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 6.467396063136732e-14,
+        "final_clearance": 0.020833333333268634,
+        "final_reference_writhe": -0.2326596889665919,
+        "final_reference_energy": 55.110857533721635,
+        "reference_writhe_error": 3.0531133177191805e-16,
+        "reference_energy_error": 2.842170943040401e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.556497002000015,
+      "npz_sha256": "69dfc855a4e27f3e321fa7f6a8041028c9683fb9e2613ceb24cd56b187a26fa8"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "chain": 0,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026115800,
+      "production_seed": 2026415800,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3983,
+        123
+      ],
+      "warmup_counters": [
+        21929,
+        1360
+      ],
+      "production_counters": [
+        72794,
+        4892
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 4.440892098500626e-14,
+        "final_clearance": 0.004964459593435881,
+        "final_reference_writhe": 1.4276420821133338,
+        "final_reference_energy": 51.141618831180345,
+        "reference_writhe_error": 8.881784197001252e-16,
+        "reference_energy_error": 3.552713678800501e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 18.603684164000015,
+      "npz_sha256": "7181584f2a345b8abf5fbf0737fd2f66c2cecaeb9fa6844a75b44dc7ddba8d7d"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "chain": 2,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026115802,
+      "production_seed": 2026415802,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3795,
+        282
+      ],
+      "warmup_counters": [
+        21431,
+        1522
+      ],
+      "production_counters": [
+        73119,
+        4460
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 5.996939056451822e-14,
+        "final_clearance": 0.020833333333273345,
+        "final_reference_writhe": 1.3111913202014138,
+        "final_reference_energy": 75.27155180757345,
+        "reference_writhe_error": 2.886579864025407e-15,
+        "reference_energy_error": 2.4158453015843406e-13
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 18.74279531100001,
+      "npz_sha256": "0d0b680623759ad8aba9d2290dde2699f76b6cebb1f558419e02247871897def"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "chain": 1,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026115801,
+      "production_seed": 2026415801,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        4074,
+        3
+      ],
+      "warmup_counters": [
+        21922,
+        1370
+      ],
+      "production_counters": [
+        73297,
+        4842
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 3.336914078388986e-14,
+        "final_clearance": 0.003799205029083302,
+        "final_reference_writhe": 1.1477380956999816,
+        "final_reference_energy": 58.79414221148076,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 6.394884621840902e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 18.86239447999992,
+      "npz_sha256": "dc2be014a1895959cb52f8928d4e3591ea8dc04a68afe4cf922285dce00bcfef"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "chain": 3,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026115803,
+      "production_seed": 2026415803,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3664,
+        531
+      ],
+      "warmup_counters": [
+        22151,
+        1411
+      ],
+      "production_counters": [
+        73069,
+        4950
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 4.821837373825133e-14,
+        "final_clearance": 0.018634251349333025,
+        "final_reference_writhe": 1.4903298667249776,
+        "final_reference_energy": 68.25958390851622,
+        "reference_writhe_error": 1.1102230246251565e-15,
+        "reference_energy_error": 1.2789769243681803e-13
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 18.68574681599989,
+      "npz_sha256": "9d9d88d550e382ab7a7a5fd39444025066b368f61636578bf1dca65cff12c369"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "chain": 0,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026115800,
+      "production_seed": 2026515800,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3983,
+        123
+      ],
+      "warmup_counters": [
+        23090,
+        1
+      ],
+      "production_counters": [
+        77591,
+        35
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 1.2122594594821123e-13,
+        "final_clearance": 0.020833333333212065,
+        "final_reference_writhe": -0.12940276568999456,
+        "final_reference_energy": 46.05843568080738,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.335030032000077,
+      "npz_sha256": "084712c00c863f90afbbd4c2ae03d4c485448f4e8b0b5859987c7452196cba7a"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "chain": 2,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026115802,
+      "production_seed": 2026515802,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3795,
+        282
+      ],
+      "warmup_counters": [
+        23249,
+        24
+      ],
+      "production_counters": [
+        76779,
+        24
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 4.3385434134179945e-14,
+        "final_clearance": 0.020833333333289957,
+        "final_reference_writhe": -0.4322705617182107,
+        "final_reference_energy": 65.94013257655241,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 9.947598300641403e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.26186233699991,
+      "npz_sha256": "4ba2e6edb7d801f67f2db2d87d36586931692043217e25868d9487eec961f00e"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "chain": 3,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026115803,
+      "production_seed": 2026515803,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3664,
+        531
+      ],
+      "warmup_counters": [
+        23210,
+        37
+      ],
+      "production_counters": [
+        76993,
+        0
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 6.847994393766044e-14,
+        "final_clearance": 0.02083333333326487,
+        "final_reference_writhe": 0.13322984168187807,
+        "final_reference_energy": 43.774953482341644,
+        "reference_writhe_error": 1.3877787807814457e-16,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.22407223999994,
+      "npz_sha256": "6579c079553b836e6759aaf9580c74dce86d7785418812febcf0577aa07cb93b"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "chain": 1,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026115801,
+      "production_seed": 2026515801,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        4074,
+        3
+      ],
+      "warmup_counters": [
+        23164,
+        4
+      ],
+      "production_counters": [
+        77009,
+        19
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 7.764622278472189e-14,
+        "final_clearance": 0.02083333333325565,
+        "final_reference_writhe": -0.06380242978157366,
+        "final_reference_energy": 59.78113561459859,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 19.44500538300008,
+      "npz_sha256": "e8a2b36dd7f60c7e65ef7752e65569f79c185cd7c768bc4f818ddf3d914230a3"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 0,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026120600,
+      "production_seed": 2026220600,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3781,
+        123
+      ],
+      "warmup_counters": [
+        22082,
+        1178
+      ],
+      "production_counters": [
+        73731,
+        4131
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 2.8846716682018325e-14,
+        "final_clearance": 0.010416666666637818,
+        "final_reference_writhe": 1.1405035481235415,
+        "final_reference_energy": 99.5312807728075,
+        "reference_writhe_error": 1.5543122344752192e-15,
+        "reference_energy_error": 2.842170943040401e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 64.82323232199997,
+      "npz_sha256": "baef2b98fdffe09792bf64ebe2af5d2dad9cae9e89094f415012f87b586dd4e6"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 3,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026120603,
+      "production_seed": 2026220603,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3629,
+        295
+      ],
+      "warmup_counters": [
+        22100,
+        1334
+      ],
+      "production_counters": [
+        73867,
+        3897
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 3.900872680429046e-14,
+        "final_clearance": 0.008550341867199862,
+        "final_reference_writhe": 1.8213111829947326,
+        "final_reference_energy": 98.4448645901843,
+        "reference_writhe_error": 7.327471962526033e-15,
+        "reference_energy_error": 5.684341886080802e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 64.32476606599994,
+      "npz_sha256": "34cd783038931874d4d32c74838d94f483131f107d1424e6e9c84b2d50d0e2da"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 2,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026120602,
+      "production_seed": 2026220602,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3817,
+        35
+      ],
+      "warmup_counters": [
+        21766,
+        1349
+      ],
+      "production_counters": [
+        73655,
+        3656
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 3.669980985776533e-14,
+        "final_clearance": 0.010416666666629952,
+        "final_reference_writhe": 1.6846857988988,
+        "final_reference_energy": 90.66234889730292,
+        "reference_writhe_error": 4.440892098500626e-16,
+        "reference_energy_error": 2.842170943040401e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 64.44582053499994,
+      "npz_sha256": "dafb4f4ea67065f55c154e15225d1bc82b39398e50664da24f5865a5895cabdb"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 1,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026120601,
+      "production_seed": 2026220601,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3845,
+        0
+      ],
+      "warmup_counters": [
+        22272,
+        1275
+      ],
+      "production_counters": [
+        73692,
+        3862
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 3.366230905132994e-14,
+        "final_clearance": 0.007840934976932364,
+        "final_reference_writhe": 1.3297121696298386,
+        "final_reference_energy": 94.70476510853477,
+        "reference_writhe_error": 4.440892098500626e-16,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 65.41006907899987,
+      "npz_sha256": "5fc928d09b9ebc605b153983ea63071b60f958d6f89ebe9b0900fa65b4892b9e"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "chain": 0,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026120600,
+      "production_seed": 2026320600,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3781,
+        123
+      ],
+      "warmup_counters": [
+        22956,
+        29
+      ],
+      "production_counters": [
+        76322,
+        270
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 4.384860530226575e-14,
+        "final_clearance": 0.0104166666666228,
+        "final_reference_writhe": 0.0036887875967765594,
+        "final_reference_energy": 114.06271548187769,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 5.684341886080802e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 67.45487709500003,
+      "npz_sha256": "d21cc16e42fa0bebe781c0c221b580196966ba6a9f59323034c13139addb3656"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "chain": 1,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026120601,
+      "production_seed": 2026320601,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3845,
+        0
+      ],
+      "warmup_counters": [
+        23127,
+        39
+      ],
+      "production_counters": [
+        76329,
+        260
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 4.2582257164802684e-14,
+        "final_clearance": 0.010416666666624804,
+        "final_reference_writhe": -0.07772110177069005,
+        "final_reference_energy": 92.93751425317906,
+        "reference_writhe_error": 1.3877787807814457e-16,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 67.36771128500004,
+      "npz_sha256": "596333a753433eb83e7442472765fd56e73e62f13d4f927b3921ae7b4b2c2474"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "chain": 2,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026120602,
+      "production_seed": 2026320602,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3817,
+        35
+      ],
+      "warmup_counters": [
+        22975,
+        29
+      ],
+      "production_counters": [
+        76451,
+        350
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 6.858923151664698e-14,
+        "final_clearance": 0.010416666666604062,
+        "final_reference_writhe": -0.47679792522678716,
+        "final_reference_energy": 104.08154905572452,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 5.684341886080802e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 67.39349631799996,
+      "npz_sha256": "5cdab299b7a455e673923860843f1618d2b8e6f3987b328de90b3f9c3207478c"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "chain": 3,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026120603,
+      "production_seed": 2026320603,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3629,
+        295
+      ],
+      "warmup_counters": [
+        22786,
+        158
+      ],
+      "production_counters": [
+        76557,
+        270
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 6.952077802324652e-14,
+        "final_clearance": 0.010416666666597282,
+        "final_reference_writhe": 0.2748501632800861,
+        "final_reference_energy": 96.11962798236445,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 2.842170943040401e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 67.15685698100015,
+      "npz_sha256": "b8f28286d3f41d6d8d943f98bc974cf080d5a1aa102aa9117be897344558fcb4"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "chain": 1,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026120601,
+      "production_seed": 2026420601,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3845,
+        0
+      ],
+      "warmup_counters": [
+        20998,
+        1098
+      ],
+      "production_counters": [
+        70000,
+        4450
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 3.6045819107322075e-14,
+        "final_clearance": 0.005429812065648299,
+        "final_reference_writhe": 1.88061361040901,
+        "final_reference_energy": 116.25034911631175,
+        "reference_writhe_error": 4.440892098500626e-15,
+        "reference_energy_error": 4.263256414560601e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 65.98678607299985,
+      "npz_sha256": "5bbe0bdcba42f911a449ce70ae975d1ef74f8674d30e5701cad15a9b510d7a15"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "chain": 0,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026120600,
+      "production_seed": 2026420600,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3781,
+        123
+      ],
+      "warmup_counters": [
+        21228,
+        1225
+      ],
+      "production_counters": [
+        69624,
+        4224
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 2.550737399076297e-14,
+        "final_clearance": 0.01041666666664902,
+        "final_reference_writhe": 1.1843138810295943,
+        "final_reference_energy": 108.27057391785277,
+        "reference_writhe_error": 2.220446049250313e-16,
+        "reference_energy_error": 1.1368683772161603e-13
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 66.57545408800001,
+      "npz_sha256": "e9c77abe4f73d400f6e7129267b1d664061f78f6b4b5e98098bc48dbed61e3d7"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "chain": 3,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026120603,
+      "production_seed": 2026420603,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3629,
+        295
+      ],
+      "warmup_counters": [
+        20937,
+        1228
+      ],
+      "production_counters": [
+        69407,
+        4048
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 1.9458393230031845e-14,
+        "final_clearance": 0.010416666666647199,
+        "final_reference_writhe": 1.7088169594164828,
+        "final_reference_energy": 130.18081592971396,
+        "reference_writhe_error": 5.329070518200751e-15,
+        "reference_energy_error": 0.0
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 65.87372129100004,
+      "npz_sha256": "b75e8db081372212b828a270926dbd098e2df7043bb13b7bc88d4e1751f0bc57"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "chain": 2,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026120602,
+      "production_seed": 2026420602,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3817,
+        35
+      ],
+      "warmup_counters": [
+        20967,
+        886
+      ],
+      "production_counters": [
+        70076,
+        4179
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 2.994132719535969e-14,
+        "final_clearance": 0.010416666666642043,
+        "final_reference_writhe": 0.8875913937316159,
+        "final_reference_energy": 85.62884838844707,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 8.526512829121202e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 66.91524348899998,
+      "npz_sha256": "920a9d0bb1395e8bbe2b5b0212e96c3c944ffee75425e0981ac10907c65cd1e0"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "chain": 3,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026120603,
+      "production_seed": 2026520603,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3629,
+        295
+      ],
+      "warmup_counters": [
+        21529,
+        136
+      ],
+      "production_counters": [
+        72824,
+        32
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 1.0518322324237772e-13,
+        "final_clearance": 0.010416666666561476,
+        "final_reference_writhe": -0.25456131800676074,
+        "final_reference_energy": 90.10703155153155,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 1.2789769243681803e-13
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 67.53550078600006,
+      "npz_sha256": "c9a3cc44f4c606318f33d6f995c92d9772d0e81cfa401b5e9f32844e7c53de2d"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "chain": 0,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026120600,
+      "production_seed": 2026520600,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3781,
+        123
+      ],
+      "warmup_counters": [
+        21743,
+        20
+      ],
+      "production_counters": [
+        72612,
+        19
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 7.274909841203936e-14,
+        "final_clearance": 0.010416666666593834,
+        "final_reference_writhe": 0.34257004220211273,
+        "final_reference_energy": 104.10075867424693,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 1.2789769243681803e-13
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 68.71666419999997,
+      "npz_sha256": "285386b30d75ed305142094161118dc99f347a350087de4ebf96689e4d77cc28"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "chain": 2,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026120602,
+      "production_seed": 2026520602,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3817,
+        35
+      ],
+      "warmup_counters": [
+        21902,
+        2
+      ],
+      "production_counters": [
+        72857,
+        11
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 9.000786227453261e-14,
+        "final_clearance": 0.010416666666576587,
+        "final_reference_writhe": -0.07112312545805208,
+        "final_reference_energy": 90.68367601880595,
+        "reference_writhe_error": 1.5265566588595902e-16,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 68.43748712899969,
+      "npz_sha256": "d3300b35de42ed6b0e203b04c6a48e208c04fa6a4f7de5956197a61369f21d8d"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "chain": 1,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026120601,
+      "production_seed": 2026520601,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "prepare_counters": [
+        3845,
+        0
+      ],
+      "warmup_counters": [
+        21712,
+        16
+      ],
+      "production_counters": [
+        72496,
+        4
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 7.210378127897599e-14,
+        "final_clearance": 0.01041666666659455,
+        "final_reference_writhe": -0.05439865505947755,
+        "final_reference_energy": 119.97556088598755,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 5.684341886080802e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 68.81198645899985,
+      "npz_sha256": "26e787d606ed0e35de1195b0dc585479663fb3ac4e7c3eee890eb12bdc899c7a"
+    }
+  ],
+  "scope": "Dimensionless fixed-link unknotted-polygon sampling; prescribed material perturbations, no calibrated GapR, chromosome or physical time",
+  "wall_seconds": 343.51214124500007,
+  "all_completed": true,
+  "all_invariants_passed": true
+}

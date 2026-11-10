@@ -1,0 +1,385 @@
+{
+  "started_utc": "2026-11-10T18:28:57.504520+00:00",
+  "base_commit": "364e2fe5fd6d5b5df01fc88ac12aee5f57ca13b3",
+  "command": [
+    "Supercoiling/recover_completed_sampling_subset.py",
+    "--input",
+    "Supercoiling/results/sampling_extension_n96_twist_20261110",
+    "--output",
+    "Supercoiling/results/sampling_recovered_n96_baseline_20261110",
+    "--vertices",
+    "96",
+    "--conditions",
+    "baseline"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "source_sha256": {
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "extend_sampling_campaign.py": "5649702e6b037a7d551c73b2b51416331f6abf00b4dbbe58689aad6efb5f5f01",
+    "recover_completed_sampling_subset.py": "5e80ed035badb21166eb328a524dfdc1f0443179d60f6b71bcae3e893db324ca"
+  },
+  "parameters": {
+    "chains": 4,
+    "prepare": 5000,
+    "warmup": 30000,
+    "production": 400000,
+    "stride": 50,
+    "chunk": 1000,
+    "max_depth": 6,
+    "angle_scale": 1.0,
+    "radius": 0.0015,
+    "max_seconds": 600.0,
+    "workers": 4
+  },
+  "vertices": [
+    96
+  ],
+  "conditions": [
+    "baseline"
+  ],
+  "compile_seconds": null,
+  "scope": "Dimensionless fixed-link unknotted-polygon sampling; prescribed material perturbations, no calibrated GapR, chromosome or physical time",
+  "runs": [
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 0,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026120600,
+      "production_seed": 2026220600,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 400000,
+      "retained_draws": 8000,
+      "prepare_counters": [
+        3781,
+        123
+      ],
+      "warmup_counters": [
+        22082,
+        1178
+      ],
+      "production_counters": [
+        295465,
+        14885
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 1.154458473262565e-13,
+        "final_clearance": 0.010416666666551276,
+        "final_reference_writhe": 1.7065389275670562,
+        "final_reference_energy": 85.10809654555563,
+        "reference_writhe_error": 3.1086244689504383e-15,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 215.9566935959997,
+      "npz_sha256": "8f3a7b935b2f7cc55401ad6b13460dd9f771a0f073fe3589aceedbd4b11be84a",
+      "parent_wall_seconds": 64.82323232199997,
+      "extension_wall_seconds": 151.13345998299974,
+      "extension_parent_npz_sha256": "baef2b98fdffe09792bf64ebe2af5d2dad9cae9e89094f415012f87b586dd4e6",
+      "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+      "extension_parent_chain_receipt_sha256": "d2154dce2334729bbf93877470960889eb33b7059d94c23ea0ccd3e18675ce7f",
+      "extension_requested": 300000,
+      "extension_completed": 300000,
+      "extension_counters": [
+        221734,
+        10754
+      ],
+      "prefixes_preserved_bytewise": true,
+      "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 1,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026120601,
+      "production_seed": 2026220601,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 400000,
+      "retained_draws": 8000,
+      "prepare_counters": [
+        3845,
+        0
+      ],
+      "warmup_counters": [
+        22272,
+        1275
+      ],
+      "production_counters": [
+        293807,
+        15566
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 1.4436715711774184e-13,
+        "final_clearance": 0.010416666666551869,
+        "final_reference_writhe": 1.8196603553270725,
+        "final_reference_energy": 94.97449919739682,
+        "reference_writhe_error": 2.220446049250313e-16,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 214.9729975729997,
+      "npz_sha256": "ec0c48c99d2847ad426fd690ce3d05825f9b0607c63a96cd57f1ff90945a56c5",
+      "parent_wall_seconds": 65.41006907899987,
+      "extension_wall_seconds": 149.56292681100012,
+      "extension_parent_npz_sha256": "5fc928d09b9ebc605b153983ea63071b60f958d6f89ebe9b0900fa65b4892b9e",
+      "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+      "extension_parent_chain_receipt_sha256": "b0e872c409597cdc785528201599951c9e840731eec396ce0acc27bfb9e5caa7",
+      "extension_requested": 300000,
+      "extension_completed": 300000,
+      "extension_counters": [
+        220115,
+        11704
+      ],
+      "prefixes_preserved_bytewise": true,
+      "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 2,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026120602,
+      "production_seed": 2026220602,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 400000,
+      "retained_draws": 8000,
+      "prepare_counters": [
+        3817,
+        35
+      ],
+      "warmup_counters": [
+        21766,
+        1349
+      ],
+      "production_counters": [
+        293097,
+        15987
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 6.371639327262812e-14,
+        "final_clearance": 0.007948911501327337,
+        "final_reference_writhe": 1.4964965129385168,
+        "final_reference_energy": 95.7376199595919,
+        "reference_writhe_error": 2.4424906541753444e-15,
+        "reference_energy_error": 8.526512829121202e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 213.7716017079997,
+      "npz_sha256": "c95ad5dc9903a857784874e3cdac3dc6fbc25085ed4390bca65de5dd17c6bac9",
+      "parent_wall_seconds": 64.44582053499994,
+      "extension_wall_seconds": 149.3257794000001,
+      "extension_parent_npz_sha256": "dafb4f4ea67065f55c154e15225d1bc82b39398e50664da24f5865a5895cabdb",
+      "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+      "extension_parent_chain_receipt_sha256": "4a671c093bf1d41b65ef58483d4d9ac04c8edcbcc8873dd15e92c9d213185b25",
+      "extension_requested": 300000,
+      "extension_completed": 300000,
+      "extension_counters": [
+        219442,
+        12331
+      ],
+      "prefixes_preserved_bytewise": true,
+      "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 3,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026120603,
+      "production_seed": 2026220603,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 400000,
+      "retained_draws": 8000,
+      "prepare_counters": [
+        3629,
+        295
+      ],
+      "warmup_counters": [
+        22100,
+        1334
+      ],
+      "production_counters": [
+        293980,
+        15627
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 1.3129428100278062e-13,
+        "final_clearance": 0.0033014081909150134,
+        "final_reference_writhe": 1.4515295551072214,
+        "final_reference_energy": 107.42433748024811,
+        "reference_writhe_error": 1.5543122344752192e-15,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 214.25619292400006,
+      "npz_sha256": "5e652d04ab9f112b411d8542773bf80de3c555e048595d33d1ac9cd36c9616eb",
+      "parent_wall_seconds": 64.32476606599994,
+      "extension_wall_seconds": 149.93142570600003,
+      "extension_parent_npz_sha256": "34cd783038931874d4d32c74838d94f483131f107d1424e6e9c84b2d50d0e2da",
+      "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+      "extension_parent_chain_receipt_sha256": "02cf8ebf6469db09860022716c8b47318f63284875eb3a668f57cc90fc3dc9e8",
+      "extension_requested": 300000,
+      "extension_completed": 300000,
+      "extension_counters": [
+        220113,
+        11730
+      ],
+      "prefixes_preserved_bytewise": true,
+      "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+    }
+  ],
+  "extension": {
+    "input_campaign": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_material_controls_20261110",
+    "parent_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+    "parent_receipt_snapshot": "parent_receipt.json",
+    "prior_requested_production": 100000,
+    "additional_proposals": 300000,
+    "parent_issues": [],
+    "authenticated_files": 68,
+    "resume_source_sha256": "5649702e6b037a7d551c73b2b51416331f6abf00b4dbbe58689aad6efb5f5f01",
+    "verification_source_sha256": "f9d92444166de3e727f0705b235a5762e6d2a00071eae833ef0fbe840a59fa99",
+    "source_snapshot": "source_snapshot",
+    "compilation_scope": "Any worker JIT startup is included in the bounded extension wall time",
+    "rng_protocol": "Regenerate the original production proposal chunks; do not replay geometry or reseed",
+    "scope": "Same frozen Hamiltonian and transition kernel, additional numerical sampling only"
+  },
+  "wall_seconds": 151.14608894799994,
+  "all_completed": true,
+  "all_invariants_passed": true,
+  "recovery": {
+    "recovered_utc": "2026-11-10T22:30:10.730632+00:00",
+    "input_campaign": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_extension_n96_twist_20261110",
+    "interrupted_receipt_snapshot": "interrupted_receipt.json",
+    "interrupted_receipt_sha256": "b247ac52e0207625dfaec3f789b8d1e17806fc38bd80c6ee9b5ac604887f62b6",
+    "original_parent_campaign": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_material_controls_20261110",
+    "parent_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+    "source_issues": [
+      {
+        "vertices": 96,
+        "condition": "preferred_twist",
+        "chain": 0,
+        "reason": "missing_run"
+      },
+      {
+        "vertices": 96,
+        "condition": "preferred_twist",
+        "chain": 1,
+        "reason": "missing_run"
+      },
+      {
+        "vertices": 96,
+        "condition": "preferred_twist",
+        "chain": 2,
+        "reason": "missing_run"
+      },
+      {
+        "vertices": 96,
+        "condition": "preferred_twist",
+        "chain": 3,
+        "reason": "missing_run"
+      }
+    ],
+    "authenticated_source_files": 13,
+    "authenticated_parent_files": 68,
+    "selected_cases": [
+      "n96_baseline_chain0",
+      "n96_baseline_chain1",
+      "n96_baseline_chain2",
+      "n96_baseline_chain3"
+    ],
+    "excluded_declared_cases": [
+      "n96_preferred_twist_chain0",
+      "n96_preferred_twist_chain1",
+      "n96_preferred_twist_chain2",
+      "n96_preferred_twist_chain3"
+    ],
+    "new_simulation_proposals": 0,
+    "retained_prefixes_verified_bytewise": true,
+    "copied_case_files_bytewise": true,
+    "wall_time_scope": "Inherited wall_seconds is the interrupted receipt's recorded elapsed time; recovery performs no simulation",
+    "verification_source_sha256": "f9d92444166de3e727f0705b235a5762e6d2a00071eae833ef0fbe840a59fa99",
+    "scope": "Completed subset only; the original interrupted campaign remains unchanged and incomplete"
+  }
+}

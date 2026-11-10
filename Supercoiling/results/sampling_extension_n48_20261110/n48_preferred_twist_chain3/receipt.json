@@ -1,0 +1,66 @@
+{
+  "vertices": 48,
+  "condition": "preferred_twist",
+  "chain": 3,
+  "material": {
+    "A": 0.1,
+    "C": 0.2,
+    "actual_link": 2,
+    "natural_shift": 2.0
+  },
+  "initial_preparation_load": 4.0,
+  "initial_seed": 2026115803,
+  "production_seed": 2026315803,
+  "fields": [
+    "writhe",
+    "energy_kbt",
+    "bending_energy_kbt",
+    "rg",
+    "mean_chord_quarter"
+  ],
+  "prepare_completed": 5000,
+  "warmup_completed": 30000,
+  "production_completed": 400000,
+  "retained_draws": 8000,
+  "prepare_counters": [
+    3664,
+    531
+  ],
+  "warmup_counters": [
+    24278,
+    147
+  ],
+  "production_counters": [
+    323990,
+    1792
+  ],
+  "counter_order": [
+    "accepted",
+    "sweep_rejected"
+  ],
+  "geometry": {
+    "max_bond_error": 2.5792215585518363e-13,
+    "final_clearance": 0.020833333333075386,
+    "final_reference_writhe": -0.23110421489967212,
+    "final_reference_energy": 53.85988103917206,
+    "reference_writhe_error": 1.3877787807814457e-16,
+    "reference_energy_error": 8.526512829121202e-14
+  },
+  "invariant_pass": true,
+  "completed": true,
+  "wall_seconds": 63.406110282999634,
+  "npz_sha256": "d012168bffdc352c59cd3ff3d64096ac38579ecd1ee9224b6988c5c6676c19a2",
+  "parent_wall_seconds": 19.556497002000015,
+  "extension_wall_seconds": 43.849612438999884,
+  "extension_parent_npz_sha256": "69dfc855a4e27f3e321fa7f6a8041028c9683fb9e2613ceb24cd56b187a26fa8",
+  "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+  "extension_parent_chain_receipt_sha256": "5507184dd21996d63da8187ac1b5733021ef0a8f12acf12fb7568861638fb8a8",
+  "extension_requested": 300000,
+  "extension_completed": 300000,
+  "extension_counters": [
+    242952,
+    1230
+  ],
+  "prefixes_preserved_bytewise": true,
+  "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+}

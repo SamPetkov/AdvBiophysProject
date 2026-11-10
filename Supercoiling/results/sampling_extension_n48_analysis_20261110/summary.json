@@ -1,0 +1,1690 @@
+{
+  "analyzed_utc": "2026-11-10T18:28:58.758998+00:00",
+  "scope": "Prescribed dimensionless fixed-link rod perturbations; scalar sampling and two-mesh sensitivity only",
+  "base_commit": "364e2fe5fd6d5b5df01fc88ac12aee5f57ca13b3",
+  "campaign_finalized": true,
+  "campaign_execution_complete": true,
+  "input_verification": {
+    "all_recorded_hashes_verified": true,
+    "verified_files": [
+      {
+        "path": "receipt.json",
+        "sha256": "b9071f9a795e533350ea23ad806c1edf0f2a193669bd9263ed7ee2bbbf798e97",
+        "bytes": 37265
+      },
+      {
+        "path": "source/fast_closed_domain.py",
+        "sha256": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+        "bytes": 13335
+      },
+      {
+        "path": "source/closed_domain.py",
+        "sha256": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+        "bytes": 9116
+      },
+      {
+        "path": "source/run_sampling_campaign.py",
+        "sha256": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+        "bytes": 11398
+      },
+      {
+        "path": "source/extend_sampling_campaign.py",
+        "sha256": "5649702e6b037a7d551c73b2b51416331f6abf00b4dbbe58689aad6efb5f5f01",
+        "bytes": 14373
+      },
+      {
+        "path": "n48_baseline_chain1/receipt.json",
+        "sha256": "12c3404d3ff0226b1ad2b781e82b13dedfe270f866ccbebe0fb747c1b4de4f2d",
+        "bytes": 1887
+      },
+      {
+        "path": "n48_baseline_chain1/chain.npz",
+        "sha256": "3ad10e19f46cb310edd52434d16175539f4ae8aeb56f5adb603433d2e2ff1ae3",
+        "bytes": 790072
+      },
+      {
+        "path": "n48_baseline_chain0/receipt.json",
+        "sha256": "13b81cbfe59269b9322d73966ad6162ed6334e5b1b6d89ded1c88b6d18a2608d",
+        "bytes": 1874
+      },
+      {
+        "path": "n48_baseline_chain0/chain.npz",
+        "sha256": "86c74882c4d822a546b271c8356c12861e2934005b21eecf62ef796f90b708f5",
+        "bytes": 789294
+      },
+      {
+        "path": "n48_baseline_chain3/receipt.json",
+        "sha256": "fac4da2c013793e77b2a1fd222ab35bdd9b222d577a306f77b7f4e92e687096b",
+        "bytes": 1891
+      },
+      {
+        "path": "n48_baseline_chain3/chain.npz",
+        "sha256": "d0010f66a9842c78073a479fe2ee0fd44b507280b17a7e81251bf72d1a5bb9ed",
+        "bytes": 786722
+      },
+      {
+        "path": "n48_baseline_chain2/receipt.json",
+        "sha256": "221158b8fd4d17bea0b3e82aca7730942a8016221ad5fa83879a024a0e65dc3b",
+        "bytes": 1883
+      },
+      {
+        "path": "n48_baseline_chain2/chain.npz",
+        "sha256": "cbfc5c90dd7fee802a3078767b85d5053ac395a267d005cfe44bdd5478e6b5f4",
+        "bytes": 789130
+      },
+      {
+        "path": "n48_preferred_twist_chain0/receipt.json",
+        "sha256": "eb76c38c4d4ea6dcb6b1e80ed11bb2b4d0825a06b2a04d17ae8bacb54f243405",
+        "bytes": 1878
+      },
+      {
+        "path": "n48_preferred_twist_chain0/chain.npz",
+        "sha256": "31ac9efc294445e5b66b6c81aca1db89a7d66a20ae66bc7e333e1ce27b7deedd",
+        "bytes": 789665
+      },
+      {
+        "path": "n48_preferred_twist_chain1/receipt.json",
+        "sha256": "5163a240ddaeb3b5446b17c278bceed0b7de7d509a6f6d719d4eafcd35cb12ca",
+        "bytes": 1894
+      },
+      {
+        "path": "n48_preferred_twist_chain1/chain.npz",
+        "sha256": "f4f6f3c59cb5886eeca3111d484f2a849b6626e4f2edfabdc4ba05331b2d30f5",
+        "bytes": 791024
+      },
+      {
+        "path": "n48_preferred_twist_chain2/receipt.json",
+        "sha256": "00e1e2d442e70738fe1021dba886df3b62627f5f32fc2a9abea1b3add7d9ee8d",
+        "bytes": 1872
+      },
+      {
+        "path": "n48_preferred_twist_chain2/chain.npz",
+        "sha256": "cbe7d49202683fc8636edcb354288ff8fa3841a3a4bf8352df905a9b07a82ceb",
+        "bytes": 790368
+      },
+      {
+        "path": "n48_preferred_twist_chain3/receipt.json",
+        "sha256": "13568ccbee0db9fdd6fc14bb7be9f22ad9755f1c368d6b627c0c327f8984ac8b",
+        "bytes": 1898
+      },
+      {
+        "path": "n48_preferred_twist_chain3/chain.npz",
+        "sha256": "d012168bffdc352c59cd3ff3d64096ac38579ecd1ee9224b6988c5c6676c19a2",
+        "bytes": 783947
+      },
+      {
+        "path": "n48_stiffness_chain0/receipt.json",
+        "sha256": "9ae1ce3d9c400089246d0cb5d4509015bef6bc92e1d4d3a5dca20bb1542ca81f",
+        "bytes": 1908
+      },
+      {
+        "path": "n48_stiffness_chain0/chain.npz",
+        "sha256": "c9811d7e70ecc16a6a991ca10ccc3adb6feda89a18337746d8bceed3cebf769b",
+        "bytes": 790410
+      },
+      {
+        "path": "n48_stiffness_chain3/receipt.json",
+        "sha256": "2c5d58cfde8a4776166d445f00b60fafabf35f34487451b43b6367a39beeeebe",
+        "bytes": 1908
+      },
+      {
+        "path": "n48_stiffness_chain3/chain.npz",
+        "sha256": "a38823ac8b482e17b8ce50c4449db890dd16c3fb8be9af117317b0a512bb6cab",
+        "bytes": 786166
+      },
+      {
+        "path": "n48_stiffness_chain2/receipt.json",
+        "sha256": "b796b41fdac2294e12db4e42874abc6fa9fe8a9c9acf2d8ad08479465821e5a0",
+        "bytes": 1910
+      },
+      {
+        "path": "n48_stiffness_chain2/chain.npz",
+        "sha256": "ed0ea6585593febf9f3b5dd2dd85a43e9b084847e84b06a6bd89a197364af6ce",
+        "bytes": 789438
+      },
+      {
+        "path": "n48_stiffness_chain1/receipt.json",
+        "sha256": "7215ee8992fd31bc4cd6b87bfb9151732621cf824ed6148a4410d3c94fde0722",
+        "bytes": 1907
+      },
+      {
+        "path": "n48_stiffness_chain1/chain.npz",
+        "sha256": "5847a4f807e185281f612b0c4650030b4f97926070e2c4f0340a6814d22deca0",
+        "bytes": 788982
+      },
+      {
+        "path": "n48_combined_chain0/receipt.json",
+        "sha256": "618cc686dc90b3f10b170b88b17f80669e1bc0a66aa7a56d972f76d3419e459f",
+        "bytes": 1885
+      },
+      {
+        "path": "n48_combined_chain0/chain.npz",
+        "sha256": "0e1e2a3791a0058dc14f1d6ddfa92e48af89249a5ea82cfe6be6e2c6df318adc",
+        "bytes": 786657
+      },
+      {
+        "path": "n48_combined_chain2/receipt.json",
+        "sha256": "32d71d3bedc42b0f1d03c3b71dfa30e5b14448d0362116be1d7957012cac5dba",
+        "bytes": 1901
+      },
+      {
+        "path": "n48_combined_chain2/chain.npz",
+        "sha256": "66a7ae8ccc66faf5bec3b6f3af4f326f7f80b80b46cd3046ac2cde39ed70eb93",
+        "bytes": 787269
+      },
+      {
+        "path": "n48_combined_chain1/receipt.json",
+        "sha256": "6f7abf8210c7921ef19a1df4d975c79a8910a5dd184820beb043da6f128365bf",
+        "bytes": 1877
+      },
+      {
+        "path": "n48_combined_chain1/chain.npz",
+        "sha256": "f80aa48b2631d5bb9e67890d622a3cb6f8b7a20fe6ac85c316cebd32dd97c2ba",
+        "bytes": 784341
+      },
+      {
+        "path": "n48_combined_chain3/receipt.json",
+        "sha256": "ab94910b421ab619ec79b363111c4b67b4b656e04232e105edf1bb49780683a6",
+        "bytes": 1864
+      },
+      {
+        "path": "n48_combined_chain3/chain.npz",
+        "sha256": "477d1e726314dedf530ddd3568dd6b3ccf1eb97bd54f26adf1c13d375730e2fb",
+        "bytes": 788054
+      }
+    ]
+  },
+  "input_parameters": {
+    "chains": 4,
+    "prepare": 5000,
+    "warmup": 30000,
+    "production": 400000,
+    "stride": 50,
+    "chunk": 1000,
+    "max_depth": 6,
+    "angle_scale": 1.0,
+    "radius": 0.0015,
+    "max_seconds": 600.0,
+    "workers": 4
+  },
+  "vertices": [
+    48
+  ],
+  "conditions": [
+    "baseline",
+    "preferred_twist",
+    "stiffness",
+    "combined"
+  ],
+  "issues": [],
+  "groups": [
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115800,
+          "production_seed": 2026215800,
+          "initial_preparation_load": -2.0,
+          "production_completed": 400000,
+          "production_counters": [
+            309374,
+            18638
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115801,
+          "production_seed": 2026215801,
+          "initial_preparation_load": 0.0,
+          "production_completed": 400000,
+          "production_counters": [
+            309595,
+            18464
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115802,
+          "production_seed": 2026215802,
+          "initial_preparation_load": 2.0,
+          "production_completed": 400000,
+          "production_counters": [
+            308544,
+            18887
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115803,
+          "production_seed": 2026215803,
+          "initial_preparation_load": 4.0,
+          "production_completed": 400000,
+          "production_counters": [
+            308129,
+            19972
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 1.5678272618776323,
+          "sd": 0.3305802602130227,
+          "chain_means": [
+            1.5440321455274548,
+            1.5579503948236262,
+            1.5645137502410722,
+            1.6048127569183765
+          ],
+          "chain_sds": [
+            0.33075356983938514,
+            0.31888339335680105,
+            0.33651186767349056,
+            0.3328761314599696
+          ],
+          "rhat": 1.002933634937861,
+          "rhat_rank_split": 1.002933634937861,
+          "rhat_folded_split": 1.0010299101876425,
+          "ess_bulk": 1834.934880028551,
+          "ess_tail": 4129.043511514058,
+          "ess_tail_05": 4239.520973667801,
+          "ess_tail_95": 4129.043511514058,
+          "ess_mean": 1836.441778339057,
+          "mcse_mean": 0.0077141545416678095,
+          "autocorrelation_time_mean": 17.42500109583759,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 54.65796148958658,
+          "sd": 6.866310415565645,
+          "chain_means": [
+            54.881822216596234,
+            54.551679305490694,
+            54.139894666730626,
+            55.058449769528764
+          ],
+          "chain_sds": [
+            6.814504437887876,
+            6.620913406049056,
+            6.86775595094489,
+            7.11844541756366
+          ],
+          "rhat": 1.0033204030212484,
+          "rhat_rank_split": 1.0033204030212484,
+          "rhat_folded_split": 1.001070244321224,
+          "ess_bulk": 1068.7811188199391,
+          "ess_tail": 2294.2235613959424,
+          "ess_tail_05": 2294.2235613959424,
+          "ess_tail_95": 2526.579221540574,
+          "ess_mean": 1073.6808585654014,
+          "mcse_mean": 0.2095491135626255,
+          "autocorrelation_time_mean": 29.804014614507327,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 53.48919042603341,
+          "sd": 6.970877712400872,
+          "chain_means": [
+            53.62920781898602,
+            53.378847522487824,
+            52.94419463679931,
+            54.00451172586052
+          ],
+          "chain_sds": [
+            6.900593054021089,
+            6.766739663753444,
+            6.9484607256988165,
+            7.218606597909455
+          ],
+          "rhat": 1.0034634709922123,
+          "rhat_rank_split": 1.0034634709922123,
+          "rhat_folded_split": 1.000668918589062,
+          "ess_bulk": 1047.4658082155363,
+          "ess_tail": 2193.333223766606,
+          "ess_tail_05": 2193.333223766606,
+          "ess_tail_95": 2446.254009381902,
+          "ess_mean": 1054.5196879923094,
+          "mcse_mean": 0.21466444497804812,
+          "autocorrelation_time_mean": 30.345569043783826,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.09363647568936,
+          "sd": 0.011635368067646841,
+          "chain_means": [
+            0.09485038333038145,
+            0.09382052306435645,
+            0.0932595144429095,
+            0.09261548191979253
+          ],
+          "chain_sds": [
+            0.011479067698399256,
+            0.011433546400910355,
+            0.011539178076189198,
+            0.011968208546045071
+          ],
+          "rhat": 1.0073957573778536,
+          "rhat_rank_split": 1.0073957573778536,
+          "rhat_folded_split": 1.0006296257677216,
+          "ess_bulk": 644.0717822803058,
+          "ess_tail": 1502.3056038053576,
+          "ess_tail_05": 2202.6494174803556,
+          "ess_tail_95": 1502.3056038053576,
+          "ess_mean": 646.5922323673925,
+          "mcse_mean": 0.0004575777353740091,
+          "autocorrelation_time_mean": 49.49023263523781,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.13635042053274576,
+          "sd": 0.013543569025600949,
+          "chain_means": [
+            0.13773379306537561,
+            0.13675181234207082,
+            0.1361623529430579,
+            0.1347537237804788
+          ],
+          "chain_sds": [
+            0.013013920540967535,
+            0.01345735949525026,
+            0.013504780553236492,
+            0.014009991590512718
+          ],
+          "rhat": 1.0089551971810657,
+          "rhat_rank_split": 1.0089551971810657,
+          "rhat_folded_split": 1.0013685442355678,
+          "ess_bulk": 692.7361662993098,
+          "ess_tail": 1982.1793393553103,
+          "ess_tail_05": 2284.9787516495944,
+          "ess_tail_95": 1982.1793393553103,
+          "ess_mean": 694.6001361894591,
+          "mcse_mean": 0.0005138847069747738,
+          "autocorrelation_time_mean": 46.06967135876242,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": true
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115800,
+          "production_seed": 2026315800,
+          "initial_preparation_load": -2.0,
+          "production_completed": 400000,
+          "production_counters": [
+            324065,
+            1563
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115801,
+          "production_seed": 2026315801,
+          "initial_preparation_load": 0.0,
+          "production_completed": 400000,
+          "production_counters": [
+            323910,
+            1514
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115802,
+          "production_seed": 2026315802,
+          "initial_preparation_load": 2.0,
+          "production_completed": 400000,
+          "production_counters": [
+            324365,
+            1351
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115803,
+          "production_seed": 2026315803,
+          "initial_preparation_load": 4.0,
+          "production_completed": 400000,
+          "production_counters": [
+            323990,
+            1792
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.0053694125581548475,
+          "sd": 0.2953239619532656,
+          "chain_means": [
+            -0.007493697526451085,
+            0.011498060564541645,
+            0.020095611757774617,
+            -0.0026223245632457878
+          ],
+          "chain_sds": [
+            0.3017140490815823,
+            0.2958921936162705,
+            0.292504661776097,
+            0.2902952568836347
+          ],
+          "rhat": 1.000757058338982,
+          "rhat_rank_split": 1.000757058338982,
+          "rhat_folded_split": 1.0006086246690782,
+          "ess_bulk": 2069.226514712929,
+          "ess_tail": 4285.639143158415,
+          "ess_tail_05": 4671.601047616341,
+          "ess_tail_95": 4285.639143158415,
+          "ess_mean": 2066.994619094445,
+          "mcse_mean": 0.006495745678924804,
+          "autocorrelation_time_mean": 15.481414273840379,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 49.37342337496184,
+          "sd": 6.899546962955835,
+          "chain_means": [
+            49.85981188977616,
+            49.552683033809984,
+            48.659063054021495,
+            49.42213552223972
+          ],
+          "chain_sds": [
+            7.036046644422414,
+            7.121338415242445,
+            6.561007370955553,
+            6.810662731675121
+          ],
+          "rhat": 1.002427151072374,
+          "rhat_rank_split": 1.002427151072374,
+          "rhat_folded_split": 1.0015868210665688,
+          "ess_bulk": 1227.0212936617468,
+          "ess_tail": 2800.1678002220974,
+          "ess_tail_05": 2800.1678002220974,
+          "ess_tail_95": 2888.0395135564786,
+          "ess_mean": 1227.6175174088978,
+          "mcse_mean": 0.1969196415775219,
+          "autocorrelation_time_mean": 26.06675087819015,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 49.02900439187777,
+          "sd": 6.833677167647174,
+          "chain_means": [
+            49.500257685133604,
+            49.20656212023874,
+            48.31973770147159,
+            49.08946006066714
+          ],
+          "chain_sds": [
+            6.959299344794626,
+            7.063067802161008,
+            6.493030575250554,
+            6.750959420990729
+          ],
+          "rhat": 1.0023855975418752,
+          "rhat_rank_split": 1.0023855975418752,
+          "rhat_folded_split": 1.0016411291422636,
+          "ess_bulk": 1233.0651478718996,
+          "ess_tail": 2768.485935919581,
+          "ess_tail_05": 2768.485935919581,
+          "ess_tail_95": 2904.038220106619,
+          "ess_mean": 1233.2610870972894,
+          "mcse_mean": 0.19459287923905952,
+          "autocorrelation_time_mean": 25.94746589736159,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.1123093892755062,
+          "sd": 0.012162023000230358,
+          "chain_means": [
+            0.1125357351219169,
+            0.11206349525703123,
+            0.11274731560685827,
+            0.11189101111621833
+          ],
+          "chain_sds": [
+            0.011951989127957845,
+            0.012109809066271413,
+            0.011831073402867778,
+            0.012718659336951599
+          ],
+          "rhat": 1.0014421428228981,
+          "rhat_rank_split": 1.0014421428228981,
+          "rhat_folded_split": 1.0012523671631262,
+          "ess_bulk": 1127.5451811883277,
+          "ess_tail": 2303.807328765933,
+          "ess_tail_05": 2303.807328765933,
+          "ess_tail_95": 3720.6666083138425,
+          "ess_mean": 1102.8125489177312,
+          "mcse_mean": 0.00036623088861730685,
+          "autocorrelation_time_mean": 29.01671733007018,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.16088293395642972,
+          "sd": 0.01542731894861047,
+          "chain_means": [
+            0.16114315185382447,
+            0.160492595833609,
+            0.1615519749402417,
+            0.16034401319804367
+          ],
+          "chain_sds": [
+            0.014975012942237778,
+            0.01549280139687748,
+            0.014987838520664093,
+            0.01619340859943252
+          ],
+          "rhat": 1.0016509404352587,
+          "rhat_rank_split": 1.001234970999289,
+          "rhat_folded_split": 1.0016509404352587,
+          "ess_bulk": 999.2955695064776,
+          "ess_tail": 1925.9375916057722,
+          "ess_tail_05": 1925.9375916057722,
+          "ess_tail_95": 3492.702000221204,
+          "ess_mean": 1003.3173006462779,
+          "mcse_mean": 0.00048704748805570886,
+          "autocorrelation_time_mean": 31.894197358490167,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": true
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115800,
+          "production_seed": 2026415800,
+          "initial_preparation_load": -2.0,
+          "production_completed": 400000,
+          "production_counters": [
+            290528,
+            20335
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115801,
+          "production_seed": 2026415801,
+          "initial_preparation_load": 0.0,
+          "production_completed": 400000,
+          "production_counters": [
+            291968,
+            19429
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115802,
+          "production_seed": 2026415802,
+          "initial_preparation_load": 2.0,
+          "production_completed": 400000,
+          "production_counters": [
+            292151,
+            19306
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115803,
+          "production_seed": 2026415803,
+          "initial_preparation_load": 4.0,
+          "production_completed": 400000,
+          "production_counters": [
+            291864,
+            20160
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 1.4617479423154696,
+          "sd": 0.29626107501535165,
+          "chain_means": [
+            1.4794856499576317,
+            1.4335979878349168,
+            1.4548286518334512,
+            1.4790794796358786
+          ],
+          "chain_sds": [
+            0.2971766718857979,
+            0.2981813349914817,
+            0.29819057094036366,
+            0.28899174731406846
+          ],
+          "rhat": 1.0030120322010754,
+          "rhat_rank_split": 1.0030120322010754,
+          "rhat_folded_split": 1.0003866771566166,
+          "ess_bulk": 1128.4625417516938,
+          "ess_tail": 2971.0104421714673,
+          "ess_tail_05": 2971.0104421714673,
+          "ess_tail_95": 3124.6306540126566,
+          "ess_mean": 1130.506388695188,
+          "mcse_mean": 0.008811261368331906,
+          "autocorrelation_time_mean": 28.305899303173224,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 59.34997034394233,
+          "sd": 6.899277001680066,
+          "chain_means": [
+            60.012311541627355,
+            59.71869944060615,
+            59.20527849344193,
+            58.46359190009392
+          ],
+          "chain_sds": [
+            7.022601117042579,
+            6.882868053177186,
+            6.6198012183485355,
+            6.965913106094118
+          ],
+          "rhat": 1.0047829682272225,
+          "rhat_rank_split": 1.0047829682272225,
+          "rhat_folded_split": 1.0017622647118603,
+          "ess_bulk": 948.0996197195296,
+          "ess_tail": 2193.393720230507,
+          "ess_tail_05": 2193.393720230507,
+          "ess_tail_95": 2765.6053593020956,
+          "ess_mean": 955.278388759212,
+          "mcse_mean": 0.2232228278190893,
+          "autocorrelation_time_mean": 33.49808849079484,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 57.36297863687668,
+          "sd": 7.024559999846297,
+          "chain_means": [
+            58.121357852893084,
+            57.56206068489277,
+            57.17283322384368,
+            56.59566278587718
+          ],
+          "chain_sds": [
+            7.136229530581011,
+            6.9943767871113005,
+            6.784113748173135,
+            7.091201927135309
+          ],
+          "rhat": 1.0042430175205872,
+          "rhat_rank_split": 1.0042430175205872,
+          "rhat_folded_split": 1.0017046295813032,
+          "ess_bulk": 930.9859889269336,
+          "ess_tail": 2143.929750678058,
+          "ess_tail_05": 2143.929750678058,
+          "ess_tail_95": 2431.3862038199914,
+          "ess_mean": 935.6772073773801,
+          "mcse_mean": 0.22964452783917147,
+          "autocorrelation_time_mean": 34.1998284747078,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.10959755291942107,
+          "sd": 0.01045575600166859,
+          "chain_means": [
+            0.10802588357281326,
+            0.10968218049330312,
+            0.11026512197381226,
+            0.11041702563775561
+          ],
+          "chain_sds": [
+            0.010946005264065887,
+            0.010799213290732874,
+            0.009990789187768991,
+            0.009873372686779472
+          ],
+          "rhat": 1.0059823605781464,
+          "rhat_rank_split": 1.0059823605781464,
+          "rhat_folded_split": 1.0035756677811563,
+          "ess_bulk": 525.136251999306,
+          "ess_tail": 1193.4263920807791,
+          "ess_tail_05": 1193.4263920807791,
+          "ess_tail_95": 1395.965700520051,
+          "ess_mean": 517.6794582182371,
+          "mcse_mean": 0.00045954174996037163,
+          "autocorrelation_time_mean": 61.814312876424445,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.15783963576276994,
+          "sd": 0.010606118908268984,
+          "chain_means": [
+            0.15601950957898822,
+            0.1583417631501879,
+            0.15857729185439973,
+            0.15841997846750386
+          ],
+          "chain_sds": [
+            0.011502578967368065,
+            0.01066989196806834,
+            0.009968393678943456,
+            0.010001497430708212
+          ],
+          "rhat": 1.0065268711785071,
+          "rhat_rank_split": 1.0065268711785071,
+          "rhat_folded_split": 1.0029760541835115,
+          "ess_bulk": 610.5194398402485,
+          "ess_tail": 1183.031550946537,
+          "ess_tail_05": 1183.031550946537,
+          "ess_tail_95": 2575.3020497306484,
+          "ess_mean": 565.7470219283099,
+          "mcse_mean": 0.000445908091880451,
+          "autocorrelation_time_mean": 56.56238346766758,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": true
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115800,
+          "production_seed": 2026515800,
+          "initial_preparation_load": -2.0,
+          "production_completed": 400000,
+          "production_counters": [
+            308433,
+            121
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115801,
+          "production_seed": 2026515801,
+          "initial_preparation_load": 0.0,
+          "production_completed": 400000,
+          "production_counters": [
+            308753,
+            83
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115802,
+          "production_seed": 2026515802,
+          "initial_preparation_load": 2.0,
+          "production_completed": 400000,
+          "production_counters": [
+            308204,
+            49
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 8000,
+          "initial_seed": 2026115803,
+          "production_seed": 2026515803,
+          "initial_preparation_load": 4.0,
+          "production_completed": 400000,
+          "production_counters": [
+            307752,
+            22
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": -0.0022300625477094118,
+          "sd": 0.1873997757113659,
+          "chain_means": [
+            -0.0008481562181815381,
+            -0.006505952418651119,
+            -0.010831636420417614,
+            0.009265494866412625
+          ],
+          "chain_sds": [
+            0.17913815689999554,
+            0.19638252347992888,
+            0.18932032455941525,
+            0.18374645224396025
+          ],
+          "rhat": 1.0013304825675222,
+          "rhat_rank_split": 1.0009943038337537,
+          "rhat_folded_split": 1.0013304825675222,
+          "ess_bulk": 2449.439329168453,
+          "ess_tail": 3570.7050272803576,
+          "ess_tail_05": 3570.7050272803576,
+          "ess_tail_95": 4395.425160069996,
+          "ess_mean": 2418.036230422158,
+          "mcse_mean": 0.003810988733634634,
+          "autocorrelation_time_mean": 13.23387945862714,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 49.68034790075004,
+          "sd": 6.9192732823244185,
+          "chain_means": [
+            49.65355122706866,
+            49.872559232022425,
+            50.045674815059854,
+            49.14960632884923
+          ],
+          "chain_sds": [
+            7.178225078711008,
+            6.80818017814785,
+            6.9229354434749455,
+            6.727940909732829
+          ],
+          "rhat": 1.0025359142732562,
+          "rhat_rank_split": 1.0025359142732562,
+          "rhat_folded_split": 1.001599213823561,
+          "ess_bulk": 1417.3589566891105,
+          "ess_tail": 2939.779489182989,
+          "ess_tail_05": 3169.8472371769867,
+          "ess_tail_95": 2939.779489182989,
+          "ess_mean": 1413.0800844094836,
+          "mcse_mean": 0.18406749244542506,
+          "autocorrelation_time_mean": 22.64556719258596,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 49.4954701991972,
+          "sd": 6.865167196983978,
+          "chain_means": [
+            49.48465104298414,
+            49.66935801495254,
+            49.85641512648992,
+            48.9714566123622
+          ],
+          "chain_sds": [
+            7.123870158861173,
+            6.77091604770403,
+            6.852035596173545,
+            6.675272041798505
+          ],
+          "rhat": 1.0024947516645504,
+          "rhat_rank_split": 1.0024947516645504,
+          "rhat_folded_split": 1.0017241082061288,
+          "ess_bulk": 1425.838696564784,
+          "ess_tail": 2942.0479701090203,
+          "ess_tail_05": 3217.3437771303725,
+          "ess_tail_95": 2942.0479701090203,
+          "ess_mean": 1421.5406462774447,
+          "mcse_mean": 0.18208387099750029,
+          "autocorrelation_time_mean": 22.510787914364357,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.13214601538030343,
+          "sd": 0.007915226338617862,
+          "chain_means": [
+            0.1325566621341234,
+            0.13147695205504448,
+            0.13187058318678305,
+            0.1326798641452627
+          ],
+          "chain_sds": [
+            0.007908757476059187,
+            0.008337470351692234,
+            0.0077204630421253235,
+            0.007614595632554451
+          ],
+          "rhat": 1.002277462230649,
+          "rhat_rank_split": 1.002277462230649,
+          "rhat_folded_split": 1.0006144479919965,
+          "ess_bulk": 1449.3060334380427,
+          "ess_tail": 3188.3533639518246,
+          "ess_tail_05": 3188.3533639518246,
+          "ess_tail_95": 4273.588095693067,
+          "ess_mean": 1467.2971578123374,
+          "mcse_mean": 0.00020663519767685055,
+          "autocorrelation_time_mean": 21.808806641260254,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 8000,
+          "diagnostic_draw_count": 32000,
+          "dropped_central_draws": 0,
+          "mean": 0.1882689411113932,
+          "sd": 0.0098590326160403,
+          "chain_means": [
+            0.18871623127334738,
+            0.1874604752304713,
+            0.18784282942489444,
+            0.18905622851685966
+          ],
+          "chain_sds": [
+            0.010167519724599188,
+            0.010221027295791787,
+            0.00958248878082182,
+            0.009354748450682945
+          ],
+          "rhat": 1.0026089156898914,
+          "rhat_rank_split": 1.0026089156898914,
+          "rhat_folded_split": 1.000839416532757,
+          "ess_bulk": 1256.7085957554084,
+          "ess_tail": 2713.6556448699025,
+          "ess_tail_05": 2713.6556448699025,
+          "ess_tail_95": 3755.5914092931203,
+          "ess_mean": 1257.46116519004,
+          "mcse_mean": 0.0002780270250421755,
+          "autocorrelation_time_mean": 25.44810200572981,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": true
+    }
+  ],
+  "baseline_comparisons": [
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -1.5624578493194774,
+      "combined_mcse": 0.010084785184524476,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        -1.5826274196885264,
+        -1.5422882789504284
+      ],
+      "standardized_difference": -154.93218950435693,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": -5.284538114624745,
+      "combined_mcse": 0.2875555185245135,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        -5.859649151673771,
+        -4.709427077575718
+      ],
+      "standardized_difference": -18.377453306201282,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": -4.46018603415564,
+      "combined_mcse": 0.28973645367519885,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        -5.039658941506038,
+        -3.880713126805243
+      ],
+      "standardized_difference": -15.393941554746888,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.0186729135861462,
+      "combined_mcse": 0.0005860908186343043,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        0.017500731948877593,
+        0.019845095223414808
+      ],
+      "standardized_difference": 31.860102551439734,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.024532513423683955,
+      "combined_mcse": 0.0007080203017455961,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        0.023116472820192763,
+        0.025948554027175146
+      ],
+      "standardized_difference": 34.64944912342204,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -0.10607931956216277,
+      "combined_mcse": 0.011710956715563095,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        -0.12950123299328894,
+        -0.08265740613103657
+      ],
+      "standardized_difference": -9.058125833663983,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": 4.692008854355748,
+      "combined_mcse": 0.30616868202746167,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        4.079671490300825,
+        5.3043462184106716
+      ],
+      "standardized_difference": 15.324914433720235,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": 3.873788210843273,
+      "combined_mcse": 0.3143524027333169,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        3.245083405376639,
+        4.502493016309907
+      ],
+      "standardized_difference": 12.323074922158712,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.01596107723006107,
+      "combined_mcse": 0.0006485028942623521,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        0.014664071441536367,
+        0.017258083018585776
+      ],
+      "standardized_difference": 24.612191204198407,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.021489215230024172,
+      "combined_mcse": 0.0006803760125599769,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        0.020128463204904218,
+        0.022849967255144127
+      ],
+      "standardized_difference": 31.58432224729534,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -1.5700573244253417,
+      "combined_mcse": 0.008604174302082926,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        -1.5872656730295076,
+        -1.5528489758211759
+      ],
+      "standardized_difference": -182.47623412803915,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": -4.97761358883654,
+      "combined_mcse": 0.27891158593724413,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        -5.535436760711028,
+        -4.419790416962052
+      ],
+      "standardized_difference": -17.84656443048055,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": -3.99372022683621,
+      "combined_mcse": 0.28148776175025403,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        -4.5566957503367185,
+        -3.430744703335702
+      ],
+      "standardized_difference": -14.187900042274594,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.03850953969094344,
+      "combined_mcse": 0.0005020711989638101,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        0.037505397293015816,
+        0.03951368208887106
+      ],
+      "standardized_difference": 76.70135186089264,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.05191852057864743,
+      "combined_mcse": 0.000584274352266426,
+      "eligible_for_mc_interpretation": true,
+      "interval_two_mcse": [
+        0.05074997187411458,
+        0.053087069283180285
+      ],
+      "standardized_difference": 88.85983164801468,
+      "zero_outside_two_mcse_interval": true,
+      "reference_group_diagnostics_pass": true,
+      "comparison_group_diagnostics_pass": true,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    }
+  ],
+  "mesh_comparisons": [],
+  "all_groups_eligible": true,
+  "all_scalar_diagnostics_pass": true,
+  "interpretation": [
+    "Monte Carlo steps have no biological time; the contour-L/4 mean chord is not Harju's 40-kb observable.",
+    "Baseline contrasts are prescribed material perturbations, not calibrated GapR predictions.",
+    "Two-MCSE intervals and standardized differences are reported only if ALL tracked scalar diagnostics pass in BOTH groups; an individual geometric observable passing is insufficient.",
+    "Combined MCSE assumes independent retained estimators; common preparation states are reused across conditions and residual cross-condition covariance is not estimated.",
+    "Mesh comparisons include only geometric observables. Raw thermal total/bending energy means depend on resolved degrees of freedom and are not continuum convergence gates.",
+    "Two meshes provide refinement sensitivity, not continuum extrapolation or a proof of discretization convergence.",
+    "Passing scalar diagnostics cannot rule out unvisited states or establish the target measure, topology, irreducibility or biological validity."
+  ],
+  "command": [
+    "Supercoiling/analyze_sampling_campaign.py",
+    "--input",
+    "Supercoiling/results/sampling_extension_n48_20261110",
+    "--output",
+    "Supercoiling/results/sampling_extension_n48_analysis_20261110",
+    "--source-dir",
+    "Supercoiling/results/sampling_extension_n48_20261110/source_snapshot"
+  ],
+  "analysis_source_sha256": {
+    "analyze_sampling_campaign.py": "f9d92444166de3e727f0705b235a5762e6d2a00071eae833ef0fbe840a59fa99",
+    "sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e"
+  },
+  "artifact_sha256": {
+    "sampling_summary.png": "1aea9068b1c68eef97f10d659d9de7d7a59077f2a1bb6f25343abe188bfc15ff",
+    "sampling_summary.pdf": "4c02925ceed203891e0ebfa797be4cef3d4b836c850f4371fa3512dd6a33bf6c",
+    "retained_traces.png": "4455b96e062779569616fab29b5bfee0b550d90a83162d0cbcb6ce2dd74dfa78",
+    "retained_traces.pdf": "a28636ddd6fb839b8f56e5f09feb7dc94276aad266e17f8be96e75b87cb45e1c",
+    "final_geometries.png": "a41df5fb429dca04e472b9491a74b97ace769dc44a614454542475490656004d",
+    "final_geometries.pdf": "604a1dcb81210ea85152592210ee490d77f717ed55f3e2aa67cbf6e4d5938cc2",
+    "observable_summary.csv": "fc03f681d30a4d174384c01f1fd46516455ab3d89160765f43d7496f5f14937f",
+    "baseline_comparisons.csv": "53f0e69492ca0c6c3738e187de30e862ed1bbd4d0fe0d621032df482c62fc8b2"
+  }
+}
