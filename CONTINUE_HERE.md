@@ -1,5 +1,12 @@
 # Harju project — continue here, not from chat memory
 
+**Handoff for a mathematical agent — 10 November 2026:**
+[MATH_AGENT_HANDOFF_20261110.md](MATH_AGENT_HANDOFF_20261110.md) is a
+self-contained project context, notation/evidence ledger and menu of bounded
+mathematical questions. It distinguishes existing derivations from proposed
+work on identifiability, observation operators, twist free energy, moving
+domains and sampling. No new investigation is claimed by that handoff.
+
 **New checkpoint — 9 November 2026:** read
 [PROGRESS_20261109.md](docs/PROGRESS_20261109.md) first. The complete deposited
 MaxEnt archive is now checksum-verified; 83,000 conformations across 18
