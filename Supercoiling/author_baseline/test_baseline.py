@@ -17,7 +17,9 @@ spec.loader.exec_module(run)
 
 class BaselineTests(unittest.TestCase):
     def test_upstream_files_match_git_objects(self):
-        self.assertEqual(len(run.verify_source()), 10)
+        verified = run.verify_source()
+        self.assertEqual(len(verified), 11)
+        self.assertIn('forces.py', {entry['path'] for entry in verified})
 
     def test_original_rates(self):
         p = run.parameters(1620, 40, 340., 80., 1.)

@@ -1,5 +1,51 @@
 # Authentic author trajectories and an unchanged 1D source baseline
 
+## New CPU 3D controls — 10 November 2026
+
+Ten short controls now use authenticated native inheritance inputs: all four
+lineages at generations 1 and 21 with 20 MD steps per source tick, plus both
+generations of lineage 1 at 100 steps. They contain 120 full-precision saved
+configurations. The original source uses 3500 steps per tick; these shorter
+schedules change both burn-in and relaxation during the 1D drive. They are
+execution and schedule-sensitivity controls, not equivalent faster runs of the
+published dynamics. Generation 21 warms the **1D SMC history**; each 3D run
+starts a new polymer conformation.
+
+[Results](../../docs/AUTHOR_3D_CONTROL_RESULTS_20261110.md) ·
+[independent audit](../../docs/AUTHOR_3D_CONTROL_AUDIT_20261110.md) ·
+[raw campaign](../results/source3d_inheritance_cpu_20261110/receipt.json) ·
+[analysis](../results/source3d_inheritance_cpu_analysis_20261110/summary.json) ·
+[actual-frame movie](../results/source3d_inheritance_cpu_analysis_20261110/chromosome_pair.gif).
+
+The source force file `upstream/forces.py` is now also retained verbatim and
+authenticated: the manifest contains **eleven** original source files.
+Polychrom is pinned to `11a870cac8a3b168a2e0e11995d2e899c3ceb657`.
+The original force routine and bond updater are unchanged; a wrapper supplies
+explicit random seeds, CPU threads, full-precision observations and incremental
+persistence. Its source snapshot and all native input hashes are retained.
+
+For a separate Python 3.12 CPU environment, install
+`requirements-3d-cpu.txt`, then build the pinned Polychrom checkout using
+`CC=gcc CXX=g++ python -m pip install --no-build-isolation /path/to/polychrom`.
+The unchanged 1D Cython core still uses its separate NumPy-1.x environment.
+To reproduce the **bounded** campaign with fresh output:
+
+```sh
+python Supercoiling/author_baseline/run_3d_inheritance_campaign.py \
+  --output Supercoiling/results/source3d_inheritance_cpu_new --max-seconds 600
+python Supercoiling/author_baseline/analyze_3d_comparison.py \
+  --input Supercoiling/results/source3d_inheritance_cpu_new \
+  --output Supercoiling/results/source3d_inheritance_cpu_new_analysis
+```
+
+This command reads the committed native NPZ files directly and verifies them
+against the earlier eight-input receipt. It never launches a production source
+ensemble. A slower machine may hit the cap; partial outputs remain visibly
+incomplete. The saved-data analysis itself requires NumPy and Matplotlib, not
+OpenMM. Explicit seeds do not guarantee bitwise agreement across platforms.
+
+## Historical acquisition and original 1D runs
+
 **Verified 8 November 2026:** one complete deposited 1D SMC HDF5 member was
 retrieved from Zenodo using only a bounded 10-MiB archive prefix. Two small
 CPU runs of the unchanged, Git-blob-verified author Cython cores also completed.
@@ -41,7 +87,7 @@ The independently retrieved source is pinned at
 [`dc4a0d00986ea15470a25f90b1d5ffd99da72902`](https://github.com/PLSysGitHub/loop-extrusion_with_replication/tree/dc4a0d00986ea15470a25f90b1d5ffd99da72902),
 a commit dated **14 May 2026**, later than the **3 April 2025** Zenodo deposit.
 Therefore we do not claim that this exact source revision generated the
-deposited realization. The ten files under `upstream/` are byte-for-byte
+deposited realization. The ten initially retained files under `upstream/` are byte-for-byte
 copies of their pinned Git blobs, with the authors' MIT license retained.
 [source_manifest.json](source_manifest.json) records URLs, byte sizes, and Git
 blob SHA-1s; `run.py --verify-only` independently recomputes every blob hash.

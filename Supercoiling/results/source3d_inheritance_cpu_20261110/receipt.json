@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "status": "completed_all_ten_descriptive_controls",
+  "generated_utc": "2026-11-10T22:34:55.657622+00:00",
+  "plan": [
+    {
+      "lineage": 1,
+      "generation": 1,
+      "steps_per_sample": 20
+    },
+    {
+      "lineage": 1,
+      "generation": 21,
+      "steps_per_sample": 20
+    },
+    {
+      "lineage": 2,
+      "generation": 1,
+      "steps_per_sample": 20
+    },
+    {
+      "lineage": 2,
+      "generation": 21,
+      "steps_per_sample": 20
+    },
+    {
+      "lineage": 3,
+      "generation": 1,
+      "steps_per_sample": 20
+    },
+    {
+      "lineage": 3,
+      "generation": 21,
+      "steps_per_sample": 20
+    },
+    {
+      "lineage": 4,
+      "generation": 1,
+      "steps_per_sample": 20
+    },
+    {
+      "lineage": 4,
+      "generation": 21,
+      "steps_per_sample": 20
+    },
+    {
+      "lineage": 1,
+      "generation": 1,
+      "steps_per_sample": 100
+    },
+    {
+      "lineage": 1,
+      "generation": 21,
+      "steps_per_sample": 100
+    }
+  ],
+  "selection": "Four previously preselected native lineages, generations 1 and 21; all 20-step runs and lineage-1 100-step sensitivity. No outcome-based selection.",
+  "interpretation": "Original chromosome forces; fresh 3D initial configurations, inherited 1D SMC inputs. Reduced polymer relaxation per nominal clock tick. Not equilibrium or biologically calibrated dynamics.",
+  "max_wall_seconds": 600.0,
+  "cpu_threads_per_run": 2,
+  "concurrent_runs": 1,
+  "run_wrapper_sha256": "42fbb0a430498eafb8735c6f246a583f3213a36e23257dc39bb9b3ef65115c83",
+  "campaign_wrapper_sha256": "c6b98db8188de57f2ad2c4852cf90f441af9282aa8f85428d778365a3d32c358",
+  "runs": [
+    {
+      "condition": "generation_01",
+      "lineage": 1,
+      "seed": 202611101,
+      "steps_per_sample": 20,
+      "npz": "lineage_01_generation_01_steps_0020/frames.npz",
+      "receipt": "lineage_01_generation_01_steps_0020/receipt.json",
+      "npz_sha256": "4e28574c832cc74ed9ae082bd66ebac1dc6e700442809faa7971b706278aadf5",
+      "receipt_sha256": "8abcf84c49f7dc17a39fb9bf412e76d822a794f3a3d8462a0b0813b081f4635b",
+      "reused_throughput_pilot": true,
+      "wall_seconds": 17.71140223799989
+    },
+    {
+      "condition": "generation_21",
+      "lineage": 1,
+      "seed": 202611101,
+      "steps_per_sample": 20,
+      "npz": "lineage_01_generation_21_steps_0020/frames.npz",
+      "receipt": "lineage_01_generation_21_steps_0020/receipt.json",
+      "npz_sha256": "cf0eef547e933d19acaa2b2e991ef59b03baaeb59af950cf74643b3d735c8a19",
+      "receipt_sha256": "c7a058df581e83e73d7a3b24a1e987789402f3727c7ddc2f3e7fb4118d370cb8",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 18.57034727400014
+    },
+    {
+      "condition": "generation_01",
+      "lineage": 2,
+      "seed": 202611102,
+      "steps_per_sample": 20,
+      "npz": "lineage_02_generation_01_steps_0020/frames.npz",
+      "receipt": "lineage_02_generation_01_steps_0020/receipt.json",
+      "npz_sha256": "068dd76cd8fc12669cb9a9103fe756c09f67c87040628431e68b9885fad36b00",
+      "receipt_sha256": "6bc3c001a6def0578e51d345731cb202c50b564db9de15330d4298c5b6e8a23f",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 17.90011463499991
+    },
+    {
+      "condition": "generation_21",
+      "lineage": 2,
+      "seed": 202611102,
+      "steps_per_sample": 20,
+      "npz": "lineage_02_generation_21_steps_0020/frames.npz",
+      "receipt": "lineage_02_generation_21_steps_0020/receipt.json",
+      "npz_sha256": "1aaceff042498012ee182b847900e53b8eafba7e5fb787acbbc69240a33b9a20",
+      "receipt_sha256": "200c4e2a3fcb090df6ce1a4ccf186715893e160a838b06379acc86459f6ed592",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 18.247599089000005
+    },
+    {
+      "condition": "generation_01",
+      "lineage": 3,
+      "seed": 202611103,
+      "steps_per_sample": 20,
+      "npz": "lineage_03_generation_01_steps_0020/frames.npz",
+      "receipt": "lineage_03_generation_01_steps_0020/receipt.json",
+      "npz_sha256": "8de3a149d04647a6705beb0a442039a4cb5780ea0a10ed32ebcfb4c7aa944e0f",
+      "receipt_sha256": "e6e307ca3d189b41adf308c48d7e70c63fdd06042f44c13e2b3f675e9afba968",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 18.566511298000023
+    },
+    {
+      "condition": "generation_21",
+      "lineage": 3,
+      "seed": 202611103,
+      "steps_per_sample": 20,
+      "npz": "lineage_03_generation_21_steps_0020/frames.npz",
+      "receipt": "lineage_03_generation_21_steps_0020/receipt.json",
+      "npz_sha256": "9eec6ebbecca80e7dd264fa0c5f98ec9d2ef567df6ede1322276132537112bd5",
+      "receipt_sha256": "2e128821f7c0c4b6021703cca3f1ba7ac037e51b12cbc7867f1895065266f166",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 17.959243890999915
+    },
+    {
+      "condition": "generation_01",
+      "lineage": 4,
+      "seed": 202611104,
+      "steps_per_sample": 20,
+      "npz": "lineage_04_generation_01_steps_0020/frames.npz",
+      "receipt": "lineage_04_generation_01_steps_0020/receipt.json",
+      "npz_sha256": "5ea72fed6a3c0923457a52f88e8d9630e3a3e406787ecef1c9d044de2e68b095",
+      "receipt_sha256": "c8dd8844f0c9db811b4e00ea817118266559cdedf73cfec95ad3313632b5f45c",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 17.889924086000065
+    },
+    {
+      "condition": "generation_21",
+      "lineage": 4,
+      "seed": 202611104,
+      "steps_per_sample": 20,
+      "npz": "lineage_04_generation_21_steps_0020/frames.npz",
+      "receipt": "lineage_04_generation_21_steps_0020/receipt.json",
+      "npz_sha256": "b9a2cca54091ce0514d2024b2d1fc2d072dce048def8672643c3100c53902e81",
+      "receipt_sha256": "b50e167f48ea0549b6db764c3895dfe2c59438a8cb7cd209dfd8d5ec0e27ebe4",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 18.482433044999652
+    },
+    {
+      "condition": "generation_01",
+      "lineage": 1,
+      "seed": 202611101,
+      "steps_per_sample": 100,
+      "npz": "lineage_01_generation_01_steps_0100/frames.npz",
+      "receipt": "lineage_01_generation_01_steps_0100/receipt.json",
+      "npz_sha256": "12bc697f34d23be793d066d88e8f8c1537bc74b27b8cf91250ae9817adbdccd4",
+      "receipt_sha256": "7b59a4b6b4356613a57e3c363aa55b380a395396436d38d64dc2d32962597462",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 82.51425840000002
+    },
+    {
+      "condition": "generation_21",
+      "lineage": 1,
+      "seed": 202611101,
+      "steps_per_sample": 100,
+      "npz": "lineage_01_generation_21_steps_0100/frames.npz",
+      "receipt": "lineage_01_generation_21_steps_0100/receipt.json",
+      "npz_sha256": "2cc93034be3550e90c9558532868cc4e9932770dffb8f4c20680132a5c6ac597",
+      "receipt_sha256": "205a8f1b93cb7318302fa4e50533849f6bccb8494420963bad127b360d7f5f96",
+      "reused_throughput_pilot": false,
+      "wall_seconds": 79.85942580399978
+    }
+  ],
+  "wall_seconds": 292.0506294859997
+}

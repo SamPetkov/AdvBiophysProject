@@ -1,0 +1,336 @@
+{
+  "started_utc": "2026-11-10T22:39:32.476632+00:00",
+  "base_commit": "364e2fe5fd6d5b5df01fc88ac12aee5f57ca13b3",
+  "command": [
+    "Supercoiling/extend_sampling_campaign.py",
+    "--input",
+    "Supercoiling/results/sampling_material_controls_20261110",
+    "--output",
+    "Supercoiling/results/sampling_extension_n96_combined_complete_20261110",
+    "--vertices",
+    "96",
+    "--conditions",
+    "combined",
+    "--additional-proposals",
+    "300000",
+    "--max-seconds",
+    "600",
+    "--workers",
+    "2"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "source_sha256": {
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "extend_sampling_campaign.py": "5649702e6b037a7d551c73b2b51416331f6abf00b4dbbe58689aad6efb5f5f01"
+  },
+  "parameters": {
+    "chains": 4,
+    "prepare": 5000,
+    "warmup": 30000,
+    "production": 400000,
+    "stride": 50,
+    "chunk": 1000,
+    "max_depth": 6,
+    "angle_scale": 1.0,
+    "radius": 0.0015,
+    "max_seconds": 600.0,
+    "workers": 2
+  },
+  "vertices": [
+    96
+  ],
+  "conditions": [
+    "combined"
+  ],
+  "compile_seconds": null,
+  "scope": "Dimensionless fixed-link unknotted-polygon sampling; prescribed material perturbations, no calibrated GapR, chromosome or physical time",
+  "runs": [
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "chain": 0,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026120600,
+      "production_seed": 2026520600,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 400000,
+      "retained_draws": 8000,
+      "prepare_counters": [
+        3781,
+        123
+      ],
+      "warmup_counters": [
+        21743,
+        20
+      ],
+      "production_counters": [
+        291122,
+        26
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 1.4798752501210544e-13,
+        "final_clearance": 0.010416666666518663,
+        "final_reference_writhe": -0.3051122945645032,
+        "final_reference_energy": 107.51133677536392,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 7.105427357601002e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 219.3371762349998,
+      "npz_sha256": "bbf547f3dc5df771ea67cee6046fcca54ba8ed2d885a65a28ace30386abbd331",
+      "parent_wall_seconds": 68.71666419999997,
+      "extension_wall_seconds": 150.6205098710002,
+      "extension_parent_npz_sha256": "285386b30d75ed305142094161118dc99f347a350087de4ebf96689e4d77cc28",
+      "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+      "extension_parent_chain_receipt_sha256": "8ccc2ae7182583bebbce323b51f0edad0bc6cf5bc2d3215de9f8e7814574b947",
+      "extension_requested": 300000,
+      "extension_completed": 300000,
+      "extension_counters": [
+        218510,
+        7
+      ],
+      "prefixes_preserved_bytewise": true,
+      "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "chain": 1,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 0.0,
+      "initial_seed": 2026120601,
+      "production_seed": 2026520601,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 400000,
+      "retained_draws": 8000,
+      "prepare_counters": [
+        3845,
+        0
+      ],
+      "warmup_counters": [
+        21712,
+        16
+      ],
+      "production_counters": [
+        290166,
+        88
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 2.515227609523052e-13,
+        "final_clearance": 0.010416666666415065,
+        "final_reference_writhe": 0.22859820205591383,
+        "final_reference_energy": 99.88345587269443,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 8.526512829121202e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 220.26449458599973,
+      "npz_sha256": "a3dd24d8b28634dcc2b93f9cdb3f3684f6de247730a0fd870ffb8ef4f8d4fdc4",
+      "parent_wall_seconds": 68.81198645899985,
+      "extension_wall_seconds": 151.45250720600006,
+      "extension_parent_npz_sha256": "26e787d606ed0e35de1195b0dc585479663fb3ac4e7c3eee890eb12bdc899c7a",
+      "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+      "extension_parent_chain_receipt_sha256": "198ece8ed55a3ca6de4bc4d57eb5b09f535e195ce79c1784e800fd55b5c11131",
+      "extension_requested": 300000,
+      "extension_completed": 300000,
+      "extension_counters": [
+        217670,
+        84
+      ],
+      "prefixes_preserved_bytewise": true,
+      "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "chain": 2,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 2.0,
+      "initial_seed": 2026120602,
+      "production_seed": 2026520602,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 400000,
+      "retained_draws": 8000,
+      "prepare_counters": [
+        3817,
+        35
+      ],
+      "warmup_counters": [
+        21902,
+        2
+      ],
+      "production_counters": [
+        291260,
+        70
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 2.540866822497989e-13,
+        "final_clearance": 0.010416666666412501,
+        "final_reference_writhe": -0.22723779618520706,
+        "final_reference_energy": 90.58766962472762,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 5.684341886080802e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 217.28374844599966,
+      "npz_sha256": "7c86918e416dad57af142e24cade173731b48289abfb67a2bea48992c70fba6f",
+      "parent_wall_seconds": 68.43748712899969,
+      "extension_wall_seconds": 148.8462602149998,
+      "extension_parent_npz_sha256": "d3300b35de42ed6b0e203b04c6a48e208c04fa6a4f7de5956197a61369f21d8d",
+      "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+      "extension_parent_chain_receipt_sha256": "32285a3d50c8712fb4277496e17c876a4b530ca0442bb8a439bf5c99a7171d7b",
+      "extension_requested": 300000,
+      "extension_completed": 300000,
+      "extension_counters": [
+        218403,
+        59
+      ],
+      "prefixes_preserved_bytewise": true,
+      "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "chain": 3,
+      "material": {
+        "A": 0.175,
+        "C": 0.26666666666666666,
+        "actual_link": 2,
+        "natural_shift": 2.0
+      },
+      "initial_preparation_load": 4.0,
+      "initial_seed": 2026120603,
+      "production_seed": 2026520603,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 5000,
+      "warmup_completed": 30000,
+      "production_completed": 400000,
+      "retained_draws": 8000,
+      "prepare_counters": [
+        3629,
+        295
+      ],
+      "warmup_counters": [
+        21529,
+        136
+      ],
+      "production_counters": [
+        291313,
+        61
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 2.273112253980969e-13,
+        "final_clearance": 0.010416666666459124,
+        "final_reference_writhe": -0.20100634916367333,
+        "final_reference_energy": 92.23183336042787,
+        "reference_writhe_error": 0.0,
+        "reference_energy_error": 7.105427357601002e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 216.096061619,
+      "npz_sha256": "102f3bf4e6d23059b4a31d1eda93c782bd8b6e3c3a17b537deb8dafc3a933428",
+      "parent_wall_seconds": 67.53550078600006,
+      "extension_wall_seconds": 148.5605597120002,
+      "extension_parent_npz_sha256": "c9a3cc44f4c606318f33d6f995c92d9772d0e81cfa401b5e9f32844e7c53de2d",
+      "extension_parent_campaign_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+      "extension_parent_chain_receipt_sha256": "ebbdac84ab2380e87115e5624db3a97ae6dc25d64f3101c2d17cd9b7d77055fb",
+      "extension_requested": 300000,
+      "extension_completed": 300000,
+      "extension_counters": [
+        218489,
+        29
+      ],
+      "prefixes_preserved_bytewise": true,
+      "rng_resume_protocol": "SeedSequence(production_seed).spawn(2)[1]; regenerate and discard each prior production proposal chunk"
+    }
+  ],
+  "extension": {
+    "input_campaign": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_material_controls_20261110",
+    "parent_receipt_sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+    "parent_receipt_snapshot": "parent_receipt.json",
+    "prior_requested_production": 100000,
+    "additional_proposals": 300000,
+    "parent_issues": [],
+    "authenticated_files": 68,
+    "resume_source_sha256": "5649702e6b037a7d551c73b2b51416331f6abf00b4dbbe58689aad6efb5f5f01",
+    "verification_source_sha256": "f9d92444166de3e727f0705b235a5762e6d2a00071eae833ef0fbe840a59fa99",
+    "source_snapshot": "source_snapshot",
+    "compilation_scope": "Any worker JIT startup is included in the bounded extension wall time",
+    "rng_protocol": "Regenerate the original production proposal chunks; do not replay geometry or reseed",
+    "scope": "Same frozen Hamiltonian and transition kernel, additional numerical sampling only"
+  },
+  "wall_seconds": 300.03243979599984,
+  "all_completed": true,
+  "all_invariants_passed": true
+}

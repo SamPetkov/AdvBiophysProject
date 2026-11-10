@@ -1,0 +1,138 @@
+{
+  "status": "passed_all_native_lookup_and_lattice_pair_checks",
+  "campaign_receipt_sha256": "7e6cc4c443a2dfced1c75a2ec018e70124df434b04b54bb41aa63b43ed01f354",
+  "complete_runs": 10,
+  "independently_checked_frames": 120,
+  "first_sample_fallback_frames": 0,
+  "method": "Explicit ts<t mask, last available index or first-row fallback; compare native timestamp and sorted native forks. Native NPZ SHA256 authenticated before reading.",
+  "initial_lattice_scope": "The input to set_data before random offsets and energy minimization; not the minimized or evolved polymer state.",
+  "initial_lattice_checks": [
+    {
+      "comparison": "lineage 1, generation1 versus21 at20steps",
+      "preminimization_lattice_identical": true
+    },
+    {
+      "comparison": "lineage 2, generation1 versus21 at20steps",
+      "preminimization_lattice_identical": true
+    },
+    {
+      "comparison": "lineage 3, generation1 versus21 at20steps",
+      "preminimization_lattice_identical": true
+    },
+    {
+      "comparison": "lineage 4, generation1 versus21 at20steps",
+      "preminimization_lattice_identical": true
+    },
+    {
+      "comparison": "lineage1 generation1,20versus100steps",
+      "preminimization_lattice_identical": true
+    },
+    {
+      "comparison": "lineage1 generation21,20versus100steps",
+      "preminimization_lattice_identical": true
+    }
+  ],
+  "engine_time_scope": "OpenMM engine picoseconds, including initial relaxation; no biological-time conversion.",
+  "runs": [
+    {
+      "lineage": 1,
+      "generation": 1,
+      "steps_per_sample": 20,
+      "native_input_npz_sha256": "d3a41419970a5f9d59df37e78a326f81e3096d6618db582ceb0c92dbddc8e816",
+      "frames_npz_sha256": "4e28574c832cc74ed9ae082bd66ebac1dc6e700442809faa7971b706278aadf5",
+      "preminimization_lattice_sha256": "4eb10f6703261e4084d20ffe1cc279556c42ba07778bff39d70f11202296cd2d",
+      "first_saved_engine_time_ps": 397.7967478439529,
+      "last_saved_engine_time_ps": 438.6151203670471
+    },
+    {
+      "lineage": 1,
+      "generation": 21,
+      "steps_per_sample": 20,
+      "native_input_npz_sha256": "3d151948ca7f3e5decdcf0958e1d9389df20b73e164ab36ed828a1db23b33197",
+      "frames_npz_sha256": "cf0eef547e933d19acaa2b2e991ef59b03baaeb59af950cf74643b3d735c8a19",
+      "preminimization_lattice_sha256": "4eb10f6703261e4084d20ffe1cc279556c42ba07778bff39d70f11202296cd2d",
+      "first_saved_engine_time_ps": 396.7333176669943,
+      "last_saved_engine_time_ps": 437.9282330515876
+    },
+    {
+      "lineage": 2,
+      "generation": 1,
+      "steps_per_sample": 20,
+      "native_input_npz_sha256": "b40734f9c45e938cbfc3dc280d654df619b1f00a9257faf38f7c3be55b3a2df6",
+      "frames_npz_sha256": "068dd76cd8fc12669cb9a9103fe756c09f67c87040628431e68b9885fad36b00",
+      "preminimization_lattice_sha256": "2713ba13a651dffab511f1fa95eda7263621e5795a01dd75464d3ec4592f4811",
+      "first_saved_engine_time_ps": 395.7016770649645,
+      "last_saved_engine_time_ps": 436.3060933998269
+    },
+    {
+      "lineage": 2,
+      "generation": 21,
+      "steps_per_sample": 20,
+      "native_input_npz_sha256": "0505fc8eab68f217b1b39505a997f02cba8087a2bd0835ec9dc564ce42abbb4f",
+      "frames_npz_sha256": "1aaceff042498012ee182b847900e53b8eafba7e5fb787acbbc69240a33b9a20",
+      "preminimization_lattice_sha256": "2713ba13a651dffab511f1fa95eda7263621e5795a01dd75464d3ec4592f4811",
+      "first_saved_engine_time_ps": 397.13791036902813,
+      "last_saved_engine_time_ps": 437.76589012986466
+    },
+    {
+      "lineage": 3,
+      "generation": 1,
+      "steps_per_sample": 20,
+      "native_input_npz_sha256": "8c3a9733057db57b0f3842bc8889f13bad4903a4626d2603bb05e9715f709b71",
+      "frames_npz_sha256": "8de3a149d04647a6705beb0a442039a4cb5780ea0a10ed32ebcfb4c7aa944e0f",
+      "preminimization_lattice_sha256": "032178c8fc6efc737957daf982fcf3fd9ae250da7bf51ef219fd9b8dc6c4816c",
+      "first_saved_engine_time_ps": 397.1860934387954,
+      "last_saved_engine_time_ps": 437.8138774747719
+    },
+    {
+      "lineage": 3,
+      "generation": 21,
+      "steps_per_sample": 20,
+      "native_input_npz_sha256": "cfd629e44e2ae3d97792963b462262b2850399bc73b439e41336239b25804535",
+      "frames_npz_sha256": "9eec6ebbecca80e7dd264fa0c5f98ec9d2ef567df6ede1322276132537112bd5",
+      "preminimization_lattice_sha256": "032178c8fc6efc737957daf982fcf3fd9ae250da7bf51ef219fd9b8dc6c4816c",
+      "first_saved_engine_time_ps": 398.78665334267635,
+      "last_saved_engine_time_ps": 439.5606610626459
+    },
+    {
+      "lineage": 4,
+      "generation": 1,
+      "steps_per_sample": 20,
+      "native_input_npz_sha256": "77269cf0c2002b4798c5eec321a172575a2c623962f3d860fd12471d6929055a",
+      "frames_npz_sha256": "5ea72fed6a3c0923457a52f88e8d9630e3a3e406787ecef1c9d044de2e68b095",
+      "preminimization_lattice_sha256": "b0e098bb1c23e399b1411ecb920c1b329de48642ed04e3e474454aac4898efa4",
+      "first_saved_engine_time_ps": 398.9673412598441,
+      "last_saved_engine_time_ps": 439.91415484023463
+    },
+    {
+      "lineage": 4,
+      "generation": 21,
+      "steps_per_sample": 20,
+      "native_input_npz_sha256": "56bc0d27d1db58263a08f9b029e3a26c655a36d33f0d02ee67cd2de155ed1f10",
+      "frames_npz_sha256": "b9a2cca54091ce0514d2024b2d1fc2d072dce048def8672643c3100c53902e81",
+      "preminimization_lattice_sha256": "b0e098bb1c23e399b1411ecb920c1b329de48642ed04e3e474454aac4898efa4",
+      "first_saved_engine_time_ps": 398.02634680013495,
+      "last_saved_engine_time_ps": 438.4394896025024
+    },
+    {
+      "lineage": 1,
+      "generation": 1,
+      "steps_per_sample": 100,
+      "native_input_npz_sha256": "d3a41419970a5f9d59df37e78a326f81e3096d6618db582ceb0c92dbddc8e816",
+      "frames_npz_sha256": "12bc697f34d23be793d066d88e8f8c1537bc74b27b8cf91250ae9817adbdccd4",
+      "preminimization_lattice_sha256": "4eb10f6703261e4084d20ffe1cc279556c42ba07778bff39d70f11202296cd2d",
+      "first_saved_engine_time_ps": 1944.703537511066,
+      "last_saved_engine_time_ps": 2149.1063802608296
+    },
+    {
+      "lineage": 1,
+      "generation": 21,
+      "steps_per_sample": 100,
+      "native_input_npz_sha256": "3d151948ca7f3e5decdcf0958e1d9389df20b73e164ab36ed828a1db23b33197",
+      "frames_npz_sha256": "2cc93034be3550e90c9558532868cc4e9932770dffb8f4c20680132a5c6ac597",
+      "preminimization_lattice_sha256": "4eb10f6703261e4084d20ffe1cc279556c42ba07778bff39d70f11202296cd2d",
+      "first_saved_engine_time_ps": 1939.419889280814,
+      "last_saved_engine_time_ps": 2145.2815042429543
+    }
+  ]
+}

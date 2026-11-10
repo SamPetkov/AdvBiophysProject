@@ -1,0 +1,32 @@
+/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/author_baseline/upstream/forces.py:208: RuntimeWarning: divide by zero encountered in divide
+  kbond = sim_object.kbondScalingFactor / (bondWiggleDistance**2)
+INFO:root:Performing local energy minimization
+INFO:root:adding force harmonic_bonds 0
+INFO:root:adding force angle 1
+INFO:root:adding force polynomial_repulsive_vary_trunc_r 2
+INFO:root:adding force rounded_cap_cylindrical_confinement 3
+INFO:root:adding force Tethers 4
+INFO:root:Particles loaded. Potential energy is 4.104432
+INFO:root:before minimization eK=1.4769022680329107, eP=4.104432189581723, time=0.0 ps
+INFO:root:Particles loaded. Potential energy is 0.043742
+INFO:root:after minimization eK=1.4769022680329107, eP=0.018307897308969704, time=0.0 ps
+Got 62 steps and 1 sims.
+Saving 12 3D configurations per trajectory.
+Exclude neighbouring chain particles from polynomial_repulsive_vary_trunc_r
+Number of exceptions: 3240
+Load loop-extrusion data
+Polymer burn-in
+  0%|          | 0/60 [00:00<?, ?it/s]INFO:root:block    0 pos[1]=[5.2 -1.0 -16.0] dr=13.70 t=396.7ps kin=1.89 pot=0.52 Rg=12.629 SPS=711 dt=38.2fs dx=23.47pm 
+  5%|▌         | 3/60 [00:00<00:02, 28.43it/s]INFO:root:block    1 pos[1]=[5.9 0.6 -15.7] dr=1.93 t=400.6ps kin=1.92 pot=0.55 Rg=12.624 SPS=673 dt=38.2fs dx=23.66pm 
+ 10%|█         | 6/60 [00:00<00:01, 27.69it/s] 17%|█▋        | 10/60 [00:00<00:01, 31.30it/s]INFO:root:block    2 pos[1]=[5.4 1.8 -15.8] dr=1.92 t=404.4ps kin=1.94 pot=0.55 Rg=12.612 SPS=572 dt=37.4fs dx=23.28pm 
+ 23%|██▎       | 14/60 [00:00<00:01, 29.18it/s]INFO:root:block    3 pos[1]=[6.5 3.6 -15.9] dr=1.98 t=408.2ps kin=2.00 pot=0.57 Rg=12.599 SPS=768 dt=38.2fs dx=24.12pm 
+ 30%|███       | 18/60 [00:00<00:01, 28.93it/s]INFO:root:block    4 pos[1]=[6.1 3.1 -16.0] dr=2.07 t=412.0ps kin=2.03 pot=0.61 Rg=12.566 SPS=626 dt=37.0fs dx=23.54pm 
+ 35%|███▌      | 21/60 [00:00<00:01, 27.37it/s] 40%|████      | 24/60 [00:00<00:01, 27.43it/s]INFO:root:block    5 pos[1]=[4.7 1.1 -15.1] dr=1.98 t=415.8ps kin=2.05 pot=0.61 Rg=12.525 SPS=584 dt=38.0fs dx=24.31pm 
+ 45%|████▌     | 27/60 [00:00<00:01, 25.73it/s]INFO:root:block    6 pos[1]=[5.1 0.2 -16.0] dr=1.95 t=419.6ps kin=2.05 pot=0.65 Rg=12.486 SPS=678 dt=37.0fs dx=23.64pm 
+ 52%|█████▏    | 31/60 [00:01<00:01, 26.57it/s] 57%|█████▋    | 34/60 [00:01<00:01, 24.86it/s]INFO:root:block    7 pos[1]=[5.8 1.5 -15.1] dr=1.90 t=423.3ps kin=2.08 pot=0.67 Rg=12.429 SPS=488 dt=36.8fs dx=23.71pm 
+ 62%|██████▏   | 37/60 [00:01<00:00, 23.70it/s]INFO:root:block    8 pos[1]=[5.6 1.1 -15.7] dr=1.93 t=427.0ps kin=2.08 pot=0.70 Rg=12.366 SPS=697 dt=36.8fs dx=23.70pm 
+ 68%|██████▊   | 41/60 [00:01<00:00, 24.62it/s] 73%|███████▎  | 44/60 [00:01<00:00, 25.71it/s]INFO:root:block    9 pos[1]=[6.7 2.5 -15.9] dr=2.01 t=430.6ps kin=2.15 pot=0.73 Rg=12.298 SPS=617 dt=36.8fs dx=24.10pm 
+ 78%|███████▊  | 47/60 [00:01<00:00, 23.78it/s] 83%|████████▎ | 50/60 [00:01<00:00, 24.88it/s]INFO:root:block   10 pos[1]=[5.8 0.9 -15.8] dr=2.01 t=434.3ps kin=2.15 pot=0.79 Rg=12.253 SPS=618 dt=36.4fs dx=23.86pm 
+ 88%|████████▊ | 53/60 [00:02<00:00, 23.70it/s]INFO:root:block   11 pos[1]=[4.5 1.0 -15.8] dr=1.91 t=437.9ps kin=2.24 pot=0.81 Rg=12.214 SPS=491 dt=35.8fs dx=23.93pm 
+ 93%|█████████▎| 56/60 [00:02<00:00, 22.71it/s] 98%|█████████▊| 59/60 [00:02<00:00, 24.20it/s]100%|██████████| 60/60 [00:02<00:00, 25.64it/s]
+{"status": "completed_accelerated_schedule_execution_control", "lineage": 1, "generation": 21, "saved_configurations": 12, "wall_seconds": 18.57034727400014, "frames_npz_sha256": "cf0eef547e933d19acaa2b2e991ef59b03baaeb59af950cf74643b3d735c8a19"}

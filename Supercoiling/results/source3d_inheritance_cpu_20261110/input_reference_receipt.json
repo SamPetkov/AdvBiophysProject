@@ -1,0 +1,120 @@
+{
+  "status": "eight_lossless_inputs_prepared_no_3D_launched",
+  "selection": "All four lineages; generations 1 and 21 chosen by protocol, not observed outcome",
+  "inputs": [
+    {
+      "lineage": 1,
+      "generation": 1,
+      "source_npz": "lineage_01/generation_01.npz",
+      "source_npz_sha256": "d3a41419970a5f9d59df37e78a326f81e3096d6618db582ceb0c92dbddc8e816",
+      "hdf5_filename": "lineage_01_generation_01.h5",
+      "generated_hdf5_sha256": "a52143799c9f9733f33e2a95420d10a9a486feeb74004924395c4b6807c4dafe",
+      "array_sha256": {
+        "l_sites": "26a6df013a2f12beb0d31dc35d1102244b6c847db215c2355b4120483eefb434",
+        "r_sites": "27ed178ae8ab94b99a29089f1d63b9bdd0cfc33a2080066c974521d5e928b2e3",
+        "forks": "7ce1b3976849ba30d1f05e2c401f33b3c9b23ad1118365dd8944d404991dd3ee",
+        "ts": "83c1fb8c433714a769cb44e45cd9b247d338315c9ba2b0195203ea95f9003ec0"
+      }
+    },
+    {
+      "lineage": 1,
+      "generation": 21,
+      "source_npz": "lineage_01/generation_21.npz",
+      "source_npz_sha256": "3d151948ca7f3e5decdcf0958e1d9389df20b73e164ab36ed828a1db23b33197",
+      "hdf5_filename": "lineage_01_generation_21.h5",
+      "generated_hdf5_sha256": "044997043dcd2b5de8499999d0a88ad4a579110f373e264d469ac18abf01e8ba",
+      "array_sha256": {
+        "l_sites": "d8eda70ac51bc242e621edd183d6e90d9c3658fab6cf25e139bc98f72fe93479",
+        "r_sites": "af4c16e3a75651ec3836b205db37ebccf83c5cb025b1c1e6750c3e1a2b05a24f",
+        "forks": "14d8f52d0954268ea93857d5f41ed4ef81b0ea3319972cf9d2688c86e0ad2590",
+        "ts": "e5a9bc97610bbf853ae9739a832d99e9f3c5e0a2fa8f4bf6731a0af59b10b9fa"
+      }
+    },
+    {
+      "lineage": 2,
+      "generation": 1,
+      "source_npz": "lineage_02/generation_01.npz",
+      "source_npz_sha256": "b40734f9c45e938cbfc3dc280d654df619b1f00a9257faf38f7c3be55b3a2df6",
+      "hdf5_filename": "lineage_02_generation_01.h5",
+      "generated_hdf5_sha256": "056f6b6e4c0abd93d9f5ad6cfd931fc3c12e396350f09379e8060cc44bf8c174",
+      "array_sha256": {
+        "l_sites": "abfb924ebe18996232f7dd7b2014c64cd47ffc20f6fdf551bfd7e4d54ae62687",
+        "r_sites": "fdf606f07fcb83d70693294cc864512dc5bffc4f9195f889df204adc1d946242",
+        "forks": "481da54dba2a6fd9694b4b0c443f8bb2bbdd383072099fcb8558cb4792ce1d87",
+        "ts": "db0fb5cb7367a4b7112d264c09934e943566f4bc74f1bad1e03ce6925f1709f7"
+      }
+    },
+    {
+      "lineage": 2,
+      "generation": 21,
+      "source_npz": "lineage_02/generation_21.npz",
+      "source_npz_sha256": "0505fc8eab68f217b1b39505a997f02cba8087a2bd0835ec9dc564ce42abbb4f",
+      "hdf5_filename": "lineage_02_generation_21.h5",
+      "generated_hdf5_sha256": "a2f2220821659565b6d279e5a1cf30a8fe3cf76af9a1b77d055fac20f79ab13e",
+      "array_sha256": {
+        "l_sites": "60acac077af2e2d5192b4ca5e0aa047a38e4fadaf28788f7d2adf12254e62be8",
+        "r_sites": "144fea3cade4f469009f6114f623fe0b80100ba680bd017e8a8232e551e05e48",
+        "forks": "7acd7efcb865615e30aa235a43d376765ac97262aa6ea5993d49ce06c07cb9c1",
+        "ts": "b69e2c8f5206f6b5c3e85f179da46451feb54eac4b780d15274b74122edbd384"
+      }
+    },
+    {
+      "lineage": 3,
+      "generation": 1,
+      "source_npz": "lineage_03/generation_01.npz",
+      "source_npz_sha256": "8c3a9733057db57b0f3842bc8889f13bad4903a4626d2603bb05e9715f709b71",
+      "hdf5_filename": "lineage_03_generation_01.h5",
+      "generated_hdf5_sha256": "4ba8ee74bf6e4b0ea170c3138f9968a2d5df5c74932103a63e8d91bf4aac7c9a",
+      "array_sha256": {
+        "l_sites": "6408eee421d090bfe55ccfca666bcabba44c0df29a03a8306368e8b4baedf77e",
+        "r_sites": "afb8b7f181b99685393b4ca4777abe1ddb6d878b4402e42a5d0ee1638635f949",
+        "forks": "0f4c6caad9b36692c26eb7907d45df91ed13d6df2296884069881c805876c269",
+        "ts": "a6fa4b4776164a5b0e7d73f75c8db0f824a0aa2540c624ba23d1355cebdaf78c"
+      }
+    },
+    {
+      "lineage": 3,
+      "generation": 21,
+      "source_npz": "lineage_03/generation_21.npz",
+      "source_npz_sha256": "cfd629e44e2ae3d97792963b462262b2850399bc73b439e41336239b25804535",
+      "hdf5_filename": "lineage_03_generation_21.h5",
+      "generated_hdf5_sha256": "53a4f903f2df9e57af72330dfa032284b05d84732a170f04ae6879d2ecf04bb3",
+      "array_sha256": {
+        "l_sites": "431c20f829f61950ce1e119359a9691a117d78c1294f0697828b8e295b00178c",
+        "r_sites": "a6549a8dff24b82ea3286452d524b2d3c402bd138fb4dc11ecb9e2930732bf5e",
+        "forks": "0d7b052efe1d263c0944b29eb364cf9b032715673deab756959cbae39519c4f4",
+        "ts": "1b5e25ca43257844dc29f2dcb640576c200d6b8cf53374bc4e9181c90e22c5fc"
+      }
+    },
+    {
+      "lineage": 4,
+      "generation": 1,
+      "source_npz": "lineage_04/generation_01.npz",
+      "source_npz_sha256": "77269cf0c2002b4798c5eec321a172575a2c623962f3d860fd12471d6929055a",
+      "hdf5_filename": "lineage_04_generation_01.h5",
+      "generated_hdf5_sha256": "d0c613775e6ea5379b5a4bce435a18e4bf7a6738c55e5b3855bdea582fa26316",
+      "array_sha256": {
+        "l_sites": "9aee431f27f3ee1d6a5be716aa1345ffda708d647256dbe435f67ff6276d94b6",
+        "r_sites": "09a8522d231fcb131cee5bb5ad2a8a8a2ebb75637215fdcec76784dc68bc7cbb",
+        "forks": "153ed6b2e38ac1b3d077bd5e11eabb71c36f1a17eb1b39f91fd35b095acbe4fb",
+        "ts": "21329ff02085f06ce3aa1126e77d02a2636941aa0af18eccea43d24ccc1d1b6f"
+      }
+    },
+    {
+      "lineage": 4,
+      "generation": 21,
+      "source_npz": "lineage_04/generation_21.npz",
+      "source_npz_sha256": "56bc0d27d1db58263a08f9b029e3a26c655a36d33f0d02ee67cd2de155ed1f10",
+      "hdf5_filename": "lineage_04_generation_21.h5",
+      "generated_hdf5_sha256": "572f7216f2dc4d9e116e11338e3ea9f9a458e5111489c408e8658ec2ba414d2f",
+      "array_sha256": {
+        "l_sites": "9c2c04a71e0ef62725e0ede579bc62ea53ad19545ba85b1ddaad45cd85896b1f",
+        "r_sites": "7dd3ed62a75539cb82f4bcda9f3ef239e41a4c82ce2758c2ba8d1be0661c5770",
+        "forks": "5435dc05b023f70e1d312db6a81b83f98ee264bc9c1827a0080103485dbc39c8",
+        "ts": "e8936f7c471cc1bcf6f87ace5f34296cefa108920754c22891e0acb79da8dab1"
+      }
+    }
+  ],
+  "interpretation": "Native 2.5-kb/site 1D legs and irregular minutes. Source HDF5 layout unchanged; container bytes may differ on regeneration. No equilibrium or GapR calibration.",
+  "code_sha256": "c8bc9aeee067e3431618f7e1f07787b1a17cc6f2ce9cd3576fde26af73888eb6"
+}

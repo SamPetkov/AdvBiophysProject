@@ -1,0 +1,5 @@
+{
+  "status": "failed_before_simulation",
+  "reason": "Missing tqdm dependency; no OpenMM Context or integration was reached",
+  "steps_executed": 0
+}

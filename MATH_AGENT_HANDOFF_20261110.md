@@ -1,5 +1,15 @@
 # Advanced biophysics project — handoff for mathematical work
 
+**Later same-day simulation addendum:** consult
+[PROGRESS_20261110.md](docs/PROGRESS_20261110.md) and
+[MODEL_IMPROVEMENTS_RESEARCH_20261110.md](docs/MODEL_IMPROVEMENTS_RESEARCH_20261110.md)
+before using this earlier snapshot. New ring samples identify slow global-size
+modes and finite-mesh bias; new source-force chromosome controls identify
+relaxation-schedule sensitivity. A conditionally derived endpoint/tangent
+potential, finite-segment bending calibration and validated large-scale sampler
+moves are now concrete next mathematical targets. The original handoff below
+retains its dated evidence boundaries.
+
 Prepared **10 November 2026**, Europe/Paris. This is a context document and
 menu of mathematical questions, not a report of new calculations or a claim
 that the biological mechanism has been resolved.

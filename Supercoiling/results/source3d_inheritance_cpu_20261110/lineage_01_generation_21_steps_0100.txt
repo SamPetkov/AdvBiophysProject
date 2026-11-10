@@ -1,0 +1,32 @@
+/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/author_baseline/upstream/forces.py:208: RuntimeWarning: divide by zero encountered in divide
+  kbond = sim_object.kbondScalingFactor / (bondWiggleDistance**2)
+INFO:root:Performing local energy minimization
+INFO:root:adding force harmonic_bonds 0
+INFO:root:adding force angle 1
+INFO:root:adding force polynomial_repulsive_vary_trunc_r 2
+INFO:root:adding force rounded_cap_cylindrical_confinement 3
+INFO:root:adding force Tethers 4
+INFO:root:Particles loaded. Potential energy is 4.104432
+INFO:root:before minimization eK=1.4769022680329107, eP=4.104432189581723, time=0.0 ps
+INFO:root:Particles loaded. Potential energy is 0.033515
+INFO:root:after minimization eK=1.4769022680329107, eP=0.015755562220832478, time=0.0 ps
+Got 62 steps and 1 sims.
+Saving 12 3D configurations per trajectory.
+Exclude neighbouring chain particles from polynomial_repulsive_vary_trunc_r
+Number of exceptions: 3240
+Load loop-extrusion data
+Polymer burn-in
+  0%|          | 0/60 [00:00<?, ?it/s]INFO:root:block    0 pos[1]=[-0.9 1.0 -15.9] dr=14.11 t=1939.4ps kin=1.93 pot=0.51 Rg=12.403 SPS=776 dt=38.0fs dx=23.56pm 
+  2%|▏         | 1/60 [00:00<00:08,  7.32it/s]  3%|▎         | 2/60 [00:00<00:07,  7.80it/s]  5%|▌         | 3/60 [00:00<00:07,  7.85it/s]  7%|▋         | 4/60 [00:00<00:07,  7.88it/s]  8%|▊         | 5/60 [00:00<00:07,  7.81it/s]INFO:root:block    1 pos[1]=[0.6 0.9 -15.8] dr=6.53 t=1958.5ps kin=1.94 pot=0.53 Rg=12.427 SPS=635 dt=39.3fs dx=24.45pm 
+ 10%|█         | 6/60 [00:00<00:07,  7.06it/s] 12%|█▏        | 7/60 [00:00<00:08,  6.57it/s] 13%|█▎        | 8/60 [00:01<00:08,  6.23it/s] 15%|█▌        | 9/60 [00:01<00:08,  6.06it/s] 17%|█▋        | 10/60 [00:01<00:08,  6.05it/s]INFO:root:block    2 pos[1]=[-1.1 -0.4 -15.9] dr=6.62 t=1978.0ps kin=1.95 pot=0.54 Rg=12.439 SPS=608 dt=39.1fs dx=24.41pm 
+ 18%|█▊        | 11/60 [00:01<00:08,  5.93it/s] 20%|██        | 12/60 [00:01<00:08,  5.90it/s] 22%|██▏       | 13/60 [00:02<00:07,  5.92it/s] 23%|██▎       | 14/60 [00:02<00:07,  6.06it/s] 25%|██▌       | 15/60 [00:02<00:07,  5.98it/s]INFO:root:block    3 pos[1]=[-0.5 0.1 -15.3] dr=6.63 t=1997.0ps kin=2.02 pot=0.57 Rg=12.414 SPS=502 dt=38.0fs dx=24.17pm 
+ 27%|██▋       | 16/60 [00:02<00:08,  5.44it/s] 28%|██▊       | 17/60 [00:02<00:07,  5.44it/s] 30%|███       | 18/60 [00:02<00:07,  5.39it/s] 32%|███▏      | 19/60 [00:03<00:07,  5.58it/s] 33%|███▎      | 20/60 [00:03<00:06,  5.80it/s]INFO:root:block    4 pos[1]=[-2.0 2.8 -15.9] dr=6.53 t=2015.8ps kin=2.01 pot=0.59 Rg=12.455 SPS=635 dt=37.2fs dx=23.58pm 
+ 35%|███▌      | 21/60 [00:03<00:06,  5.74it/s] 37%|███▋      | 22/60 [00:03<00:06,  5.76it/s] 38%|███▊      | 23/60 [00:03<00:06,  6.03it/s] 40%|████      | 24/60 [00:03<00:05,  6.36it/s] 42%|████▏     | 25/60 [00:04<00:05,  6.58it/s]INFO:root:block    5 pos[1]=[1.3 2.0 -16.0] dr=6.45 t=2034.4ps kin=2.00 pot=0.57 Rg=12.489 SPS=651 dt=37.2fs dx=23.51pm 
+ 43%|████▎     | 26/60 [00:04<00:05,  6.31it/s] 45%|████▌     | 27/60 [00:04<00:05,  6.32it/s] 47%|████▋     | 28/60 [00:04<00:04,  6.61it/s] 48%|████▊     | 29/60 [00:04<00:04,  6.50it/s] 50%|█████     | 30/60 [00:04<00:04,  6.70it/s]INFO:root:block    6 pos[1]=[-0.4 2.6 -16.0] dr=6.43 t=2052.8ps kin=2.03 pot=0.58 Rg=12.568 SPS=621 dt=36.4fs dx=23.18pm 
+ 52%|█████▏    | 31/60 [00:04<00:04,  6.28it/s] 53%|█████▎    | 32/60 [00:05<00:04,  6.57it/s] 55%|█████▌    | 33/60 [00:05<00:04,  6.73it/s] 57%|█████▋    | 34/60 [00:05<00:03,  6.92it/s] 58%|█████▊    | 35/60 [00:05<00:03,  6.96it/s]INFO:root:block    7 pos[1]=[-0.7 1.4 -15.5] dr=6.42 t=2071.3ps kin=1.96 pot=0.64 Rg=12.563 SPS=679 dt=37.1fs dx=23.21pm 
+ 60%|██████    | 36/60 [00:05<00:03,  6.57it/s] 62%|██████▏   | 37/60 [00:05<00:03,  6.58it/s] 63%|██████▎   | 38/60 [00:06<00:03,  6.42it/s] 65%|██████▌   | 39/60 [00:06<00:03,  6.50it/s] 67%|██████▋   | 40/60 [00:06<00:02,  6.71it/s]INFO:root:block    8 pos[1]=[0.8 2.0 -16.1] dr=6.50 t=2089.8ps kin=2.01 pot=0.60 Rg=12.520 SPS=791 dt=37.1fs dx=23.50pm 
+ 68%|██████▊   | 41/60 [00:06<00:02,  6.68it/s] 70%|███████   | 42/60 [00:06<00:02,  6.99it/s] 72%|███████▏  | 43/60 [00:06<00:02,  7.11it/s] 73%|███████▎  | 44/60 [00:06<00:02,  7.22it/s] 75%|███████▌  | 45/60 [00:06<00:02,  7.43it/s]INFO:root:block    9 pos[1]=[-1.8 1.3 -15.6] dr=6.49 t=2108.5ps kin=2.04 pot=0.61 Rg=12.633 SPS=674 dt=37.6fs dx=23.95pm 
+ 77%|███████▋  | 46/60 [00:07<00:02,  6.63it/s] 78%|███████▊  | 47/60 [00:07<00:01,  6.90it/s] 80%|████████  | 48/60 [00:07<00:01,  7.13it/s] 82%|████████▏ | 49/60 [00:07<00:01,  7.32it/s] 83%|████████▎ | 50/60 [00:07<00:01,  7.26it/s]INFO:root:block   10 pos[1]=[0.1 3.7 -15.9] dr=6.43 t=2126.9ps kin=2.06 pot=0.63 Rg=12.598 SPS=731 dt=36.7fs dx=23.55pm 
+ 85%|████████▌ | 51/60 [00:07<00:01,  6.87it/s] 87%|████████▋ | 52/60 [00:08<00:01,  6.97it/s] 88%|████████▊ | 53/60 [00:08<00:00,  7.25it/s] 90%|█████████ | 54/60 [00:08<00:00,  7.23it/s] 92%|█████████▏| 55/60 [00:08<00:00,  7.12it/s]INFO:root:block   11 pos[1]=[0.5 2.2 -16.1] dr=6.45 t=2145.3ps kin=2.07 pot=0.65 Rg=12.462 SPS=587 dt=36.5fs dx=23.50pm 
+ 93%|█████████▎| 56/60 [00:08<00:00,  5.92it/s] 95%|█████████▌| 57/60 [00:08<00:00,  5.03it/s] 97%|█████████▋| 58/60 [00:09<00:00,  5.27it/s] 98%|█████████▊| 59/60 [00:09<00:00,  5.42it/s]100%|██████████| 60/60 [00:09<00:00,  4.97it/s]100%|██████████| 60/60 [00:09<00:00,  6.31it/s]
+{"status": "completed_accelerated_schedule_execution_control", "lineage": 1, "generation": 21, "saved_configurations": 12, "wall_seconds": 79.85942580399978, "frames_npz_sha256": "2cc93034be3550e90c9558532868cc4e9932770dffb8f4c20680132a5c6ac597"}

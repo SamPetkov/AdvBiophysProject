@@ -1,0 +1,33 @@
+{
+  "observed_date": "2026-11-10",
+  "head_sha": "031ef9c5d3321f7c4ec7589efc11f6ddf7c5e176",
+  "workflow_url": "https://github.com/SamPetkov/AdvBiophysProject/actions/runs/42916731534",
+  "status": "hosted_jobs_failed_without_executed_steps",
+  "jobs": [
+    {
+      "name": "numerical-audit",
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [],
+      "runner_id": 0,
+      "started_at": "2026-11-10T22:40:35Z",
+      "completed_at": "2026-11-10T22:40:37Z",
+      "html_url": "https://github.com/SamPetkov/AdvBiophysProject/actions/runs/42916731534/job/130180984010"
+    },
+    {
+      "name": "author-source-baseline",
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [],
+      "runner_id": 0,
+      "started_at": "2026-11-10T22:40:35Z",
+      "completed_at": "2026-11-10T22:40:38Z",
+      "html_url": "https://github.com/SamPetkov/AdvBiophysProject/actions/runs/42916731534/job/130180984469"
+    }
+  ],
+  "job_log_retrieval": "No log blob exists (404)",
+  "annotations_retrieval": "Check-run annotation endpoint is unsupported by the available connector",
+  "interpretation": "No hosted test step ran. This is not evidence of a numerical test failure, and no hosted success is claimed. Earlier project records report a billing/spending block; the reason for this specific run could not be independently retrieved.",
+  "local_verification": "focused_tests.json records 77 successful scoped local tests",
+  "scope": "Observed intermediate checkpoint; not a check of the later final publication commit"
+}

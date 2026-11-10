@@ -1,0 +1,145 @@
+{
+  "completed_utc": "2026-11-10T22:45:33.659299+00:00",
+  "analysis_directory": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_final_matrix_20261110",
+  "analysis_summary_sha256": "499b5bddfee183b3357c76a1aaa6dcf491d834c9c4e0df6c4a86e79433e75e4f",
+  "final_audit_path": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_final_saved_frame_audit_20261110.json",
+  "final_audit_sha256": "d1a9b7e814a21126d2a54210907bae2e51777a1673427aefdf21019626b2ef6d",
+  "new_campaigns": [
+    {
+      "directory": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_extension_n96_preferred_twist_complete_20261110",
+      "receipt_sha256": "1db43b04a2d056cc6ab2fab3b03f8da54c4b5ad733a33fd5a5ffe9b6e81bad0f",
+      "wall_seconds": 305.98205558099994,
+      "workers": 2,
+      "new_production_proposals": 1200000
+    },
+    {
+      "directory": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_extension_n96_stiffness_complete_20261110",
+      "receipt_sha256": "adbad10466d02b14e8bd3a39fdf1ef3561a54bddc400dc4a8b40c71246e0a0ee",
+      "wall_seconds": 302.2705566579998,
+      "workers": 2,
+      "new_production_proposals": 1200000
+    },
+    {
+      "directory": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_extension_n96_combined_complete_20261110",
+      "receipt_sha256": "f071210047462768a8debd7a5975d1f685ab4ed582c2436820d31bec82df580f",
+      "wall_seconds": 300.03243979599984,
+      "workers": 2,
+      "new_production_proposals": 1200000
+    }
+  ],
+  "new_scientific_production_proposals": 3600000,
+  "recovered_case_count": 4,
+  "recovery_new_proposals": 0,
+  "recovery_directory": "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/results/sampling_recovered_n96_baseline_20261110",
+  "final_case_count": 32,
+  "final_production_proposals": 12800000,
+  "final_preparation_proposals": 160000,
+  "final_warmup_proposals": 960000,
+  "scientific_proposal_accounting_scope": "Counts authenticated scientific-campaign steps; excludes tiny test fixtures, speed pilots, and unrecorded work lost when the earlier campaign was interrupted",
+  "all_cases_completed": true,
+  "all_saved_frames_audit_pass": true,
+  "all_scalar_diagnostics_pass": false,
+  "passing_groups": 7,
+  "groups": [
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "all_scalar_diagnostics_pass": true,
+      "max_rhat": 1.0089551971810657,
+      "min_bulk_ess": 644.0717822803058,
+      "min_tail_ess": 1502.3056038053576,
+      "mean_writhe": 1.5678272618776323,
+      "mean_chord_quarter": 0.13635042053274576,
+      "chord_mcse_descriptive": 0.0005138847069747738,
+      "failed_observables": []
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "all_scalar_diagnostics_pass": true,
+      "max_rhat": 1.002427151072374,
+      "min_bulk_ess": 999.2955695064776,
+      "min_tail_ess": 1925.9375916057722,
+      "mean_writhe": 0.0053694125581548475,
+      "mean_chord_quarter": 0.16088293395642972,
+      "chord_mcse_descriptive": 0.00048704748805570886,
+      "failed_observables": []
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "all_scalar_diagnostics_pass": true,
+      "max_rhat": 1.0065268711785071,
+      "min_bulk_ess": 525.136251999306,
+      "min_tail_ess": 1183.031550946537,
+      "mean_writhe": 1.4617479423154696,
+      "mean_chord_quarter": 0.15783963576276994,
+      "chord_mcse_descriptive": 0.000445908091880451,
+      "failed_observables": []
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "all_scalar_diagnostics_pass": true,
+      "max_rhat": 1.0026089156898914,
+      "min_bulk_ess": 1256.7085957554084,
+      "min_tail_ess": 2713.6556448699025,
+      "mean_writhe": -0.0022300625477094118,
+      "mean_chord_quarter": 0.1882689411113932,
+      "chord_mcse_descriptive": 0.0002780270250421755,
+      "failed_observables": []
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "all_scalar_diagnostics_pass": false,
+      "max_rhat": 1.0138960562878205,
+      "min_bulk_ess": 375.03485033965416,
+      "min_tail_ess": 828.3861332152753,
+      "mean_writhe": 1.5415803699575026,
+      "mean_chord_quarter": 0.1384403184179066,
+      "chord_mcse_descriptive": 0.0006690752624926088,
+      "failed_observables": [
+        "rg",
+        "mean_chord_quarter"
+      ]
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "all_scalar_diagnostics_pass": true,
+      "max_rhat": 1.0042626904442613,
+      "min_bulk_ess": 765.8002144886945,
+      "min_tail_ess": 1117.7969380143647,
+      "mean_writhe": 0.0003354137463654485,
+      "mean_chord_quarter": 0.16440302187279332,
+      "chord_mcse_descriptive": 0.0005037882278885079,
+      "failed_observables": []
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "all_scalar_diagnostics_pass": true,
+      "max_rhat": 1.0073051018948402,
+      "min_bulk_ess": 451.20878686791843,
+      "min_tail_ess": 853.9076848929632,
+      "mean_writhe": 1.4464424706188526,
+      "mean_chord_quarter": 0.15887354369741633,
+      "chord_mcse_descriptive": 0.00043085382279896956,
+      "failed_observables": []
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "all_scalar_diagnostics_pass": true,
+      "max_rhat": 1.005858950405359,
+      "min_bulk_ess": 603.502667298414,
+      "min_tail_ess": 1391.9218796312614,
+      "mean_writhe": -0.0031202402897282217,
+      "mean_chord_quarter": 0.18934705902203805,
+      "chord_mcse_descriptive": 0.0003954720222259767,
+      "failed_observables": []
+    }
+  ],
+  "scope": "Frozen dimensionless fixed-link ring controls; no new biological calibration, physical time mapping, proof of topology preservation, equilibrium, or continuum convergence"
+}

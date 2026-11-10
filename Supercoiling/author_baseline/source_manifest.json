@@ -62,6 +62,13 @@
       "size": 36814,
       "git_blob_sha1": "1eab776af52103f516c082adde2c544b4d1d43b1",
       "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.pyx"
+    },
+    {
+      "path": "forces.py",
+      "size": 46930,
+      "git_blob_sha1": "b277337655bf468679a533942e5781cad27ae91a",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/forces.py",
+      "retrieved_utc": "2026-11-10"
     }
   ]
 }

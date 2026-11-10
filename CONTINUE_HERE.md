@@ -1,5 +1,22 @@
 # Harju project — continue here, not from chat memory
 
+**New execution checkpoint — 10 November 2026:**
+[PROGRESS_20261110.md](docs/PROGRESS_20261110.md) records the new closed-ring
+sampling campaign, source-force 3D inherited-SMC controls, numerical failures,
+and the next model improvements. The four coarse material controls now pass
+the scalar gates. Fine-baseline size mixing and finite-mesh bias remain open;
+passing writhe/energy diagnostics alone is insufficient. Ten short CPU 3D
+controls produced 120 configurations, and their generation comparison changed
+under a fivefold relaxation-schedule change. Read the new report and its raw
+receipts before extending any interpretation. No full source ensemble,
+continuum limit or chromosome-scale GapR calibration has been established.
+
+The active workspace is a verified partial checkout. GitHub publication uses
+the actual remote parent/tree and preserves unmaterialized files; a temporary
+local bootstrap history must never replace the remote branch. Historical SSH
+and CUDA availability below refer to their recorded environments, not a
+guarantee of access in the present session.
+
 **Handoff for a mathematical agent — 10 November 2026:**
 [MATH_AGENT_HANDOFF_20261110.md](MATH_AGENT_HANDOFF_20261110.md) is a
 self-contained project context, notation/evidence ledger and menu of bounded

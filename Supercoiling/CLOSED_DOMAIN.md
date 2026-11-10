@@ -3,6 +3,13 @@
 The user approved this stage on 9 November under the [research brief](../docs/NEXT_3D_BRIEF_20261109.md).
 It is separate from the source chromosome polymer and its effective springs.
 
+**10 November extension:** the [sampling brief](../docs/SAMPLING_BRIEF_20261110.md)
+now has authenticated multi-chain results, compiled geometry, exact continuation
+and independent saved-frame replay. See [the new progress report](../docs/PROGRESS_20261110.md).
+Coarse scalar diagnostics pass; fine-baseline size mixing and mesh dependence
+remain unresolved. The frozen campaigns retain the bending discretisation
+below; no later persistence calibration is silently applied to these samples.
+
 ## Model and derivation
 
 The centreline is a closed polygon with nonzero edges. All coordinates and

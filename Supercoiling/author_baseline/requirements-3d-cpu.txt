@@ -1,0 +1,12 @@
+# Observed CPU execution environment, Python 3.12.14. This environment is
+# separate from requirements.txt, whose unchanged 1D Cython core needs NumPy 1.x.
+# Install these first, then build pinned Polychrom with --no-build-isolation.
+numpy==2.3.5
+scipy==1.17.0
+Cython==3.0.12
+h5py==3.12.1
+openmm==8.6.1
+pandas==2.2.3
+tqdm==4.67.1
+setuptools==84.2.1
+wheel==0.48.0

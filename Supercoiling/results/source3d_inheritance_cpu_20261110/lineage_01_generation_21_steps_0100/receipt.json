@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "status": "completed_accelerated_schedule_execution_control",
+  "generated_utc": "2026-11-10T22:38:27.756390+00:00",
+  "condition": "generation_21",
+  "lineage": 1,
+  "generation": 21,
+  "seed": 202611101,
+  "source_commit": "dc4a0d00986ea15470a25f90b1d5ffd99da72902",
+  "source_sha256": {
+    "forces.py": "169fdeb853c38608ec7cf22178b8a03c38e2d96c2371ad3fcbccc7ca5ce5d34b",
+    "src/bacterial_species.py": "faf289945260150407d9718cc630da022166a64efd3301205813bda4a87c16cb",
+    "src/simulations_3D/replicating_smcs_edit_springs.py": "6e6128fd11a919c3ba56eff44e68ee9698b1ffa553ad7bf53d9ac8f13f7281a2"
+  },
+  "wrapper_sha256": "42fbb0a430498eafb8735c6f246a583f3213a36e23257dc39bb9b3ef65115c83",
+  "input_npz_sha256": "3d151948ca7f3e5decdcf0958e1d9389df20b73e164ab36ed828a1db23b33197",
+  "input_reference_receipt_sha256": "22dbee8222b0db6cc095e7da247e71f5175357414920a5cddcadb7b50c077d8b",
+  "native_input_record": {
+    "lineage": 1,
+    "generation": 21,
+    "source_npz": "lineage_01/generation_21.npz",
+    "source_npz_sha256": "3d151948ca7f3e5decdcf0958e1d9389df20b73e164ab36ed828a1db23b33197",
+    "hdf5_filename": "lineage_01_generation_21.h5",
+    "generated_hdf5_sha256": "044997043dcd2b5de8499999d0a88ad4a579110f373e264d469ac18abf01e8ba",
+    "array_sha256": {
+      "l_sites": "d8eda70ac51bc242e621edd183d6e90d9c3658fab6cf25e139bc98f72fe93479",
+      "r_sites": "af4c16e3a75651ec3836b205db37ebccf83c5cb025b1c1e6750c3e1a2b05a24f",
+      "forks": "14d8f52d0954268ea93857d5f41ed4ef81b0ea3319972cf9d2688c86e0ad2590",
+      "ts": "e5a9bc97610bbf853ae9739a832d99e9f3c5e0a2fa8f4bf6731a0af59b10b9fa"
+    }
+  },
+  "input_frames": 62,
+  "steps_per_sample": 100,
+  "source_default_steps_per_sample": 3500,
+  "save_every": 5,
+  "burnin_steps": 50000,
+  "planned_production_steps": 6000,
+  "monomers_per_copy": 1620,
+  "copies": 2,
+  "kb_per_monomer": 2.5,
+  "monomer_size_nm": 50.0,
+  "platform": "CPU",
+  "cpu_threads": 2,
+  "deterministic_forces": true,
+  "polychrom_commit": "11a870cac8a3b168a2e0e11995d2e899c3ceb657",
+  "initial_positions_scope": "Source grow_cubic lattice before set_data offset and minimization",
+  "md_time_ps_scope": "OpenMM engine time including burn-in; no biological conversion is asserted",
+  "source_parameters": {
+    "monomer_wig": 0.6,
+    "smc_bond_dist": 1.0,
+    "smc_bond_wiggle": 0.5,
+    "mass": 25.0,
+    "collision_rate_per_ps": 0.0075,
+    "trunc": 5.0,
+    "F_z": 10.0,
+    "num_tethers": 2,
+    "factor_ahead": 1.0,
+    "factor_behind": 1.0,
+    "decay_l_ahead": 0,
+    "decay_l_behind": 0,
+    "error_tolerance": 0.001,
+    "dt_1D_min": 0.016666666666666666
+  },
+  "packages": {
+    "openmm": "8.6.1",
+    "polychrom": "0.1.1",
+    "numpy": "2.3.5",
+    "h5py": "3.12.1"
+  },
+  "instrumentation": [
+    "Explicit NumPy/Python, Langevin and velocity seeds; distributions unchanged",
+    "CPU thread count and deterministic force accumulation",
+    "Full precision context coordinates and per-frame atomic NPZ checkpoints",
+    "One-frame HDF5 flush; original force code and bond updater unmodified"
+  ],
+  "limitations": [
+    "Reduced steps per source tick change burn-in and dynamics; not calibrated biological time",
+    "No equilibrium, independent-frame or full Figure 5 claim",
+    "Source effective polymer permits crossings and has no explicit twist/writhe",
+    "Copy-0 distances are diagnostics, not the active-DNA/ensemble paper average",
+    "Same seed does not make different generation trajectories bitwise paired",
+    "Pinned source postdates deposited data; exact generating revision is unproven"
+  ],
+  "saved_configurations": 12,
+  "wall_seconds": 79.85942580399978,
+  "frames_npz_sha256": "2cc93034be3550e90c9558532868cc4e9932770dffb8f4c20680132a5c6ac597"
+}

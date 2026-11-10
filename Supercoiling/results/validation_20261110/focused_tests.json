@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "tests_run": 77,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "wall_seconds": 2.5481210450002436,
+  "test_selections": [
+    "test_closed_domain",
+    "test_fast_closed_domain",
+    "test_sampling_recording",
+    "test_sampling_diagnostics",
+    "test_campaign_analysis",
+    "test_extend_sampling_campaign",
+    "test_combine_sampling_campaigns",
+    "test_recover_completed_sampling_subset",
+    "test_discrete_bending",
+    "test_3d_comparison",
+    "test_baseline.BaselineTests.test_upstream_files_match_git_objects",
+    "test_baseline.BaselineTests.test_original_rates"
+  ],
+  "test_source_sha256": {
+    "Supercoiling/author_baseline/test_baseline.py": "afb73b2bdcc9bce64e952ce1820dd14775e828f164ebb2927fa363cd038557cb",
+    "Supercoiling/test_fast_closed_domain.py": "b5858a6b857d7aea1c28ba18a1ed1eb81941a6fa08ca88425a74e10b6caab51e",
+    "Supercoiling/test_sampling_recording.py": "8b37485f7d69e02289c32e721ea90e67b322e5f06ad674def4d8700ff4309db3",
+    "Supercoiling/test_campaign_analysis.py": "16ec463fd1d17dc8796b9003bd49ccdc2a6f220d671f55b4143e0d872e88025c",
+    "Supercoiling/test_combine_sampling_campaigns.py": "0c0ef0c5d8b7e5e3ce43809ac5f4013034ab23e7d26cd2dd2860dced524d4350",
+    "Supercoiling/test_sampling_diagnostics.py": "d410adfa07d3c164ae9e2cc6dade08ae2e76840503837c59187a47ac76cc7d08",
+    "Supercoiling/test_discrete_bending.py": "537e61c5e9ac21c0f41e69175862f0dd457e6ce4e7693df09266959d394dc2c4",
+    "Supercoiling/author_baseline/test_3d_comparison.py": "d2ef6aaebebbb7b538ce53cccad3b308386a0e002539bc5a3f549589727c74c2",
+    "Supercoiling/test_recover_completed_sampling_subset.py": "af990da5864e6431b8018c53e17b5e67a882b1d5adbae7f91d177baed3de2308",
+    "Supercoiling/test_closed_domain.py": "6490551bfb633d59e4e66ce73bc74ca8878f0d6e9cd47d7021a2af7da7a999a5",
+    "Supercoiling/test_extend_sampling_campaign.py": "47e480d5135997fab866169a0f4acfc5eb7ef9e5f2620166a016d54b5b492815"
+  },
+  "python": "3.12.14",
+  "scope": "Scoped geometry, sampler, diagnostics, authenticated recovery/continuation/merge, open-chain bending calibration, 3D observations and pinned-source checks; not a full-repository or hosted-CI run."
+}

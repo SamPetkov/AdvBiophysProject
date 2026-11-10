@@ -1,0 +1,29 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "Cython": "3.0.12",
+    "h5py": "3.12.1",
+    "polychrom": "0.1.1",
+    "openmm": "8.6.1",
+    "pandas": "2.2.3",
+    "tqdm": "4.67.1",
+    "setuptools": "84.2.1",
+    "wheel": "0.48.0"
+  },
+  "openmm_full_version": "8.6.1.dev-b399af4",
+  "openmm_platforms": [
+    "Reference",
+    "CPU"
+  ],
+  "polychrom_source_commit": "11a870cac8a3b168a2e0e11995d2e899c3ceb657",
+  "polychrom_module_sha256": {
+    "simulation.py": "e7544ca9e38f9e62df9010e64133f02a44a877bb1e78b9f667164c4293b42003",
+    "forcekits.py": "a91d26960d90866fc79f086519ed4f5c2cc133552383d2521708aad74f11ea96",
+    "starting_conformations.py": "ed31d9657931bf9c6f9e39ddc6af685998bde0295c5466bb73a847d014bddf12",
+    "hdf5_format.py": "965532b851736e3e23541a20f72b81ca5ad5c3c304ce7032afec16c1d4a504f4",
+    "polymerutils.py": "c35dc4240620a6983d2562fc86ffbcf5c6a55abff9c31618435c3c526bb5e869"
+  }
+}

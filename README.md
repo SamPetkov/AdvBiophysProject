@@ -1,5 +1,15 @@
 # AdvBiophysProject
 
+**10 November simulation checkpoint:** [new simulations and assessment](docs/PROGRESS_20261110.md),
+[literature-supported model improvements](docs/MODEL_IMPROVEMENTS_RESEARCH_20261110.md),
+and [3D execution audit](docs/AUTHOR_3D_CONTROL_AUDIT_20261110.md).
+The four coarse-ring material controls pass the declared scalar sampling gates;
+the finer baseline still has slow size modes, and the preferred-twist control
+shows measurable mesh dependence. Ten new source-force CPU chromosome controls
+produced 120 saved 3D configurations. Their inherited-SMC comparison is sensitive
+to the reduced relaxation schedule, so it is not a stable biological effect.
+The dated material below is retained history; read the new checkpoint first.
+
 **9 November continuation:** [latest verified progress](docs/PROGRESS_20261109.md),
 [GitHub reading collection](literature/supercoiling_20261109/README.md), and
 [83,000-conformation reproduction receipt](Reproduction/results/20261109/raw_ensembles/receipt.json).
@@ -69,4 +79,4 @@ The brief is for selecting the next mechanism, inputs and division of work; owne
 
 Code: Apache-2.0. Original writing and figures: CC BY 4.0. Third-party content is not relicensed; see `THIRD_PARTY_NOTICES.md`.
 
-The intended revised paper version and full original MaxEnt/3D configurations remain unresolved; one authentic 1D SMC HDF5 is now acquired and audited. Neither conserved protein nor a good fit identifies a biological mechanism. No complete chromosome MD, explicit twist–writhe simulation or novelty certification is claimed.
+The intended revised paper version and condition-matched source calibration remain unresolved. Deposited-ensemble analyses, native SMC inheritance, original-force 3D execution controls and the closed-domain twist/writhe model have separate evidence boundaries. Neither conserved protein nor a good fit identifies a biological mechanism. A full source production ensemble and a validated chromosome-scale GapR mechanism remain unfinished; no novelty certification is claimed.

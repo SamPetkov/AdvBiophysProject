@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/author_baseline/run_3d_inheritance_control.py", line 217, in <module>
+    main()
+  File "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/author_baseline/run_3d_inheritance_control.py", line 106, in main
+    import src.simulations_3D.replicating_smcs_edit_springs as upstream
+  File "/workspace/scratch/3a9fa1de6e4a/AdvBiophysProject/Supercoiling/author_baseline/upstream/src/simulations_3D/replicating_smcs_edit_springs.py", line 2, in <module>
+    from tqdm import tqdm
+ModuleNotFoundError: No module named 'tqdm'
