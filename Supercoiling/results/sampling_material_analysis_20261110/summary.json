@@ -1,0 +1,3660 @@
+{
+  "analyzed_utc": "2026-11-10T18:26:24.888602+00:00",
+  "scope": "Prescribed dimensionless fixed-link rod perturbations; scalar sampling and two-mesh sensitivity only",
+  "base_commit": "364e2fe5fd6d5b5df01fc88ac12aee5f57ca13b3",
+  "campaign_finalized": true,
+  "campaign_execution_complete": true,
+  "input_verification": {
+    "all_recorded_hashes_verified": true,
+    "verified_files": [
+      {
+        "path": "receipt.json",
+        "sha256": "b7d08795493e32f1dd5b355e2a729b38ceb1914af34cffdb450c4a46744e9fde",
+        "bytes": 46463
+      },
+      {
+        "path": "source/fast_closed_domain.py",
+        "sha256": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+        "bytes": 13335
+      },
+      {
+        "path": "source/closed_domain.py",
+        "sha256": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+        "bytes": 9116
+      },
+      {
+        "path": "source/run_sampling_campaign.py",
+        "sha256": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+        "bytes": 11398
+      },
+      {
+        "path": "n48_baseline_chain3/receipt.json",
+        "sha256": "c698714ad47a7e8fdae3b1dc0a9a806a8d1934715a1ebd48321b25c9edff0685",
+        "bytes": 1161
+      },
+      {
+        "path": "n48_baseline_chain3/chain.npz",
+        "sha256": "ee7f1a1aefe43de33b87f7427309a6b9f14da332fe51eec581b1ea1f1c015c90",
+        "bytes": 218578
+      },
+      {
+        "path": "n48_baseline_chain2/receipt.json",
+        "sha256": "88be642e6debbfcdca3eff97041670c5a833f2b72b44562570fa33c47d56a99d",
+        "bytes": 1181
+      },
+      {
+        "path": "n48_baseline_chain2/chain.npz",
+        "sha256": "2161a7ee1aa95df9e809b04970a4961d7a92508c4618ed405c4cbf3b6ff4528f",
+        "bytes": 220177
+      },
+      {
+        "path": "n48_baseline_chain0/receipt.json",
+        "sha256": "7963cbcb13b43456a40066a2fdf9c6c7e2b4e2b9cbe9a5e52ff2d8e97f53ecfd",
+        "bytes": 1182
+      },
+      {
+        "path": "n48_baseline_chain0/chain.npz",
+        "sha256": "2ad2b11050918206d930c8129b2306b95f971d2eabe9e5f6a3666cfb92c7a107",
+        "bytes": 219662
+      },
+      {
+        "path": "n48_baseline_chain1/receipt.json",
+        "sha256": "037454a87f1c7cb2788c36ca70a7b1d44bb6783ce0fe6432713720f7191bd485",
+        "bytes": 1178
+      },
+      {
+        "path": "n48_baseline_chain1/chain.npz",
+        "sha256": "962a6976aa18ab2207ea952905dfa8877298a20001544196dd23594b36846ab7",
+        "bytes": 219800
+      },
+      {
+        "path": "n48_preferred_twist_chain0/receipt.json",
+        "sha256": "56b342d0e407fcd696a7d7803764bc7f541c8dd05922f3bb47a9356f1b973922",
+        "bytes": 1188
+      },
+      {
+        "path": "n48_preferred_twist_chain0/chain.npz",
+        "sha256": "591a8f5e53d390496d004211381ea23214fc912fd4561c0f27a17e0d0ec76366",
+        "bytes": 220396
+      },
+      {
+        "path": "n48_preferred_twist_chain1/receipt.json",
+        "sha256": "5db23d1a3a63d2aa36be7dc0894047b90841d8a02cb00910e4877d7beade238f",
+        "bytes": 1184
+      },
+      {
+        "path": "n48_preferred_twist_chain1/chain.npz",
+        "sha256": "ab0645fcf3e205f33b871c9e9d2fb92f5bca84223dc0c8cf4665f9eda05e77a1",
+        "bytes": 220348
+      },
+      {
+        "path": "n48_preferred_twist_chain2/receipt.json",
+        "sha256": "f135c776a2c86cb36a87923814a0f15f51d9c72f115868a7f1334c8847737d80",
+        "bytes": 1186
+      },
+      {
+        "path": "n48_preferred_twist_chain2/chain.npz",
+        "sha256": "a0ecbb47b8548cb0a820d66b217c6356528aeacf41b222b3746b9335c577d7ff",
+        "bytes": 219713
+      },
+      {
+        "path": "n48_preferred_twist_chain3/receipt.json",
+        "sha256": "5507184dd21996d63da8187ac1b5733021ef0a8f12acf12fb7568861638fb8a8",
+        "bytes": 1188
+      },
+      {
+        "path": "n48_preferred_twist_chain3/chain.npz",
+        "sha256": "69dfc855a4e27f3e321fa7f6a8041028c9683fb9e2613ceb24cd56b187a26fa8",
+        "bytes": 219178
+      },
+      {
+        "path": "n48_stiffness_chain0/receipt.json",
+        "sha256": "47a106ca5e0f9174841861d956555fbbbf4dca78d515ca262e45f5e7f21c7e26",
+        "bytes": 1201
+      },
+      {
+        "path": "n48_stiffness_chain0/chain.npz",
+        "sha256": "7181584f2a345b8abf5fbf0737fd2f66c2cecaeb9fa6844a75b44dc7ddba8d7d",
+        "bytes": 219597
+      },
+      {
+        "path": "n48_stiffness_chain2/receipt.json",
+        "sha256": "7c3d1b4a6ee84200fcf2ddaafdf99271c7a91705aadb22916a71aba7e5c2c303",
+        "bytes": 1199
+      },
+      {
+        "path": "n48_stiffness_chain2/chain.npz",
+        "sha256": "0d0b680623759ad8aba9d2290dde2699f76b6cebb1f558419e02247871897def",
+        "bytes": 220075
+      },
+      {
+        "path": "n48_stiffness_chain1/receipt.json",
+        "sha256": "9f9f796de7f07acbfb5f04079c594e5d1424dc67e50597fb552a302cb4cba2c9",
+        "bytes": 1178
+      },
+      {
+        "path": "n48_stiffness_chain1/chain.npz",
+        "sha256": "dc2be014a1895959cb52f8928d4e3591ea8dc04a68afe4cf922285dce00bcfef",
+        "bytes": 219568
+      },
+      {
+        "path": "n48_stiffness_chain3/receipt.json",
+        "sha256": "ff5d0878c603ad092e336cfdc3aef0faa961cca452d55f464fc647beea3d1478",
+        "bytes": 1200
+      },
+      {
+        "path": "n48_stiffness_chain3/chain.npz",
+        "sha256": "9d9d88d550e382ab7a7a5fd39444025066b368f61636578bf1dca65cff12c369",
+        "bytes": 217844
+      },
+      {
+        "path": "n48_combined_chain0/receipt.json",
+        "sha256": "26cf45345013a35c6e51ce51027ee991008e0c059f6d19e2d1c952ce7f3fd02a",
+        "bytes": 1180
+      },
+      {
+        "path": "n48_combined_chain0/chain.npz",
+        "sha256": "084712c00c863f90afbbd4c2ae03d4c485448f4e8b0b5859987c7452196cba7a",
+        "bytes": 219957
+      },
+      {
+        "path": "n48_combined_chain2/receipt.json",
+        "sha256": "7a16d209208f2177556ed829ed27420122e849cc5b27ef1b2062fe80eea3db8f",
+        "bytes": 1177
+      },
+      {
+        "path": "n48_combined_chain2/chain.npz",
+        "sha256": "4ba2e6edb7d801f67f2db2d87d36586931692043217e25868d9487eec961f00e",
+        "bytes": 219965
+      },
+      {
+        "path": "n48_combined_chain3/receipt.json",
+        "sha256": "ffbb65095c341264038e44b825656dfdb1ab1ab46c9b47bfe92c00dd8437f449",
+        "bytes": 1195
+      },
+      {
+        "path": "n48_combined_chain3/chain.npz",
+        "sha256": "6579c079553b836e6759aaf9580c74dce86d7785418812febcf0577aa07cb93b",
+        "bytes": 219660
+      },
+      {
+        "path": "n48_combined_chain1/receipt.json",
+        "sha256": "26dbc3b95460bc287b263bfb2b05ef612d1dea7682d01639c2a3b83c6091fcc6",
+        "bytes": 1174
+      },
+      {
+        "path": "n48_combined_chain1/chain.npz",
+        "sha256": "e8a2b36dd7f60c7e65ef7752e65569f79c185cd7c768bc4f818ddf3d914230a3",
+        "bytes": 219869
+      },
+      {
+        "path": "n96_baseline_chain0/receipt.json",
+        "sha256": "d2154dce2334729bbf93877470960889eb33b7059d94c23ea0ccd3e18675ce7f",
+        "bytes": 1181
+      },
+      {
+        "path": "n96_baseline_chain0/chain.npz",
+        "sha256": "baef2b98fdffe09792bf64ebe2af5d2dad9cae9e89094f415012f87b586dd4e6",
+        "bytes": 333121
+      },
+      {
+        "path": "n96_baseline_chain3/receipt.json",
+        "sha256": "02cf8ebf6469db09860022716c8b47318f63284875eb3a668f57cc90fc3dc9e8",
+        "bytes": 1178
+      },
+      {
+        "path": "n96_baseline_chain3/chain.npz",
+        "sha256": "34cd783038931874d4d32c74838d94f483131f107d1424e6e9c84b2d50d0e2da",
+        "bytes": 332563
+      },
+      {
+        "path": "n96_baseline_chain2/receipt.json",
+        "sha256": "4a671c093bf1d41b65ef58483d4d9ac04c8edcbcc8873dd15e92c9d213185b25",
+        "bytes": 1175
+      },
+      {
+        "path": "n96_baseline_chain2/chain.npz",
+        "sha256": "dafb4f4ea67065f55c154e15225d1bc82b39398e50664da24f5865a5895cabdb",
+        "bytes": 332723
+      },
+      {
+        "path": "n96_baseline_chain1/receipt.json",
+        "sha256": "b0e872c409597cdc785528201599951c9e840731eec396ce0acc27bfb9e5caa7",
+        "bytes": 1178
+      },
+      {
+        "path": "n96_baseline_chain1/chain.npz",
+        "sha256": "5fc928d09b9ebc605b153983ea63071b60f958d6f89ebe9b0900fa65b4892b9e",
+        "bytes": 332412
+      },
+      {
+        "path": "n96_preferred_twist_chain0/receipt.json",
+        "sha256": "b4496a8763d8bd59ca4e887802edfdd263da8105b7a91d1e1c2d2f1e1d65ab4e",
+        "bytes": 1168
+      },
+      {
+        "path": "n96_preferred_twist_chain0/chain.npz",
+        "sha256": "d21cc16e42fa0bebe781c0c221b580196966ba6a9f59323034c13139addb3656",
+        "bytes": 332179
+      },
+      {
+        "path": "n96_preferred_twist_chain1/receipt.json",
+        "sha256": "3a94e4591d336d17afd78f4fda1bd9aa3e43f118ec8eb01610a449cb9ee8ad6d",
+        "bytes": 1186
+      },
+      {
+        "path": "n96_preferred_twist_chain1/chain.npz",
+        "sha256": "596333a753433eb83e7442472765fd56e73e62f13d4f927b3921ae7b4b2c2474",
+        "bytes": 332115
+      },
+      {
+        "path": "n96_preferred_twist_chain2/receipt.json",
+        "sha256": "fe323de16bd254192f082758854b6734ee0a338de93dd0c3a30b656487ca8edc",
+        "bytes": 1167
+      },
+      {
+        "path": "n96_preferred_twist_chain2/chain.npz",
+        "sha256": "5cdab299b7a455e673923860843f1618d2b8e6f3987b328de90b3f9c3207478c",
+        "bytes": 333121
+      },
+      {
+        "path": "n96_preferred_twist_chain3/receipt.json",
+        "sha256": "e5c69e506cccc6c788a78235c74a0af8864e02ab16eb466110c7045c25215f98",
+        "bytes": 1166
+      },
+      {
+        "path": "n96_preferred_twist_chain3/chain.npz",
+        "sha256": "b8f28286d3f41d6d8d943f98bc974cf080d5a1aa102aa9117be897344558fcb4",
+        "bytes": 332531
+      },
+      {
+        "path": "n96_stiffness_chain1/receipt.json",
+        "sha256": "36b460c01b9ab53d9ead05de6e1491276c6130446618073cbac4adeefab7612e",
+        "bytes": 1196
+      },
+      {
+        "path": "n96_stiffness_chain1/chain.npz",
+        "sha256": "5bbe0bdcba42f911a449ce70ae975d1ef74f8674d30e5701cad15a9b510d7a15",
+        "bytes": 330813
+      },
+      {
+        "path": "n96_stiffness_chain0/receipt.json",
+        "sha256": "181e215ea1a03d2292a6a20e0d44b01c36f6fa50ea001f6672838769133f70ae",
+        "bytes": 1200
+      },
+      {
+        "path": "n96_stiffness_chain0/chain.npz",
+        "sha256": "e9c77abe4f73d400f6e7129267b1d664061f78f6b4b5e98098bc48dbed61e3d7",
+        "bytes": 332363
+      },
+      {
+        "path": "n96_stiffness_chain3/receipt.json",
+        "sha256": "126ff2166ea2e27a9e14b916f8da9662bb9e864c5408bbdfc666e296a6e12809",
+        "bytes": 1182
+      },
+      {
+        "path": "n96_stiffness_chain3/chain.npz",
+        "sha256": "b75e8db081372212b828a270926dbd098e2df7043bb13b7bc88d4e1751f0bc57",
+        "bytes": 332724
+      },
+      {
+        "path": "n96_stiffness_chain2/receipt.json",
+        "sha256": "034ddd2d97fada60f229adb977c85db2aadb0ece64cec0c75f38f106b13684e7",
+        "bytes": 1178
+      },
+      {
+        "path": "n96_stiffness_chain2/chain.npz",
+        "sha256": "920a9d0bb1395e8bbe2b5b0212e96c3c944ffee75425e0981ac10907c65cd1e0",
+        "bytes": 333012
+      },
+      {
+        "path": "n96_combined_chain3/receipt.json",
+        "sha256": "ebbdac84ab2380e87115e5624db3a97ae6dc25d64f3101c2d17cd9b7d77055fb",
+        "bytes": 1180
+      },
+      {
+        "path": "n96_combined_chain3/chain.npz",
+        "sha256": "c9a3cc44f4c606318f33d6f995c92d9772d0e81cfa401b5e9f32844e7c53de2d",
+        "bytes": 331468
+      },
+      {
+        "path": "n96_combined_chain0/receipt.json",
+        "sha256": "8ccc2ae7182583bebbce323b51f0edad0bc6cf5bc2d3215de9f8e7814574b947",
+        "bytes": 1179
+      },
+      {
+        "path": "n96_combined_chain0/chain.npz",
+        "sha256": "285386b30d75ed305142094161118dc99f347a350087de4ebf96689e4d77cc28",
+        "bytes": 331874
+      },
+      {
+        "path": "n96_combined_chain2/receipt.json",
+        "sha256": "32285a3d50c8712fb4277496e17c876a4b530ca0442bb8a439bf5c99a7171d7b",
+        "bytes": 1195
+      },
+      {
+        "path": "n96_combined_chain2/chain.npz",
+        "sha256": "d3300b35de42ed6b0e203b04c6a48e208c04fa6a4f7de5956197a61369f21d8d",
+        "bytes": 331878
+      },
+      {
+        "path": "n96_combined_chain1/receipt.json",
+        "sha256": "198ece8ed55a3ca6de4bc4d57eb5b09f535e195ce79c1784e800fd55b5c11131",
+        "bytes": 1174
+      },
+      {
+        "path": "n96_combined_chain1/chain.npz",
+        "sha256": "26e787d606ed0e35de1195b0dc585479663fb3ac4e7c3eee890eb12bdc899c7a",
+        "bytes": 330987
+      }
+    ]
+  },
+  "input_parameters": {
+    "chains": 4,
+    "prepare": 5000,
+    "warmup": 30000,
+    "production": 100000,
+    "stride": 50,
+    "chunk": 1000,
+    "max_depth": 6,
+    "angle_scale": 1.0,
+    "radius": 0.0015,
+    "max_seconds": 600.0,
+    "workers": 4
+  },
+  "vertices": [
+    48,
+    96
+  ],
+  "conditions": [
+    "baseline",
+    "preferred_twist",
+    "stiffness",
+    "combined"
+  ],
+  "issues": [],
+  "groups": [
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115800,
+          "production_seed": 2026215800,
+          "initial_preparation_load": -2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            76871,
+            5156
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115801,
+          "production_seed": 2026215801,
+          "initial_preparation_load": 0.0,
+          "production_completed": 100000,
+          "production_counters": [
+            77226,
+            4654
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115802,
+          "production_seed": 2026215802,
+          "initial_preparation_load": 2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            76802,
+            4977
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115803,
+          "production_seed": 2026215803,
+          "initial_preparation_load": 4.0,
+          "production_completed": 100000,
+          "production_counters": [
+            77036,
+            5091
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 1.583791311711279,
+          "sd": 0.3176707083931807,
+          "chain_means": [
+            1.5669020158151015,
+            1.5747308785510659,
+            1.5641080242742265,
+            1.6294243282047218
+          ],
+          "chain_sds": [
+            0.3103116093174573,
+            0.32325591906222784,
+            0.3032544954849689,
+            0.32896903724145127
+          ],
+          "rhat": 1.0083814746234963,
+          "rhat_rank_split": 1.0083814746234963,
+          "rhat_folded_split": 1.0019260785476796,
+          "ess_bulk": 528.2423264190473,
+          "ess_tail": 1019.2513776905545,
+          "ess_tail_05": 1019.2513776905545,
+          "ess_tail_95": 1102.7917050241854,
+          "ess_mean": 530.3201992644867,
+          "mcse_mean": 0.013794567444773297,
+          "autocorrelation_time_mean": 15.085225890123333,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 54.54189652569625,
+          "sd": 6.899785538449852,
+          "chain_means": [
+            54.40930822249832,
+            54.85861909494578,
+            52.6824512198898,
+            56.21720756545112
+          ],
+          "chain_sds": [
+            6.588853195505771,
+            6.966449678574767,
+            6.454436427942807,
+            7.107050134755871
+          ],
+          "rhat": 1.0272338258730471,
+          "rhat_rank_split": 1.0272338258730471,
+          "rhat_folded_split": 1.0024414506069759,
+          "ess_bulk": 257.0824495288966,
+          "ess_tail": 656.1911578803832,
+          "ess_tail_05": 753.1028733508715,
+          "ess_tail_95": 656.1911578803832,
+          "ess_mean": 254.69495608095866,
+          "mcse_mean": 0.43234000163426517,
+          "autocorrelation_time_mean": 31.410123400547747,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 53.45966780712603,
+          "sd": 7.026551975465069,
+          "chain_means": [
+            53.28883567398704,
+            53.732315759685946,
+            51.56947913742934,
+            55.24804065740181
+          ],
+          "chain_sds": [
+            6.6528494312879,
+            7.151008855761793,
+            6.648602570379707,
+            7.147344037861661
+          ],
+          "rhat": 1.027408395836229,
+          "rhat_rank_split": 1.027408395836229,
+          "rhat_folded_split": 1.0019158105263168,
+          "ess_bulk": 251.5137977748562,
+          "ess_tail": 649.6714094058698,
+          "ess_tail_05": 699.2870074490502,
+          "ess_tail_95": 649.6714094058698,
+          "ess_mean": 249.4637092606424,
+          "mcse_mean": 0.44487558829101886,
+          "autocorrelation_time_mean": 32.06879278637484,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.09278005732752678,
+          "sd": 0.011740188584610739,
+          "chain_means": [
+            0.09535765049735724,
+            0.09201251773886648,
+            0.09212047803716464,
+            0.09162958303671877
+          ],
+          "chain_sds": [
+            0.01203139499654047,
+            0.01132360461786043,
+            0.011432758919163129,
+            0.011783558980473919
+          ],
+          "rhat": 1.030331174927244,
+          "rhat_rank_split": 1.030331174927244,
+          "rhat_folded_split": 1.0038881510557558,
+          "ess_bulk": 153.97100638973848,
+          "ess_tail": 564.4940012723296,
+          "ess_tail_05": 577.8314623434525,
+          "ess_tail_95": 564.4940012723296,
+          "ess_mean": 153.91062368207622,
+          "mcse_mean": 0.0009463260037787526,
+          "autocorrelation_time_mean": 51.9782183231556,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.13525133914675078,
+          "sd": 0.013810587186481298,
+          "chain_means": [
+            0.13855018529103133,
+            0.13425683723095364,
+            0.1347291327592235,
+            0.13346920130579468
+          ],
+          "chain_sds": [
+            0.01346066848103443,
+            0.01397292880266357,
+            0.013639349104874398,
+            0.013617031152787326
+          ],
+          "rhat": 1.0301825932960722,
+          "rhat_rank_split": 1.0301825932960722,
+          "rhat_folded_split": 1.0022712214816785,
+          "ess_bulk": 173.99819799285163,
+          "ess_tail": 625.9119336028795,
+          "ess_tail_05": 625.9119336028795,
+          "ess_tail_95": 627.7428074750662,
+          "ess_mean": 176.67056392558516,
+          "mcse_mean": 0.0010390346871149876,
+          "autocorrelation_time_mean": 45.28201994855043,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": false
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115800,
+          "production_seed": 2026315800,
+          "initial_preparation_load": -2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            80725,
+            371
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115801,
+          "production_seed": 2026315801,
+          "initial_preparation_load": 0.0,
+          "production_completed": 100000,
+          "production_counters": [
+            81007,
+            406
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115802,
+          "production_seed": 2026315802,
+          "initial_preparation_load": 2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            80924,
+            442
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115803,
+          "production_seed": 2026315803,
+          "initial_preparation_load": 4.0,
+          "production_completed": 100000,
+          "production_counters": [
+            81038,
+            562
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.0004577995186211199,
+          "sd": 0.30632493992221405,
+          "chain_means": [
+            0.0020287478677334593,
+            0.007833677703454126,
+            -0.01066216513518659,
+            0.0026309376384834886
+          ],
+          "chain_sds": [
+            0.32833793531418304,
+            0.3125964229568628,
+            0.2856847651084881,
+            0.2969128650633297
+          ],
+          "rhat": 1.0031818211516472,
+          "rhat_rank_split": 1.0019536518420848,
+          "rhat_folded_split": 1.0031818211516472,
+          "ess_bulk": 639.8051378322191,
+          "ess_tail": 1159.3075909450747,
+          "ess_tail_05": 1159.3075909450747,
+          "ess_tail_95": 1272.0494324074339,
+          "ess_mean": 638.8841453259557,
+          "mcse_mean": 0.012119126024495365,
+          "autocorrelation_time_mean": 12.52183210137174,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 49.41926404828618,
+          "sd": 6.889668237598128,
+          "chain_means": [
+            50.11677683127966,
+            49.92635225311069,
+            48.417811419221195,
+            49.21611568953318
+          ],
+          "chain_sds": [
+            6.663718168222923,
+            7.503246371070348,
+            6.704777751262122,
+            6.518797930820117
+          ],
+          "rhat": 1.009937379260874,
+          "rhat_rank_split": 1.009937379260874,
+          "rhat_folded_split": 1.0019201699744062,
+          "ess_bulk": 291.3521728191883,
+          "ess_tail": 740.290478163609,
+          "ess_tail_05": 826.6534138372692,
+          "ess_tail_95": 740.290478163609,
+          "ess_mean": 286.10320500309496,
+          "mcse_mean": 0.40732113767179257,
+          "autocorrelation_time_mean": 27.96193772073773,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 49.048863918106726,
+          "sd": 6.817669589472418,
+          "chain_means": [
+            49.69137314446611,
+            49.54053349980855,
+            48.09531752030933,
+            48.868231507842935
+          ],
+          "chain_sds": [
+            6.575236690591428,
+            7.446461566148145,
+            6.628062751377654,
+            6.463764584197684
+          ],
+          "rhat": 1.009412183409747,
+          "rhat_rank_split": 1.009412183409747,
+          "rhat_folded_split": 1.0019958521732226,
+          "ess_bulk": 292.0504742069129,
+          "ess_tail": 759.4168061474106,
+          "ess_tail_05": 845.8713339680356,
+          "ess_tail_95": 759.4168061474106,
+          "ess_mean": 286.6897257389912,
+          "mcse_mean": 0.4026520228359646,
+          "autocorrelation_time_mean": 27.904732125919924,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.11187630990706662,
+          "sd": 0.012498980810157777,
+          "chain_means": [
+            0.11158891919895296,
+            0.1114999928419253,
+            0.11252504279370278,
+            0.11189128479368544
+          ],
+          "chain_sds": [
+            0.011674179215334772,
+            0.011985609767612202,
+            0.012833428596033546,
+            0.01341076949448634
+          ],
+          "rhat": 1.0050232503931074,
+          "rhat_rank_split": 1.0038199481240417,
+          "rhat_folded_split": 1.0050232503931074,
+          "ess_bulk": 238.33002201448923,
+          "ess_tail": 519.7150930170644,
+          "ess_tail_05": 519.7150930170644,
+          "ess_tail_95": 866.3400471324659,
+          "ess_mean": 231.7335647881111,
+          "mcse_mean": 0.0008210698974031861,
+          "autocorrelation_time_mean": 34.522405104823356,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.16024410024462316,
+          "sd": 0.01595186601669092,
+          "chain_means": [
+            0.16004698478906665,
+            0.15966891787679102,
+            0.1609329434416254,
+            0.16032755487100944
+          ],
+          "chain_sds": [
+            0.014229789833624187,
+            0.01543083103148538,
+            0.016529066113684925,
+            0.017423286869757727
+          ],
+          "rhat": 1.008662040728085,
+          "rhat_rank_split": 1.0040977896156125,
+          "rhat_folded_split": 1.008662040728085,
+          "ess_bulk": 222.6231031596022,
+          "ess_tail": 380.3948254214352,
+          "ess_tail_05": 380.3948254214352,
+          "ess_tail_95": 811.6957783367325,
+          "ess_mean": 215.67386185915356,
+          "mcse_mean": 0.001086207346530184,
+          "autocorrelation_time_mean": 37.09304377933578,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": false
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115800,
+          "production_seed": 2026415800,
+          "initial_preparation_load": -2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            72794,
+            4892
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115801,
+          "production_seed": 2026415801,
+          "initial_preparation_load": 0.0,
+          "production_completed": 100000,
+          "production_counters": [
+            73297,
+            4842
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115802,
+          "production_seed": 2026415802,
+          "initial_preparation_load": 2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            73119,
+            4460
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115803,
+          "production_seed": 2026415803,
+          "initial_preparation_load": 4.0,
+          "production_completed": 100000,
+          "production_counters": [
+            73069,
+            4950
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 1.447722942061161,
+          "sd": 0.2979569579037775,
+          "chain_means": [
+            1.4719250340198546,
+            1.4513129500979136,
+            1.4081992420093947,
+            1.4594545421174807
+          ],
+          "chain_sds": [
+            0.2926996378321137,
+            0.285352994354012,
+            0.3126802759767312,
+            0.2967806131636395
+          ],
+          "rhat": 1.0174195775773012,
+          "rhat_rank_split": 1.0174195775773012,
+          "rhat_folded_split": 1.0011369293996137,
+          "ess_bulk": 267.4134575112668,
+          "ess_tail": 681.8192162965798,
+          "ess_tail_05": 752.453658676638,
+          "ess_tail_95": 681.8192162965798,
+          "ess_mean": 268.3185900464214,
+          "mcse_mean": 0.01818980946659785,
+          "autocorrelation_time_mean": 29.81530276607347,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 59.17588861131819,
+          "sd": 6.914803669850466,
+          "chain_means": [
+            59.44079193588366,
+            59.48901272711107,
+            58.28179842037514,
+            59.491951361902906
+          ],
+          "chain_sds": [
+            6.689068912552447,
+            6.859169705762793,
+            6.844390449696567,
+            7.1849994278196885
+          ],
+          "rhat": 1.008412381202995,
+          "rhat_rank_split": 1.0071713251263517,
+          "rhat_folded_split": 1.008412381202995,
+          "ess_bulk": 270.92125828021904,
+          "ess_tail": 524.1861857908724,
+          "ess_tail_05": 834.7624007856596,
+          "ess_tail_95": 524.1861857908724,
+          "ess_mean": 268.50791157381224,
+          "mcse_mean": 0.42198917502310207,
+          "autocorrelation_time_mean": 29.794280373749125,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 57.10312851100041,
+          "sd": 7.085186614502153,
+          "chain_means": [
+            57.522175522665,
+            57.47591295493105,
+            55.923893566061984,
+            57.49053200034363
+          ],
+          "chain_sds": [
+            6.797644479414658,
+            6.976543355915359,
+            7.100468981382125,
+            7.329519374136704
+          ],
+          "rhat": 1.0076040985229835,
+          "rhat_rank_split": 1.0076040985229835,
+          "rhat_folded_split": 1.0068502120060308,
+          "ess_bulk": 264.7998973585159,
+          "ess_tail": 477.7234282092082,
+          "ess_tail_05": 795.6073496042051,
+          "ess_tail_95": 477.7234282092082,
+          "ess_mean": 260.8371430988991,
+          "mcse_mean": 0.4386989309333882,
+          "autocorrelation_time_mean": 30.670478540576244,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.10960444020027217,
+          "sd": 0.01102706645753405,
+          "chain_means": [
+            0.10718714115726952,
+            0.1106040032607242,
+            0.11023361180450167,
+            0.11039300457859326
+          ],
+          "chain_sds": [
+            0.011906003745260562,
+            0.011107185665277082,
+            0.010641264844816804,
+            0.010017193438499505
+          ],
+          "rhat": 1.0417145949390465,
+          "rhat_rank_split": 1.0417145949390465,
+          "rhat_folded_split": 1.0085065765093313,
+          "ess_bulk": 95.12738024855224,
+          "ess_tail": 247.7095900651291,
+          "ess_tail_05": 286.63443154122604,
+          "ess_tail_95": 247.7095900651291,
+          "ess_mean": 99.48085034645288,
+          "mcse_mean": 0.0011055801879602703,
+          "autocorrelation_time_mean": 80.41748710570054,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.15794938286454466,
+          "sd": 0.010927918195140256,
+          "chain_means": [
+            0.15550887454109452,
+            0.15852064980124253,
+            0.15944214558197525,
+            0.15832586153386638
+          ],
+          "chain_sds": [
+            0.011840708126681226,
+            0.010976790698204815,
+            0.010194980869901917,
+            0.01022594901152472
+          ],
+          "rhat": 1.027080314515812,
+          "rhat_rank_split": 1.027080314515812,
+          "rhat_folded_split": 1.0038504777363952,
+          "ess_bulk": 126.00488157990372,
+          "ess_tail": 261.2262712027146,
+          "ess_tail_05": 261.2262712027146,
+          "ess_tail_95": 571.3063490430419,
+          "ess_mean": 122.26114773158334,
+          "mcse_mean": 0.0009883100258641436,
+          "autocorrelation_time_mean": 65.43370603360846,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": false
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115800,
+          "production_seed": 2026515800,
+          "initial_preparation_load": -2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            77591,
+            35
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115801,
+          "production_seed": 2026515801,
+          "initial_preparation_load": 0.0,
+          "production_completed": 100000,
+          "production_counters": [
+            77009,
+            19
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115802,
+          "production_seed": 2026515802,
+          "initial_preparation_load": 2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            76779,
+            24
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026115803,
+          "production_seed": 2026515803,
+          "initial_preparation_load": 4.0,
+          "production_completed": 100000,
+          "production_counters": [
+            76993,
+            0
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": -0.003155540852673019,
+          "sd": 0.18273097761713808,
+          "chain_means": [
+            -0.0036791308988554094,
+            -0.007649855290841383,
+            -0.011595709479851828,
+            0.01030253225885654
+          ],
+          "chain_sds": [
+            0.1719165406647725,
+            0.20003226963909052,
+            0.19206281775102313,
+            0.16396113628197015
+          ],
+          "rhat": 1.0042650181583672,
+          "rhat_rank_split": 1.0026587781866596,
+          "rhat_folded_split": 1.0042650181583672,
+          "ess_bulk": 638.7730418695988,
+          "ess_tail": 1045.680889308856,
+          "ess_tail_05": 1045.680889308856,
+          "ess_tail_95": 1112.95879962058,
+          "ess_mean": 632.6929573462118,
+          "mcse_mean": 0.007264666428307445,
+          "autocorrelation_time_mean": 12.644363916354411,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 49.614428134584074,
+          "sd": 6.734341677884837,
+          "chain_means": [
+            48.800368482601826,
+            50.130578975618576,
+            50.614404536244855,
+            48.91236054387101
+          ],
+          "chain_sds": [
+            6.537501902582415,
+            6.325976978235918,
+            7.1426252730554,
+            6.728767543986061
+          ],
+          "rhat": 1.008671707576426,
+          "rhat_rank_split": 1.008671707576426,
+          "rhat_folded_split": 1.002748503940419,
+          "ess_bulk": 421.3072025940136,
+          "ess_tail": 914.7333915996071,
+          "ess_tail_05": 951.0131566775201,
+          "ess_tail_95": 914.7333915996071,
+          "ess_mean": 421.0956155456909,
+          "mcse_mean": 0.32817446617718893,
+          "autocorrelation_time_mean": 18.998060546493534,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "passed_scalar_diagnostics",
+          "diagnostic_pass": true,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 49.43863656383362,
+          "sd": 6.6827437937137875,
+          "chain_means": [
+            48.644802170945304,
+            49.91975673666872,
+            50.41962253812716,
+            48.7703648095933
+          ],
+          "chain_sds": [
+            6.486404889631429,
+            6.282937633225471,
+            7.086456858802952,
+            6.683184114952757
+          ],
+          "rhat": 1.008430511403159,
+          "rhat_rank_split": 1.008430511403159,
+          "rhat_folded_split": 1.002763376443237,
+          "ess_bulk": 425.63673778307395,
+          "ess_tail": 925.4870137547273,
+          "ess_tail_05": 980.1891353976346,
+          "ess_tail_95": 925.4870137547273,
+          "ess_mean": 425.4929028674771,
+          "mcse_mean": 0.3239728757859899,
+          "autocorrelation_time_mean": 18.801723709341537,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.13266132498272595,
+          "sd": 0.007546833720927094,
+          "chain_means": [
+            0.13358189262678707,
+            0.13150711716072447,
+            0.13189607066353795,
+            0.13366021947985435
+          ],
+          "chain_sds": [
+            0.007162878074564068,
+            0.007892121607703901,
+            0.008107598522104744,
+            0.00669430987609981
+          ],
+          "rhat": 1.0112635680918791,
+          "rhat_rank_split": 1.0112635680918791,
+          "rhat_folded_split": 1.0038031974629555,
+          "ess_bulk": 403.0630524879294,
+          "ess_tail": 823.5513777282131,
+          "ess_tail_05": 823.5513777282131,
+          "ess_tail_95": 1023.3112673318996,
+          "ess_mean": 403.2501339671858,
+          "mcse_mean": 0.0003758179516348552,
+          "autocorrelation_time_mean": 19.83880308059859,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.18895786238939158,
+          "sd": 0.009410440913808308,
+          "chain_means": [
+            0.18986288727390274,
+            0.18769515382689278,
+            0.18783208091111026,
+            0.19044132754566057
+          ],
+          "chain_sds": [
+            0.009198949739539808,
+            0.009683918644944873,
+            0.010062140979364727,
+            0.008296285800568655
+          ],
+          "rhat": 1.011472860704512,
+          "rhat_rank_split": 1.011472860704512,
+          "rhat_folded_split": 1.0057238486149496,
+          "ess_bulk": 350.0398884996328,
+          "ess_tail": 699.2766663262373,
+          "ess_tail_05": 699.2766663262373,
+          "ess_tail_95": 1026.1849493552006,
+          "ess_mean": 342.85489592442826,
+          "mcse_mean": 0.000508223560505272,
+          "autocorrelation_time_mean": 23.333486250589672,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": false
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120600,
+          "production_seed": 2026220600,
+          "initial_preparation_load": -2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            73731,
+            4131
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120601,
+          "production_seed": 2026220601,
+          "initial_preparation_load": 0.0,
+          "production_completed": 100000,
+          "production_counters": [
+            73692,
+            3862
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120602,
+          "production_seed": 2026220602,
+          "initial_preparation_load": 2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            73655,
+            3656
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120603,
+          "production_seed": 2026220603,
+          "initial_preparation_load": 4.0,
+          "production_completed": 100000,
+          "production_counters": [
+            73867,
+            3897
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 1.5462614998569575,
+          "sd": 0.3175899458498583,
+          "chain_means": [
+            1.5730323656927203,
+            1.5515646709503859,
+            1.5475502560694208,
+            1.5128987067153037
+          ],
+          "chain_sds": [
+            0.3327672635287783,
+            0.3334828775953961,
+            0.27402156176625114,
+            0.3235918694158172
+          ],
+          "rhat": 1.0111613725721755,
+          "rhat_rank_split": 1.0048510835003772,
+          "rhat_folded_split": 1.0111613725721755,
+          "ess_bulk": 315.83934780261404,
+          "ess_tail": 634.0014881346631,
+          "ess_tail_05": 787.2214520167706,
+          "ess_tail_95": 634.0014881346631,
+          "ess_mean": 316.2920806928138,
+          "mcse_mean": 0.017857579249016868,
+          "autocorrelation_time_mean": 25.29307715348613,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 103.08254671610263,
+          "sd": 10.018951191375033,
+          "chain_means": [
+            103.49272001193275,
+            103.09640588623853,
+            103.79467506602931,
+            101.94638590020992
+          ],
+          "chain_sds": [
+            9.608832867873998,
+            9.42207677779819,
+            9.667820127884587,
+            11.186099601026902
+          ],
+          "rhat": 1.0243909526689718,
+          "rhat_rank_split": 1.0243909526689718,
+          "rhat_folded_split": 1.0092650580127531,
+          "ess_bulk": 167.4236811513464,
+          "ess_tail": 306.88764489647684,
+          "ess_tail_05": 306.88764489647684,
+          "ess_tail_95": 431.970897038972,
+          "ess_mean": 168.11221684455398,
+          "mcse_mean": 0.7727208367452366,
+          "autocorrelation_time_mean": 47.587261355296086,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 101.87162761204632,
+          "sd": 10.01251484940105,
+          "chain_means": [
+            102.33608115374189,
+            101.86369439452699,
+            102.69022273679062,
+            100.5965121631258
+          ],
+          "chain_sds": [
+            9.592603355168778,
+            9.415652570519045,
+            9.731047663247935,
+            11.102854151947481
+          ],
+          "rhat": 1.0273570616377146,
+          "rhat_rank_split": 1.0273570616377146,
+          "rhat_folded_split": 1.0079745807220584,
+          "ess_bulk": 165.31021505117738,
+          "ess_tail": 296.84041724631976,
+          "ess_tail_05": 296.84041724631976,
+          "ess_tail_95": 416.6665711653254,
+          "ess_mean": 166.35683230781697,
+          "mcse_mean": 0.7762879630167482,
+          "autocorrelation_time_mean": 48.0893984876874,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.09590552903149177,
+          "sd": 0.01175043532035753,
+          "chain_means": [
+            0.0967741555612154,
+            0.09577403047549285,
+            0.09306784770771234,
+            0.0980060823815465
+          ],
+          "chain_sds": [
+            0.01297479072255748,
+            0.011020483987678829,
+            0.011268031890165712,
+            0.011067526557273163
+          ],
+          "rhat": 1.0281326450929664,
+          "rhat_rank_split": 1.0281326450929664,
+          "rhat_folded_split": 1.0107344423918336,
+          "ess_bulk": 128.1660735011196,
+          "ess_tail": 153.02781903359966,
+          "ess_tail_05": 498.2611503947579,
+          "ess_tail_95": 153.02781903359966,
+          "ess_mean": 133.24244711168302,
+          "mcse_mean": 0.0010179645545098732,
+          "autocorrelation_time_mean": 60.040926697289244,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.14011469811338623,
+          "sd": 0.012732825884267435,
+          "chain_means": [
+            0.14165531732191924,
+            0.1403333021681002,
+            0.13704469184810572,
+            0.14142548111541964
+          ],
+          "chain_sds": [
+            0.013538768061293768,
+            0.012217199554849964,
+            0.012489308100697372,
+            0.012109109591838096
+          ],
+          "rhat": 1.0326442776715912,
+          "rhat_rank_split": 1.0326442776715912,
+          "rhat_folded_split": 1.0084541968716314,
+          "ess_bulk": 134.5650084610581,
+          "ess_tail": 168.3061575222406,
+          "ess_tail_05": 443.8552464810491,
+          "ess_tail_95": 168.3061575222406,
+          "ess_mean": 137.97444548761572,
+          "mcse_mean": 0.0010839904889391153,
+          "autocorrelation_time_mean": 57.98175141583056,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": false
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120600,
+          "production_seed": 2026320600,
+          "initial_preparation_load": -2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            76322,
+            270
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120601,
+          "production_seed": 2026320601,
+          "initial_preparation_load": 0.0,
+          "production_completed": 100000,
+          "production_counters": [
+            76329,
+            260
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120602,
+          "production_seed": 2026320602,
+          "initial_preparation_load": 2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            76451,
+            350
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120603,
+          "production_seed": 2026320603,
+          "initial_preparation_load": 4.0,
+          "production_completed": 100000,
+          "production_counters": [
+            76557,
+            270
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": -0.0008371724831864941,
+          "sd": 0.28509839456067027,
+          "chain_means": [
+            0.023939135915081247,
+            -0.03448931829321787,
+            -0.003971602518715651,
+            0.011173094964106296
+          ],
+          "chain_sds": [
+            0.2942413650124926,
+            0.2681864503832245,
+            0.2804981391249367,
+            0.29353679091890783
+          ],
+          "rhat": 1.0034252997032311,
+          "rhat_rank_split": 1.0034252997032311,
+          "rhat_folded_split": 1.0030610954710235,
+          "ess_bulk": 362.9532158962673,
+          "ess_tail": 638.2088457179694,
+          "ess_tail_05": 638.2088457179694,
+          "ess_tail_95": 684.6681555879168,
+          "ess_mean": 362.7914264248792,
+          "mcse_mean": 0.014968085806517045,
+          "autocorrelation_time_mean": 22.051237756183596,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 96.15295642582717,
+          "sd": 10.298133847828366,
+          "chain_means": [
+            98.67628441393357,
+            95.72242382772272,
+            97.48580009723295,
+            92.72731736441948
+          ],
+          "chain_sds": [
+            10.822673024062297,
+            8.92838427558097,
+            10.995890456676905,
+            9.302442749347758
+          ],
+          "rhat": 1.0564905624045264,
+          "rhat_rank_split": 1.0564905624045264,
+          "rhat_folded_split": 1.0092055155195552,
+          "ess_bulk": 157.82189345675025,
+          "ess_tail": 198.20944881234462,
+          "ess_tail_05": 425.4492267574301,
+          "ess_tail_95": 198.20944881234462,
+          "ess_mean": 150.6756138255724,
+          "mcse_mean": 0.8389518720728502,
+          "autocorrelation_time_mean": 53.09419219795641,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 95.83210887004299,
+          "sd": 10.244340324727021,
+          "chain_means": [
+            98.33239670559482,
+            95.43392532965007,
+            97.17528007664674,
+            92.38683336828029
+          ],
+          "chain_sds": [
+            10.736571511213937,
+            8.876680023904827,
+            10.994907061041282,
+            9.213689126751623
+          ],
+          "rhat": 1.0565248939463272,
+          "rhat_rank_split": 1.0565248939463272,
+          "rhat_folded_split": 1.0097691380082874,
+          "ess_bulk": 158.00687900761153,
+          "ess_tail": 202.60554396227997,
+          "ess_tail_05": 431.3401585194672,
+          "ess_tail_95": 202.60554396227997,
+          "ess_mean": 150.63711952556167,
+          "mcse_mean": 0.8346761349960449,
+          "autocorrelation_time_mean": 53.10776006070985,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.1151267197386129,
+          "sd": 0.012033771186532701,
+          "chain_means": [
+            0.11344139376625148,
+            0.11547208001579629,
+            0.11479525588864899,
+            0.11679814928375483
+          ],
+          "chain_sds": [
+            0.01217451597572232,
+            0.011299647280799671,
+            0.013178218389631602,
+            0.01113694476853133
+          ],
+          "rhat": 1.011217919783588,
+          "rhat_rank_split": 1.0089362679268634,
+          "rhat_folded_split": 1.011217919783588,
+          "ess_bulk": 198.05252441764407,
+          "ess_tail": 394.49115998926425,
+          "ess_tail_05": 394.49115998926425,
+          "ess_tail_95": 468.35928746082413,
+          "ess_mean": 193.70210639638827,
+          "mcse_mean": 0.0008646385162010843,
+          "autocorrelation_time_mean": 41.300531774440046,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.16490631086765217,
+          "sd": 0.01504411452192204,
+          "chain_means": [
+            0.16250069914643467,
+            0.16522423963193408,
+            0.16464122008334237,
+            0.16725908460889752
+          ],
+          "chain_sds": [
+            0.014977244671590725,
+            0.014566798189915221,
+            0.01622684561251687,
+            0.013939927734563807
+          ],
+          "rhat": 1.0099912712328687,
+          "rhat_rank_split": 1.0097618020790375,
+          "rhat_folded_split": 1.0099912712328687,
+          "ess_bulk": 182.6337254822375,
+          "ess_tail": 358.04205833595904,
+          "ess_tail_05": 358.04205833595904,
+          "ess_tail_95": 431.83415898783085,
+          "ess_mean": 179.1931040524725,
+          "mcse_mean": 0.0011238438789228592,
+          "autocorrelation_time_mean": 44.6445751487032,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": false
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120600,
+          "production_seed": 2026420600,
+          "initial_preparation_load": -2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            69624,
+            4224
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120601,
+          "production_seed": 2026420601,
+          "initial_preparation_load": 0.0,
+          "production_completed": 100000,
+          "production_counters": [
+            70000,
+            4450
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120602,
+          "production_seed": 2026420602,
+          "initial_preparation_load": 2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            70076,
+            4179
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120603,
+          "production_seed": 2026420603,
+          "initial_preparation_load": 4.0,
+          "production_completed": 100000,
+          "production_counters": [
+            69407,
+            4048
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 1.4397356545483744,
+          "sd": 0.29565327525283136,
+          "chain_means": [
+            1.4464093339750161,
+            1.4459316367288424,
+            1.472807059516342,
+            1.393794587973297
+          ],
+          "chain_sds": [
+            0.3087994350783859,
+            0.30644376453967287,
+            0.2828153869133302,
+            0.2779142520504771
+          ],
+          "rhat": 1.0258423700496788,
+          "rhat_rank_split": 1.0258423700496788,
+          "rhat_folded_split": 1.0025417422985043,
+          "ess_bulk": 165.0982842477595,
+          "ess_tail": 548.9884269404832,
+          "ess_tail_05": 812.6506040664356,
+          "ess_tail_95": 548.9884269404832,
+          "ess_mean": 165.24905143653717,
+          "mcse_mean": 0.02299922526143625,
+          "autocorrelation_time_mean": 48.41177562264161,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 107.17150482163858,
+          "sd": 9.530263354819272,
+          "chain_means": [
+            105.4347439105179,
+            106.31879471806523,
+            107.46581229250792,
+            109.4666683654632
+          ],
+          "chain_sds": [
+            9.581293281702614,
+            8.908651570282283,
+            9.38280886908805,
+            9.753729168652594
+          ],
+          "rhat": 1.0226992774383699,
+          "rhat_rank_split": 1.0226992774383699,
+          "rhat_folded_split": 1.017309923990683,
+          "ess_bulk": 193.90294764947427,
+          "ess_tail": 321.91750790445263,
+          "ess_tail_05": 321.91750790445263,
+          "ess_tail_95": 477.0962263778434,
+          "ess_mean": 195.0032603496066,
+          "mcse_mean": 0.682470628847478,
+          "autocorrelation_time_mean": 41.02495509899376,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 105.05916697917918,
+          "sd": 9.642585575081418,
+          "chain_means": [
+            103.31990067043152,
+            104.20879132119582,
+            105.5820235489812,
+            107.12595237610817
+          ],
+          "chain_sds": [
+            10.015184729280945,
+            8.953231821629396,
+            9.363688625616984,
+            9.778399653045053
+          ],
+          "rhat": 1.02053485466356,
+          "rhat_rank_split": 1.02053485466356,
+          "rhat_folded_split": 1.0195105598616998,
+          "ess_bulk": 185.89963760094832,
+          "ess_tail": 264.2871065203812,
+          "ess_tail_05": 264.2871065203812,
+          "ess_tail_95": 486.5785943519048,
+          "ess_mean": 187.28631414554684,
+          "mcse_mean": 0.7045964982237594,
+          "autocorrelation_time_mean": 42.7153475495434,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.10894484086847467,
+          "sd": 0.010325573004397577,
+          "chain_means": [
+            0.10960857288938071,
+            0.10853297306919216,
+            0.11101127394677018,
+            0.10662654356855561
+          ],
+          "chain_sds": [
+            0.008474335759837172,
+            0.01136702131390381,
+            0.010256401864802676,
+            0.010495359214374398
+          ],
+          "rhat": 1.0254029102235,
+          "rhat_rank_split": 1.0254029102235,
+          "rhat_folded_split": 1.018872265231162,
+          "ess_bulk": 123.217057390566,
+          "ess_tail": 269.9834405450677,
+          "ess_tail_05": 269.9834405450677,
+          "ess_tail_95": 294.26658765493625,
+          "ess_mean": 122.81939540800114,
+          "mcse_mean": 0.0009317098439053343,
+          "autocorrelation_time_mean": 65.13629197916435,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.15804606711724162,
+          "sd": 0.009970213835437119,
+          "chain_means": [
+            0.15843097579166945,
+            0.1582324472923679,
+            0.15941275834203328,
+            0.1561080870428959
+          ],
+          "chain_sds": [
+            0.007925337788080225,
+            0.010687683795952259,
+            0.010060954558161809,
+            0.010663022967313803
+          ],
+          "rhat": 1.0377056871541572,
+          "rhat_rank_split": 1.0210100642906528,
+          "rhat_folded_split": 1.0377056871541572,
+          "ess_bulk": 121.89972047524695,
+          "ess_tail": 353.0587097717415,
+          "ess_tail_05": 353.0587097717415,
+          "ess_tail_95": 416.9230470541258,
+          "ess_mean": 116.2981915508009,
+          "mcse_mean": 0.0009245235796882544,
+          "autocorrelation_time_mean": 68.78868788346956,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": false
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "eligible": true,
+      "status": "analyzed",
+      "reasons": [],
+      "chains": [
+        {
+          "chain": 0,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120600,
+          "production_seed": 2026520600,
+          "initial_preparation_load": -2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            72612,
+            19
+          ]
+        },
+        {
+          "chain": 1,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120601,
+          "production_seed": 2026520601,
+          "initial_preparation_load": 0.0,
+          "production_completed": 100000,
+          "production_counters": [
+            72496,
+            4
+          ]
+        },
+        {
+          "chain": 2,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120602,
+          "production_seed": 2026520602,
+          "initial_preparation_load": 2.0,
+          "production_completed": 100000,
+          "production_counters": [
+            72857,
+            11
+          ]
+        },
+        {
+          "chain": 3,
+          "completed": true,
+          "retained_draws": 2000,
+          "initial_seed": 2026120603,
+          "production_seed": 2026520603,
+          "initial_preparation_load": 4.0,
+          "production_completed": 100000,
+          "production_counters": [
+            72824,
+            32
+          ]
+        }
+      ],
+      "observables": {
+        "writhe": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.002380513878604728,
+          "sd": 0.18087010181047627,
+          "chain_means": [
+            -0.0045630370262341215,
+            0.01522176492506233,
+            0.028048621295970935,
+            -0.029185293680380232
+          ],
+          "chain_sds": [
+            0.17896228318633636,
+            0.18939735796362017,
+            0.17173535488408248,
+            0.17788727641010646
+          ],
+          "rhat": 1.0118771184242825,
+          "rhat_rank_split": 1.0118771184242825,
+          "rhat_folded_split": 1.0069118981960798,
+          "ess_bulk": 277.8810083872854,
+          "ess_tail": 515.2902303555629,
+          "ess_tail_05": 515.2902303555629,
+          "ess_tail_95": 744.8812235618162,
+          "ess_mean": 275.6455960009536,
+          "mcse_mean": 0.010894097404083859,
+          "autocorrelation_time_mean": 29.022774591952206,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 97.30383537257323,
+          "sd": 9.89377681102861,
+          "chain_means": [
+            98.6559181929199,
+            94.7475632205621,
+            98.1883710625435,
+            97.6234890142674
+          ],
+          "chain_sds": [
+            10.969603530759676,
+            8.804832467567136,
+            9.599061965673167,
+            9.614730987655097
+          ],
+          "rhat": 1.0492602102443125,
+          "rhat_rank_split": 1.0492602102443125,
+          "rhat_folded_split": 1.014529187895079,
+          "ess_bulk": 101.74663983215801,
+          "ess_tail": 354.8491779652008,
+          "ess_tail_05": 565.9212858495212,
+          "ess_tail_95": 354.8491779652008,
+          "ess_mean": 102.81058060143641,
+          "mcse_mean": 0.9757604323150091,
+          "autocorrelation_time_mean": 77.81300283687172,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 97.13162750764326,
+          "sd": 9.868749465592797,
+          "chain_means": [
+            98.48730689060774,
+            94.55761873259239,
+            98.02906243141106,
+            97.45252197596189
+          ],
+          "chain_sds": [
+            10.933017146267174,
+            8.77646784111994,
+            9.575090028209795,
+            9.596821663613307
+          ],
+          "rhat": 1.049563464296304,
+          "rhat_rank_split": 1.049563464296304,
+          "rhat_folded_split": 1.0145716412109267,
+          "ess_bulk": 101.56359950465381,
+          "ess_tail": 356.28576479392956,
+          "ess_tail_05": 564.1609173237782,
+          "ess_tail_95": 356.28576479392956,
+          "ess_mean": 102.46129246823836,
+          "mcse_mean": 0.9749496975907332,
+          "autocorrelation_time_mean": 78.07826553115065,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.13286520497317342,
+          "sd": 0.007627485469660411,
+          "chain_means": [
+            0.131882901767442,
+            0.13273034290947083,
+            0.13336035353219644,
+            0.13348722168358437
+          ],
+          "chain_sds": [
+            0.008181764465046685,
+            0.0074565110525681485,
+            0.007002506383807782,
+            0.007720721150218083
+          ],
+          "rhat": 1.0134761265212078,
+          "rhat_rank_split": 1.0134761265212078,
+          "rhat_folded_split": 1.007119062761506,
+          "ess_bulk": 171.932660695653,
+          "ess_tail": 444.0488779026194,
+          "ess_tail_05": 444.0488779026194,
+          "ess_tail_95": 557.2827720004259,
+          "ess_mean": 170.3079454232165,
+          "mcse_mean": 0.0005844723010071511,
+          "autocorrelation_time_mean": 46.97373325783445,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.1891914342045776,
+          "sd": 0.00956144191502654,
+          "chain_means": [
+            0.18778373071967502,
+            0.18903027510770606,
+            0.19009092318271506,
+            0.18986080780821418
+          ],
+          "chain_sds": [
+            0.010262865161869552,
+            0.009327003956043115,
+            0.008791805916939848,
+            0.009640552626291021
+          ],
+          "rhat": 1.0152102822331404,
+          "rhat_rank_split": 1.0152102822331404,
+          "rhat_folded_split": 1.0097840000000433,
+          "ess_bulk": 147.35058278882167,
+          "ess_tail": 438.5477162803169,
+          "ess_tail_05": 438.5477162803169,
+          "ess_tail_95": 441.64346985134597,
+          "ess_mean": 143.94460928228568,
+          "mcse_mean": 0.000796940115595232,
+          "autocorrelation_time_mean": 55.576933654468625,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_diagnostics_pass": false
+    }
+  ],
+  "baseline_comparisons": [
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -1.583333512192658,
+      "combined_mcse": 0.018362007150254576,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [
+        "The selected observable passes in both groups, but at least one other tracked observable fails its group gate."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": -5.122632477410072,
+      "combined_mcse": 0.5939935910490616,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": -4.410803889019306,
+      "combined_mcse": 0.6000357827256423,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.01909625257953984,
+      "combined_mcse": 0.001252872172988746,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.02499276109787238,
+      "combined_mcse": 0.0015031432003253327,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -0.13606836965011793,
+      "combined_mcse": 0.022828912795390236,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": 4.633992085621941,
+      "combined_mcse": 0.6041462909344016,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": 3.643460703874382,
+      "combined_mcse": 0.6247967998152502,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.01682438287274539,
+      "combined_mcse": 0.001455280198943877,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.02269804371779388,
+      "combined_mcse": 0.0014339978341168177,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -1.586946852563952,
+      "combined_mcse": 0.015590557055569776,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": true,
+      "interpretation_blockers": [
+        "The selected observable passes in both groups, but at least one other tracked observable fails its group gate."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": -4.927468391112178,
+      "combined_mcse": 0.5427857378964551,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": -4.021031243292413,
+      "combined_mcse": 0.550338725970038,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.03988126765519917,
+      "combined_mcse": 0.001018220034274951,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.0537065232426408,
+      "combined_mcse": 0.0011566694724426663,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -1.547098672340144,
+      "combined_mcse": 0.023301002754091398,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": -6.929590290275456,
+      "combined_mcse": 1.140586575054607,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": -6.039518742003338,
+      "combined_mcse": 1.139871594459932,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.019221190707121125,
+      "combined_mcse": 0.0013356090737700525,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.024791612754265946,
+      "combined_mcse": 0.001561428975106726,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -0.10652584530858311,
+      "combined_mcse": 0.029117992706593033,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": 4.088958105535951,
+      "combined_mcse": 1.030952787851961,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": 3.1875393671328567,
+      "combined_mcse": 1.048369794888176,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.013039311836982898,
+      "combined_mcse": 0.0013799764735199609,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.01793136900385539,
+      "combined_mcse": 0.0014247032075172872,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -1.5438809859783527,
+      "combined_mcse": 0.020918281355899786,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "energy_kbt",
+      "available": true,
+      "difference": -5.778711343529395,
+      "combined_mcse": 1.2446710058532866,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "bending_energy_kbt",
+      "available": true,
+      "difference": -4.740000104403066,
+      "combined_mcse": 1.2462543537965893,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.03695967594168165,
+      "combined_mcse": 0.0011738226888602377,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "reference": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.04907673609119137,
+      "combined_mcse": 0.0013454177522076198,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    }
+  ],
+  "mesh_comparisons": [
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "baseline",
+      "observable": "writhe",
+      "available": true,
+      "difference": -0.03752981185432147,
+      "combined_mcse": 0.02256508869079218,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "baseline",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.003125471703964988,
+      "combined_mcse": 0.0013898865923759206,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "baseline",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.00486335896663545,
+      "combined_mcse": 0.0015015420277629935,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "preferred_twist",
+      "observable": "writhe",
+      "available": true,
+      "difference": -0.001294972001807614,
+      "combined_mcse": 0.019259200614481845,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "preferred_twist",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.003250409831546272,
+      "combined_mcse": 0.0011923739095267437,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "preferred_twist",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.004662210623029017,
+      "combined_mcse": 0.0015629687981045946,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "stiffness",
+      "observable": "writhe",
+      "available": true,
+      "difference": -0.007987287512786656,
+      "combined_mcse": 0.0293229181879536,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "stiffness",
+      "observable": "rg",
+      "available": true,
+      "difference": -0.000659599331797503,
+      "combined_mcse": 0.0014458183790643862,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "stiffness",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 9.668425269696024e-05,
+      "combined_mcse": 0.0013533294338863573,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "combined",
+      "observable": "writhe",
+      "available": true,
+      "difference": 0.005536054731277747,
+      "combined_mcse": 0.013094148943869698,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "combined",
+      "observable": "rg",
+      "available": true,
+      "difference": 0.0002038799904474642,
+      "combined_mcse": 0.0006948719331039442,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    },
+    {
+      "coarse_vertices": 48,
+      "fine_vertices": 96,
+      "condition": "combined",
+      "observable": "mean_chord_quarter",
+      "available": true,
+      "difference": 0.00023357181518601777,
+      "combined_mcse": 0.000945200896792633,
+      "eligible_for_mc_interpretation": false,
+      "interval_two_mcse": null,
+      "standardized_difference": null,
+      "zero_outside_two_mcse_interval": null,
+      "reference_group_diagnostics_pass": false,
+      "comparison_group_diagnostics_pass": false,
+      "selected_scalar_diagnostics_pass": false,
+      "interpretation_blockers": [
+        "The selected observable fails its scalar diagnostic gate in at least one group.",
+        "All tracked scalar diagnostics must pass in both groups before an interval is interpreted."
+      ],
+      "uncertainty_scope": "Monte Carlo sampling only, assuming independent retained estimators; not biological uncertainty"
+    }
+  ],
+  "all_groups_eligible": true,
+  "all_scalar_diagnostics_pass": false,
+  "interpretation": [
+    "Monte Carlo steps have no biological time; the contour-L/4 mean chord is not Harju's 40-kb observable.",
+    "Baseline contrasts are prescribed material perturbations, not calibrated GapR predictions.",
+    "Two-MCSE intervals and standardized differences are reported only if ALL tracked scalar diagnostics pass in BOTH groups; an individual geometric observable passing is insufficient.",
+    "Combined MCSE assumes independent retained estimators; common preparation states are reused across conditions and residual cross-condition covariance is not estimated.",
+    "Mesh comparisons include only geometric observables. Raw thermal total/bending energy means depend on resolved degrees of freedom and are not continuum convergence gates.",
+    "Two meshes provide refinement sensitivity, not continuum extrapolation or a proof of discretization convergence.",
+    "Passing scalar diagnostics cannot rule out unvisited states or establish the target measure, topology, irreducibility or biological validity."
+  ],
+  "command": [
+    "Supercoiling/analyze_sampling_campaign.py",
+    "--input",
+    "Supercoiling/results/sampling_material_controls_20261110",
+    "--output",
+    "Supercoiling/results/sampling_material_analysis_20261110",
+    "--source-dir",
+    "Supercoiling/results/sampling_material_controls_20261110/source_snapshot"
+  ],
+  "analysis_source_sha256": {
+    "analyze_sampling_campaign.py": "f9d92444166de3e727f0705b235a5762e6d2a00071eae833ef0fbe840a59fa99",
+    "sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e"
+  },
+  "artifact_sha256": {
+    "sampling_summary.png": "8117a48b877b2e52b3cfc4ae05780cd054507d2327de1b1f5cba7febec44db4c",
+    "sampling_summary.pdf": "4e67f0748a6dfd0b79ab6c2adfb36176fe43c2a13379e053aab4079a7b39cdaf",
+    "retained_traces.png": "477746a1127851f4c6c9aa8456c3ebc5321509cab2254a1d160492ead9fad81e",
+    "retained_traces.pdf": "7ad61009810ba2230fdeb07a36c4214fef1cba97f4231242e4da4dbaacdb2dd8",
+    "final_geometries.png": "884c5ad46abc4d25c1719bc052287c78c1b43c99914c4eca8bcaadef6121b5b2",
+    "final_geometries.pdf": "ab20e08de612d0afc69040ea7f40f6daeedcdbf3e68c9e5e0f28df70c8a30c7b",
+    "observable_summary.csv": "3df5581b8738ed6c7386b81d2aa2070175579521af5145cada6670b0133fca45",
+    "baseline_comparisons.csv": "27728f826af5f70b7fa8949a2f70810f017f0f72c83f8b3a9fa1d43e25fdcbe3",
+    "mesh_comparisons.csv": "5e3f22dc738b08c47d2351139f509d22f47415809e822589a12db2f021034862"
+  }
+}

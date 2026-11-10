@@ -1,0 +1,53 @@
+{
+  "vertices": 96,
+  "condition": "stiffness",
+  "chain": 3,
+  "material": {
+    "A": 0.175,
+    "C": 0.26666666666666666,
+    "actual_link": 2,
+    "natural_shift": 0.0
+  },
+  "initial_preparation_load": 4.0,
+  "initial_seed": 2026120603,
+  "production_seed": 2026420603,
+  "fields": [
+    "writhe",
+    "energy_kbt",
+    "bending_energy_kbt",
+    "rg",
+    "mean_chord_quarter"
+  ],
+  "prepare_completed": 5000,
+  "warmup_completed": 30000,
+  "production_completed": 100000,
+  "retained_draws": 2000,
+  "prepare_counters": [
+    3629,
+    295
+  ],
+  "warmup_counters": [
+    20937,
+    1228
+  ],
+  "production_counters": [
+    69407,
+    4048
+  ],
+  "counter_order": [
+    "accepted",
+    "sweep_rejected"
+  ],
+  "geometry": {
+    "max_bond_error": 1.9458393230031845e-14,
+    "final_clearance": 0.010416666666647199,
+    "final_reference_writhe": 1.7088169594164828,
+    "final_reference_energy": 130.18081592971396,
+    "reference_writhe_error": 5.329070518200751e-15,
+    "reference_energy_error": 0.0
+  },
+  "invariant_pass": true,
+  "completed": true,
+  "wall_seconds": 65.87372129100004,
+  "npz_sha256": "b75e8db081372212b828a270926dbd098e2df7043bb13b7bc88d4e1751f0bc57"
+}

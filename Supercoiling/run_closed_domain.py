@@ -61,13 +61,15 @@ def sample(n,delta_lk,seed,steps,deadline,angle_bound=.05):
         if step%25==0 and time.perf_counter()>deadline:break
         completed=step
         i,j=sorted(rng.choice(n,2,replace=False))
-        if j-i<2:continue
-        q=crankshaft_proposal(p,int(i),int(j),rng.uniform(-angle_bound,angle_bound),radius)
-        if q is None:sweep_rejects+=1
-        else:
-            trial_wr=writhe(q,check_clearance=False);trial_e=energy(q,trial_wr)
-            if np.log(rng.random())<min(0.,e-trial_e):
-                p=q;wr=trial_wr;e=trial_e;accepted+=1
+        # A null adjacent-endpoint proposal is still a Markov-chain step.
+        # Preserve the original RNG stream but never skip a scheduled record.
+        if j-i>=2:
+            q=crankshaft_proposal(p,int(i),int(j),rng.uniform(-angle_bound,angle_bound),radius)
+            if q is None:sweep_rejects+=1
+            else:
+                trial_wr=writhe(q,check_clearance=False);trial_e=energy(q,trial_wr)
+                if np.log(rng.random())<min(0.,e-trial_e):
+                    p=q;wr=trial_wr;e=trial_e;accepted+=1
         if step%50==0:record(step)
     if rows[-1]['step']!=completed:record(completed)
     bond_error=float(np.max(abs(polygon(p)[2]-initial_lengths)))

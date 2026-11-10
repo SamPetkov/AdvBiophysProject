@@ -1,0 +1,168 @@
+{
+  "started_utc": "2026-11-10T18:17:53.697051+00:00",
+  "base_commit": "364e2fe5fd6d5b5df01fc88ac12aee5f57ca13b3",
+  "command": [
+    "Supercoiling/run_sampling_campaign.py",
+    "--output",
+    "Supercoiling/results/sampling_speed_pilot_20261110",
+    "--vertices",
+    "48",
+    "96",
+    "--conditions",
+    "baseline",
+    "--chains",
+    "1",
+    "--prepare",
+    "1000",
+    "--warmup",
+    "1000",
+    "--production",
+    "2000",
+    "--max-seconds",
+    "60",
+    "--workers",
+    "2"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "source_sha256": {
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56"
+  },
+  "parameters": {
+    "chains": 1,
+    "prepare": 1000,
+    "warmup": 1000,
+    "production": 2000,
+    "stride": 50,
+    "chunk": 1000,
+    "max_depth": 6,
+    "angle_scale": 1.0,
+    "radius": 0.0015,
+    "max_seconds": 60.0,
+    "workers": 2
+  },
+  "vertices": [
+    48,
+    96
+  ],
+  "conditions": [
+    "baseline"
+  ],
+  "compile_seconds": 5.675341332000016,
+  "runs": [
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "chain": 0,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026115800,
+      "production_seed": 2026215800,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 1000,
+      "warmup_completed": 1000,
+      "production_completed": 2000,
+      "retained_draws": 40,
+      "prepare_counters": [
+        819,
+        0
+      ],
+      "warmup_counters": [
+        795,
+        0
+      ],
+      "production_counters": [
+        1513,
+        74
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 1.3010426069826053e-15,
+        "final_clearance": 0.013637738461304335,
+        "final_reference_writhe": 2.0220742255549826,
+        "final_reference_energy": 61.85549366466781,
+        "reference_writhe_error": 1.3322676295501878e-15,
+        "reference_energy_error": 0.0
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 0.5688407229999939,
+      "npz_sha256": "f2f6a18b5e33da345593a5c46b1049cbafd878943dccb7e11d9e4d11dce2c7df"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 0,
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": -2.0,
+      "initial_seed": 2026120600,
+      "production_seed": 2026220600,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 1000,
+      "warmup_completed": 1000,
+      "production_completed": 2000,
+      "retained_draws": 40,
+      "prepare_counters": [
+        817,
+        0
+      ],
+      "warmup_counters": [
+        779,
+        0
+      ],
+      "production_counters": [
+        1462,
+        39
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "geometry": {
+        "max_bond_error": 2.6940255581919814e-15,
+        "final_clearance": 0.010416666666664182,
+        "final_reference_writhe": 0.8316316835223532,
+        "final_reference_energy": 105.93729258033203,
+        "reference_writhe_error": 2.220446049250313e-16,
+        "reference_energy_error": 1.4210854715202004e-14
+      },
+      "invariant_pass": true,
+      "completed": true,
+      "wall_seconds": 1.9427841079998416,
+      "npz_sha256": "f34c005425b585f304a0b5379c8b79cb1aee11bb1d7dc4100d7578513cada1d7"
+    }
+  ],
+  "scope": "Dimensionless fixed-link unknotted-polygon sampling; prescribed material perturbations, no calibrated GapR, chromosome or physical time",
+  "wall_seconds": 1.957422736000126,
+  "all_completed": true,
+  "all_invariants_passed": true
+}
