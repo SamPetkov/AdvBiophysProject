@@ -1,5 +1,17 @@
 # Harju project — continue here, not from chat memory
 
+**Latest experiment — 12 November 2026:**
+[PROGRESS_20261112.md](docs/PROGRESS_20261112.md) records a fixed 100,000-
+proposal extension of each fine-baseline chain (500,000 total each).
+All four completed in 129.81 s; every saved frame and original prefix
+validates. Size ESS now passes 400, but Rhat remains above 1.01. The fine
+baseline's equilibrium remains unestablished. A separately versioned replay fix
+allows the new authenticated force file while preserving every historical
+source identity and scientific result. A new sampler comparison is only a
+[draft brief awaiting confirmation](docs/REPLICA_EXCHANGE_BRIEF_20261112.md).
+The current machine is a full Windows Git checkout; the partial-workspace
+note below describes the separate 10 November execution environment.
+
 **New execution checkpoint — 10 November 2026:**
 [PROGRESS_20261110.md](docs/PROGRESS_20261110.md) records the new closed-ring
 sampling campaign, source-force 3D inherited-SMC controls, numerical failures,

@@ -1,5 +1,12 @@
 # AdvBiophysProject
 
+**12 November experiment:** [fixed fine-baseline continuation](docs/PROGRESS_20261112.md).
+Four chains reached 500,000 production proposals each; size ESS improved but
+size Rhat still fails. All saved configurations and prior histories validate.
+Historical replay remains reproducible after an authenticated source-manifest
+addition. A new exchange-sampler comparison is a reviewable proposal, not
+an executed result.
+
 **10 November simulation checkpoint:** [new simulations and assessment](docs/PROGRESS_20261110.md),
 [literature-supported model improvements](docs/MODEL_IMPROVEMENTS_RESEARCH_20261110.md),
 and [3D execution audit](docs/AUTHOR_3D_CONTROL_AUDIT_20261110.md).

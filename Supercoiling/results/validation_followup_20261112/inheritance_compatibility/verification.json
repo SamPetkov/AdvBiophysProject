@@ -1,0 +1,120 @@
+{
+  "status": "passed_complete_inheritance_replay_and_3D_input_export",
+  "started_utc": "2026-11-12T08:40:11.550873+00:00",
+  "verifier_sha256": "43bdb1c8385f17ae43e91ece8082860e08a02dbabf8a7eeac1cf1f28f6c7795d",
+  "python": "3.11.15",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "h5py": "3.12.1"
+  },
+  "reference_summary_sha256": "aef98b339fc2a4572cfbde15720f00bc3815e01427621ac6b533131db397c15e",
+  "scope": "Retained-data replay, 25 focused tests and eight HDF5 exports; no new 1D/3D simulation",
+  "focused_tests": [
+    {
+      "folder": "Supercoiling",
+      "pattern": "test_closed_domain.py",
+      "count": 14,
+      "returncode": 0,
+      "log": "tests_1.txt"
+    },
+    {
+      "folder": "Supercoiling/author_baseline",
+      "pattern": "test_baseline.py",
+      "count": 5,
+      "returncode": 0,
+      "log": "tests_2.txt"
+    },
+    {
+      "folder": "compute/procida",
+      "pattern": "test_inheritance.py",
+      "count": 6,
+      "returncode": 0,
+      "log": "tests_3.txt"
+    }
+  ],
+  "focused_test_count": 25,
+  "text_replay": {
+    "summary.json": {
+      "byte_identical": false,
+      "sha256": "b09610628ab8a7535a46ba6dd34c7e270f69ae88a76ebc8dc973770c8aaa8890",
+      "reference_sha256": "aef98b339fc2a4572cfbde15720f00bc3815e01427621ac6b533131db397c15e",
+      "scientific_fields_identical": true,
+      "versioned_provenance_fields": [
+        "analysis_code_sha256",
+        "source_inventory"
+      ],
+      "reference_analysis_code_sha256": "b6fb3a4160474126c585af43b79a202586abd589ffacdd4066d43e4800567e6a",
+      "current_analysis_code_sha256": "422a355f513901d2b02441f7c1b3b7b5bbc1f54993f50c920e8db1b11c0d4e05"
+    },
+    "input_hashes.json": {
+      "byte_identical": true,
+      "sha256": "c132c9e56f5a678906ab71a716f597a6678b2ece10a4273962173a6f8560fa7c",
+      "reference_sha256": "c132c9e56f5a678906ab71a716f597a6678b2ece10a4273962173a6f8560fa7c"
+    },
+    "metrics.csv": {
+      "byte_identical": true,
+      "sha256": "5f0c0138b957a02b9fb3bc410e624837c6ee22d48a1815c45f9888c28996a091",
+      "reference_sha256": "5f0c0138b957a02b9fb3bc410e624837c6ee22d48a1815c45f9888c28996a091"
+    },
+    "inherited_inputs.csv": {
+      "byte_identical": true,
+      "sha256": "3f1a49e78d0ad20beb823f4451de0a6ce2b69bf3891077377bbb61d0dc7316b1",
+      "reference_sha256": "3f1a49e78d0ad20beb823f4451de0a6ce2b69bf3891077377bbb61d0dc7316b1"
+    }
+  },
+  "distribution_replay": {
+    "separation": {
+      "shape": [
+        4,
+        26,
+        7,
+        41
+      ],
+      "dtype": "<f8",
+      "raw_bytes_identical": true
+    },
+    "head_position": {
+      "shape": [
+        4,
+        26,
+        7,
+        405
+      ],
+      "dtype": "<f8",
+      "raw_bytes_identical": true
+    },
+    "separation_edges_kb": {
+      "shape": [
+        42
+      ],
+      "dtype": "<f8",
+      "raw_bytes_identical": true
+    },
+    "head_edges_kb": {
+      "shape": [
+        406
+      ],
+      "dtype": "<f8",
+      "raw_bytes_identical": true
+    },
+    "requested_min": {
+      "shape": [
+        7
+      ],
+      "dtype": "<i8",
+      "raw_bytes_identical": true
+    }
+  },
+  "three_d_export": {
+    "files": 8,
+    "datasets": 32,
+    "logical_manifest_identical": true,
+    "container_policy": "HDF5 file bytes may differ; every native array, dtype and original array hash must match"
+  },
+  "native_arrays_verified": 832,
+  "inheritance_links_verified": 100,
+  "native_generations_verified": 104,
+  "scientific_outputs_unchanged": true,
+  "wall_seconds": 11.022623200013186
+}

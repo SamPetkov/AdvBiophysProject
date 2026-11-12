@@ -1,0 +1,11 @@
+test_authenticated_additions_preserve_all_historical_files (test_inheritance_compatibility.HistoricalSourceChecks.test_authenticated_additions_preserve_all_historical_files) ... ok
+test_missing_recorded_inventory_is_rejected (test_inheritance_compatibility.HistoricalSourceChecks.test_missing_recorded_inventory_is_rejected) ... ok
+test_recorded_file_changes_or_removals_are_rejected (test_inheritance_compatibility.HistoricalSourceChecks.test_recorded_file_changes_or_removals_are_rejected) ... ok
+test_scientific_summary_change_is_rejected (test_inheritance_compatibility.HistoricalSourceChecks.test_scientific_summary_change_is_rejected) ... ok
+test_summary_versions_only_explicit_provenance (test_inheritance_compatibility.HistoricalSourceChecks.test_summary_versions_only_explicit_provenance) ... ok
+test_wrapper_metadata_and_duplicate_inventory_remain_strict (test_inheritance_compatibility.HistoricalSourceChecks.test_wrapper_metadata_and_duplicate_inventory_remain_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.045s
+
+OK

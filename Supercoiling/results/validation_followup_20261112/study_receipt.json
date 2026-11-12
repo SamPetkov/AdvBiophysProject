@@ -1,0 +1,242 @@
+{
+  "generated_utc": "2026-11-12T09:02:07.622903+00:00",
+  "status": "completed_fixed_followup_size_Rhat_still_fails",
+  "source_checkpoint": "7998433312f55a4775212837d78b9d36071b6fc3",
+  "execution_revision": "f57029d",
+  "analysis_and_replay_revision": "b20128ee182934674cbd485fc61f6b70fd18774d",
+  "additional_proposals_per_chain": 100000,
+  "chains": 4,
+  "total_new_proposals": 400000,
+  "total_production_per_chain": 500000,
+  "production_wall_seconds": 129.8130000000092,
+  "requested_wall_cap_seconds": 600,
+  "workers": 4,
+  "parent_receipt_unchanged": true,
+  "prefix_checks": [
+    {
+      "chain": 0,
+      "parent_npz_sha256": "8f3a7b935b2f7cc55401ad6b13460dd9f771a0f073fe3589aceedbd4b11be84a",
+      "child_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+      "prefixes_exact": true
+    },
+    {
+      "chain": 1,
+      "parent_npz_sha256": "ec0c48c99d2847ad426fd690ce3d05825f9b0607c63a96cd57f1ff90945a56c5",
+      "child_npz_sha256": "840356436fd63c35bbcb0fa9fcb5bf25dc5d8edc4aee514f26b9b2c9f97d4d66",
+      "prefixes_exact": true
+    },
+    {
+      "chain": 2,
+      "parent_npz_sha256": "c95ad5dc9903a857784874e3cdac3dc6fbc25085ed4390bca65de5dd17c6bac9",
+      "child_npz_sha256": "80e3f3c987549b140f6f66fbfe1c5246cf5f21bc58be95270b175c8457a6423a",
+      "prefixes_exact": true
+    },
+    {
+      "chain": 3,
+      "parent_npz_sha256": "5e652d04ab9f112b411d8542773bf80de3c555e048595d33d1ac9cd36c9616eb",
+      "child_npz_sha256": "25f619353f178735cb5f64c726447d4dea5f6522394472a42086b2192ccb9974",
+      "prefixes_exact": true
+    }
+  ],
+  "diagnostics": {
+    "writhe": {
+      "before": {
+        "mean": 1.5415803699575026,
+        "rhat": 1.0022416244944576,
+        "ess_bulk": 985.0042568514051,
+        "ess_tail": 2249.6028889090135,
+        "mcse_mean": 0.010366379487510112,
+        "diagnostic_pass": true
+      },
+      "after": {
+        "mean": 1.5430312297416007,
+        "rhat": 1.001083751819732,
+        "ess_bulk": 1225.7824242624617,
+        "ess_tail": 2702.5295434612503,
+        "mcse_mean": 0.009332961704786294,
+        "diagnostic_pass": true
+      }
+    },
+    "energy_kbt": {
+      "before": {
+        "mean": 102.9633700252623,
+        "rhat": 1.004955431150651,
+        "ess_bulk": 618.4087085281864,
+        "ess_tail": 1600.8468763695766,
+        "mcse_mean": 0.3861996487380679,
+        "diagnostic_pass": true
+      },
+      "after": {
+        "mean": 102.70803635264409,
+        "rhat": 1.0026491030438645,
+        "ess_bulk": 807.7907368295907,
+        "ess_tail": 2070.2748064976167,
+        "mcse_mean": 0.33624153635759557,
+        "diagnostic_pass": true
+      }
+    },
+    "bending_energy_kbt": {
+      "before": {
+        "mean": 101.71530285365891,
+        "rhat": 1.0049069363431744,
+        "ess_bulk": 609.2547416444148,
+        "ess_tail": 1624.567670735691,
+        "mcse_mean": 0.3908348092120879,
+        "diagnostic_pass": true
+      },
+      "after": {
+        "mean": 101.46226486412793,
+        "rhat": 1.0027619927656737,
+        "ess_bulk": 797.2679512334084,
+        "ess_tail": 2030.9320063431858,
+        "mcse_mean": 0.3398772310752688,
+        "diagnostic_pass": true
+      }
+    },
+    "rg": {
+      "before": {
+        "mean": 0.09462424401949736,
+        "rhat": 1.0138960562878205,
+        "ess_bulk": 375.03485033965416,
+        "ess_tail": 828.3861332152753,
+        "mcse_mean": 0.000597411019440733,
+        "diagnostic_pass": false
+      },
+      "after": {
+        "mean": 0.09494052646996629,
+        "rhat": 1.0126400156026807,
+        "ess_bulk": 477.46868414744915,
+        "ess_tail": 1095.365333260819,
+        "mcse_mean": 0.0005258994410148035,
+        "diagnostic_pass": false
+      }
+    },
+    "mean_chord_quarter": {
+      "before": {
+        "mean": 0.1384403184179066,
+        "rhat": 1.01347843684395,
+        "ess_bulk": 384.26403369723806,
+        "ess_tail": 932.1128882085434,
+        "mcse_mean": 0.0006690752624926088,
+        "diagnostic_pass": false
+      },
+      "after": {
+        "mean": 0.13868609415528063,
+        "rhat": 1.0115544812329107,
+        "ess_bulk": 480.8449267898912,
+        "ess_tail": 1277.8670139463966,
+        "mcse_mean": 0.0005932851058510622,
+        "diagnostic_pass": false
+      }
+    }
+  },
+  "unchanged_groups": [
+    {
+      "vertices": 48,
+      "condition": "baseline",
+      "input_history_unchanged": true,
+      "max_absolute_scalar_difference": 0.0,
+      "numerical_replay_pass": true
+    },
+    {
+      "vertices": 48,
+      "condition": "preferred_twist",
+      "input_history_unchanged": true,
+      "max_absolute_scalar_difference": 2.2737367544323206e-13,
+      "numerical_replay_pass": true
+    },
+    {
+      "vertices": 48,
+      "condition": "stiffness",
+      "input_history_unchanged": true,
+      "max_absolute_scalar_difference": 3.410605131648481e-13,
+      "numerical_replay_pass": true
+    },
+    {
+      "vertices": 48,
+      "condition": "combined",
+      "input_history_unchanged": true,
+      "max_absolute_scalar_difference": 0.0,
+      "numerical_replay_pass": true
+    },
+    {
+      "vertices": 96,
+      "condition": "preferred_twist",
+      "input_history_unchanged": true,
+      "max_absolute_scalar_difference": 1.1368683772161603e-13,
+      "numerical_replay_pass": true
+    },
+    {
+      "vertices": 96,
+      "condition": "stiffness",
+      "input_history_unchanged": true,
+      "max_absolute_scalar_difference": 2.2737367544323206e-13,
+      "numerical_replay_pass": true
+    },
+    {
+      "vertices": 96,
+      "condition": "combined",
+      "input_history_unchanged": true,
+      "max_absolute_scalar_difference": 2.2737367544323206e-13,
+      "numerical_replay_pass": true
+    }
+  ],
+  "independent_saved_frame_audit": {
+    "passed": true,
+    "frames": 2000,
+    "scalar_rows": 40000,
+    "max_absolute_observable_errors": {
+      "writhe": 2.0872192862952943e-14,
+      "energy_kbt": 1.5631940186722204e-12,
+      "bending_energy_kbt": 1.1368683772161603e-13,
+      "rg": 5.551115123125783e-17,
+      "mean_chord_quarter": 1.3877787807814457e-16
+    }
+  },
+  "comparative_budget": "96-vertex baseline: 500000 per chain; seven other four-chain groups: 400000. No trimming or duplicate-chain use.",
+  "numerical_conclusion": "Size bulk/tail ESS thresholds now pass, rank/folded Rhat for Rg/chord remains above 1.01; no equilibrium or fine-baseline contrast interval.",
+  "scientific_limit": "Dimensionless closed-ring control, not Harju distance, biological time or calibrated GapR. No second extension was launched.",
+  "validation_scopes": {
+    "sampling_source_tests": 79,
+    "source_compatibility_tests": 6,
+    "historical_verifier_separate_tests": 25
+  },
+  "artifact_sha256": {
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/n96_baseline_chain0/chain.npz": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/n96_baseline_chain0/receipt.json": "c9ecbbd185ea16f0c26d0dedb4e11f9e50bd8c009f3e367069c5d37f23ddfffc",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/n96_baseline_chain1/chain.npz": "840356436fd63c35bbcb0fa9fcb5bf25dc5d8edc4aee514f26b9b2c9f97d4d66",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/n96_baseline_chain1/receipt.json": "7ade529b324ebcd4eba6c587b37a33028b1719da2762a860dd850f11ac50a629",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/n96_baseline_chain2/chain.npz": "80e3f3c987549b140f6f66fbfe1c5246cf5f21bc58be95270b175c8457a6423a",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/n96_baseline_chain2/receipt.json": "d82e5a5c76da7aa10180e21cfcab66b51e0a2aee05b246becc2cfa87313922e0",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/n96_baseline_chain3/chain.npz": "25f619353f178735cb5f64c726447d4dea5f6522394472a42086b2192ccb9974",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/n96_baseline_chain3/receipt.json": "fd746628fbbe504970926c93f990754b8d89bb56b9d20078217c02e866bf2cfb",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/parent_receipt.json": "3dbf55d44b36390d1181173fd6f936d6b3d578b7c22a8582fafb241b1d23642a",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/receipt.json": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/source_snapshot/closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/source_snapshot/extend_sampling_campaign.py": "4928748db0f1e64bcc99ddc15ba79907b765cac84edba4496aee683c809e4e59",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/source_snapshot/fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/source_snapshot/recover_completed_sampling_subset.py": "5e80ed035badb21166eb328a524dfdc1f0443179d60f6b71bcae3e893db324ca",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112/source_snapshot/run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "Supercoiling/results/sampling_followup_matrix_20261112/baseline_comparisons.csv": "3e6bd2672354180285ea03afacffa6cf106653a5a5a3cb6e48dea12cf8cb5a74",
+    "Supercoiling/results/sampling_followup_matrix_20261112/final_geometries.pdf": "3c3ac5436bf1547279489f3ceb9f5c94ddec01ffdc415b895f6cac4efe0fb3c0",
+    "Supercoiling/results/sampling_followup_matrix_20261112/final_geometries.png": "c7bfcdf198ca93ebd844b38923d83c2a0812ba9449c1d3b449db50f8f229ae30",
+    "Supercoiling/results/sampling_followup_matrix_20261112/mesh_comparisons.csv": "e30094fafcba12417f8297f170b359794f8a9ccdff78dd4430e9b2f1555a36f9",
+    "Supercoiling/results/sampling_followup_matrix_20261112/observable_summary.csv": "1308f27aa8a8e6bf92ff45f7f126fea4ea64147cd8f1543d86b8e55d9522c1bb",
+    "Supercoiling/results/sampling_followup_matrix_20261112/retained_traces.pdf": "2e40aa01f3b6865d14609c3dd77c81d0daa24c16ab366b5307938d1d8f73e492",
+    "Supercoiling/results/sampling_followup_matrix_20261112/retained_traces.png": "1585833868de83563c60dfed8aebccf46d9def70f553a43d6a9d2acc887fa25b",
+    "Supercoiling/results/sampling_followup_matrix_20261112/sampling_summary.pdf": "832961c8bd5b7bd43eb0ddf6c6714fcb6d6197e0f78d51c3ff099adc05a761f1",
+    "Supercoiling/results/sampling_followup_matrix_20261112/sampling_summary.png": "f878c7b655dbc59180da281177e9f7ec01c765fe1253cb593de4ee2abea35871",
+    "Supercoiling/results/sampling_followup_matrix_20261112/summary.json": "126685ae96964429e5c33e419ace85d3b362ce2ca5992f4a6e35aea5c6196a52",
+    "Supercoiling/results/sampling_followup_probe_20261112.json": "90943333c17fae8df503ea685ab290a24bfe766b6e3e6ae5f4f6258c9bd84743",
+    "Supercoiling/results/sampling_followup_saved_frame_audit_20261112.json": "b8ee04b12a727d8f2b4197678093119d80c0b23ec40480bd65468ee44a19985a",
+    "Supercoiling/results/validation_followup_20261112/focused_tests.json": "5a9740e6e0639a89abc83ce515eb33bf5b3cb6e94d20159e59ac51ee73c1a06f",
+    "Supercoiling/results/validation_followup_20261112/focused_tests.txt": "2fdcd933f53262a2cb5930e7ee0df8aa3c751975191929d21beefc798842ab00",
+    "Supercoiling/results/validation_followup_20261112/inheritance_compatibility/compatibility_tests.txt": "89d538453a90f838a42be7310d63cdee537568c328fd636c1f0b900729fe00ae",
+    "Supercoiling/results/validation_followup_20261112/inheritance_compatibility/compatibility_validation.json": "a496e2e56c2b59bc88c1dff38ccac5d28918af4d0192766ac2eb2910431530fe",
+    "Supercoiling/results/validation_followup_20261112/inheritance_compatibility/observed_regression_before_fix.json": "6fb1acac09127050a889f00d267a477bd89780c0a72b6b38da07f001cd216e82",
+    "Supercoiling/results/validation_followup_20261112/inheritance_compatibility/tests_1.txt": "e647ca051f81d42e92f390468e2e74bbfaafc833c131256bac5baf7a67e7d12a",
+    "Supercoiling/results/validation_followup_20261112/inheritance_compatibility/tests_2.txt": "ffc714ffb1d689c9d992c04db9ee1e985b2f6f7888aa28bc5f35398ce85d31cc",
+    "Supercoiling/results/validation_followup_20261112/inheritance_compatibility/tests_3.txt": "023d1b9a923f205f7b8f81bf4a988ed52d3d3315cd742298383b68f0e7bcb4ae",
+    "Supercoiling/results/validation_followup_20261112/inheritance_compatibility/verification.json": "1c72585d692faea53c527832dfc2f92292057ffbacf8e682c2cd6136d5b8f148"
+  }
+}

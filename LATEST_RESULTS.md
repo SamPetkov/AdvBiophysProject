@@ -1,4 +1,10 @@
-# Latest chromosome-project work — 9 November 2026
+# Latest chromosome-project work — 12 November 2026
+
+**Latest dated experiment: 12 November.**
+[Current report](docs/PROGRESS_20261112.md) supersedes the execution status
+below: the four fine-baseline chains now have 500,000 proposals each, with
+remaining size Rhat failures. The seven other material/mesh groups and
+the ten 3D controls are retained. Verification and failed gates remain explicit.
 
 [Current progress](docs/PROGRESS_20261109.md) ·
 [Numerical figure gallery](Reproduction/GALLERY.md) ·

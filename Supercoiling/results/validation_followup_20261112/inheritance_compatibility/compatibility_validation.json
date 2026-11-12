@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "generated_utc": "2026-11-12T08:58:11.868623+00:00",
+  "tests_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "source_sha256": {
+    "compute/procida/analyze_inheritance.py": "422a355f513901d2b02441f7c1b3b7b5bbc1f54993f50c920e8db1b11c0d4e05",
+    "compute/procida/verify_inheritance.py": "43bdb1c8385f17ae43e91ece8082860e08a02dbabf8a7eeac1cf1f28f6c7795d",
+    "compute/procida/test_inheritance_compatibility.py": "84bc83f7db866b45271bdb04bc10b3a644ad2ad1f3e0a9e11162514d09327219",
+    "Supercoiling/author_baseline/source_manifest.json": "3ffed273bb1cf989ea7e8524ebb2575cae87d787f15cef8b09c9566d65ad8349"
+  },
+  "expected_corruption_control": {
+    "rejected": true,
+    "error": "Native NPZ byte hash differs",
+    "altered_copy": "lineage_02/generation_10.npz",
+    "original_sha256": "35352738f2da199f24b3ab7697ccb83d2feeca1e12865d98fe6e3bf681a91f85",
+    "corrupted_sha256": "755e23ac03c1bbef96d7f4d0e075ebe4bfc404f14a8468be3420cb0c6b268959",
+    "original_project_input_unchanged": true
+  },
+  "fixed_legacy_verifier_status": "passed_complete_inheritance_replay_and_3D_input_export",
+  "scope": "Six source/provenance compatibility tests plus real-data corruption rejection. Historical verifier separately retains 25 tests; these counts overlap no new biological sampling."
+}

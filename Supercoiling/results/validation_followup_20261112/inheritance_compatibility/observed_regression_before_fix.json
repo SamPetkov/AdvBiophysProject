@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "started_utc": "2026-11-12T08:35:13.046413+00:00",
+  "verifier_sha256": "bd11e0bd37ee5da0b9371a1a4c0b49ba9b7c772acf6cf9d9667b1394cc7e8d32",
+  "python": "3.11.15",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "h5py": "3.12.1"
+  },
+  "reference_summary_sha256": "aef98b339fc2a4572cfbde15720f00bc3815e01427621ac6b533131db397c15e",
+  "scope": "Retained-data replay, 25 focused tests and eight HDF5 exports; no new 1D/3D simulation",
+  "focused_tests": [
+    {
+      "folder": "Supercoiling",
+      "pattern": "test_closed_domain.py",
+      "count": 14,
+      "returncode": 0,
+      "log": "tests_1.txt"
+    },
+    {
+      "folder": "Supercoiling/author_baseline",
+      "pattern": "test_baseline.py",
+      "count": 5,
+      "returncode": 0,
+      "log": "tests_2.txt"
+    },
+    {
+      "folder": "compute/procida",
+      "pattern": "test_inheritance.py",
+      "count": 6,
+      "returncode": 0,
+      "log": "tests_3.txt"
+    }
+  ],
+  "focused_test_count": 25,
+  "error": "ValueError('Local authenticated source differs from recorded source')",
+  "wall_seconds": 3.274830900001689
+}

@@ -83,3 +83,7 @@ no second extension triggered by the resulting diagnostics in this study.
 The extension driver's JSON writer now explicitly uses LF so Git cannot
 silently change receipt bytes at check-in. The sampler/Hamiltonian files
 and transition rule are unchanged.
+
+**Executed outcome:** all four extensions completed in 129.81 s. Size ESS
+improves but size Rhat still fails. No second extension was started.
+[Results and exact validation](PROGRESS_20261112.md).

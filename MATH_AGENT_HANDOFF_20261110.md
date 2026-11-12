@@ -1,5 +1,14 @@
 # Advanced biophysics project — handoff for mathematical work
 
+**12 November update:** the subsequent 32-chain/3D work is in
+[PROGRESS_20261110.md](docs/PROGRESS_20261110.md). A further four-chain
+fine-baseline extension is in
+[PROGRESS_20261112.md](docs/PROGRESS_20261112.md): size ESS improves but Rhat
+still fails. Historical replay now versions only explicit provenance
+metadata while preserving all scientific values. The mathematical context
+below remains anchored to its stated snapshot; consult these newer reports
+before treating its execution status as current.
+
 **Later same-day simulation addendum:** consult
 [PROGRESS_20261110.md](docs/PROGRESS_20261110.md) and
 [MODEL_IMPROVEMENTS_RESEARCH_20261110.md](docs/MODEL_IMPROVEMENTS_RESEARCH_20261110.md)
