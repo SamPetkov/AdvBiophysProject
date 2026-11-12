@@ -5,7 +5,7 @@ consumes exactly one canonical 50-proposal batch, including after a restart.
 SQLite commits append one bounded numeric NPZ payload and its continuation
 state together. An interrupted, uncommitted batch is never a retained sample.
 """
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 import hashlib
 import io
 import json
@@ -68,9 +68,13 @@ def _connect(path, readonly=False):
         connection = sqlite3.connect(Path(path).resolve().as_uri()+'?mode=ro', uri=True)
     else:
         connection = sqlite3.connect(path, timeout=0)
-        connection.execute('PRAGMA journal_mode=DELETE')
-        connection.execute('PRAGMA synchronous=FULL')
-        connection.execute('PRAGMA locking_mode=EXCLUSIVE')
+        try:
+            connection.execute('PRAGMA journal_mode=DELETE')
+            connection.execute('PRAGMA synchronous=FULL')
+            connection.execute('PRAGMA locking_mode=EXCLUSIVE')
+        except BaseException:
+            connection.close()
+            raise
     return connection
 
 
@@ -111,7 +115,7 @@ def create(path, initial, circle, condition, seed, provenance, fixture=False):
     # Exclusive creation prevents an accidental reset of an existing history.
     with path.open('xb'):
         pass
-    with _connect(path) as connection:
+    with closing(_connect(path)) as connection:
         connection.executescript('''
             CREATE TABLE genesis (id INTEGER PRIMARY KEY CHECK(id=1), metadata TEXT NOT NULL,
                                   payload BLOB NOT NULL, digest TEXT NOT NULL);
@@ -128,6 +132,7 @@ def create(path, initial, circle, condition, seed, provenance, fixture=False):
         ''')
         connection.execute('INSERT INTO genesis VALUES (1,?,?,?)',
                            (metadata, payload, digest('', metadata, payload)))
+        connection.commit()
 
 
 def _genesis(connection):

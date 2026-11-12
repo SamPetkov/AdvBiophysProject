@@ -1,4 +1,5 @@
 """Archived-variate, corruption and transaction tests; no new production."""
+from contextlib import closing
 import hashlib
 import json
 from pathlib import Path
@@ -73,7 +74,7 @@ class RecordingTests(unittest.TestCase):
             np.testing.assert_array_equal(arrays[key], expected[old])
         np.testing.assert_array_equal(arrays['counters'], row['counters'])
         np.testing.assert_array_equal(base['initial'], expected['initial'])
-        with sqlite3.connect(path) as connection:
+        with closing(sqlite3.connect(path)) as connection:
             last = json.loads(connection.execute('SELECT metadata FROM chunks ORDER BY end_step DESC LIMIT 1').fetchone()[0])
         self.assertEqual(last['rng_after'], row['rng_state'])
 
@@ -93,7 +94,7 @@ class RecordingTests(unittest.TestCase):
                 _, _, prefix_digest, before = recording.read(path)
                 recording.advance_to(path, 200)
                 self.assert_old(path, row, expected)
-                with sqlite3.connect(path) as connection:
+                with closing(sqlite3.connect(path)) as connection:
                     first = connection.execute('SELECT digest FROM chunks ORDER BY end_step LIMIT 1').fetchone()[0]
                 self.assertEqual(first, prefix_digest)
                 _, _, _, after = recording.read(path)
@@ -155,10 +156,11 @@ class RecordingTests(unittest.TestCase):
     def test_payload_and_chain_tampering_are_rejected(self):
         path = self.make()
         recording.advance_to(path, 100)
-        with sqlite3.connect(path) as connection:
+        with closing(sqlite3.connect(path)) as connection:
             connection.execute('DROP TRIGGER immutable_chunk_update')
             payload = connection.execute('SELECT payload FROM chunks').fetchone()[0]
             connection.execute('UPDATE chunks SET payload=?', (payload[:-1]+bytes([payload[-1]^1]),))
+            connection.commit()
         with self.assertRaisesRegex(recording.RecordingError, 'hash chain'):
             recording.read(path)
 
@@ -181,7 +183,7 @@ class RecordingTests(unittest.TestCase):
     def test_sql_immutability_and_second_writer(self):
         path = self.make()
         recording.advance_to(path, 100)
-        with sqlite3.connect(path) as connection:
+        with closing(sqlite3.connect(path)) as connection:
             with self.assertRaises(sqlite3.IntegrityError):
                 connection.execute('DELETE FROM chunks')
         with recording.writer(path):

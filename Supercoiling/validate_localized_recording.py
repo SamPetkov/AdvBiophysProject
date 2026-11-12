@@ -4,6 +4,7 @@ No new independent trajectory or equilibrium production is generated.
 Each subprocess has a 120-second cap, with BLAS/OpenMP restricted to one.
 """
 import argparse
+from contextlib import closing, ExitStack
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -59,7 +60,7 @@ def replay(output):
                     raise recording.RecordingError(f'{identity}/{variant}: archived {old} differs')
             if not np.array_equal(data['draws'][:, :5], expected['draws']) or not np.array_equal(data['counters'], row['counters']):
                 raise recording.RecordingError('Archived scalars/counters differ')
-            with sqlite3.connect(path) as connection:
+            with closing(sqlite3.connect(path)) as connection:
                 last = json.loads(connection.execute('SELECT metadata FROM chunks ORDER BY end_step DESC LIMIT 1').fetchone()[0])
                 first = connection.execute('SELECT digest FROM chunks ORDER BY end_step LIMIT 1').fetchone()[0]
             if last['rng_after'] != row['rng_state'] or prefix is not None and prefix != first:
@@ -82,14 +83,14 @@ def storage(output):
     cache = (ROOT.parent/'.cache').resolve()
     cache.mkdir(exist_ok=True)
     rows = []
-    with tempfile.TemporaryDirectory(prefix='localized_synthetic_io_', dir=cache) as temporary:
+    with tempfile.TemporaryDirectory(prefix='localized_synthetic_io_', dir=cache) as temporary, ExitStack() as connections:
         folder = Path(temporary).resolve()
         if not folder.is_relative_to(cache):
             raise RuntimeError('Synthetic storage directory escaped the cache')
         for n in [48, 96]:
             path = folder/f'synthetic_n{n}.sqlite'
             rng = np.random.default_rng(202611122999+n)
-            connection = recording._connect(path)
+            connection = connections.enter_context(closing(recording._connect(path)))
             connection.execute('CREATE TABLE synthetic_chunks (seq INTEGER PRIMARY KEY, metadata TEXT, payload BLOB, previous TEXT, digest TEXT)')
             connection.commit()
             previous = ''
