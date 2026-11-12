@@ -6,6 +6,7 @@ from pathlib import Path
 import shutil
 import tempfile
 import unittest
+import numpy as np
 
 from analyze_sampling_campaign import IntegrityError, analyze_verified, verify_campaign
 from combine_sampling_campaigns import KERNEL_FILES, merge_campaigns
@@ -46,6 +47,37 @@ def three_parts(root):
 
 
 class CombineCampaigns(unittest.TestCase):
+    def test_unequal_group_budget_requires_explicit_opt_in_without_truncation(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp); _,parts=three_parts(root)
+            short=parts[2]; record=json.loads((short/'receipt.json').read_text())
+            record['parameters']['production']=3000
+            for row in record['runs']:
+                directory=short/f"n{row['vertices']}_{row['condition']}_chain{row['chain']}"
+                with np.load(directory/'chain.npz') as f: arrays={k:f[k] for k in f.files}
+                arrays['draws']=arrays['draws'][:300];arrays['steps']=arrays['steps'][:300]
+                arrays['frames']=arrays['frames'][:30];arrays['frame_steps']=arrays['frame_steps'][:30]
+                np.savez_compressed(directory/'chain.npz',**arrays)
+                row.update(production_completed=3000,retained_draws=300,
+                           npz_sha256=hashlib.sha256((directory/'chain.npz').read_bytes()).hexdigest())
+                write_json(directory/'receipt.json',row)
+            write_json(short/'receipt.json',record)
+            with self.assertRaisesRegex(IntegrityError,'Conflicting frozen sampling parameters'):
+                merge_campaigns(parts)
+            virtual,cases,_,_=merge_campaigns(parts,allow_unequal_production=True)
+            self.assertIsNone(virtual['parameters']['production'])
+            self.assertEqual({r['proposals_per_chain'] for r in virtual['production_budgets']},{3000,4000})
+            self.assertEqual(len(cases[(16,'baseline',0)]['arrays']['draws']),400)
+            self.assertEqual(len(cases[(32,'preferred_twist',0)]['arrays']['draws']),300)
+
+    def test_unequal_budget_opt_in_does_not_allow_other_control_changes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);_,parts=three_parts(root)
+            path=parts[2]/'receipt.json';record=json.loads(path.read_text())
+            record['parameters']['angle_scale']=.5;write_json(path,record)
+            with self.assertRaisesRegex(IntegrityError,'Conflicting frozen sampling parameters'):
+                merge_campaigns(parts,allow_unequal_production=True)
+
     def test_disjoint_merge_matches_equivalent_full_campaign(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp); full, parts = three_parts(root)

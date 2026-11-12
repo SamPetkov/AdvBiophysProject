@@ -39,7 +39,7 @@ def _material_key(material):
         raise IntegrityError("A material declaration is nonfinite or not serializable") from exc
 
 
-def merge_campaigns(inputs, *, output_path=None):
+def merge_campaigns(inputs, *, output_path=None, allow_unequal_production=False):
     """Return virtual receipt, cases, provenance and verified-file ledger.
 
     Arrays stay in the in-memory cases returned by verify_campaign. No input
@@ -54,6 +54,9 @@ def merge_campaigns(inputs, *, output_path=None):
     common_parameters = common_kernel = None
     material_by_condition = {}
     base_commits = set()
+    frozen_names = tuple(name for name in FROZEN_PARAMETERS
+                         if not (allow_unequal_production and name == 'production'))
+    production_counts = set()
     for input_index, directory in enumerate(inputs):
         snapshot = directory / "source_snapshot"
         if not snapshot.is_dir():
@@ -74,11 +77,12 @@ def merge_campaigns(inputs, *, output_path=None):
         if common_parameters is None:
             common_parameters, common_kernel = parameters, kernel
         else:
-            conflicts = [name for name in FROZEN_PARAMETERS if parameters[name] != common_parameters[name]]
+            conflicts = [name for name in frozen_names if parameters[name] != common_parameters[name]]
             if conflicts:
                 raise IntegrityError(f"Conflicting frozen sampling parameters in {directory}: {conflicts}")
             if kernel != common_kernel:
                 raise IntegrityError(f"Conflicting original sampler kernel/source hashes in {directory}")
+        production_counts.add(parameters['production'])
         # Extensions retain an exact parent receipt. Authenticate that extra
         # file when its hash is declared, without needing to copy/read the
         # parent's large arrays again. Their digests remain in this receipt.
@@ -111,7 +115,7 @@ def merge_campaigns(inputs, *, output_path=None):
         receipt_hash = hashlib.sha256(before).hexdigest()
         provenance.append(dict(
             input_index=input_index, directory=str(directory),
-            relative_directory_from_output=os.path.relpath(directory, output_path) if output_path is not None else None,
+            relative_directory_from_output=Path(os.path.relpath(directory, output_path)).as_posix() if output_path is not None else None,
             receipt_sha256=receipt_hash, source_snapshot="source_snapshot",
             source_sha256=deepcopy(receipt["source_sha256"]),
             vertices=receipt["vertices"], conditions=receipt["conditions"],
@@ -129,7 +133,7 @@ def merge_campaigns(inputs, *, output_path=None):
             verified.append({
                 **entry, "path": f"input_{input_index}/{name}", "input_index": input_index,
                 "original_path": name, "absolute_path": str(actual.resolve()),
-                "relative_path_from_output": os.path.relpath(actual, output_path) if output_path is not None else None,
+                "relative_path_from_output": Path(os.path.relpath(actual, output_path)).as_posix() if output_path is not None else None,
             })
         base_commits.add(receipt.get("base_commit"))
     vertices = sorted({key[0] for key in cases})
@@ -144,6 +148,15 @@ def merge_campaigns(inputs, *, output_path=None):
             rows = [cases[(n, condition, chain)]["receipt"] for chain in range(4)]
             if len({r["initial_seed"] for r in rows}) != 4 or len({r["production_seed"] for r in rows}) != 4:
                 raise IntegrityError(f"Repeated seed identity within group {(n, condition)}")
+            if len({r['production_completed'] for r in rows}) != 1:
+                raise IntegrityError(f"Unequal production within a four-chain group {(n, condition)}")
+    budgets = [dict(vertices=n, condition=condition,
+                    proposals_per_chain=cases[(n,condition,0)]['receipt']['production_completed'],
+                    retained_draws_per_chain=len(cases[(n,condition,0)]['arrays']['steps']))
+               for n in vertices for condition in conditions]
+    common_parameters = deepcopy(common_parameters)
+    if len(production_counts) > 1:
+        common_parameters['production'] = None  # no fictitious common budget
     virtual = dict(
         scope="Virtual union of disjoint authenticated campaigns; no copied raw arrays or new simulation",
         base_commit=next(iter(base_commits)) if len(base_commits) == 1 else None,
@@ -151,6 +164,7 @@ def merge_campaigns(inputs, *, output_path=None):
         vertices=vertices, conditions=conditions,
         runs=[cases[key]["receipt"] for key in sorted(cases)],
         all_completed=True, all_invariants_passed=True,
+        unequal_production_allowed=bool(allow_unequal_production), production_budgets=budgets,
     )
     return virtual, cases, provenance, verified
 
@@ -159,15 +173,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inputs", type=Path, nargs="+", required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument('--allow-unequal-production', action='store_true',
+                        help='Explicitly allow different group budgets; never truncate or relax within-group/source checks')
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError("Use a fresh combined analysis output directory")
-    virtual, cases, provenance, verified = merge_campaigns(args.inputs, output_path=args.output)
+    virtual, cases, provenance, verified = merge_campaigns(args.inputs, output_path=args.output,
+                                                         allow_unequal_production=args.allow_unequal_production)
     summary = analyze_verified(virtual, cases, [], verified)
     summary["command"] = sys.argv
     summary["combination"] = dict(
         method="Virtual disjoint union; NPZ arrays read from their authenticated original paths only",
-        input_campaigns=provenance, frozen_parameter_names=list(FROZEN_PARAMETERS),
+        input_campaigns=provenance,
+        frozen_parameter_names=[name for name in FROZEN_PARAMETERS
+                                if not (args.allow_unequal_production and name=='production')],
+        unequal_production_allowed=virtual['unequal_production_allowed'],
+        production_budgets=virtual['production_budgets'],
         original_kernel_sha256=virtual["source_sha256"],
         duplicate_arrays_written=False, new_simulation_performed=False,
     )
@@ -184,7 +205,7 @@ def main():
     figures = make_figures(summary, cases, args.output)
     artifacts = figures + list(args.output.glob("*.csv"))
     summary["artifact_sha256"] = {path.name: _sha(path) for path in artifacts}
-    (args.output / "summary.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n")
+    (args.output / "summary.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n",encoding='utf-8',newline='\n')
     print(json.dumps(dict(output=str(args.output), input_campaigns=len(provenance),
                           authenticated_files=len(verified), groups=len(summary["groups"]),
                           all_groups_eligible=summary["all_groups_eligible"],

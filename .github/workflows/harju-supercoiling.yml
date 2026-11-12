@@ -75,7 +75,9 @@ jobs:
       - name: Install isolated unmodified-source dependencies
         run: python -m pip install -r Supercoiling/author_baseline/requirements.txt
       - name: Verify retained inheritance study and regenerate eight 3D inputs
-        run: python compute/procida/verify_inheritance.py --output "$RUNNER_TEMP/inheritance_verification"
+        run: |
+          python -m unittest discover -s compute/procida -p test_inheritance_compatibility.py -v
+          python compute/procida/verify_inheritance.py --output "$RUNNER_TEMP/inheritance_verification"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

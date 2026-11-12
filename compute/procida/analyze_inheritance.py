@@ -17,6 +17,38 @@ SEP_EDGES = np.r_[np.arange(0, 2001, 50), 2025.]
 HEAD_EDGES = np.arange(0, 4051, 10.)
 
 
+def check_source_evidence(recorded, current):
+    """Require every recorded file to match an authenticated current inventory.
+
+    current comes from source_tools()/verify_source(), which authenticates
+    every current Git blob. Additional unrelated files may be present; no
+    recorded kernel, wrapper, size, blob identity or SHA256 may change.
+    """
+    stable = lambda value: {k:v for k,v in value.items() if k not in {'files','picker_ast_sha256'}}
+    if stable(recorded) != stable(current):
+        raise ValueError('Local authenticated source metadata differs from recorded source')
+    def inventory(value):
+        files=value.get('files')
+        if not isinstance(files,list) or not files:
+            raise ValueError('Empty or invalid source inventory')
+        result={}
+        for entry in files:
+            if not isinstance(entry,dict) or not isinstance(entry.get('path'),str) or entry['path'] in result:
+                raise ValueError('Duplicate or invalid source inventory path')
+            result[entry['path']]=entry
+        return result
+    old,new=inventory(recorded),inventory(current)
+    required={'looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.pyx',
+              'src/simulations_1D/replicating_bacterial_bypass.py'}
+    if not required.issubset(old):
+        raise ValueError('Recorded source inventory omits the kernel or wrapper')
+    for name,entry in old.items():
+        if new.get(name) != entry:
+            raise ValueError('Missing or changed recorded source file: '+name)
+    return dict(recorded_file_count=len(old),current_file_count=len(new),
+                authenticated_additional_paths=sorted(new.keys()-old.keys()))
+
+
 def frame_metrics(left, right):
     bound = left >= 0
     if not np.array_equal(bound, right >= 0):
@@ -66,15 +98,15 @@ def analyze(source, output):
     metrics, inputs, checks = [], {}, []
     inherited_metrics = []
     array_count = 0
+    source_inventories = []
     helper, _, source_evidence = source_tools()
     for lineage in range(1, 5):
         folder = source / f'lineage_{lineage:02d}'
         local = json.loads((folder/'receipt.json').read_text())
         # AST dumps include version-specific empty fields (type_params in 3.12).
         # Authenticate the exact wrapper bytes and all original Git blobs instead.
-        stable_evidence = lambda value: {k:v for k,v in value.items() if k != 'picker_ast_sha256'}
-        if stable_evidence(local['source']) != stable_evidence(source_evidence):
-            raise ValueError('Local authenticated source differs from recorded source')
+        source_inventories.append(dict(lineage=lineage,
+            **check_source_evidence(local['source'],source_evidence)))
         if local['completed_generations'] != 26 or len(local['records']) != 26:
             raise ValueError('Incomplete lineage')
         inputs[(folder/'receipt.json').relative_to(source).as_posix()] = digest(folder/'receipt.json')
@@ -153,6 +185,7 @@ def analyze(source, output):
                    native_npz_files=104, native_arrays_verified=array_count,
                    inheritance_links_verified=100, selections_verified=104,
                    source_validation='All exact source Git blobs and wrapper SHA256 match. AST dump hash is Python-version-specific; it is not used as a cross-version byte identity check.',
+                   source_inventory=source_inventories,
                    paired_masks=True, invalid_heads=0, cross_copy_pairs=0,
                    first_snapshot_time_min_range=[min(c['first_time_min'] for c in checks),max(c['first_time_min'] for c in checks)],
                    last_snapshot_time_min_range=[min(c['last_time_min'] for c in checks),max(c['last_time_min'] for c in checks)],

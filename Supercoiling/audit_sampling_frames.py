@@ -178,7 +178,7 @@ def main():
     report=audit_campaigns(args.inputs)
     args.output.parent.mkdir(parents=True,exist_ok=True)
     temporary=args.output.with_name(args.output.name+'.tmp')
-    temporary.write_text(json.dumps(report,indent=2,allow_nan=False)+'\n',encoding='utf-8')
+    temporary.write_text(json.dumps(report,indent=2,allow_nan=False)+'\n',encoding='utf-8',newline='\n')
     temporary.replace(args.output)
     print(json.dumps({key:report[key] for key in ['passed','frames_requested','frames_replayed','scalar_rows_checked','wall_seconds']},indent=2))
     if not report['passed']:

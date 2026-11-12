@@ -425,7 +425,7 @@ def main():
     figures = make_figures(summary, cases, args.output)
     artifacts = figures + list(args.output.glob("*.csv"))
     summary["artifact_sha256"] = {path.name: _sha(path) for path in artifacts}
-    (args.output / "summary.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n")
+    (args.output / "summary.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n",encoding='utf-8',newline='\n')
     print(json.dumps(dict(output=str(args.output), all_groups_eligible=summary["all_groups_eligible"],
                           all_scalar_diagnostics_pass=summary["all_scalar_diagnostics_pass"],
                           authenticated_files=len(verified), groups=len(summary["groups"]), issues=issues), indent=2))

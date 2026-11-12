@@ -26,6 +26,18 @@ ROOT = Path(__file__).resolve().parents[2]
 REFERENCE = ROOT / 'compute/procida/results/20261109/inheritance'
 
 
+def compare_scientific_summary(expected, actual):
+    """Version only known provenance fields; every scientific field is exact."""
+    provenance={'analysis_code_sha256','source_inventory'}
+    science=lambda value: {k:v for k,v in value.items() if k not in provenance}
+    if science(expected) != science(actual):
+        raise ValueError('Retained-data replay differs in scientific summary fields')
+    return dict(scientific_fields_identical=True,
+                versioned_provenance_fields=sorted(provenance),
+                reference_analysis_code_sha256=expected.get('analysis_code_sha256'),
+                current_analysis_code_sha256=actual.get('analysis_code_sha256'))
+
+
 def verify(output):
     output.mkdir(parents=True, exist_ok=False)
     start = time.perf_counter()
@@ -60,9 +72,15 @@ def verify(output):
         text_checks = {}
         for name in ['summary.json','input_hashes.json','metrics.csv','inherited_inputs.csv']:
             expected, actual = REFERENCE/'analysis'/name, output/'analysis'/name
-            if expected.read_bytes() != actual.read_bytes():
+            identical=expected.read_bytes() == actual.read_bytes()
+            if name=='summary.json':
+                metadata=compare_scientific_summary(json.loads(expected.read_text()),json.loads(actual.read_text()))
+            elif not identical:
                 raise ValueError('Retained-data replay differs: ' + name)
-            text_checks[name] = dict(byte_identical=True, sha256=digest(actual))
+            else:
+                metadata={}
+            text_checks[name] = dict(byte_identical=identical, sha256=digest(actual),
+                                    reference_sha256=digest(expected),**metadata)
         receipt['text_replay'] = text_checks
         array_checks = {}
         with np.load(REFERENCE/'analysis/distributions.npz',allow_pickle=False) as expected, \
