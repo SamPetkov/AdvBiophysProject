@@ -2,7 +2,11 @@
 
 Prepared 12 November 2026 after commit
 `1da118cfcb2acbc5daeb129761f21391a61989d9`.
-**Status: awaiting confirmation before the full analysis implementation.**
+**Status: confirmed for the bounded saved-data study.** The user replied
+"Go on try researching more papes on what you can do and improve this further"
+after this brief and its confirmation request. That go-ahead covers this
+study and the focused reading update below; it is not a new production-run
+approval.
 The user's instruction to continue is retained; this brief defines the new
 scientific question after the completed, unsuccessful exchange comparison.
 
@@ -159,6 +163,21 @@ check may proceed while confirmation is pending.
 New sampler changes, resolved-to-chromosome force/torque coupling, molecular
 calibration, a larger simulation campaign and additional hypotheses remain
 outside this brief. A later continuation must specify its own checkpoint.
+
+## Confirmed focused literature update
+
+In response to the user's go-ahead, inspect approximately 6–10 additional
+primary sources or previously unread primary methods sections. The exact
+question is which established methods address (a) slow global-size sampling,
+(b) endpoint/tangent coarse-graining, and (c) a defensible GapR/topology/SMC
+mechanism. Keep alternative routes and source-specific limitations visible.
+Deliver DOI/URL/version and reading-status records, claim-level evidence,
+ranked implementation options with required checks, and an updated handoff.
+Prefer primary full text; label abstract-only access and preprints. Distinguish
+new-to-this-project sources from recently published ones. This is a bounded
+reading/design task: do not claim systematic coverage, measured parameters
+from unrelated organisms, or improved simulation performance without a test.
+No new stochastic production or chromosome-model rewrite is included.
 
 ## Completed preflight only
 
