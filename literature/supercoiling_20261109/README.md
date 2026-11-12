@@ -76,3 +76,11 @@ full-text API attempts for Guo 2018 and Arias-Cartin 2017 returned HTTP 500;
 the earlier evidence ledgers remain the source for unrecovered full methods.
 [The new hypothesis/data report](../../docs/HYPOTHESES_AND_PROCIDA_20261109.md)
 separates source evidence, analytical sign controls and proposed mechanisms.
+
+**12 November access follow-up:** a bounded repeat attempt did not recover
+Wei Table S1. The publisher/PMC readers returned access errors or a challenge;
+the CDN attachment path inferred from cached JATS returned HTML with HTTP
+404. A public-archive probe was stopped without captured responses. The
+[attempt receipt](access_attempt_20261112.json) preserves the distinction
+between attachment metadata, failed responses and actual data. No new
+mechanical calibration or supplement reading is claimed.

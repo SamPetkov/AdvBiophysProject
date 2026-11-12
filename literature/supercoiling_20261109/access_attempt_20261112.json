@@ -1,0 +1,45 @@
+{
+  "generated_utc": "2026-11-12T14:17:27.931980+00:00",
+  "status": "supplement_not_recovered",
+  "article_doi": "10.1093/nar/gkag729",
+  "cached_jats_sha256": "774bc98c01edb2ef846826d239a8e85f99b23c1c9f39e0cbc59f1fb3b2ddd4d4",
+  "cached_jats_declared_attachment": {
+    "filename": "gkag729_supplemental_files.zip",
+    "bytes": 4447008,
+    "md5": "0373416b76d7dad4481f7839c4f924e8",
+    "scope": "Metadata in the previously cached JATS; not a newly authenticated attachment."
+  },
+  "attempts": [
+    {
+      "route": "Publisher article through web reader",
+      "url": "https://academic.oup.com/nar/article/54/14/gkag729/8743814",
+      "result": "Reader reported a failed fetch/redirect to the inaccessible OUP article-minimal endpoint."
+    },
+    {
+      "route": "PMC article through web reader",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13408042/",
+      "result": "Browser/reCAPTCHA challenge; no supplement content."
+    },
+    {
+      "route": "CDN attachment named by cached JATS",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b10/13408042/0373416b76d7/gkag729_supplemental_files.zip",
+      "http_status": 404,
+      "content_type": "text/html",
+      "response_bytes": 117805,
+      "response_sha256": "cef0cc55be29daff91c48de61653cbed7538a2e911c5dd1412eec6d2d7fd9693",
+      "result": "HTML error, not ZIP data. Response retained only in the local download cache."
+    },
+    {
+      "route": "Python public-archive endpoint probe",
+      "requested_urls": [
+        "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC13408042",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13408042/fullTextXML",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13408042/supplementaryFiles"
+      ],
+      "captured_responses": 0,
+      "stopped_at_seconds": 162.2,
+      "result": "Probe process stopped without captured output. The requested list does not establish that every endpoint was reached."
+    }
+  ],
+  "interpretation": "No Table S1 values or new calibration inferred; missing evidence remains missing. No article access controls were bypassed."
+}
