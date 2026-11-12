@@ -1,0 +1,13 @@
+test_all_origins_are_averaged_within_each_frame (test_endpoint_correlations.EndpointGeometry.test_all_origins_are_averaged_within_each_frame) ... ok
+test_gaussian_closure_projection_and_exact_ratios (test_endpoint_correlations.EndpointGeometry.test_gaussian_closure_projection_and_exact_ratios) ... ok
+test_integral_against_independent_quadrature_and_extreme_scales (test_endpoint_correlations.EndpointGeometry.test_integral_against_independent_quadrature_and_extreme_scales) ... ok
+test_invalid_lengths_and_polygon_shapes_fail (test_endpoint_correlations.EndpointGeometry.test_invalid_lengths_and_polygon_shapes_fail) ... ok
+test_planar_circle_has_known_signed_effect (test_endpoint_correlations.EndpointGeometry.test_planar_circle_has_known_signed_effect) ... ok
+test_reversing_fixture_has_opposite_sign (test_endpoint_correlations.EndpointGeometry.test_reversing_fixture_has_opposite_sign) ... ok
+test_symmetric_broadcasting_and_triangle_bounds (test_endpoint_correlations.EndpointGeometry.test_symmetric_broadcasting_and_triangle_bounds) ... ok
+test_translation_rotation_scale_and_cyclic_relabeling (test_endpoint_correlations.EndpointGeometry.test_translation_rotation_scale_and_cyclic_relabeling) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.024s
+
+OK

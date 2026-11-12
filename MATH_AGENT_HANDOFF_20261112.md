@@ -1,10 +1,19 @@
 # Mathematical handoff: closed DNA domains and chromosome readout
 
-Updated 12 November 2026 after the user-approved exchange comparison.
+Updated 12 November 2026 after the user-approved exchange comparison and
+the subsequently confirmed saved-data endpoint study.
 Repository: [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
 branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
+
+**Latest work:** [endpoint-correlation results](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)
+and [paper-informed improvements](docs/MODEL_IMPROVEMENTS_RESEARCH_20261112.md).
+Seven newly added papers, two revisited sources and a checked correction
+are in the [reading ledger](literature/model_improvements_20261112/README.md).
+Randomizing relative chord directions overpredicts the half-ring distance
+by 23.64% in the diagnostic-passing coarse baseline and about 21% in the
+stiffness controls. This tests one counterfactual, not all scalar potentials.
 
 ## Objective and non-negotiable distinctions
 
@@ -52,7 +61,7 @@ to retune and repeat indefinitely. Do not change paid-compute/billing settings.
    retains size Rhat failures after 500,000 retained proposals per chain.
    A preferred-twist mesh difference remains resolved. See
    [fixed continuation](docs/PROGRESS_20261112.md). There is no continuum limit.
-4. **Latest completed experiment:** four plain chains versus four five-slot
+4. **Completed sampler comparison:** four plain chains versus four five-slot
    exchange ensembles, each method given 500,000 local proposals including
    warmup. Times were 171.484/170.593 s on four CPU workers. Both fail all
    five full scalar gates. Exchange's descriptive bulk ESS/second is
@@ -64,6 +73,14 @@ to retune and repeat indefinitely. Do not change paid-compute/billing settings.
    all-slot geometry/energy replay. Ten focused exchange tests pass; exact
    scientific-summary replay and swap/observation joins are retained.
    These are correctness/reproducibility checks, not equilibrium proofs.
+6. **Latest completed saved-data study:** all 13,200 saved polygons were
+   reprocessed with one origin-averaged row per polygon. Seven groups pass
+   every old/new gate; the fine baseline still fails, including its new
+   half-chord Rhat. Eight focused tests pass, 96 predetermined polygons
+   pass independent explicit-loop/quadrature checks, and 120 new diagnostic
+   summaries replay exactly. A conditional directional response or a model
+   that regenerates these correlations is now a concrete next target.
+   The fine combined orientation effect is not resolved from zero.
 
 ## Current ring model and code
 
@@ -103,6 +120,13 @@ measure/local kernels. It establishes neither irreducibility nor a mixing
 time. All auxiliary slots start from the corresponding parent endpoint;
 auxiliary slots and visiting walker identities are not independent chains.
 
+For this fixed-material model, `U_h-U_0=K*(h^2-2hN)+2KhW`, with
+`K=2*pi^2*C/L`. Thus natural-shift tempering tilts writhe, while the shape
+distribution conditional on writhe is unchanged. This identity does not
+prove that the ladder cannot improve mixing. A future sampling comparison
+should consider a structural bias or whole-energy tempering and explicitly
+validate the joint target, support, overlap, cost and convergence.
+
 Source snapshots and SHA256 receipts identify the code actually executed.
 The driver receipt's `base_commit=e28bbdb` is the parent-study lineage;
 sampler implementation and numeric archive fix followed at `f556006` and
@@ -112,6 +136,14 @@ sampler implementation and numeric archive fix followed at `f556006` and
 
 These are proposed tasks, not claimed results or newly approved campaigns.
 Choose one and formulate its brief before substantial work.
+
+The completed [endpoint brief](docs/ENDPOINT_CORRELATION_BRIEF_20261112.md)
+also records the user's go-ahead for this saved-data study and reading update.
+It does not authorize a new stochastic production campaign. Use the
+[ranked next work](docs/MODEL_IMPROVEMENTS_RESEARCH_20261112.md) to narrow
+the next brief. In particular, do not directly import crossing-permitting
+published Monte Carlo moves, length-changing moves, effective coefficients
+as bare ones, or assumed protein barriers as measured Caulobacter laws.
 
 **Global sampler route.** Construct an explicit proposal on the fixed-bond,
 closed, noncrossing configuration space that can alter the slow size mode.
@@ -159,6 +191,7 @@ NumPy-1.26/Cython author-source environment separate. Choose a fresh output:
 ```bash
 python -m pip install -r Supercoiling/requirements-sampling.txt
 python -W error::RuntimeWarning Supercoiling/verify_replica_exchange_comparison.py --input Supercoiling/results/exchange_comparison_20261112 --analysis Supercoiling/results/exchange_comparison_analysis_20261112/summary.json --output .cache/exchange_verification_new
+python -W error::RuntimeWarning Supercoiling/verify_endpoint_study.py --study Supercoiling/results/endpoint_correlation_study_20261112 --output .cache/endpoint_verification_new.json
 ```
 
 This runs focused small fixtures, authenticates native archives and exactly

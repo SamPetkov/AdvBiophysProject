@@ -1,0 +1,7 @@
+{
+  "status": "completed_saved_data_analysis",
+  "chains": 32,
+  "saved_polygons": 13200,
+  "inference_ready_groups": 7,
+  "wall_seconds": 2.9360513999999966
+}

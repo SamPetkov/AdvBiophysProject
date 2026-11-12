@@ -2,7 +2,9 @@
 
 Prepared 12 November 2026 after commit
 `1da118cfcb2acbc5daeb129761f21391a61989d9`.
-**Status: confirmed for the bounded saved-data study.** The user replied
+**Status: confirmed and executed.** See the
+[completed result](ENDPOINT_CORRELATION_RESULTS_20261112.md) and
+[focused reading update](MODEL_IMPROVEMENTS_RESEARCH_20261112.md). The user replied
 "Go on try researching more papes on what you can do and improve this further"
 after this brief and its confirmation request. That go-ahead covers this
 study and the focused reading update below; it is not a new production-run
@@ -153,7 +155,8 @@ minutes of compute. Stop and retain partial/error receipts if authentication
 fails, the cap is reached, or analytic/numerical routes disagree beyond
 declared tolerances. Do not extend chains to force a new diagnostic to pass.
 
-The confirmation point is this brief before implementing the full study.
+The confirmation point was this brief before implementing the full study;
+the user's subsequent go-ahead is recorded at the top.
 It is required by the user's supplied AGENTS.md prompt-design checkpoint:
 "Ask the user to confirm or amend that brief before launching a long-running
 simulation, broad research campaign, major code change, external action, or

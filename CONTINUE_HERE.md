@@ -1,5 +1,18 @@
 # Harju project — continue here, not from chat memory
 
+**Latest analysis and reading — 12 November 2026:**
+[ENDPOINT_CORRELATION_RESULTS_20261112.md](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)
+records the confirmed, completed saved-data study: 13,200 polygons, eight
+focused tests, 96 independent loop/quadrature fixtures and 120 exact new
+diagnostic replays. The direction-randomized counterfactual overpredicts
+the coarse baseline half-ring distance by 23.64%; seven groups pass all
+tracked old/new gates, while the fine baseline still fails. This does not
+identify a biological mechanism or invalidate every scalar potential.
+[The new paper review](docs/MODEL_IMPROVEMENTS_RESEARCH_20261112.md) ranks
+conditional directional responses, structural sampling biases and careful
+effective-parameter/domain-boundary models. No new stochastic production
+was launched. The [mathematical handoff](MATH_AGENT_HANDOFF_20261112.md) is updated.
+
 **Latest completed experiment — 12 November 2026:**
 [REPLICA_EXCHANGE_RESULTS_20261112.md](docs/REPLICA_EXCHANGE_RESULTS_20261112.md)
 records the user-approved comparison: 500,000 local proposals per method,

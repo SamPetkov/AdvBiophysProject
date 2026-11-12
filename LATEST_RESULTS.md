@@ -1,5 +1,13 @@
 # Latest chromosome-project work — 12 November 2026
 
+**Latest completed saved-data analysis:**
+[adjacent-domain correlation test](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md).
+Independent direction randomization overpredicts the coarse baseline
+half-ring distance by 23.64%. Seven groups pass every old/new scalar gate;
+fine baseline remains descriptive. Eight focused tests and the independent
+verification pass. [New primary-paper review and ranked improvements](docs/MODEL_IMPROVEMENTS_RESEARCH_20261112.md)
+guide the next model, with explicit reading and transfer limits.
+
 **Latest dated experiment: 12 November.**
 The approved [plain/exchange comparison](docs/REPLICA_EXCHANGE_RESULTS_20261112.md)
 completed at 500,000 local proposals per method, including warmup. Both fail

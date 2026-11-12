@@ -1,0 +1,24 @@
+{
+  "generated_utc": "2026-11-12T15:20:24.784850+00:00",
+  "passed": true,
+  "study_summary_sha256": "d9b57cfc2898576836abcd1701395ecc21272d2c1658e23c51a77dfd5693a8f6",
+  "verifier_sha256": "f9958ec23694a0277f56cb490a93410530ef9939a20119add889755954734f1a",
+  "native_and_derived_chains": 32,
+  "authenticated_derived_rows": 13200,
+  "independent_saved_polygons_checked": 96,
+  "independent_selection": "First, middle and final saved polygon in each of 32 chains.",
+  "independent_max_absolute_error": {
+    "half_chord": 1.942890293094024e-16,
+    "orientation_null": 6.948885911128855e-13,
+    "paired_difference": 6.949371633702128e-13,
+    "adjacent_dot": 3.469446951953614e-18,
+    "quarter_chord": 1.6653345369377348e-16
+  },
+  "exact_diagnostic_replays": 120,
+  "limitations": [
+    "Independent quadrature/explicit-loop replay covers selected polygons, not every polygon.",
+    "Every derived file is authenticated and all new scalar diagnostics are replayed.",
+    "No new production, topology proof, continuum claim or biological inference."
+  ],
+  "wall_seconds": 2.1084432000061497
+}

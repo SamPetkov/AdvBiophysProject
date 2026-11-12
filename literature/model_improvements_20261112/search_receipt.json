@@ -1,0 +1,26 @@
+{
+  "generated_utc": "2026-11-12T15:26:39.920664+00:00",
+  "question": "Methods addressing slow global-size sampling and endpoint/tangent composition, with a separately controlled topology/GapR mechanism.",
+  "selection": "Seven new ledger additions plus two revisited primary papers and one correction; abstract-only sources explicitly labelled.",
+  "representative_queries": [
+    "supercoiled DNA Monte Carlo accelerated sampling plectoneme diffusion reptation Lepage Junier PolyMC",
+    "End-to-end distance vector distribution fixed end orientations Spakowitz Wang",
+    "Twist-bend coupling torsional response Nomidis",
+    "supercoiled DNA umbrella sampling writhe Monte Carlo",
+    "Efficient chain moves 2008 DNA 18412482",
+    "GapR supercoiling 2026 2025 model",
+    "Caulobacter GapR SMC supercoiling mechanism 2025 2026",
+    "SMC supercoiling diffusion barrier experiment",
+    "Statistically optimal analysis Shirts arxiv 2008",
+    "gkag604 correction TORCphysics"
+  ],
+  "source_policy": "Primary research, primary abstracts, author manuscripts/preprints, official publication records. Reviews found in searches were not used as primary evidence.",
+  "access_limits": [
+    "Direct APS full text for the 2005 endpoint paper unavailable; primary PubMed abstract used.",
+    "Starr NSF PDF returned 502 and Europe PMC full-text API returned 500; primary abstract/indexed results used.",
+    "OUP article reader redirects and some PMC challenge pages limited direct access. Indexed primary methods were distinguished from a full-method reading.",
+    "TORCphysics correction recovered through official Europe PMC API: HTTP 200, article DOI checked."
+  ],
+  "no_new_stochastic_production": true,
+  "no_claim_of_exhaustive_or_recent_only_search": true
+}

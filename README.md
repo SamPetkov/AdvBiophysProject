@@ -1,5 +1,14 @@
 # AdvBiophysProject
 
+**Latest 12 November saved-data study:**
+[adjacent-domain correlations](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)
+show that independently randomizing directions overpredicts the coarse
+baseline half-ring distance by 23.64%. Seven groups pass every tracked
+parent/new diagnostic; the fine baseline remains descriptive. The
+[new reading and ranked improvements](docs/MODEL_IMPROVEMENTS_RESEARCH_20261112.md)
+add seven papers, revisit two sources and specify the next modelling checks.
+All 13,200 derived polygon rows and reproduction commands are retained.
+
 **Latest 12 November experiment:** the approved
 [equal-budget exchange comparison](docs/REPLICA_EXCHANGE_RESULTS_20261112.md)
 completed 500,000 local proposals per method in about 171 seconds each.

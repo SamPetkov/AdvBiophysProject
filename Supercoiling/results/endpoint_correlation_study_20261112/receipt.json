@@ -1,0 +1,64 @@
+{
+  "started_utc": "2026-11-12T15:16:18.367970+00:00",
+  "status": "completed",
+  "command": [
+    "Supercoiling/run_endpoint_study.py",
+    "--output",
+    "Supercoiling/results/endpoint_correlation_study_20261112"
+  ],
+  "per_command_wall_cap_seconds": 120,
+  "workers": 1,
+  "scope": "Focused numerical fixtures and authenticated saved-data analysis; no stochastic production.",
+  "commands": [
+    {
+      "name": "tests",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+        "-p",
+        "test_endpoint_correlations.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 2.6500138000119478,
+      "log": "tests.txt",
+      "log_sha256": "87facbc3581621bdeb728a71036e233f5cdb9a70649b0aef42c3e1191e0670f3"
+    },
+    {
+      "name": "analysis",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\analyze_endpoint_correlations.py",
+        "--output",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\endpoint_correlation_study_20261112\\analysis"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 5.868947399983881,
+      "log": "analysis.txt",
+      "log_sha256": "f22ce8b8c3c9d7960cc039a69ef70e545a9f14d1a331489ac2909d0688b5ad97"
+    }
+  ],
+  "wall_seconds": 8.580690800008597,
+  "summary_sha256": "d9b57cfc2898576836abcd1701395ecc21272d2c1658e23c51a77dfd5693a8f6",
+  "source_sha256": {
+    "endpoint_correlations.py": "9f5b4030d4ae1999f0f029c4d7ef384f1b3675589b295327f5384b2847f46de0",
+    "analyze_endpoint_correlations.py": "dfb9afdc02734ad4df1a73697fc244376d5ea938dfebf449f801e8850ec516e9",
+    "run_endpoint_study.py": "19e07967aaccec9a988eb376d1a6c4f1d6d9bd004e4e4c96374b50c6c7727664",
+    "test_endpoint_correlations.py": "5f2f5bbae34755491e7c451aa230f225ea1520f155e7b5ed7b7d7a66d8a5267e",
+    "sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e",
+    "analyze_sampling_campaign.py": "62a653c653962984ff48be1bd4e5f5447a443cb4755f6c34e774973a7c56f19b",
+    "combine_sampling_campaigns.py": "99d680b9830a1dbda3304ed5ddb2c0a629bf56b559a960aeb97f5179ec3d6bb1"
+  },
+  "diagnostic_pass_is_not_required_for_completion": true,
+  "inference_ready_groups": 7
+}

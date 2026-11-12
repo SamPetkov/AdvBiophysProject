@@ -4,6 +4,12 @@ This folder is the GitHub reading collection. Zotero was explicitly dropped
 at the user's request. `references.json` contains DOI-resolved bibliographic
 metadata; full-text downloads remain in the ignored `.cache/papers/`.
 
+**12 November reading update:** the
+[focused methods collection](../model_improvements_20261112/README.md) adds
+seven papers, revisits two earlier sources and checks the TORCphysics
+correction. It accompanies the completed adjacent-domain analysis and a
+ranked plan for the next model improvements; reading/access limits are explicit.
+
 ## Evidence matrix and reading priorities
 
 | Source | System and evidence | Constraint on our model | Boundary of the evidence |
