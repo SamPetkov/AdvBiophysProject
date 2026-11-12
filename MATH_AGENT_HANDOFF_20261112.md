@@ -1,0 +1,185 @@
+# Mathematical handoff: closed DNA domains and chromosome readout
+
+Updated 12 November 2026 after the user-approved exchange comparison.
+Repository: [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
+branch `main`. Read this together with the more extensive
+[10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
+This document supersedes its sampling status, not its scientific definitions.
+
+## Objective and non-negotiable distinctions
+
+The project asks whether a physical GapR/topology/SMC mechanism explains
+the replication-associated deformation in Harju's inferred *Caulobacter*
+chromosome ensembles. The unresolved link is a justified map from molecular
+mechanics and topology to the observed **mean Euclidean endpoint distance**.
+
+For genomic centre `g`, endpoint separation `Delta` and spatial coordinate
+`r(g)`, the target readout is
+
+```text
+d_Delta(g,t) = E_t[ ||r(g+Delta/2)-r(g-Delta/2)|| ]
+e_Delta(g,t) = d_Delta(g,t)/d_Delta(g,0) - 1.
+```
+
+The standard `Delta` is 40 kb, so endpoints lie 20 kb on either side.
+Do not substitute RMS distance, norm of mean positions, a twist variable,
+binding occupancy or the toy ring's L/4 chord. Independently inferred
+time-point ensembles are not measured molecular trajectories.
+
+The user requests reproducibility and GitHub progress. Zotero was explicitly
+cancelled; use the repository literature collection. Before a substantive
+new investigation, write an editable research brief with exact question,
+definitions/units/conditions, proof versus numerical aims, distinct methods,
+validation/failure checks and compute/stop budget. The supplied AGENTS.md
+requires confirmation before a major implementation, long campaign or
+external action. Approval of the completed comparison is not authorization
+to retune and repeat indefinitely. Do not change paid-compute/billing settings.
+
+## Current evidence, including negative results
+
+1. Deposited ensemble postprocessing covers 83,000 conformations in 18
+   conditions. This reproduces deposited-model statistics; it is not a
+   complete rerun of original Hi-C/MaxEnt inference. See
+   [9 November progress](docs/PROGRESS_20261109.md).
+2. The original 3D chromosome source has one recorded CUDA execution;
+   subsequent ten reduced CPU controls produced 120 configurations.
+   Their inheritance comparison changes under a fivefold relaxation-schedule
+   change. There is no robust inherited-SMC biological effect established.
+   See [10 November progress](docs/PROGRESS_20261110.md).
+3. Closed-domain geometry, energy/sign and continuous-sweep controls pass.
+   Thirty-two ring chains cover 48/96 vertices and four material conditions.
+   Seven groups pass the scalar sampling gates; the 96-vertex baseline
+   retains size Rhat failures after 500,000 retained proposals per chain.
+   A preferred-twist mesh difference remains resolved. See
+   [fixed continuation](docs/PROGRESS_20261112.md). There is no continuum limit.
+4. **Latest completed experiment:** four plain chains versus four five-slot
+   exchange ensembles, each method given 500,000 local proposals including
+   warmup. Times were 171.484/170.593 s on four CPU workers. Both fail all
+   five full scalar gates. Exchange's descriptive bulk ESS/second is
+   0.248–0.436 times plain's, depending on observable. Only two production
+   walker round trips occurred. This particular ladder/budget did not solve
+   the slow size mode. See the
+   [full report and transition derivation](docs/REPLICA_EXCHANGE_RESULTS_20261112.md).
+5. All 1000 saved polygons in the new comparison pass the independent
+   all-slot geometry/energy replay. Ten focused exchange tests pass; exact
+   scientific-summary replay and swap/observation joins are retained.
+   These are correctness/reproducibility checks, not equilibrium proofs.
+
+## Current ring model and code
+
+The ring is an equilateral closed polygon, `L=1`, in the noncrossing
+component reached from the unknotted circle; hard nonadjacent clearance
+is `>2r`, with `r/L=.0015`. There is no tube-curvature constraint,
+confinement, fork, enzyme, binding or SMC. Reference measure is product
+bond-direction sphere measure conditioned on closure and fixed bonds.
+
+For baseline `A/L=.1`, `C/L=.2`, fixed actual ribbon linking `N=2` turns,
+natural shift `h=0`, signed writhe `W` and unit tangents `t_i`,
+
+```text
+U(X) = A sum_i (1-t_(i-1) dot t_i)/ell_bar_i
+       + (2*pi^2*C/L)*(N-h-W(X))^2.
+```
+
+Energy is in kBT units; `A,C,L,r,ell` have length units; linking, natural
+shift and writhe are in turns. This is a homogeneous equilibrated-twist
+reduction, with tangent-difference bending. Actual linking never changes
+when the natural reference changes. Monte Carlo proposals have no
+biological duration. The finite-segment bending calibration utility has
+not been applied to these frozen campaigns.
+
+`Supercoiling/closed_domain.py` is the independent NumPy reference;
+`fast_closed_domain.py` is the frozen compiled local kernel.
+`replica_exchange.py` implements the new extended ensemble;
+`run_replica_exchange_comparison.py` supplies fixed budgets, seeds and
+checkpoints. `analyze_replica_exchange.py` authenticates source/data,
+replays saved slot polygons and diagnoses only four target histories.
+`verify_replica_exchange_comparison.py` is the one-command replay below.
+
+The exchange ladder has `h=[0,.5,1,1.5,2]`, all at actual `N=2`.
+Only `h=0` is the baseline marginal. The transition argument establishes
+product-target invariance in exact arithmetic conditional on the declared
+measure/local kernels. It establishes neither irreducibility nor a mixing
+time. All auxiliary slots start from the corresponding parent endpoint;
+auxiliary slots and visiting walker identities are not independent chains.
+
+Source snapshots and SHA256 receipts identify the code actually executed.
+The driver receipt's `base_commit=e28bbdb` is the parent-study lineage;
+sampler implementation and numeric archive fix followed at `f556006` and
+`e2018c9`. Inspect the actual repository head before editing.
+
+## Bounded mathematical questions for another agent
+
+These are proposed tasks, not claimed results or newly approved campaigns.
+Choose one and formulate its brief before substantial work.
+
+**Global sampler route.** Construct an explicit proposal on the fixed-bond,
+closed, noncrossing configuration space that can alter the slow size mode.
+Deliver its proposal density/Jacobian or an invariant-measure argument,
+reverse-move/sweep criterion and limiting-case tests. Then predeclare an
+equal-work comparison with the current kernel. A new move that merely
+passes endpoint sterics is insufficient. Prove stationarity of the actual
+schedule; keep irreducibility and mixing-rate claims as separate obligations.
+The negative exchange result does not prove all global methods fail.
+
+**Conditional observation-law route.** For a declared segment model, define
+the joint endpoint/tangent distribution conditioned on linking/material
+state and derive its effective potential or moments. State the boundary
+conditions, coarse-graining scale and any neglected twist fluctuation
+determinant. Compute `E||R||` from that distribution. The missing obligation
+is a controlled link to the chromosome model, rather than a freely fitted
+amplification coefficient. Test reflection/sign limits, natural-twist versus
+stiffness degeneracy, and whether the available observations identify the
+parameters. A no-identifiability result is a useful possible outcome.
+
+**Discretisation route.** Analyze the existing bending calibration at fixed
+physical persistence length, then separate material remapping from
+topology/finite-mesh errors in the constrained rod. Matching an unconstrained
+tangent correlation is not proof of closed-ring continuum convergence.
+Keep each measure/Hamiltonian/version explicit; no retrospective relabelling
+of frozen samples as calibrated physical DNA.
+
+**Moving-domain route.** Formulate compatible linking/twist/writhe or torque
+balance at replication and SMC boundaries, including the exact leak or
+enzyme law and units. Specify what is conserved and what is transported.
+An assumed load proportional to protein occupancy is not a derived
+topological conservation law. Identify needed boundary data before a full
+coupled chromosome simulation.
+
+For any route preserve materially different plausible approaches long enough
+to challenge signs, dimensions, limiting cases and hidden circularity. State
+the exact missing lemma if a proof stops. Passing numerical diagnostics or
+matching a profile never proves a mechanism.
+
+## Reproduce without new production
+
+Use Python 3.12 and the pinned sampling dependencies; keep the original
+NumPy-1.26/Cython author-source environment separate. Choose a fresh output:
+
+```bash
+python -m pip install -r Supercoiling/requirements-sampling.txt
+python -W error::RuntimeWarning Supercoiling/verify_replica_exchange_comparison.py --input Supercoiling/results/exchange_comparison_20261112 --analysis Supercoiling/results/exchange_comparison_analysis_20261112/summary.json --output .cache/exchange_verification_new
+```
+
+This runs focused small fixtures, authenticates native archives and exactly
+replays scientific summary values; it launches no production campaign.
+Exact summary replay was verified in the recorded Windows environment.
+Different platforms may change roundoff in audit-error statistics; do not
+rewrite archived evidence to conceal such a mismatch. The standalone
+`analyze_replica_exchange.py` command can produce a fresh tolerance-based
+geometry/diagnostic audit for comparison.
+The earlier source-inventory compatibility fix and 25-test inheritance
+replay are documented in the fixed-continuation report. Historical raw
+results and failed pilot evidence must remain unchanged.
+
+Local repository on the current Windows machine:
+
+```text
+C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject
+```
+
+Primary literature and reading status are under
+[literature/supercoiling_20261109](literature/supercoiling_20261109/README.md).
+The prior handoff provides the detailed Harju/GapR evidence map and missing
+calibration inputs. Table S1, a validated multiscale readout and production
+mechanistic chromosome ensembles remain unresolved.

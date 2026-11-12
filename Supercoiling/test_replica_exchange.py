@@ -61,6 +61,37 @@ class ExchangeMeasure(unittest.TestCase):
 
 
 class ExchangeRecording(unittest.TestCase):
+    def test_event_audit_rejects_altered_decision_and_postswap_labels(self):
+        from run_replica_exchange_comparison import event_arrays,empty_result
+        from analyze_replica_exchange import audit_events
+        p=circle(16);warm=empty_result(np.array([p,p]),np.arange(2))
+        prod=stage([p,p],[2,2],[np.random.default_rng(31),np.random.default_rng(42)],
+                   np.random.default_rng(1),np.arange(2),100,exchange=True)
+        arrays=dict(slot_deltas=np.array([2,2]),warmup_steps=warm['steps'],steps=prod['steps'],
+                    warmup_walker_draws=warm['walker_draws'],walker_draws=prod['walker_draws'].copy(),
+                    warmup_final_walkers=warm['walkers'],final_walkers=prod['walkers'],**event_arrays(warm,prod))
+        self.assertEqual(audit_events(arrays)['accepted'],1)
+        arrays['swap_accepted'][0]=0
+        with self.assertRaisesRegex(ValueError,'decision differs'):audit_events(arrays)
+        arrays['swap_accepted'][0]=1;arrays['walker_draws'][-1]=[0,1]
+        with self.assertRaisesRegex(ValueError,'walker record differs'):audit_events(arrays)
+
+    def test_independent_auxiliary_frame_audit_rejects_forged_observable(self):
+        from run_replica_exchange_comparison import empty_result
+        from analyze_replica_exchange import audit_case
+        p=circle(16);warm=empty_result(p[None],np.array([0]))
+        prod=stage([p],[2],[np.random.default_rng(33)],np.random.default_rng(1),np.array([0]),1000)
+        arrays=dict(slot_deltas=np.array([2.]),draws=prod['draws'][0].copy(),warmup=warm['draws'][0].copy(),
+                    frames=prod['frames'][:,0].copy(),steps=prod['steps'],warmup_steps=warm['steps'],
+                    frame_steps=prod['frame_steps'],warmup_frame_steps=warm['frame_steps'],circle=p,
+                    dispersed=p,postwarm=p,final=prod['states'][0].copy(),
+                    slot_initial=p[None],slot_postwarm=p[None],slot_final=prod['states'].copy(),
+                    slot_draws=prod['draws'].copy(),slot_warmup=warm['draws'],
+                    slot_frames=prod['frames'],slot_warmup_frames=warm['frames'])
+        self.assertTrue(audit_case(arrays,{},1)['passed'])
+        arrays['draws'][-1,4]+=.01;arrays['slot_draws'][0,-1,4]+=.01
+        with self.assertRaisesRegex(ValueError,'frame replay failed'):audit_case(arrays,{},1)
+
     def test_swap_archive_uses_finite_numeric_flags_for_strict_verifier(self):
         from run_replica_exchange_comparison import event_arrays
         p=circle(16)

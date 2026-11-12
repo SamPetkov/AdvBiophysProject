@@ -1,10 +1,14 @@
 # Latest chromosome-project work — 12 November 2026
 
 **Latest dated experiment: 12 November.**
-[Current report](docs/PROGRESS_20261112.md) supersedes the execution status
-below: the four fine-baseline chains now have 500,000 proposals each, with
-remaining size Rhat failures. The seven other material/mesh groups and
-the ten 3D controls are retained. Verification and failed gates remain explicit.
+The approved [plain/exchange comparison](docs/REPLICA_EXCHANGE_RESULTS_20261112.md)
+completed at 500,000 local proposals per method, including warmup. Both fail
+the sampling gates; the exchange candidate has lower descriptive ESS/second.
+All 1000 saved slot polygons and exact summary replay pass. The
+[updated handoff](MATH_AGENT_HANDOFF_20261112.md) carries the current context.
+The separate [fixed continuation](docs/PROGRESS_20261112.md) has four
+fine-baseline chains at 500,000 retained proposals each with remaining size
+Rhat failures. The seven other groups and ten 3D controls are retained.
 
 [Current progress](docs/PROGRESS_20261109.md) ·
 [Numerical figure gallery](Reproduction/GALLERY.md) ·

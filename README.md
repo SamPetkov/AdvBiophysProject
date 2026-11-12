@@ -1,11 +1,15 @@
 # AdvBiophysProject
 
-**12 November experiment:** [fixed fine-baseline continuation](docs/PROGRESS_20261112.md).
-Four chains reached 500,000 production proposals each; size ESS improved but
-size Rhat still fails. All saved configurations and prior histories validate.
-Historical replay remains reproducible after an authenticated source-manifest
-addition. A new exchange-sampler comparison is a reviewable proposal, not
-an executed result.
+**Latest 12 November experiment:** the approved
+[equal-budget exchange comparison](docs/REPLICA_EXCHANGE_RESULTS_20261112.md)
+completed 500,000 local proposals per method in about 171 seconds each.
+Both methods fail the sampling gates; this five-slot ladder gave lower
+descriptive ESS/second than plain sampling. All 1000 saved slot polygons
+validate. The [updated mathematical handoff](MATH_AGENT_HANDOFF_20261112.md)
+records the model, negative result, replay command and open proof obligations.
+The earlier [fixed fine-baseline continuation](docs/PROGRESS_20261112.md)
+remains separate: four chains reached 500,000 retained proposals each, with
+remaining size Rhat failures and authenticated historical replay.
 
 **10 November simulation checkpoint:** [new simulations and assessment](docs/PROGRESS_20261110.md),
 [literature-supported model improvements](docs/MODEL_IMPROVEMENTS_RESEARCH_20261110.md),

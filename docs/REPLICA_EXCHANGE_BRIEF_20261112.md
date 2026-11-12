@@ -1,6 +1,8 @@
-# Proposed next experiment: an equal-budget exchange-sampler comparison
+# Confirmed experiment: an equal-budget exchange-sampler comparison
 
 12 November 2026. **Confirmed by the user:** "Approve the bounded comparison".
+**Executed:** see the [completed results](REPLICA_EXCHANGE_RESULTS_20261112.md).
+Both fixed budgets completed; neither sampler passed the predeclared gates.
 This changes the
 sampling algorithm, so the user's supplied AGENTS.md research checkpoint
 applies before major implementation or production. The completed

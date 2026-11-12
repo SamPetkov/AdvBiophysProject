@@ -1,0 +1,482 @@
+{
+  "started_utc": "2026-11-12T09:38:29.874972+00:00",
+  "method": "plain",
+  "pilot": false,
+  "scope": "Four independent baseline chains/ensembles; auxiliary slots are not independent chains; no biological clock/GapR calibration",
+  "base_commit": "e28bbdbcb7ef6e204c018a6476e7cb3ba8fd1e02",
+  "command": [
+    "Supercoiling/run_replica_exchange_comparison.py",
+    "--parent",
+    "Supercoiling/results/sampling_extension_n96_baseline_20261112",
+    "--output",
+    "Supercoiling/results/exchange_comparison_20261112",
+    "--cost-gate",
+    "Supercoiling/results/exchange_speed_pilot_numeric_20261112/comparison_receipt.json"
+  ],
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": {
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "replica_exchange.py": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+    "run_replica_exchange_comparison.py": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade"
+  },
+  "parameters": {
+    "chains": 4,
+    "prepare": 0,
+    "warmup": 25000,
+    "production": 100000,
+    "stride": 50,
+    "chunk": 1000,
+    "radius": 0.0015,
+    "angle_scale": 1.0,
+    "max_depth": 6,
+    "workers": 4,
+    "max_seconds": 600,
+    "exchange_interval": 100
+  },
+  "vertices": [
+    96
+  ],
+  "conditions": [
+    "baseline"
+  ],
+  "natural_shifts": [
+    0.0
+  ],
+  "slots": 1,
+  "runs": [
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 3,
+      "method": "plain",
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": null,
+      "initial_seed": 2026120603,
+      "production_seed": 202611120003,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 0,
+      "warmup_completed": 25000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "production_counters": [
+        73145,
+        4126
+      ],
+      "prepare_counters": [
+        0,
+        0
+      ],
+      "warmup_counters": [
+        18566,
+        964
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "completed": true,
+      "invariant_pass": true,
+      "geometry": {
+        "max_bond_error": 2.2549150047179722e-13,
+        "final_clearance": 0.010416666666441162,
+        "final_reference_writhe": 1.5195230430322275,
+        "final_reference_energy": 106.60727244070382,
+        "reference_writhe_error": 4.440892098500626e-16,
+        "reference_energy_error": 2.8421709430404007e-13
+      },
+      "slot_geometry": [
+        {
+          "max_bond_error": 2.2549150047179722e-13,
+          "final_clearance": 0.010416666666441162
+        }
+      ],
+      "npz_sha256": "0ee6a8b10c27e06ce3fa0d09534574ca3abed3620e50de2610f50b77ea819bb2",
+      "slots": 1,
+      "natural_shifts": [
+        0.0
+      ],
+      "phase": "completed",
+      "all_slot_warmup_counters": [
+        [
+          18566,
+          964
+        ]
+      ],
+      "all_slot_production_counters": [
+        [
+          73145,
+          4126
+        ]
+      ],
+      "total_local_proposals": 125000,
+      "sampling_compute_seconds": 155.4197623999935,
+      "jit_seconds": 0.5492508000024827,
+      "wall_seconds": 164.95300000000861,
+      "parent_npz_sha256": "25f619353f178735cb5f64c726447d4dea5f6522394472a42086b2192ccb9974",
+      "parent_chain_receipt_sha256": "fd746628fbbe504970926c93f990754b8d89bb56b9d20078217c02e866bf2cfb",
+      "rng_states": {
+        "proposals": [
+          {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 139214742742263736854113660227664300845,
+              "inc": 312779535778977725328233664005821160499
+            },
+            "has_uint32": 0,
+            "uinteger": 3448564565
+          }
+        ],
+        "swaps": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 327592164857180199652924665453370648927,
+            "inc": 259126973329455937540142074027221493671
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "recording": "Fixed local proposal grid after all due swaps; slot 0 only is the baseline target"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 0,
+      "method": "plain",
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": null,
+      "initial_seed": 2026120600,
+      "production_seed": 202611120000,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 0,
+      "warmup_completed": 25000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "production_counters": [
+        73627,
+        3945
+      ],
+      "prepare_counters": [
+        0,
+        0
+      ],
+      "warmup_counters": [
+        18291,
+        969
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "completed": true,
+      "invariant_pass": true,
+      "geometry": {
+        "max_bond_error": 1.2966711038231438e-13,
+        "final_clearance": 0.005084338242241008,
+        "final_reference_writhe": 1.5194315724274192,
+        "final_reference_energy": 104.45535561078907,
+        "reference_writhe_error": 8.881784197001252e-16,
+        "reference_energy_error": 1.7053025658242404e-13
+      },
+      "slot_geometry": [
+        {
+          "max_bond_error": 1.2966711038231438e-13,
+          "final_clearance": 0.005084338242241008
+        }
+      ],
+      "npz_sha256": "03c40528346f6d45a443b0bd5a4ee53e4f0ec75a06c7686732565fcd0913e872",
+      "slots": 1,
+      "natural_shifts": [
+        0.0
+      ],
+      "phase": "completed",
+      "all_slot_warmup_counters": [
+        [
+          18291,
+          969
+        ]
+      ],
+      "all_slot_production_counters": [
+        [
+          73627,
+          3945
+        ]
+      ],
+      "total_local_proposals": 125000,
+      "sampling_compute_seconds": 156.6057485001802,
+      "jit_seconds": 0.551027299996349,
+      "wall_seconds": 165.98500000000058,
+      "parent_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+      "parent_chain_receipt_sha256": "c9ecbbd185ea16f0c26d0dedb4e11f9e50bd8c009f3e367069c5d37f23ddfffc",
+      "rng_states": {
+        "proposals": [
+          {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 259219976694895872398989806854428447605,
+              "inc": 188057941634587732448767696002971877231
+            },
+            "has_uint32": 0,
+            "uinteger": 3611536584
+          }
+        ],
+        "swaps": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 159910975269949582098456563914128072327,
+            "inc": 46933839111902837993572866847386610763
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "recording": "Fixed local proposal grid after all due swaps; slot 0 only is the baseline target"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 2,
+      "method": "plain",
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": null,
+      "initial_seed": 2026120602,
+      "production_seed": 202611120002,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 0,
+      "warmup_completed": 25000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "production_counters": [
+        74232,
+        3603
+      ],
+      "prepare_counters": [
+        0,
+        0
+      ],
+      "warmup_counters": [
+        18345,
+        1171
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "completed": true,
+      "invariant_pass": true,
+      "geometry": {
+        "max_bond_error": 1.1232854923992619e-13,
+        "final_clearance": 0.010416666666554325,
+        "final_reference_writhe": 1.7364414459816928,
+        "final_reference_energy": 114.80084729744627,
+        "reference_writhe_error": 2.6645352591003757e-15,
+        "reference_energy_error": 1.1368683772161603e-13
+      },
+      "slot_geometry": [
+        {
+          "max_bond_error": 1.1232854923992619e-13,
+          "final_clearance": 0.010416666666554325
+        }
+      ],
+      "npz_sha256": "69669736cd04f3da071709abeac573296746412fa9e5a274f7916d0d31bfbb95",
+      "slots": 1,
+      "natural_shifts": [
+        0.0
+      ],
+      "phase": "completed",
+      "all_slot_warmup_counters": [
+        [
+          18345,
+          1171
+        ]
+      ],
+      "all_slot_production_counters": [
+        [
+          74232,
+          3603
+        ]
+      ],
+      "total_local_proposals": 125000,
+      "sampling_compute_seconds": 157.05965179954364,
+      "jit_seconds": 0.5518727999879047,
+      "wall_seconds": 166.5,
+      "parent_npz_sha256": "80e3f3c987549b140f6f66fbfe1c5246cf5f21bc58be95270b175c8457a6423a",
+      "parent_chain_receipt_sha256": "d82e5a5c76da7aa10180e21cfcab66b51e0a2aee05b246becc2cfa87313922e0",
+      "rng_states": {
+        "proposals": [
+          {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 247606975312712136115663282677255805710,
+              "inc": 27942705642021839590302694956508498477
+            },
+            "has_uint32": 0,
+            "uinteger": 1186036810
+          }
+        ],
+        "swaps": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 115356042769128935261821408732932599879,
+            "inc": 134714440644424649308775485307171835109
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "recording": "Fixed local proposal grid after all due swaps; slot 0 only is the baseline target"
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 1,
+      "method": "plain",
+      "material": {
+        "A": 0.1,
+        "C": 0.2,
+        "actual_link": 2,
+        "natural_shift": 0.0
+      },
+      "initial_preparation_load": null,
+      "initial_seed": 2026120601,
+      "production_seed": 202611120001,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "prepare_completed": 0,
+      "warmup_completed": 25000,
+      "production_completed": 100000,
+      "retained_draws": 2000,
+      "production_counters": [
+        73824,
+        3431
+      ],
+      "prepare_counters": [
+        0,
+        0
+      ],
+      "warmup_counters": [
+        18365,
+        930
+      ],
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "completed": true,
+      "invariant_pass": true,
+      "geometry": {
+        "max_bond_error": 1.7131435159356556e-13,
+        "final_clearance": 0.010416666666495274,
+        "final_reference_writhe": 1.7408883881275825,
+        "final_reference_energy": 119.57231202932242,
+        "reference_writhe_error": 1.1102230246251565e-15,
+        "reference_energy_error": 2.842170943040401e-14
+      },
+      "slot_geometry": [
+        {
+          "max_bond_error": 1.7131435159356556e-13,
+          "final_clearance": 0.010416666666495274
+        }
+      ],
+      "npz_sha256": "f2a40319088a0584366da380bc2eda64d94a188c8111f92e87499aba4c4ea7cf",
+      "slots": 1,
+      "natural_shifts": [
+        0.0
+      ],
+      "phase": "completed",
+      "all_slot_warmup_counters": [
+        [
+          18365,
+          930
+        ]
+      ],
+      "all_slot_production_counters": [
+        [
+          73824,
+          3431
+        ]
+      ],
+      "total_local_proposals": 125000,
+      "sampling_compute_seconds": 157.28310110031452,
+      "jit_seconds": 0.5470316999999341,
+      "wall_seconds": 167.01499999999942,
+      "parent_npz_sha256": "840356436fd63c35bbcb0fa9fcb5bf25dc5d8edc4aee514f26b9b2c9f97d4d66",
+      "parent_chain_receipt_sha256": "7ade529b324ebcd4eba6c587b37a33028b1719da2762a860dd850f11ac50a629",
+      "rng_states": {
+        "proposals": [
+          {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 40720104751723862975955544092824962701,
+              "inc": 273982179735717604583245080132273822117
+            },
+            "has_uint32": 0,
+            "uinteger": 1912199743
+          }
+        ],
+        "swaps": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 26000741873523737614916648536562146287,
+            "inc": 51839657024274948156306531491254866907
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "recording": "Fixed local proposal grid after all due swaps; slot 0 only is the baseline target"
+    }
+  ],
+  "initialization": {
+    "parent_directory_from_output": "../../sampling_extension_n96_baseline_20261112",
+    "parent_receipt_sha256": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055",
+    "meaning": "All slots clone the corresponding authenticated parent endpoint; methods start paired, their proposal/swap RNG streams differ"
+  },
+  "requested_local_proposals": 500000,
+  "wall_seconds": 171.48399999999674,
+  "all_completed": true,
+  "all_invariants_passed": true
+}

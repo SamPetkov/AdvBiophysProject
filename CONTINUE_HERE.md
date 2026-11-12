@@ -1,14 +1,25 @@
 # Harju project — continue here, not from chat memory
 
-**Latest experiment — 12 November 2026:**
+**Latest completed experiment — 12 November 2026:**
+[REPLICA_EXCHANGE_RESULTS_20261112.md](docs/REPLICA_EXCHANGE_RESULTS_20261112.md)
+records the user-approved comparison: 500,000 local proposals per method,
+including warmup, on four CPU workers; 171.484 s plain and 170.593 s
+exchange. Both fail all five full scalar gates. The exchange ladder gives
+lower descriptive ESS/second and only two production walker round trips.
+All 1000 saved slot polygons and the exact scientific-summary replay pass.
+Use the [current mathematical handoff](MATH_AGENT_HANDOFF_20261112.md).
+The approved comparison is complete; no retuned or larger run was launched.
+
+**Earlier same-day experiment — 12 November 2026:**
 [PROGRESS_20261112.md](docs/PROGRESS_20261112.md) records a fixed 100,000-
 proposal extension of each fine-baseline chain (500,000 total each).
 All four completed in 129.81 s; every saved frame and original prefix
 validates. Size ESS now passes 400, but Rhat remains above 1.01. The fine
 baseline's equilibrium remains unestablished. A separately versioned replay fix
 allows the new authenticated force file while preserving every historical
-source identity and scientific result. A new sampler comparison is only a
-[draft brief awaiting confirmation](docs/REPLICA_EXCHANGE_BRIEF_20261112.md).
+source identity and scientific result. The subsequent
+[confirmed sampler brief](docs/REPLICA_EXCHANGE_BRIEF_20261112.md) has now
+been executed, with the negative result reported above.
 The current machine is a full Windows Git checkout; the partial-workspace
 note below describes the separate 10 November execution environment.
 

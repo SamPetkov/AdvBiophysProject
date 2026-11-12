@@ -1,0 +1,575 @@
+{
+  "generated_utc": "2026-11-12T09:41:13.823624+00:00",
+  "status": "passed_geometry_and_exchange_audit",
+  "audit_only": true,
+  "input": "Supercoiling\\results\\exchange_speed_pilot_numeric_20261112",
+  "source_sha256": {
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "replica_exchange.py": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+    "run_replica_exchange_comparison.py": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade"
+  },
+  "analysis_source_sha256": {
+    "analyze_replica_exchange.py": "59cdb71a69b8e3999238fa807e815cc52a595933e04984fd3b605cf9af7302f0",
+    "sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e"
+  },
+  "verified_files": [
+    {
+      "method": "plain",
+      "path": "receipt.json",
+      "sha256": "b4e6c386dae07ada2a3c79e9b4aa71152890f0501d0ca814c3b191afcb7573f5",
+      "bytes": 13679
+    },
+    {
+      "method": "plain",
+      "path": "source/fast_closed_domain.py",
+      "sha256": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+      "bytes": 13335
+    },
+    {
+      "method": "plain",
+      "path": "source/closed_domain.py",
+      "sha256": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+      "bytes": 9116
+    },
+    {
+      "method": "plain",
+      "path": "source/run_sampling_campaign.py",
+      "sha256": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+      "bytes": 11398
+    },
+    {
+      "method": "plain",
+      "path": "source/replica_exchange.py",
+      "sha256": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+      "bytes": 6631
+    },
+    {
+      "method": "plain",
+      "path": "source/run_replica_exchange_comparison.py",
+      "sha256": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade",
+      "bytes": 14201
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain1/receipt.json",
+      "sha256": "94791bf7e5a5ce44ac85ee68f06634fb0c0fdfe63188be30a6d83103cc5f246d",
+      "bytes": 2470
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain1/chain.npz",
+      "sha256": "037825a47921ab504ff5e41eb38e98779bc03e8666cb549470aeeb8a6c27dd79",
+      "bytes": 26686
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain2/receipt.json",
+      "sha256": "665f1bc18879ff26d1b7f61b4d2baef52c5dd1fa815693e2c6ebf977d078d9ea",
+      "bytes": 2466
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain2/chain.npz",
+      "sha256": "5c5c3ee328f68cd4702cb180dedf632f72a45a3c978b6dae76e7028222ded7da",
+      "bytes": 26735
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain3/receipt.json",
+      "sha256": "64bcb0cf5bd787266a19dd539267e49d06ac11a89a323d067618d78c82da87fe",
+      "bytes": 2472
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain3/chain.npz",
+      "sha256": "9231ab210b7ebd689014af4d331aeaaf9f1fc24948918f6249416ce049ac5bdb",
+      "bytes": 26353
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain0/receipt.json",
+      "sha256": "18e331ecd224edb8b078ce132690bc4f9b44bf00cec6dd13d720862307a253c5",
+      "bytes": 2466
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain0/chain.npz",
+      "sha256": "91df9e1ed93e6b161d4c0e8d6943e41d4c28f226be390b0573f07e9e5b57186c",
+      "bytes": 26677
+    },
+    {
+      "method": "exchange",
+      "path": "receipt.json",
+      "sha256": "5ed2d7d8c73b9dc6a28677478d1e3a76a92d4019a0cd9514bc8d9ccd093cd1b0",
+      "bytes": 22074
+    },
+    {
+      "method": "exchange",
+      "path": "source/fast_closed_domain.py",
+      "sha256": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+      "bytes": 13335
+    },
+    {
+      "method": "exchange",
+      "path": "source/closed_domain.py",
+      "sha256": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+      "bytes": 9116
+    },
+    {
+      "method": "exchange",
+      "path": "source/run_sampling_campaign.py",
+      "sha256": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+      "bytes": 11398
+    },
+    {
+      "method": "exchange",
+      "path": "source/replica_exchange.py",
+      "sha256": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+      "bytes": 6631
+    },
+    {
+      "method": "exchange",
+      "path": "source/run_replica_exchange_comparison.py",
+      "sha256": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade",
+      "bytes": 14201
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain2/receipt.json",
+      "sha256": "b9585120746de09ad65daeb88af3b9ccd0a611b5efa75788ed0ba01ee81562bf",
+      "bytes": 4204
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain2/chain.npz",
+      "sha256": "436a7355ddea2d73f524fbafee93b976d23d7cfa47be02b150b50840751bcf18",
+      "bytes": 49343
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain3/receipt.json",
+      "sha256": "5ac175eefd1257ca0db458a28983775ec2218a63aad7512fc3d919c2c32b469a",
+      "bytes": 4208
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain3/chain.npz",
+      "sha256": "919353c3caa982ec3c42c5a1dba515eaf0fc64369b2ce78d528caf6fd4f78786",
+      "bytes": 48651
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain0/receipt.json",
+      "sha256": "12f060612e0606987ac6ca1622fe74ff70e5c863a118071f3150d3cdc06b26b9",
+      "bytes": 4198
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain0/chain.npz",
+      "sha256": "d0e142a7373d8939e86a6d3d5357288fe6d9b28c0e00b5b698a1df72160c83c6",
+      "bytes": 49229
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain1/receipt.json",
+      "sha256": "a5823917208fc13296efaa21fb59ba8db05c9cc9a3ce73a26ae69af6b1bfe914",
+      "bytes": 4209
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain1/chain.npz",
+      "sha256": "2a5438c24b058648273f67aa1e08fabae549385a968d592d8bbdc76115385bb0",
+      "bytes": 49396
+    }
+  ],
+  "cases": [
+    {
+      "method": "plain",
+      "chain": 0,
+      "events": {
+        "attempts": 0,
+        "accepted": 0,
+        "production_attempts": 0,
+        "production_accepted": 0,
+        "production_edges": {},
+        "walker_roundtrips": [],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 1,
+        "slot_scalar_rows": 20,
+        "max_observable_errors": {
+          "writhe": 1.7763568394002505e-15,
+          "energy_kbt": 2.842170943040401e-14,
+          "bending_energy_kbt": 2.842170943040401e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 2.7755575615628914e-17
+        },
+        "max_bond_drift": 1.138828614744014e-13,
+        "minimum_saved_clearance": 0.010416666666552839,
+        "passed": true
+      }
+    },
+    {
+      "method": "plain",
+      "chain": 1,
+      "events": {
+        "attempts": 0,
+        "accepted": 0,
+        "production_attempts": 0,
+        "production_accepted": 0,
+        "production_edges": {},
+        "walker_roundtrips": [],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 1,
+        "slot_scalar_rows": 20,
+        "max_observable_errors": {
+          "writhe": 1.9984014443252818e-15,
+          "energy_kbt": 1.4210854715202004e-14,
+          "bending_energy_kbt": 0.0,
+          "rg": 1.3877787807814457e-17,
+          "mean_chord_quarter": 5.551115123125783e-17
+        },
+        "max_bond_drift": 1.8546622571058435e-13,
+        "minimum_saved_clearance": 0.010416666666499758,
+        "passed": true
+      }
+    },
+    {
+      "method": "plain",
+      "chain": 2,
+      "events": {
+        "attempts": 0,
+        "accepted": 0,
+        "production_attempts": 0,
+        "production_accepted": 0,
+        "production_edges": {},
+        "walker_roundtrips": [],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 1,
+        "slot_scalar_rows": 20,
+        "max_observable_errors": {
+          "writhe": 2.220446049250313e-16,
+          "energy_kbt": 1.4210854715202004e-14,
+          "bending_energy_kbt": 1.4210854715202004e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 5.551115123125783e-17
+        },
+        "max_bond_drift": 9.12204339842404e-14,
+        "minimum_saved_clearance": 0.010416666666575434,
+        "passed": true
+      }
+    },
+    {
+      "method": "plain",
+      "chain": 3,
+      "events": {
+        "attempts": 0,
+        "accepted": 0,
+        "production_attempts": 0,
+        "production_accepted": 0,
+        "production_edges": {},
+        "walker_roundtrips": [],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 1,
+        "slot_scalar_rows": 20,
+        "max_observable_errors": {
+          "writhe": 4.218847493575595e-15,
+          "energy_kbt": 1.4210854715202004e-14,
+          "bending_energy_kbt": 2.842170943040401e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 2.7755575615628914e-17
+        },
+        "max_bond_drift": 1.8637695553547218e-13,
+        "minimum_saved_clearance": 0.004013438216190815,
+        "passed": true
+      }
+    },
+    {
+      "method": "exchange",
+      "chain": 0,
+      "events": {
+        "attempts": 20,
+        "accepted": 5,
+        "production_attempts": 20,
+        "production_accepted": 5,
+        "production_edges": {
+          "1-2": {
+            "attempts": 4,
+            "accepted": 2
+          },
+          "3-4": {
+            "attempts": 4,
+            "accepted": 0
+          },
+          "0-1": {
+            "attempts": 6,
+            "accepted": 3
+          },
+          "2-3": {
+            "attempts": 6,
+            "accepted": 0
+          }
+        },
+        "walker_roundtrips": [
+          {
+            "walker": 0,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 1,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 2,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 3,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 4,
+            "production_target_aux_target_roundtrips": 0
+          }
+        ],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 5,
+        "slot_scalar_rows": 100,
+        "max_observable_errors": {
+          "writhe": 7.549516567451064e-15,
+          "energy_kbt": 9.947598300641403e-14,
+          "bending_energy_kbt": 9.947598300641403e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 0.0
+        },
+        "max_bond_drift": 1.1931254595420882e-13,
+        "minimum_saved_clearance": 0.00390986279961249,
+        "passed": true
+      }
+    },
+    {
+      "method": "exchange",
+      "chain": 1,
+      "events": {
+        "attempts": 20,
+        "accepted": 7,
+        "production_attempts": 20,
+        "production_accepted": 7,
+        "production_edges": {
+          "1-2": {
+            "attempts": 7,
+            "accepted": 1
+          },
+          "3-4": {
+            "attempts": 7,
+            "accepted": 3
+          },
+          "0-1": {
+            "attempts": 3,
+            "accepted": 2
+          },
+          "2-3": {
+            "attempts": 3,
+            "accepted": 1
+          }
+        },
+        "walker_roundtrips": [
+          {
+            "walker": 0,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 1,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 2,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 3,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 4,
+            "production_target_aux_target_roundtrips": 0
+          }
+        ],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 5,
+        "slot_scalar_rows": 100,
+        "max_observable_errors": {
+          "writhe": 3.3306690738754696e-15,
+          "energy_kbt": 2.842170943040401e-14,
+          "bending_energy_kbt": 2.842170943040401e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 0.0
+        },
+        "max_bond_drift": 1.8573510784936076e-13,
+        "minimum_saved_clearance": 0.0057963950445180925,
+        "passed": true
+      }
+    },
+    {
+      "method": "exchange",
+      "chain": 2,
+      "events": {
+        "attempts": 20,
+        "accepted": 15,
+        "production_attempts": 20,
+        "production_accepted": 15,
+        "production_edges": {
+          "1-2": {
+            "attempts": 8,
+            "accepted": 5
+          },
+          "3-4": {
+            "attempts": 8,
+            "accepted": 6
+          },
+          "0-1": {
+            "attempts": 2,
+            "accepted": 2
+          },
+          "2-3": {
+            "attempts": 2,
+            "accepted": 2
+          }
+        },
+        "walker_roundtrips": [
+          {
+            "walker": 0,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 1,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 2,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 3,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 4,
+            "production_target_aux_target_roundtrips": 0
+          }
+        ],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 5,
+        "slot_scalar_rows": 100,
+        "max_observable_errors": {
+          "writhe": 2.4424906541753444e-15,
+          "energy_kbt": 5.684341886080802e-14,
+          "bending_energy_kbt": 4.263256414560601e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 0.0
+        },
+        "max_bond_drift": 9.152401059253634e-14,
+        "minimum_saved_clearance": 0.005657038338263028,
+        "passed": true
+      }
+    },
+    {
+      "method": "exchange",
+      "chain": 3,
+      "events": {
+        "attempts": 20,
+        "accepted": 12,
+        "production_attempts": 20,
+        "production_accepted": 12,
+        "production_edges": {
+          "1-2": {
+            "attempts": 6,
+            "accepted": 5
+          },
+          "3-4": {
+            "attempts": 6,
+            "accepted": 4
+          },
+          "0-1": {
+            "attempts": 4,
+            "accepted": 3
+          },
+          "2-3": {
+            "attempts": 4,
+            "accepted": 0
+          }
+        },
+        "walker_roundtrips": [
+          {
+            "walker": 0,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 1,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 2,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 3,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 4,
+            "production_target_aux_target_roundtrips": 0
+          }
+        ],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 5,
+        "slot_scalar_rows": 100,
+        "max_observable_errors": {
+          "writhe": 3.552713678800501e-15,
+          "energy_kbt": 4.263256414560601e-14,
+          "bending_energy_kbt": 4.263256414560601e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 0.0
+        },
+        "max_bond_drift": 1.8572296478502892e-13,
+        "minimum_saved_clearance": 0.004011794313328907,
+        "passed": true
+      }
+    }
+  ],
+  "groups": {},
+  "total_saved_slot_frames": 24,
+  "total_slot_scalar_rows": 480,
+  "interpretation": [
+    "Only four baseline target-slot histories per method enter Rhat/ESS.",
+    "Warmup and retained local-proposal budgets match across methods; auxiliary slots are not independent chains.",
+    "ESS/second and MCSE are diagnostic estimates; failed-gate values are descriptive.",
+    "Shared parent endpoints do not justify independent-method confidence intervals; no biological or continuum inference.",
+    "Saved-frame/energy tests and finite-state stationarity checks do not prove rod ergodicity or floating-point topology."
+  ]
+}

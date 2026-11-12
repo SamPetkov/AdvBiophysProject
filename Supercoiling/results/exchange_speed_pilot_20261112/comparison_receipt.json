@@ -1,0 +1,30 @@
+{
+  "generated_utc": "2026-11-12T09:29:11.452495+00:00",
+  "pilot": true,
+  "source_sha256": {
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "replica_exchange.py": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+    "run_replica_exchange_comparison.py": "168c8655d233efb35444ee4b07a66b5a0da681fcbaaa6e49a54fb5e1519c986b"
+  },
+  "parent_receipt_sha256": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055",
+  "campaigns": {
+    "plain": {
+      "receipt_sha256": "8e8757ec946614ad623a62ddac6a69d9450b8c2fd28aa308425f326eea04e883",
+      "wall_seconds": 6.51600000000326,
+      "total_local_proposals": 4000
+    },
+    "exchange": {
+      "receipt_sha256": "e5aa8936a88fbe8dd7d20b349cc5a6d51c299963c61ccfa198652d39a94e38a5",
+      "wall_seconds": 11.343999999997322,
+      "total_local_proposals": 20000
+    }
+  },
+  "projected_production_wall_seconds": {
+    "plain": 459.5744375031063,
+    "exchange": 428.90646875119273
+  },
+  "all_cost_gates_pass": true,
+  "cost_rule": "30 s startup + 2.5 times worst concurrent measured sampling seconds/local proposal * 125000 proposals per independent unit"
+}

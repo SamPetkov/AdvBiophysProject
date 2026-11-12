@@ -1,0 +1,1087 @@
+{
+  "generated_utc": "2026-11-12T09:52:16.586023+00:00",
+  "status": "passed_geometry_and_exchange_audit",
+  "audit_only": false,
+  "input": "Supercoiling\\results\\exchange_comparison_20261112",
+  "source_sha256": {
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "replica_exchange.py": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+    "run_replica_exchange_comparison.py": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade"
+  },
+  "analysis_source_sha256": {
+    "analyze_replica_exchange.py": "f9ac2de0cc465c7808590a2dc03d41f8db11d1171207a361ade1230f793ac2dc",
+    "sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e"
+  },
+  "verified_files": [
+    {
+      "method": "plain",
+      "path": "receipt.json",
+      "sha256": "fbd6ec540b8a132120e78786f69c9225cc543f350982d75a29289f1d5b4848e3",
+      "bytes": 13896
+    },
+    {
+      "method": "plain",
+      "path": "source/fast_closed_domain.py",
+      "sha256": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+      "bytes": 13335
+    },
+    {
+      "method": "plain",
+      "path": "source/closed_domain.py",
+      "sha256": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+      "bytes": 9116
+    },
+    {
+      "method": "plain",
+      "path": "source/run_sampling_campaign.py",
+      "sha256": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+      "bytes": 11398
+    },
+    {
+      "method": "plain",
+      "path": "source/replica_exchange.py",
+      "sha256": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+      "bytes": 6631
+    },
+    {
+      "method": "plain",
+      "path": "source/run_replica_exchange_comparison.py",
+      "sha256": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade",
+      "bytes": 14201
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain3/receipt.json",
+      "sha256": "bb43ffe5e11d94023c3ed433b23ffeb573e95010b3783410dd0abf675ba10e1c",
+      "bytes": 2502
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain3/chain.npz",
+      "sha256": "0ee6a8b10c27e06ce3fa0d09534574ca3abed3620e50de2610f50b77ea819bb2",
+      "bytes": 694532
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain0/receipt.json",
+      "sha256": "424b4582c7b5a95b7cf92baa85aed12bac21ec0b6d0926905f51e6b2ea0c6fe3",
+      "bytes": 2500
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain0/chain.npz",
+      "sha256": "03c40528346f6d45a443b0bd5a4ee53e4f0ec75a06c7686732565fcd0913e872",
+      "bytes": 704610
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain2/receipt.json",
+      "sha256": "d7a28cdc6e42b98081fa0aa8d5970ef23903ce2e5407175e93f6b080514a4f39",
+      "bytes": 2492
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain2/chain.npz",
+      "sha256": "69669736cd04f3da071709abeac573296746412fa9e5a274f7916d0d31bfbb95",
+      "bytes": 708376
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain1/receipt.json",
+      "sha256": "8fdfa53d281c39e17c391379e1abe570c8d5654da6e6d7b3c75dd920cbd9d68d",
+      "bytes": 2500
+    },
+    {
+      "method": "plain",
+      "path": "n96_baseline_chain1/chain.npz",
+      "sha256": "f2a40319088a0584366da380bc2eda64d94a188c8111f92e87499aba4c4ea7cf",
+      "bytes": 705171
+    },
+    {
+      "method": "exchange",
+      "path": "receipt.json",
+      "sha256": "35482e9df7ada13c772e31f1469db1459fb6173ebfd38261fa9b537d9b10818a",
+      "bytes": 22338
+    },
+    {
+      "method": "exchange",
+      "path": "source/fast_closed_domain.py",
+      "sha256": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+      "bytes": 13335
+    },
+    {
+      "method": "exchange",
+      "path": "source/closed_domain.py",
+      "sha256": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+      "bytes": 9116
+    },
+    {
+      "method": "exchange",
+      "path": "source/run_sampling_campaign.py",
+      "sha256": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+      "bytes": 11398
+    },
+    {
+      "method": "exchange",
+      "path": "source/replica_exchange.py",
+      "sha256": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+      "bytes": 6631
+    },
+    {
+      "method": "exchange",
+      "path": "source/run_replica_exchange_comparison.py",
+      "sha256": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade",
+      "bytes": 14201
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain2/receipt.json",
+      "sha256": "f9d150ddb6470d60a35a0d3ba7e47270d6758c9d3b20dd885a383cbc6d8b55a8",
+      "bytes": 4255
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain2/chain.npz",
+      "sha256": "fe87a5f1da15caa0d07a9f955045aab158c92057cfbc382c88e3e70830f770d0",
+      "bytes": 513344
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain3/receipt.json",
+      "sha256": "d349fab7028a5cf0f581b3b4db5dadea7924e9a046f269c3055e5eca30b58f67",
+      "bytes": 4257
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain3/chain.npz",
+      "sha256": "e30c405eeb0ba48edd48548a5d9643931191b8fe361d249a6f72b85d278c224f",
+      "bytes": 507665
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain0/receipt.json",
+      "sha256": "d9ac95da2dfb3f8dc373783c82a0186fe7885d10f45778d2bb7d0ba729e37d49",
+      "bytes": 4237
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain0/chain.npz",
+      "sha256": "a9f03c42363a29477cbd947819148da2b37a273221449616fe8e978f44f198fa",
+      "bytes": 512959
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain1/receipt.json",
+      "sha256": "cc9b33902875bbdd1ab59cdda2dbd8fb6a9f7715d9be849625c880ec04281669",
+      "bytes": 4242
+    },
+    {
+      "method": "exchange",
+      "path": "n96_baseline_chain1/chain.npz",
+      "sha256": "b78c0876058dad316dfe822d3c83d80487cadbe77466d6915c30dd036f3ae668",
+      "bytes": 514035
+    }
+  ],
+  "cases": [
+    {
+      "method": "plain",
+      "chain": 0,
+      "events": {
+        "attempts": 0,
+        "accepted": 0,
+        "production_attempts": 0,
+        "production_accepted": 0,
+        "production_edges": {},
+        "walker_roundtrips": [],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 125,
+        "slot_scalar_rows": 2500,
+        "max_observable_errors": {
+          "writhe": 1.3988810110276972e-14,
+          "energy_kbt": 1.2789769243681803e-13,
+          "bending_energy_kbt": 9.947598300641403e-14,
+          "rg": 4.163336342344337e-17,
+          "mean_chord_quarter": 1.1102230246251565e-16
+        },
+        "max_bond_drift": 1.3664243347921712e-13,
+        "minimum_saved_clearance": 0.003118851592610522,
+        "passed": true
+      }
+    },
+    {
+      "method": "plain",
+      "chain": 1,
+      "events": {
+        "attempts": 0,
+        "accepted": 0,
+        "production_attempts": 0,
+        "production_accepted": 0,
+        "production_edges": {},
+        "walker_roundtrips": [],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 125,
+        "slot_scalar_rows": 2500,
+        "max_observable_errors": {
+          "writhe": 1.4210854715202004e-14,
+          "energy_kbt": 8.526512829121202e-14,
+          "bending_energy_kbt": 9.947598300641403e-14,
+          "rg": 2.7755575615628914e-17,
+          "mean_chord_quarter": 1.1102230246251565e-16
+        },
+        "max_bond_drift": 1.9180143584485165e-13,
+        "minimum_saved_clearance": 0.0031118601534683597,
+        "passed": true
+      }
+    },
+    {
+      "method": "plain",
+      "chain": 2,
+      "events": {
+        "attempts": 0,
+        "accepted": 0,
+        "production_attempts": 0,
+        "production_accepted": 0,
+        "production_edges": {},
+        "walker_roundtrips": [],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 125,
+        "slot_scalar_rows": 2500,
+        "max_observable_errors": {
+          "writhe": 1.176836406102666e-14,
+          "energy_kbt": 1.4210854715202004e-13,
+          "bending_energy_kbt": 1.1368683772161603e-13,
+          "rg": 4.163336342344337e-17,
+          "mean_chord_quarter": 8.326672684688674e-17
+        },
+        "max_bond_drift": 1.352373074636759e-13,
+        "minimum_saved_clearance": 0.0030185398343326947,
+        "passed": true
+      }
+    },
+    {
+      "method": "plain",
+      "chain": 3,
+      "events": {
+        "attempts": 0,
+        "accepted": 0,
+        "production_attempts": 0,
+        "production_accepted": 0,
+        "production_edges": {},
+        "walker_roundtrips": [],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 125,
+        "slot_scalar_rows": 2500,
+        "max_observable_errors": {
+          "writhe": 2.0872192862952943e-14,
+          "energy_kbt": 9.947598300641403e-14,
+          "bending_energy_kbt": 8.526512829121202e-14,
+          "rg": 2.7755575615628914e-17,
+          "mean_chord_quarter": 8.326672684688674e-17
+        },
+        "max_bond_drift": 2.320314079762298e-13,
+        "minimum_saved_clearance": 0.0030339266726274058,
+        "passed": true
+      }
+    },
+    {
+      "method": "exchange",
+      "chain": 0,
+      "events": {
+        "attempts": 500,
+        "accepted": 202,
+        "production_attempts": 400,
+        "production_accepted": 161,
+        "production_edges": {
+          "1-2": {
+            "attempts": 97,
+            "accepted": 46
+          },
+          "3-4": {
+            "attempts": 97,
+            "accepted": 43
+          },
+          "0-1": {
+            "attempts": 103,
+            "accepted": 46
+          },
+          "2-3": {
+            "attempts": 103,
+            "accepted": 26
+          }
+        },
+        "walker_roundtrips": [
+          {
+            "walker": 0,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 1,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 2,
+            "production_target_aux_target_roundtrips": 1
+          },
+          {
+            "walker": 3,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 4,
+            "production_target_aux_target_roundtrips": 0
+          }
+        ],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 125,
+        "slot_scalar_rows": 2500,
+        "max_observable_errors": {
+          "writhe": 8.43769498715119e-15,
+          "energy_kbt": 9.947598300641403e-14,
+          "bending_energy_kbt": 9.947598300641403e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 0.0
+        },
+        "max_bond_drift": 1.3909533247424832e-13,
+        "minimum_saved_clearance": 0.003404576502425535,
+        "passed": true
+      }
+    },
+    {
+      "method": "exchange",
+      "chain": 1,
+      "events": {
+        "attempts": 500,
+        "accepted": 177,
+        "production_attempts": 400,
+        "production_accepted": 145,
+        "production_edges": {
+          "0-1": {
+            "attempts": 94,
+            "accepted": 34
+          },
+          "2-3": {
+            "attempts": 94,
+            "accepted": 33
+          },
+          "1-2": {
+            "attempts": 106,
+            "accepted": 30
+          },
+          "3-4": {
+            "attempts": 106,
+            "accepted": 48
+          }
+        },
+        "walker_roundtrips": [
+          {
+            "walker": 0,
+            "production_target_aux_target_roundtrips": 1
+          },
+          {
+            "walker": 1,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 2,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 3,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 4,
+            "production_target_aux_target_roundtrips": 0
+          }
+        ],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 125,
+        "slot_scalar_rows": 2500,
+        "max_observable_errors": {
+          "writhe": 9.325873406851315e-15,
+          "energy_kbt": 9.947598300641403e-14,
+          "bending_energy_kbt": 9.947598300641403e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 0.0
+        },
+        "max_bond_drift": 2.1175769471248884e-13,
+        "minimum_saved_clearance": 0.00320037779289066,
+        "passed": true
+      }
+    },
+    {
+      "method": "exchange",
+      "chain": 2,
+      "events": {
+        "attempts": 500,
+        "accepted": 209,
+        "production_attempts": 400,
+        "production_accepted": 148,
+        "production_edges": {
+          "0-1": {
+            "attempts": 104,
+            "accepted": 28
+          },
+          "2-3": {
+            "attempts": 104,
+            "accepted": 48
+          },
+          "1-2": {
+            "attempts": 96,
+            "accepted": 45
+          },
+          "3-4": {
+            "attempts": 96,
+            "accepted": 27
+          }
+        },
+        "walker_roundtrips": [
+          {
+            "walker": 0,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 1,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 2,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 3,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 4,
+            "production_target_aux_target_roundtrips": 0
+          }
+        ],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 125,
+        "slot_scalar_rows": 2500,
+        "max_observable_errors": {
+          "writhe": 1.021405182655144e-14,
+          "energy_kbt": 7.105427357601002e-14,
+          "bending_energy_kbt": 8.526512829121202e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 0.0
+        },
+        "max_bond_drift": 1.0061049215970286e-13,
+        "minimum_saved_clearance": 0.0033530890479446414,
+        "passed": true
+      }
+    },
+    {
+      "method": "exchange",
+      "chain": 3,
+      "events": {
+        "attempts": 500,
+        "accepted": 200,
+        "production_attempts": 400,
+        "production_accepted": 146,
+        "production_edges": {
+          "0-1": {
+            "attempts": 106,
+            "accepted": 34
+          },
+          "2-3": {
+            "attempts": 106,
+            "accepted": 34
+          },
+          "1-2": {
+            "attempts": 94,
+            "accepted": 37
+          },
+          "3-4": {
+            "attempts": 94,
+            "accepted": 41
+          }
+        },
+        "walker_roundtrips": [
+          {
+            "walker": 0,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 1,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 2,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 3,
+            "production_target_aux_target_roundtrips": 0
+          },
+          {
+            "walker": 4,
+            "production_target_aux_target_roundtrips": 0
+          }
+        ],
+        "max_energy_identity_error": 0.0,
+        "limitation": "Stored swap components/decisions are audited; geometry at every unsaved swap is not independently reconstructed."
+      },
+      "geometry": {
+        "saved_slot_frames": 125,
+        "slot_scalar_rows": 2500,
+        "max_observable_errors": {
+          "writhe": 7.327471962526033e-15,
+          "energy_kbt": 8.526512829121202e-14,
+          "bending_energy_kbt": 8.526512829121202e-14,
+          "rg": 0.0,
+          "mean_chord_quarter": 0.0
+        },
+        "max_bond_drift": 2.2644906783053642e-13,
+        "minimum_saved_clearance": 0.0032273216292961907,
+        "passed": true
+      }
+    }
+  ],
+  "groups": {
+    "plain": {
+      "independent_units": 4,
+      "slots_per_unit": 1,
+      "target_draws_per_unit": 2000,
+      "local_proposals_including_warmup": 500000,
+      "campaign_wall_seconds": 171.48399999999674,
+      "observables": {
+        "writhe": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 1.5454831165543337,
+          "sd": 0.32132777925971684,
+          "chain_means": [
+            1.5574695288784202,
+            1.5213314031930667,
+            1.5243235621870894,
+            1.5788079719587587
+          ],
+          "chain_sds": [
+            0.2982921557141683,
+            0.2988910541990887,
+            0.33301950301801386,
+            0.348796021464733
+          ],
+          "rhat": 1.007655056017851,
+          "rhat_rank_split": 1.007655056017851,
+          "rhat_folded_split": 1.0039272137996544,
+          "ess_bulk": 265.4076651330088,
+          "ess_tail": 457.8210234722131,
+          "ess_tail_05": 457.8210234722131,
+          "ess_tail_95": 634.1480121653875,
+          "ess_mean": 264.6136338292117,
+          "mcse_mean": 0.019753413918876854,
+          "autocorrelation_time_mean": 30.232758169835652,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 102.54442552827392,
+          "sd": 9.093669692702106,
+          "chain_means": [
+            102.55212147360064,
+            103.79772014551308,
+            100.87995223121482,
+            102.9479082627671
+          ],
+          "chain_sds": [
+            10.043346968171246,
+            9.063705361270983,
+            8.44328083547014,
+            8.490496115396004
+          ],
+          "rhat": 1.0263345038201546,
+          "rhat_rank_split": 1.0263345038201546,
+          "rhat_folded_split": 1.0098238273433853,
+          "ess_bulk": 156.88413768629593,
+          "ess_tail": 378.5351214117297,
+          "ess_tail_05": 378.5351214117297,
+          "ess_tail_95": 446.28895022954686,
+          "ess_mean": 157.07759635281883,
+          "mcse_mean": 0.7255745679503918,
+          "autocorrelation_time_mean": 50.93024203165709,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 101.32128848434787,
+          "sd": 9.126169271224732,
+          "chain_means": [
+            101.42790666011443,
+            102.5406688222982,
+            99.54907708835785,
+            101.767501366621
+          ],
+          "chain_sds": [
+            10.060999829476248,
+            9.075609325101112,
+            8.356737787187896,
+            8.66065074394585
+          ],
+          "rhat": 1.0272768436891349,
+          "rhat_rank_split": 1.0272768436891349,
+          "rhat_folded_split": 1.0096234152663632,
+          "ess_bulk": 163.0446554224804,
+          "ess_tail": 420.6199184629207,
+          "ess_tail_05": 420.6199184629207,
+          "ess_tail_95": 460.4544331824614,
+          "ess_mean": 162.90979836072142,
+          "mcse_mean": 0.7150146113089176,
+          "autocorrelation_time_mean": 49.1069296046029,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.09528252050798278,
+          "sd": 0.01108897776794343,
+          "chain_means": [
+            0.09490808168214679,
+            0.09508632721831373,
+            0.09717889617359717,
+            0.09395677695787344
+          ],
+          "chain_sds": [
+            0.012216918543826187,
+            0.009631838173625795,
+            0.01121015196168994,
+            0.010900368770507415
+          ],
+          "rhat": 1.0386360550178337,
+          "rhat_rank_split": 1.0386360550178337,
+          "rhat_folded_split": 1.0202039973661403,
+          "ess_bulk": 92.38241835783539,
+          "ess_tail": 238.24333519868202,
+          "ess_tail_05": 381.66191799198384,
+          "ess_tail_95": 238.24333519868202,
+          "ess_mean": 92.26916258027791,
+          "mcse_mean": 0.0011544183547810391,
+          "autocorrelation_time_mean": 86.70285690562842,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 2000,
+          "diagnostic_draw_count": 8000,
+          "dropped_central_draws": 0,
+          "mean": 0.13911825862373597,
+          "sd": 0.012682826858362506,
+          "chain_means": [
+            0.13883793197821093,
+            0.13874367975191215,
+            0.1408200036205494,
+            0.13807141914427154
+          ],
+          "chain_sds": [
+            0.01367792053545319,
+            0.011214365471090858,
+            0.012183663377458883,
+            0.013347502621899283
+          ],
+          "rhat": 1.0437559578766311,
+          "rhat_rank_split": 1.0437559578766311,
+          "rhat_folded_split": 1.0165156239205364,
+          "ess_bulk": 84.55859124964066,
+          "ess_tail": 322.8502988419483,
+          "ess_tail_05": 327.15071876504976,
+          "ess_tail_95": 322.8502988419483,
+          "ess_mean": 83.80428621656037,
+          "mcse_mean": 0.0013854247694247953,
+          "autocorrelation_time_mean": 95.46051116439362,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_gates_pass": false,
+      "ess_per_campaign_wall_second": {
+        "writhe": 1.547710953400981,
+        "energy_kbt": 0.9148616645652009,
+        "bending_energy_kbt": 0.9507864023610569,
+        "rg": 0.5387232532355039,
+        "mean_chord_quarter": 0.4930990136085131
+      }
+    },
+    "exchange": {
+      "independent_units": 4,
+      "slots_per_unit": 5,
+      "target_draws_per_unit": 400,
+      "local_proposals_including_warmup": 500000,
+      "campaign_wall_seconds": 170.59299999999348,
+      "observables": {
+        "writhe": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 400,
+          "diagnostic_draw_count": 1600,
+          "dropped_central_draws": 0,
+          "mean": 1.5375141340453131,
+          "sd": 0.32909380007958766,
+          "chain_means": [
+            1.479374775752381,
+            1.571001557019256,
+            1.5753464456875867,
+            1.5243337577220288
+          ],
+          "chain_sds": [
+            0.340294998491603,
+            0.31296855030165344,
+            0.37312030555179043,
+            0.27374177245006787
+          ],
+          "rhat": 1.0242128178887744,
+          "rhat_rank_split": 1.0242128178887744,
+          "rhat_folded_split": 1.0231241509706743,
+          "ess_bulk": 84.22868623643676,
+          "ess_tail": 250.5853903413029,
+          "ess_tail_05": 453.0277300436266,
+          "ess_tail_95": 250.5853903413029,
+          "ess_mean": 80.77146851809873,
+          "mcse_mean": 0.036617670387503,
+          "autocorrelation_time_mean": 19.80897499271643,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 400,
+          "diagnostic_draw_count": 1600,
+          "dropped_central_draws": 0,
+          "mean": 102.79947925507828,
+          "sd": 9.503289109934506,
+          "chain_means": [
+            106.94097920092055,
+            100.59633206377504,
+            102.83463404529596,
+            100.82597171032154
+          ],
+          "chain_sds": [
+            8.120503914581501,
+            9.397162528523348,
+            8.822391317345923,
+            10.192078143997334
+          ],
+          "rhat": 1.0608722482738646,
+          "rhat_rank_split": 1.0608722482738646,
+          "rhat_folded_split": 1.0069843850884574,
+          "ess_bulk": 63.995180543074575,
+          "ess_tail": 153.87999240761368,
+          "ess_tail_05": 197.73005585265315,
+          "ess_tail_95": 153.87999240761368,
+          "ess_mean": 68.0503147634287,
+          "mcse_mean": 1.1520169589821354,
+          "autocorrelation_time_mean": 23.512014684462045,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "bending_energy_kbt": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 400,
+          "diagnostic_draw_count": 1600,
+          "dropped_central_draws": 0,
+          "mean": 101.52776803074039,
+          "sd": 9.503800670701718,
+          "chain_means": [
+            105.41489435070434,
+            99.48405092316507,
+            101.57447759933108,
+            99.63764924976107
+          ],
+          "chain_sds": [
+            8.60237795779368,
+            9.407005736475087,
+            8.588508847214118,
+            10.13875326372255
+          ],
+          "rhat": 1.0521419862142887,
+          "rhat_rank_split": 1.0521419862142887,
+          "rhat_folded_split": 1.0032605406660542,
+          "ess_bulk": 70.6531766801595,
+          "ess_tail": 146.5388750889335,
+          "ess_tail_05": 230.34596969234045,
+          "ess_tail_95": 146.5388750889335,
+          "ess_mean": 71.5846284394381,
+          "mcse_mean": 1.1232784613506086,
+          "autocorrelation_time_mean": 22.35116721117899,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "rg": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 400,
+          "diagnostic_draw_count": 1600,
+          "dropped_central_draws": 0,
+          "mean": 0.10011451512892271,
+          "sd": 0.010658295398159262,
+          "chain_means": [
+            0.09493586342071447,
+            0.10250761129698321,
+            0.09878684054289565,
+            0.10422774525509747
+          ],
+          "chain_sds": [
+            0.011167056274016351,
+            0.009819592988394358,
+            0.010283983972016972,
+            0.008775430581672456
+          ],
+          "rhat": 1.1332918280840327,
+          "rhat_rank_split": 1.1332918280840327,
+          "rhat_folded_split": 1.0783545273402018,
+          "ess_bulk": 22.799124149544497,
+          "ess_tail": 166.4689327303752,
+          "ess_tail_05": 166.4689327303752,
+          "ess_tail_95": 196.88189468857755,
+          "ess_mean": 20.620828245515664,
+          "mcse_mean": 0.0023471167902814963,
+          "autocorrelation_time_mean": 77.5914517569364,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        },
+        "mean_chord_quarter": {
+          "status": "diagnostic_failure",
+          "diagnostic_pass": false,
+          "chain_count": 4,
+          "draws_per_chain": 400,
+          "diagnostic_draw_count": 1600,
+          "dropped_central_draws": 0,
+          "mean": 0.1436179293338229,
+          "sd": 0.012137570558363354,
+          "chain_means": [
+            0.13765508551590133,
+            0.14735852126828214,
+            0.1422199820103242,
+            0.1472381285407839
+          ],
+          "chain_sds": [
+            0.01411254424360714,
+            0.00997753858316878,
+            0.011080918815295502,
+            0.010203854651022984
+          ],
+          "rhat": 1.0974078221440176,
+          "rhat_rank_split": 1.0974078221440176,
+          "rhat_folded_split": 1.0539759679745713,
+          "ess_bulk": 35.973571108415285,
+          "ess_tail": 85.77067515140521,
+          "ess_tail_05": 85.77067515140521,
+          "ess_tail_95": 257.09555229018304,
+          "ess_mean": 29.79836891742482,
+          "mcse_mean": 0.0022234917442397854,
+          "autocorrelation_time_mean": 53.69421408379127,
+          "stuck_chains": [],
+          "stuck_split_chains": [],
+          "warnings": [
+            "Rank/folded split Rhat is undefined or exceeds its declared threshold.",
+            "Bulk/tail ESS is below its declared threshold.",
+            "Reported MCSE, if defined, is descriptive only until sampling diagnostics pass."
+          ],
+          "thresholds": {
+            "rhat_max": 1.01,
+            "bulk_tail_ess_min": 400.0,
+            "independent_chains_min": 4,
+            "retained_draws_per_chain_min": 100
+          },
+          "method": "rank/folded split Rhat; Geyer initial-positive/monotone ESS capped at retained draw count",
+          "mcse_scope": "estimated numerical sampling error conditional on stationarity; not a biological error bar"
+        }
+      },
+      "all_scalar_gates_pass": false,
+      "ess_per_campaign_wall_second": {
+        "writhe": 0.49374057690784484,
+        "energy_kbt": 0.37513368393238306,
+        "bending_energy_kbt": 0.4141622263525596,
+        "rg": 0.13364630523846446,
+        "mean_chord_quarter": 0.21087366485387243
+      }
+    }
+  },
+  "total_saved_slot_frames": 1000,
+  "total_slot_scalar_rows": 20000,
+  "interpretation": [
+    "Only four baseline target-slot histories per method enter Rhat/ESS.",
+    "Warmup and retained local-proposal budgets match across methods; auxiliary slots are not independent chains.",
+    "ESS/second and MCSE are diagnostic estimates; failed-gate values are descriptive.",
+    "Shared parent endpoints do not justify independent-method confidence intervals; no biological or continuum inference.",
+    "Saved-frame/energy tests and finite-state stationarity checks do not prove rod ergodicity or floating-point topology."
+  ],
+  "target_mean_differences_exchange_minus_plain": {
+    "writhe": -0.007968982509020561,
+    "energy_kbt": 0.25505372680436267,
+    "bending_energy_kbt": 0.2064795463925151,
+    "rg": 0.004831994620939931,
+    "mean_chord_quarter": 0.004499670710086917
+  },
+  "all_methods_pass_scalar_gates": false
+}

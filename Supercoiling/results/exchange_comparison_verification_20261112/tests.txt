@@ -1,0 +1,15 @@
+test_finite_product_target_detailed_balance_and_composed_stationarity (test_replica_exchange.ExchangeMeasure.test_finite_product_target_detailed_balance_and_composed_stationarity) ... ok
+test_identical_hamiltonians_accept_and_permute_without_altering_polygons (test_replica_exchange.ExchangeMeasure.test_identical_hamiltonians_accept_and_permute_without_altering_polygons) ... ok
+test_independent_ring_energy_exchange_ratio (test_replica_exchange.ExchangeMeasure.test_independent_ring_energy_exchange_ratio) ... ok
+test_invalid_material_support_and_nonfinite_energy_rejected (test_replica_exchange.ExchangeMeasure.test_invalid_material_support_and_nonfinite_energy_rejected) ... ok
+test_due_swap_precedes_last_record_and_labels_persist_across_stages (test_replica_exchange.ExchangeRecording.test_due_swap_precedes_last_record_and_labels_persist_across_stages) ... ok
+test_event_audit_rejects_altered_decision_and_postswap_labels (test_replica_exchange.ExchangeRecording.test_event_audit_rejects_altered_decision_and_postswap_labels) ... ok
+test_expired_deadline_has_no_invented_samples_and_checkpoint_retains_state (test_replica_exchange.ExchangeRecording.test_expired_deadline_has_no_invented_samples_and_checkpoint_retains_state) ... ok
+test_independent_auxiliary_frame_audit_rejects_forged_observable (test_replica_exchange.ExchangeRecording.test_independent_auxiliary_frame_audit_rejects_forged_observable) ... ok
+test_swap_archive_uses_finite_numeric_flags_for_strict_verifier (test_replica_exchange.ExchangeRecording.test_swap_archive_uses_finite_numeric_flags_for_strict_verifier) ... ok
+test_zero_swap_reduction_matches_original_local_kernel_exactly (test_replica_exchange.ExchangeRecording.test_zero_swap_reduction_matches_original_local_kernel_exactly) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.926s
+
+OK

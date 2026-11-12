@@ -1,5 +1,11 @@
 # Advanced biophysics project — handoff for mathematical work
 
+**Superseding 12 November sampling checkpoint:** use the
+[current handoff](MATH_AGENT_HANDOFF_20261112.md) and
+[completed exchange comparison](docs/REPLICA_EXCHANGE_RESULTS_20261112.md).
+Both matched-budget samplers fail their gates; the candidate's descriptive
+ESS/second is lower. The broader context below remains retained history.
+
 **12 November update:** the subsequent 32-chain/3D work is in
 [PROGRESS_20261110.md](docs/PROGRESS_20261110.md). A further four-chain
 fine-baseline extension is in

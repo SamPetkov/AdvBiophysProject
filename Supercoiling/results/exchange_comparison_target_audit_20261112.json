@@ -1,0 +1,477 @@
+{
+  "started_utc": "2026-11-12T09:45:15.845509+00:00",
+  "command": [
+    "Supercoiling/audit_sampling_frames.py",
+    "--inputs",
+    "Supercoiling/results/exchange_comparison_20261112/plain",
+    "Supercoiling/results/exchange_comparison_20261112/exchange",
+    "--output",
+    "Supercoiling/results/exchange_comparison_target_audit_20261112.json"
+  ],
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "audit_source_sha256": "af7d427417ca9072d9419ae99059ec876a0920ca5a5fef5954fb774e77d64d06",
+  "verifier_source_sha256": "62a653c653962984ff48be1bd4e5f5447a443cb4755f6c34e774973a7c56f19b",
+  "source_reference": "Each campaign source_snapshot/closed_domain.py, or its authenticated current source fallback",
+  "reference_source_sha256": {
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\exchange_comparison_20261112\\plain\\source_snapshot\\closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\exchange_comparison_20261112\\exchange\\source_snapshot\\closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1"
+  },
+  "campaigns": [
+    {
+      "input": "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\exchange_comparison_20261112\\plain",
+      "authenticated": true,
+      "passed": true,
+      "cases": [
+        {
+          "vertices": 96,
+          "condition": "baseline",
+          "chain": 0,
+          "npz_sha256": "03c40528346f6d45a443b0bd5a4ee53e4f0ec75a06c7686732565fcd0913e872",
+          "completed_parent_case": true,
+          "reported_parent_invariant_pass": true,
+          "frames_requested": 100,
+          "frames_replayed": 100,
+          "scalar_rows_checked": 2000,
+          "max_absolute_observable_error": {
+            "writhe": 1.3988810110276972e-14,
+            "energy_kbt": 1.2505552149377763e-12,
+            "bending_energy_kbt": 9.947598300641403e-14,
+            "rg": 4.163336342344337e-17,
+            "mean_chord_quarter": 1.1102230246251565e-16
+          },
+          "worst_error_step": {
+            "writhe": 70000,
+            "energy_kbt": 48000,
+            "bending_energy_kbt": 45000,
+            "rg": 38000,
+            "mean_chord_quarter": 98000
+          },
+          "max_individual_bond_drift": 1.3664243347921712e-13,
+          "minimum_nonadjacent_clearance": 0.003118851592610522,
+          "required_clearance": 0.003,
+          "initial_equilateral_error": 9.8879238130678e-17,
+          "contour_length": 1.0,
+          "tolerances": {
+            "writhe_turns": 1e-09,
+            "energy_kbt": 1e-08,
+            "spatial": 1e-10,
+            "individual_bond_length": 1e-10
+          },
+          "scalar_checks": {
+            "all_finite": true,
+            "quarter_chord_upper_bound": true,
+            "rg_poincare_upper_bound": true,
+            "spatial_nonnegative": true,
+            "bending_nonnegative": true,
+            "total_at_least_bending": true
+          },
+          "scalar_bounds": {
+            "mean_quarter_chord": 0.25,
+            "rg": 0.1591833536931217
+          },
+          "passed": true,
+          "failures_first_20": []
+        },
+        {
+          "vertices": 96,
+          "condition": "baseline",
+          "chain": 1,
+          "npz_sha256": "f2a40319088a0584366da380bc2eda64d94a188c8111f92e87499aba4c4ea7cf",
+          "completed_parent_case": true,
+          "reported_parent_invariant_pass": true,
+          "frames_requested": 100,
+          "frames_replayed": 100,
+          "scalar_rows_checked": 2000,
+          "max_absolute_observable_error": {
+            "writhe": 1.4210854715202004e-14,
+            "energy_kbt": 6.821210263296962e-13,
+            "bending_energy_kbt": 9.947598300641403e-14,
+            "rg": 2.7755575615628914e-17,
+            "mean_chord_quarter": 1.1102230246251565e-16
+          },
+          "worst_error_step": {
+            "writhe": 39000,
+            "energy_kbt": 89000,
+            "bending_energy_kbt": 43000,
+            "rg": 7000,
+            "mean_chord_quarter": 21000
+          },
+          "max_individual_bond_drift": 1.8118666289534957e-13,
+          "minimum_nonadjacent_clearance": 0.0031118601534683597,
+          "required_clearance": 0.003,
+          "initial_equilateral_error": 9.8879238130678e-17,
+          "contour_length": 1.0,
+          "tolerances": {
+            "writhe_turns": 1e-09,
+            "energy_kbt": 1e-08,
+            "spatial": 1e-10,
+            "individual_bond_length": 1e-10
+          },
+          "scalar_checks": {
+            "all_finite": true,
+            "quarter_chord_upper_bound": true,
+            "rg_poincare_upper_bound": true,
+            "spatial_nonnegative": true,
+            "bending_nonnegative": true,
+            "total_at_least_bending": true
+          },
+          "scalar_bounds": {
+            "mean_quarter_chord": 0.25,
+            "rg": 0.1591833536931217
+          },
+          "passed": true,
+          "failures_first_20": []
+        },
+        {
+          "vertices": 96,
+          "condition": "baseline",
+          "chain": 2,
+          "npz_sha256": "69669736cd04f3da071709abeac573296746412fa9e5a274f7916d0d31bfbb95",
+          "completed_parent_case": true,
+          "reported_parent_invariant_pass": true,
+          "frames_requested": 100,
+          "frames_replayed": 100,
+          "scalar_rows_checked": 2000,
+          "max_absolute_observable_error": {
+            "writhe": 1.176836406102666e-14,
+            "energy_kbt": 6.679101716144942e-13,
+            "bending_energy_kbt": 1.1368683772161603e-13,
+            "rg": 4.163336342344337e-17,
+            "mean_chord_quarter": 8.326672684688674e-17
+          },
+          "worst_error_step": {
+            "writhe": 88000,
+            "energy_kbt": 93000,
+            "bending_energy_kbt": 23000,
+            "rg": 3000,
+            "mean_chord_quarter": 30000
+          },
+          "max_individual_bond_drift": 1.352373074636759e-13,
+          "minimum_nonadjacent_clearance": 0.0030185398343326947,
+          "required_clearance": 0.003,
+          "initial_equilateral_error": 9.8879238130678e-17,
+          "contour_length": 1.0,
+          "tolerances": {
+            "writhe_turns": 1e-09,
+            "energy_kbt": 1e-08,
+            "spatial": 1e-10,
+            "individual_bond_length": 1e-10
+          },
+          "scalar_checks": {
+            "all_finite": true,
+            "quarter_chord_upper_bound": true,
+            "rg_poincare_upper_bound": true,
+            "spatial_nonnegative": true,
+            "bending_nonnegative": true,
+            "total_at_least_bending": true
+          },
+          "scalar_bounds": {
+            "mean_quarter_chord": 0.25,
+            "rg": 0.1591833536931217
+          },
+          "passed": true,
+          "failures_first_20": []
+        },
+        {
+          "vertices": 96,
+          "condition": "baseline",
+          "chain": 3,
+          "npz_sha256": "0ee6a8b10c27e06ce3fa0d09534574ca3abed3620e50de2610f50b77ea819bb2",
+          "completed_parent_case": true,
+          "reported_parent_invariant_pass": true,
+          "frames_requested": 100,
+          "frames_replayed": 100,
+          "scalar_rows_checked": 2000,
+          "max_absolute_observable_error": {
+            "writhe": 1.199040866595169e-14,
+            "energy_kbt": 1.9895196601282805e-12,
+            "bending_energy_kbt": 8.526512829121202e-14,
+            "rg": 2.7755575615628914e-17,
+            "mean_chord_quarter": 8.326672684688674e-17
+          },
+          "worst_error_step": {
+            "writhe": 46000,
+            "energy_kbt": 19000,
+            "bending_energy_kbt": 12000,
+            "rg": 1000,
+            "mean_chord_quarter": 11000
+          },
+          "max_individual_bond_drift": 2.320314079762298e-13,
+          "minimum_nonadjacent_clearance": 0.0030339266726274058,
+          "required_clearance": 0.003,
+          "initial_equilateral_error": 9.8879238130678e-17,
+          "contour_length": 1.0,
+          "tolerances": {
+            "writhe_turns": 1e-09,
+            "energy_kbt": 1e-08,
+            "spatial": 1e-10,
+            "individual_bond_length": 1e-10
+          },
+          "scalar_checks": {
+            "all_finite": true,
+            "quarter_chord_upper_bound": true,
+            "rg_poincare_upper_bound": true,
+            "spatial_nonnegative": true,
+            "bending_nonnegative": true,
+            "total_at_least_bending": true
+          },
+          "scalar_bounds": {
+            "mean_quarter_chord": 0.25,
+            "rg": 0.1591833536931217
+          },
+          "passed": true,
+          "failures_first_20": []
+        }
+      ],
+      "issues": [],
+      "receipt_sha256": "fbd6ec540b8a132120e78786f69c9225cc543f350982d75a29289f1d5b4848e3",
+      "source_directory": "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\exchange_comparison_20261112\\plain\\source_snapshot",
+      "verified_files": 14,
+      "source_sha256": {
+        "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+        "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+        "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+        "replica_exchange.py": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+        "run_replica_exchange_comparison.py": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade"
+      },
+      "skipped_cases": []
+    },
+    {
+      "input": "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\exchange_comparison_20261112\\exchange",
+      "authenticated": true,
+      "passed": true,
+      "cases": [
+        {
+          "vertices": 96,
+          "condition": "baseline",
+          "chain": 0,
+          "npz_sha256": "a9f03c42363a29477cbd947819148da2b37a273221449616fe8e978f44f198fa",
+          "completed_parent_case": true,
+          "reported_parent_invariant_pass": true,
+          "frames_requested": 20,
+          "frames_replayed": 20,
+          "scalar_rows_checked": 400,
+          "max_absolute_observable_error": {
+            "writhe": 8.43769498715119e-15,
+            "energy_kbt": 1.1368683772161603e-12,
+            "bending_energy_kbt": 5.684341886080802e-14,
+            "rg": 0.0,
+            "mean_chord_quarter": 0.0
+          },
+          "worst_error_step": {
+            "writhe": 15000,
+            "energy_kbt": 20000,
+            "bending_energy_kbt": 4000,
+            "rg": null,
+            "mean_chord_quarter": null
+          },
+          "max_individual_bond_drift": 1.2045225927792558e-13,
+          "minimum_nonadjacent_clearance": 0.003541728630009159,
+          "required_clearance": 0.003,
+          "initial_equilateral_error": 9.8879238130678e-17,
+          "contour_length": 1.0,
+          "tolerances": {
+            "writhe_turns": 1e-09,
+            "energy_kbt": 1e-08,
+            "spatial": 1e-10,
+            "individual_bond_length": 1e-10
+          },
+          "scalar_checks": {
+            "all_finite": true,
+            "quarter_chord_upper_bound": true,
+            "rg_poincare_upper_bound": true,
+            "spatial_nonnegative": true,
+            "bending_nonnegative": true,
+            "total_at_least_bending": true
+          },
+          "scalar_bounds": {
+            "mean_quarter_chord": 0.25,
+            "rg": 0.1591833536931217
+          },
+          "passed": true,
+          "failures_first_20": []
+        },
+        {
+          "vertices": 96,
+          "condition": "baseline",
+          "chain": 1,
+          "npz_sha256": "b78c0876058dad316dfe822d3c83d80487cadbe77466d6915c30dd036f3ae668",
+          "completed_parent_case": true,
+          "reported_parent_invariant_pass": true,
+          "frames_requested": 20,
+          "frames_replayed": 20,
+          "scalar_rows_checked": 400,
+          "max_absolute_observable_error": {
+            "writhe": 9.325873406851315e-15,
+            "energy_kbt": 7.105427357601002e-14,
+            "bending_energy_kbt": 5.684341886080802e-14,
+            "rg": 0.0,
+            "mean_chord_quarter": 0.0
+          },
+          "worst_error_step": {
+            "writhe": 12000,
+            "energy_kbt": 7000,
+            "bending_energy_kbt": 7000,
+            "rg": null,
+            "mean_chord_quarter": null
+          },
+          "max_individual_bond_drift": 2.0870631611824564e-13,
+          "minimum_nonadjacent_clearance": 0.0035996835828327888,
+          "required_clearance": 0.003,
+          "initial_equilateral_error": 9.8879238130678e-17,
+          "contour_length": 1.0,
+          "tolerances": {
+            "writhe_turns": 1e-09,
+            "energy_kbt": 1e-08,
+            "spatial": 1e-10,
+            "individual_bond_length": 1e-10
+          },
+          "scalar_checks": {
+            "all_finite": true,
+            "quarter_chord_upper_bound": true,
+            "rg_poincare_upper_bound": true,
+            "spatial_nonnegative": true,
+            "bending_nonnegative": true,
+            "total_at_least_bending": true
+          },
+          "scalar_bounds": {
+            "mean_quarter_chord": 0.25,
+            "rg": 0.1591833536931217
+          },
+          "passed": true,
+          "failures_first_20": []
+        },
+        {
+          "vertices": 96,
+          "condition": "baseline",
+          "chain": 2,
+          "npz_sha256": "fe87a5f1da15caa0d07a9f955045aab158c92057cfbc382c88e3e70830f770d0",
+          "completed_parent_case": true,
+          "reported_parent_invariant_pass": true,
+          "frames_requested": 20,
+          "frames_replayed": 20,
+          "scalar_rows_checked": 400,
+          "max_absolute_observable_error": {
+            "writhe": 1.021405182655144e-14,
+            "energy_kbt": 4.121147867408581e-13,
+            "bending_energy_kbt": 7.105427357601002e-14,
+            "rg": 0.0,
+            "mean_chord_quarter": 0.0
+          },
+          "worst_error_step": {
+            "writhe": 15000,
+            "energy_kbt": 2000,
+            "bending_energy_kbt": 8000,
+            "rg": null,
+            "mean_chord_quarter": null
+          },
+          "max_individual_bond_drift": 1.0061049215970286e-13,
+          "minimum_nonadjacent_clearance": 0.004026201731847107,
+          "required_clearance": 0.003,
+          "initial_equilateral_error": 9.8879238130678e-17,
+          "contour_length": 1.0,
+          "tolerances": {
+            "writhe_turns": 1e-09,
+            "energy_kbt": 1e-08,
+            "spatial": 1e-10,
+            "individual_bond_length": 1e-10
+          },
+          "scalar_checks": {
+            "all_finite": true,
+            "quarter_chord_upper_bound": true,
+            "rg_poincare_upper_bound": true,
+            "spatial_nonnegative": true,
+            "bending_nonnegative": true,
+            "total_at_least_bending": true
+          },
+          "scalar_bounds": {
+            "mean_quarter_chord": 0.25,
+            "rg": 0.1591833536931217
+          },
+          "passed": true,
+          "failures_first_20": []
+        },
+        {
+          "vertices": 96,
+          "condition": "baseline",
+          "chain": 3,
+          "npz_sha256": "e30c405eeb0ba48edd48548a5d9643931191b8fe361d249a6f72b85d278c224f",
+          "completed_parent_case": true,
+          "reported_parent_invariant_pass": true,
+          "frames_requested": 20,
+          "frames_replayed": 20,
+          "scalar_rows_checked": 400,
+          "max_absolute_observable_error": {
+            "writhe": 7.327471962526033e-15,
+            "energy_kbt": 1.3926637620897964e-12,
+            "bending_energy_kbt": 8.526512829121202e-14,
+            "rg": 0.0,
+            "mean_chord_quarter": 0.0
+          },
+          "worst_error_step": {
+            "writhe": 18000,
+            "energy_kbt": 5000,
+            "bending_energy_kbt": 13000,
+            "rg": null,
+            "mean_chord_quarter": null
+          },
+          "max_individual_bond_drift": 2.2369606167416123e-13,
+          "minimum_nonadjacent_clearance": 0.0032273216292961907,
+          "required_clearance": 0.003,
+          "initial_equilateral_error": 9.8879238130678e-17,
+          "contour_length": 1.0,
+          "tolerances": {
+            "writhe_turns": 1e-09,
+            "energy_kbt": 1e-08,
+            "spatial": 1e-10,
+            "individual_bond_length": 1e-10
+          },
+          "scalar_checks": {
+            "all_finite": true,
+            "quarter_chord_upper_bound": true,
+            "rg_poincare_upper_bound": true,
+            "spatial_nonnegative": true,
+            "bending_nonnegative": true,
+            "total_at_least_bending": true
+          },
+          "scalar_bounds": {
+            "mean_quarter_chord": 0.25,
+            "rg": 0.1591833536931217
+          },
+          "passed": true,
+          "failures_first_20": []
+        }
+      ],
+      "issues": [],
+      "receipt_sha256": "35482e9df7ada13c772e31f1469db1459fb6173ebfd38261fa9b537d9b10818a",
+      "source_directory": "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\exchange_comparison_20261112\\exchange\\source_snapshot",
+      "verified_files": 14,
+      "source_sha256": {
+        "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+        "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+        "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+        "replica_exchange.py": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+        "run_replica_exchange_comparison.py": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade"
+      },
+      "skipped_cases": []
+    }
+  ],
+  "frames_requested": 480,
+  "frames_replayed": 480,
+  "scalar_rows_checked": 9600,
+  "passed": true,
+  "bounds": {
+    "quarter_chord": "mean_i ||r_(i+n/4)-r_i|| <= L/4 by the polygonal triangle inequality; n divisible by four and equilateral bonds give exact contour separation L/4",
+    "rg": "Rg^2 <= [sum_i ||r_(i+1)-r_i||^2/n]/[4 sin^2(pi/n)] = [L/(2 n sin(pi/n))]^2 for an equilateral closed polygon",
+    "assumptions": "Closed n-vertex polygon, n divisible by four, fixed initially equilateral bonds, arithmetic vertex mean and mean Euclidean chord; numerical bond drift is checked separately",
+    "interpretation": "Discrete geometric upper bounds, not estimates of the thermal mean and not biological calibration"
+  },
+  "limitations": [
+    "All saved frames are audited; unsaved intermediate configurations are not reconstructed.",
+    "Clearance plus independent observable replay does not prove floating-point topology preservation or mixing.",
+    "Monte Carlo proposal indices have no physical duration; the L/4 chord is not Harju's 40-kb chromosome observable."
+  ],
+  "wall_seconds": 3.4060000000026776
+}

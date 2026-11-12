@@ -1,0 +1,114 @@
+{
+  "generated_utc": "2026-11-12T09:52:19.850379+00:00",
+  "passed": true,
+  "command": [
+    "Supercoiling/verify_replica_exchange_comparison.py",
+    "--input",
+    "Supercoiling/results/exchange_comparison_20261112",
+    "--analysis",
+    "Supercoiling/results/exchange_comparison_analysis_20261112/summary.json",
+    "--output",
+    "Supercoiling/results/exchange_comparison_verification_20261112"
+  ],
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tests": {
+    "command": [
+      "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+      "-W",
+      "error::RuntimeWarning",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+      "-p",
+      "test_replica_exchange.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log": "tests.txt"
+  },
+  "exact_scientific_summary_replay": true,
+  "ignored_summary_location_fields": [
+    "generated_utc",
+    "input"
+  ],
+  "saved_slot_frames": 1000,
+  "slot_scalar_rows": 20000,
+  "postswap_joins": [
+    {
+      "method": "plain",
+      "chain": 0,
+      "events_checked": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "plain",
+      "chain": 1,
+      "events_checked": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "plain",
+      "chain": 2,
+      "events_checked": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "plain",
+      "chain": 3,
+      "events_checked": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "exchange",
+      "chain": 0,
+      "events_checked": 500,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "exchange",
+      "chain": 1,
+      "events_checked": 500,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "exchange",
+      "chain": 2,
+      "events_checked": 500,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "exchange",
+      "chain": 3,
+      "events_checked": 500,
+      "maximum_absolute_error": 0.0
+    }
+  ],
+  "source_sha256": {
+    "verify_replica_exchange_comparison.py": "f145244fcfb779519eeb5e8a0b7a1ec961d307de7fce2f76aea694518e58e034",
+    "analyze_replica_exchange.py": "f9ac2de0cc465c7808590a2dc03d41f8db11d1171207a361ade1230f793ac2dc",
+    "test_replica_exchange.py": "8b3ad54759d56870f58cc49473540e9d3833a1702fedc2a4427af09f7387a2bd",
+    "replica_exchange.py": "8a7b71429d8bedb2be420f00d4f758c17e85edf2345f6f999e270ff1628fd413",
+    "run_replica_exchange_comparison.py": "90e42640b3046591a57a16059d51638f9d31cd82a6fc4d49fb48fad86113bade",
+    "sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e",
+    "analyze_sampling_campaign.py": "62a653c653962984ff48be1bd4e5f5447a443cb4755f6c34e774973a7c56f19b",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5"
+  },
+  "artifact_sha256": {
+    "Supercoiling\\results\\exchange_comparison_20261112\\comparison_receipt.json": "1220fe243428657eb7b1787633e2a6df69b228bfacd5c5c8878a5b86c66ebb41",
+    "Supercoiling\\results\\exchange_comparison_analysis_20261112\\summary.json": "a0dff8d9403e888427e213b30dca41dba2e4ad20d88922fc9685bc283952a3a9",
+    "Supercoiling\\results\\exchange_comparison_verification_20261112\\tests.txt": "d51910d5538b662442cb4aa07576223c73f59a7d4ff8778ee341b70369f12adc",
+    "Supercoiling\\results\\exchange_comparison_verification_20261112\\reanalysis\\summary.json": "989a81d7a65249d8db8ac96de8c28714db700cac00c7e9419e3e030341767c0c"
+  },
+  "limitations": [
+    "No production simulation is launched by this verifier.",
+    "Focused tests contain small numerical fixtures.",
+    "Swap-row joins audit recorded components, not every unsaved polygon.",
+    "Passing replay does not establish convergence, ergodicity or biology."
+  ],
+  "wall_seconds": 19.488194200006546
+}

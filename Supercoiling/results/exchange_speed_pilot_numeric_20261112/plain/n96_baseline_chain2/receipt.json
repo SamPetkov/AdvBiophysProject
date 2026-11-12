@@ -1,0 +1,105 @@
+{
+  "vertices": 96,
+  "condition": "baseline",
+  "chain": 2,
+  "method": "plain",
+  "material": {
+    "A": 0.1,
+    "C": 0.2,
+    "actual_link": 2,
+    "natural_shift": 0.0
+  },
+  "initial_preparation_load": null,
+  "initial_seed": 2026120602,
+  "production_seed": 202611120002,
+  "fields": [
+    "writhe",
+    "energy_kbt",
+    "bending_energy_kbt",
+    "rg",
+    "mean_chord_quarter"
+  ],
+  "prepare_completed": 0,
+  "warmup_completed": 0,
+  "production_completed": 1000,
+  "retained_draws": 20,
+  "production_counters": [
+    730,
+    76
+  ],
+  "prepare_counters": [
+    0,
+    0
+  ],
+  "warmup_counters": [
+    0,
+    0
+  ],
+  "counter_order": [
+    "accepted",
+    "sweep_rejected"
+  ],
+  "completed": true,
+  "invariant_pass": true,
+  "geometry": {
+    "max_bond_error": 9.12204339842404e-14,
+    "final_clearance": 0.010416666666575434,
+    "final_reference_writhe": 1.330597177798093,
+    "final_reference_energy": 100.09496345152391,
+    "reference_writhe_error": 2.220446049250313e-16,
+    "reference_energy_error": 9.947598300641403e-14
+  },
+  "slot_geometry": [
+    {
+      "max_bond_error": 9.12204339842404e-14,
+      "final_clearance": 0.010416666666575434
+    }
+  ],
+  "npz_sha256": "5c5c3ee328f68cd4702cb180dedf632f72a45a3c978b6dae76e7028222ded7da",
+  "slots": 1,
+  "natural_shifts": [
+    0.0
+  ],
+  "phase": "completed",
+  "all_slot_warmup_counters": [
+    [
+      0,
+      0
+    ]
+  ],
+  "all_slot_production_counters": [
+    [
+      730,
+      76
+    ]
+  ],
+  "total_local_proposals": 1000,
+  "sampling_compute_seconds": 1.1859606999933021,
+  "jit_seconds": 0.5288617000041995,
+  "wall_seconds": 1.8280000000086147,
+  "parent_npz_sha256": "80e3f3c987549b140f6f66fbfe1c5246cf5f21bc58be95270b175c8457a6423a",
+  "parent_chain_receipt_sha256": "d82e5a5c76da7aa10180e21cfcab66b51e0a2aee05b246becc2cfa87313922e0",
+  "rng_states": {
+    "proposals": [
+      {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 102374965755842194661725091804330160990,
+          "inc": 27942705642021839590302694956508498477
+        },
+        "has_uint32": 0,
+        "uinteger": 1041414612
+      }
+    ],
+    "swaps": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 115356042769128935261821408732932599879,
+        "inc": 134714440644424649308775485307171835109
+      },
+      "has_uint32": 0,
+      "uinteger": 0
+    }
+  },
+  "recording": "Fixed local proposal grid after all due swaps; slot 0 only is the baseline target"
+}
