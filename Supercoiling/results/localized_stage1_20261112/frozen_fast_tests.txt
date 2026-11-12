@@ -1,0 +1,16 @@
+test_fixed_effective_delta_identity (test_fast_closed_domain.AdvanceChecks.test_fixed_effective_delta_identity) ... ok
+test_regular_recording_includes_rejections (test_fast_closed_domain.AdvanceChecks.test_regular_recording_includes_rejections) ... ok
+test_rejects_wrong_measure_inputs (test_fast_closed_domain.AdvanceChecks.test_rejects_wrong_measure_inputs) ... ok
+test_replay_chunks_and_geometric_invariants (test_fast_closed_domain.AdvanceChecks.test_replay_chunks_and_geometric_invariants) ... ok
+test_distance_limits_and_random_reference (test_fast_closed_domain.GeometryParity.test_distance_limits_and_random_reference) ... ok
+test_independent_writhe_and_components (test_fast_closed_domain.GeometryParity.test_independent_writhe_and_components) ... ok
+test_near_crossing_signed_solid_angle (test_fast_closed_domain.GeometryParity.test_near_crossing_signed_solid_angle) ... ok
+test_dyadic_refinement_recovers_safe_moves (test_fast_closed_domain.SweptProposal.test_dyadic_refinement_recovers_safe_moves) ... ok
+test_hidden_midmove_crossing_rejected (test_fast_closed_domain.SweptProposal.test_hidden_midmove_crossing_rejected) ... ok
+test_wrapped_reverse_and_independent_sweep (test_fast_closed_domain.SweptProposal.test_wrapped_reverse_and_independent_sweep) ... ok
+test_zero_depth_matches_original_nonwrapping_screen (test_fast_closed_domain.SweptProposal.test_zero_depth_matches_original_nonwrapping_screen) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.796s
+
+OK

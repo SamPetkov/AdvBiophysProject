@@ -1,11 +1,19 @@
 # Latest chromosome-project work — 12 November 2026
 
+**Latest completed implementation/pilot:**
+[localized stiffness and torque relaxation](docs/LOCALIZED_STAGE1_RESULTS_20261112.md).
+43 tests pass; eight cases x 200 proposals complete within the pilot cap,
+with independent energy replay matching counters and 32 saved shapes/profiles.
+No equilibrium material effect is inferred. The
+[larger sampling brief](docs/LOCALIZED_SAMPLING_BRIEF_20261112.md) is costed
+and awaits separate confirmation.
+
 **Original-direction checkpoint:**
 [supercoiling hypothesis and discriminating test](docs/SUPERCOILING_TEST_DIRECTION_20261112.md).
 The earlier issue #1 remains a mechanics/topology/geometry question. Re-audited
 archived Table S1 excerpts correct the broad missing-data claim. Thirty-two
 existing scoped tests and 48 small twist fixtures pass; a new localized-patch
-model/pilot is proposed and awaits confirmation.
+model/pilot has subsequently been confirmed and completed as Stage 1.
 
 **Latest completed saved-data analysis:**
 [adjacent-domain correlation test](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md).

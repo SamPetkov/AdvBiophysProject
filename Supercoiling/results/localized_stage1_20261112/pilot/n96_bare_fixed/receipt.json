@@ -1,0 +1,65 @@
+{
+  "vertices": 96,
+  "condition": "bare_fixed",
+  "seed": 202611120800,
+  "status": "completed",
+  "completed": true,
+  "proposals_completed": 200,
+  "fields": [
+    "writhe",
+    "energy_kbt",
+    "bending_energy_kbt",
+    "rg",
+    "mean_chord_quarter"
+  ],
+  "actual_link": 2,
+  "natural_turns": 0.0,
+  "physical_C": 0.2,
+  "patch_factor": 1.0,
+  "patch_edge_range": null,
+  "radius": 0.0015,
+  "record_stride": 50,
+  "snapshot_stride": 50,
+  "proposal_chunk": 50,
+  "max_depth": 6,
+  "counter_order": [
+    "accepted",
+    "sweep_rejected"
+  ],
+  "counters": [
+    134,
+    5
+  ],
+  "parent_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+  "parent_case_receipt_sha256": "c9ecbbd185ea16f0c26d0dedb4e11f9e50bd8c009f3e367069c5d37f23ddfffc",
+  "npz_sha256": "e069db4374173b32a020c850ab19e2919217c84da246245b4a5497ce2a0dbd42",
+  "geometry": {
+    "passed": true,
+    "max_bond_drift": 1.1613279782274333e-13,
+    "clearance": 0.004017294939022778,
+    "independent_scalar_errors": [
+      5.329070518200751e-15,
+      0.0,
+      1.4210854715202004e-14,
+      2.7755575615628914e-17,
+      0.0
+    ],
+    "twist_energy": 1.0781880120978466,
+    "torque_over_kbt": 0.6567154671843901
+  },
+  "invariant_pass": true,
+  "rng_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 271980588306114454178413910127746525042,
+      "inc": 76823391821752523398755467117411677437
+    },
+    "has_uint32": 0,
+    "uinteger": 1146695498
+  },
+  "jit_and_zero_proposal_startup_seconds": 0.5683598000032362,
+  "sampling_compute_seconds": 0.2585319000063464,
+  "target_function_wall_seconds": 1.0065800999873318,
+  "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+  "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference."
+}

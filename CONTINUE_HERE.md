@@ -1,5 +1,16 @@
 # Harju project — continue here, not from chat memory
 
+**Stage 1 completed — 12 November 2026:**
+[LOCALIZED_STAGE1_RESULTS_20261112.md](docs/LOCALIZED_STAGE1_RESULTS_20261112.md)
+records the separate heterogeneous bending/torque-relaxed prototype: 43 tests
+pass; eight 200-proposal cases complete in a 14.83-s capped pilot. Independent
+energy replay agrees with all counters and 32 saved shapes/local profiles.
+This is implementation/execution evidence, not an equilibrium material effect.
+The [larger fixed-count study](docs/LOCALIZED_SAMPLING_BRIEF_20261112.md) has
+been costed (nominal 1.94 h; conservative 4.41 h; cap sum 6 h, <=4 CPUs) and
+awaits a separate confirmation. Production recording/storage and convergence
+remain necessary checks; no larger campaign was started.
+
 **Original-direction review — 12 November 2026:**
 [SUPERCOILING_TEST_DIRECTION_20261112.md](docs/SUPERCOILING_TEST_DIRECTION_20261112.md)
 returns to GitHub issues #1/#2 and the prior branches. The next proposed
@@ -9,8 +20,8 @@ and the distinction from zero effective linking are explicit. Selected Wei
 Table S1 excerpts were already retained; recent blanket missing-data claims
 are corrected. Thirty-two existing scoped tests, 16 excerpt rows and 48 small
 twist fixtures pass their audit. The separate
-[new-model/pilot brief](docs/LOCALIZED_SUPERCOILING_BRIEF_20261112.md) awaits
-confirmation before implementation; no new stochastic production was run.
+[new-model/pilot brief](docs/LOCALIZED_SUPERCOILING_BRIEF_20261112.md) was
+subsequently confirmed and executed as Stage 1; no production study was run.
 
 **Latest analysis and reading — 12 November 2026:**
 [ENDPOINT_CORRELATION_RESULTS_20261112.md](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)

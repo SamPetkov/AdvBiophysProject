@@ -3,6 +3,9 @@
 12 November 2026. **Confirmed for Stage 1 implementation/pilot:** the user
 replied "Go on" after this brief was linked and summarized. Production
 sampling remains a separate checkpoint.
+**Completed:** [Stage 1 results and validation](LOCALIZED_STAGE1_RESULTS_20261112.md).
+The [costed sampling brief](LOCALIZED_SAMPLING_BRIEF_20261112.md) is a new,
+unexecuted approval checkpoint.
 This follows the [original-direction review](SUPERCOILING_TEST_DIRECTION_20261112.md).
 It changes the governing material model from homogeneous to heterogeneous
 and adds an explicit torque-relaxed ensemble. The user's AGENTS.md therefore

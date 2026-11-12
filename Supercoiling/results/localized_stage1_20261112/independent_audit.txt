@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "total_replayed_proposals": 1600,
+  "total_saved_polygons_checked": 32,
+  "wall_seconds": 14.83767129998887
+}

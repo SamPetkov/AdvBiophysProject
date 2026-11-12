@@ -7,13 +7,27 @@ branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
 
+**Latest implementation milestone:**
+[localized-rod Stage 1](docs/LOCALIZED_STAGE1_RESULTS_20261112.md) passes 43
+formal tests. All eight 48/96-vertex bare/patch x fixed/torque-relaxed cases
+complete 200 proposals each within a 14.83-s pilot. Independent NumPy-energy
+replay of all 1600 proposals matches counters and 32 saved shapes/profiles.
+The model has a real released-constraint branch with positive physical C,
+and a separate material-coordinate bending patch. No equilibrium material
+interaction has been estimated. The
+[proposed production study](docs/LOCALIZED_SAMPLING_BRIEF_20261112.md) is
+unapproved/unexecuted: nominal about 1.94 h, conservative 4.41 h, sum of hard
+caps 6 h on at most four CPU workers. Tiny pilot timings do not guarantee
+long-run storage, steric cost or sampling adequacy.
+
 **Return to the original GitHub direction:**
 [supercoiling test design](docs/SUPERCOILING_TEST_DIRECTION_20261112.md)
 reconciles issues #1/#2 and the older research branches. It recovers already
 retained Table S1 bending/contour excerpts, checks 32 old scoped tests and
 48 small twist fixtures, and proposes a localized-patch fixed-link versus
 torque-relaxed test. The [implementation/pilot brief](docs/LOCALIZED_SUPERCOILING_BRIEF_20261112.md)
-is awaiting confirmation; no new production was run. A closed ring with
+has now been confirmed and executed as Stage 1; no production study was run.
+A closed ring with
 zero effective excess linking is not a nicked/torque-relaxed control.
 
 **Latest work:** [endpoint-correlation results](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)
@@ -122,6 +136,15 @@ checkpoints. `analyze_replica_exchange.py` authenticates source/data,
 replays saved slot polygons and diagnoses only four target histories.
 `verify_replica_exchange_comparison.py` is the one-command replay below.
 
+The separate `localized_domain.py` prototype uses edge A/C/natural-angle
+profiles and the frozen swept-path proposal. Its vectorized independent
+energy route is `localized_reference.py`; `run_localized_stage1.py` enforces
+test/pilot caps and `audit_localized_pilot.py` authenticates/replays the data.
+The approved patch is edge interval [0,n/4), factor 1.6626188030963334 on
+A only. Actual link is integer 2 or None for the relaxed branch; None does
+not mean zero physical C or a closed zero-effective-link state. Coordinates
+retain local directions; profile midpoint grids differ for quarter/half chords.
+
 The exchange ladder has `h=[0,.5,1,1.5,2]`, all at actual `N=2`.
 Only `h=0` is the baseline marginal. The transition argument establishes
 product-target invariance in exact arithmetic conditional on the declared
@@ -201,6 +224,7 @@ NumPy-1.26/Cython author-source environment separate. Choose a fresh output:
 python -m pip install -r Supercoiling/requirements-sampling.txt
 python -W error::RuntimeWarning Supercoiling/verify_replica_exchange_comparison.py --input Supercoiling/results/exchange_comparison_20261112 --analysis Supercoiling/results/exchange_comparison_analysis_20261112/summary.json --output .cache/exchange_verification_new
 python -W error::RuntimeWarning Supercoiling/verify_endpoint_study.py --study Supercoiling/results/endpoint_correlation_study_20261112 --output .cache/endpoint_verification_new.json
+python Supercoiling/audit_localized_pilot.py --input Supercoiling/results/localized_stage1_20261112/pilot --output .cache/localized_audit_new.json
 ```
 
 This runs focused small fixtures, authenticates native archives and exactly

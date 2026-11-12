@@ -1,0 +1,132 @@
+{
+  "started_utc": "2026-11-12T18:01:47.292936+00:00",
+  "status": "completed_stage1",
+  "command": [
+    "Supercoiling/run_localized_stage1.py",
+    "--output",
+    "Supercoiling/results/localized_stage1_20261112"
+  ],
+  "execution_parent_commit": "9b9429f191380bc73db46ae8e22a934d039a7a10",
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "scipy": "1.17.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": "be2d291ed2c5cdc5634858764cc73f2f17ccb214f94e1d685054bedce8b4b24f",
+  "commands": [
+    {
+      "name": "localized_tests",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+        "-p",
+        "test_localized_domain.py",
+        "-v"
+      ],
+      "wall_cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 9.76176470000064,
+      "tests": 18,
+      "log": "localized_tests.txt",
+      "log_sha256": "dd9eb24ae986ad3924f8db5d3fb3ab1df3d0bee43117c1b569d253f2a6f32b06"
+    },
+    {
+      "name": "frozen_fast_tests",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+        "-p",
+        "test_fast_closed_domain.py",
+        "-v"
+      ],
+      "wall_cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 4.06160839999211,
+      "tests": 11,
+      "log": "frozen_fast_tests.txt",
+      "log_sha256": "dc5c8f28e9496d6243afa74fe4e36412dbd87252e429e3dab548ad2130dfde71"
+    },
+    {
+      "name": "reference_geometry_tests",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+        "-p",
+        "test_closed_domain.py",
+        "-v"
+      ],
+      "wall_cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 1.0534035000018775,
+      "tests": 14,
+      "log": "reference_geometry_tests.txt",
+      "log_sha256": "85c3fc263c1e0c28fab4a7c6876fb0606b31d8d979c3ba8be923e84e7e1cc0ee"
+    },
+    {
+      "name": "pilot",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-u",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\run_localized_pilot.py",
+        "--output",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_stage1_20261112\\pilot"
+      ],
+      "wall_cap_seconds": 60,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 14.83443270000862,
+      "tests": null,
+      "log": "pilot.txt",
+      "log_sha256": "82722203d3336f8413a4f9c8d5c809919230d01330ff584522ba82933f7e58ce"
+    },
+    {
+      "name": "independent_audit",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\audit_localized_pilot.py",
+        "--input",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_stage1_20261112\\pilot",
+        "--output",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_stage1_20261112\\verification.json"
+      ],
+      "wall_cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 18.319116600003326,
+      "tests": null,
+      "log": "independent_audit.txt",
+      "log_sha256": "65d3c9cdc7a5851803f96abdd1dbc50e4b60484606f5bc5083989aaf988dbe84"
+    }
+  ],
+  "scope": "Confirmed Stage 1 only: tests, <=1600 execution proposals, independent replay; no equilibrium production.",
+  "wall_seconds": 48.293142099981196,
+  "total_tests_passed": 43,
+  "completed_execution_proposals": 1600,
+  "pilot_receipt_sha256": "11da4f63012e74f2b1613198f1b111f9862e6163d63aae2528a10a23b92bd4ac",
+  "verification_sha256": "9011d5a9c64923dcb3b782e101d5a96e13869743ccbc0c1438e854e8f70cf464",
+  "independent_replay_passed": true,
+  "interpretation": "Implementation/execution evidence only. No equilibrium or local material-effect claim."
+}

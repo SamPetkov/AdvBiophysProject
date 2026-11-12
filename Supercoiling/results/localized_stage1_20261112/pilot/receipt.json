@@ -1,0 +1,623 @@
+{
+  "started_utc": "2026-11-12T18:02:05.338730+00:00",
+  "status": "completed_execution_pilot",
+  "command": [
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\run_localized_pilot.py",
+    "--output",
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_stage1_20261112\\pilot"
+  ],
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": {
+    "localized_domain.py": "46a59debcf809286dd4f845c1f2475734d543ad55ddeddd5191c7363aad7824a",
+    "localized_reference.py": "5dbdc74dac58bfea3ffb20a7f9c679c66d27a2b3512c6bf016f5334ff40f684a",
+    "test_localized_domain.py": "4074687dab237996ac69cfc977d1060f50da9505f58bc0165ce026425822c166",
+    "run_localized_pilot.py": "7931dce46d490e9c2dd9f469f177af8c6e7563b552fe5209bc4758d17e8398d4",
+    "audit_localized_pilot.py": "7149d429e211120ebb87e1e95f71566475b6665d7d112411167d6cf025b5f287",
+    "run_localized_stage1.py": "be2d291ed2c5cdc5634858764cc73f2f17ccb214f94e1d685054bedce8b4b24f",
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "analyze_sampling_campaign.py": "62a653c653962984ff48be1bd4e5f5447a443cb4755f6c34e774973a7c56f19b",
+    "sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e",
+    "test_fast_closed_domain.py": "b5858a6b857d7aea1c28ba18a1ed1eb81941a6fa08ca88425a74e10b6caab51e",
+    "test_closed_domain.py": "6490551bfb633d59e4e66ce73bc74ca8878f0d6e9cd47d7021a2af7da7a999a5",
+    "requirements-sampling.txt": "fc60c32acd7b652797c5c831f3567a172b1a2eb2809a34a1bb6727aa2e0a6851"
+  },
+  "work_deadline_seconds": 55,
+  "outer_wall_cap_seconds": 60,
+  "max_workers": 4,
+  "requested_proposals_per_case": 200,
+  "requested_total_proposals": 1600,
+  "conditions": [
+    "bare_fixed",
+    "patch_fixed",
+    "bare_relaxed",
+    "patch_relaxed"
+  ],
+  "parent_cases": [
+    {
+      "vertices": 48,
+      "relative_directory_from_output": "../../sampling_extension_n48_20261110",
+      "receipt_sha256": "b9071f9a795e533350ea23ad806c1edf0f2a193669bd9263ed7ee2bbbf798e97",
+      "copied_receipt": "parent_n48_receipt.json",
+      "case_receipt_sha256": "13b81cbfe59269b9322d73966ad6162ed6334e5b1b6d89ded1c88b6d18a2608d",
+      "case_npz_sha256": "86c74882c4d822a546b271c8356c12861e2934005b21eecf62ef796f90b708f5"
+    },
+    {
+      "vertices": 96,
+      "relative_directory_from_output": "../../sampling_extension_n96_baseline_20261112",
+      "receipt_sha256": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055",
+      "copied_receipt": "parent_n96_receipt.json",
+      "case_receipt_sha256": "c9ecbbd185ea16f0c26d0dedb4e11f9e50bd8c009f3e367069c5d37f23ddfffc",
+      "case_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48"
+    }
+  ],
+  "runs": [
+    {
+      "vertices": 48,
+      "condition": "bare_fixed",
+      "seed": 202611120700,
+      "status": "completed",
+      "completed": true,
+      "proposals_completed": 200,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "actual_link": 2,
+      "natural_turns": 0.0,
+      "physical_C": 0.2,
+      "patch_factor": 1.0,
+      "patch_edge_range": null,
+      "radius": 0.0015,
+      "record_stride": 50,
+      "snapshot_stride": 50,
+      "proposal_chunk": 50,
+      "max_depth": 6,
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "counters": [
+        156,
+        9
+      ],
+      "parent_npz_sha256": "86c74882c4d822a546b271c8356c12861e2934005b21eecf62ef796f90b708f5",
+      "parent_case_receipt_sha256": "13b81cbfe59269b9322d73966ad6162ed6334e5b1b6d89ded1c88b6d18a2608d",
+      "npz_sha256": "5dbf5844d31a721d25845192f89a294b5ae86e3be4c211e45f6774eee4951b25",
+      "geometry": {
+        "passed": true,
+        "max_bond_drift": 1.283036177301966e-13,
+        "clearance": 0.007883517314654628,
+        "independent_scalar_errors": [
+          2.220446049250313e-16,
+          7.105427357601002e-15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "twist_energy": 0.7505152188470947,
+        "torque_over_kbt": 0.5479106565296687
+      },
+      "invariant_pass": true,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 281657804630932096622024436114409831971,
+          "inc": 182688337515016498339219595642672219787
+        },
+        "has_uint32": 0,
+        "uinteger": 483403279
+      },
+      "jit_and_zero_proposal_startup_seconds": 0.587793300015619,
+      "sampling_compute_seconds": 0.08402430001297034,
+      "target_function_wall_seconds": 0.8073183999804314,
+      "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+      "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference.",
+      "case_receipt_sha256": "a091ed236bee711891053eb8edcc069751457a6b574f08476340514ed35e068d",
+      "case_directory": "n48_bare_fixed"
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_fixed",
+      "seed": 202611120701,
+      "status": "completed",
+      "completed": true,
+      "proposals_completed": 200,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "actual_link": 2,
+      "natural_turns": 0.0,
+      "physical_C": 0.2,
+      "patch_factor": 1.6626188030963334,
+      "patch_edge_range": [
+        0,
+        12
+      ],
+      "radius": 0.0015,
+      "record_stride": 50,
+      "snapshot_stride": 50,
+      "proposal_chunk": 50,
+      "max_depth": 6,
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "counters": [
+        140,
+        13
+      ],
+      "parent_npz_sha256": "86c74882c4d822a546b271c8356c12861e2934005b21eecf62ef796f90b708f5",
+      "parent_case_receipt_sha256": "13b81cbfe59269b9322d73966ad6162ed6334e5b1b6d89ded1c88b6d18a2608d",
+      "npz_sha256": "7711b18e56bfc7d73df34cc4d83ad550509d1ebc00ec72177630885c7bf0879e",
+      "geometry": {
+        "passed": true,
+        "max_bond_drift": 1.2652032199689245e-13,
+        "clearance": 0.020049741961169196,
+        "independent_scalar_errors": [
+          2.220446049250313e-15,
+          0.0,
+          0.0,
+          0.0,
+          1.3877787807814457e-17
+        ],
+        "twist_energy": 0.047736111049876816,
+        "torque_over_kbt": -0.13818264876585112
+      },
+      "invariant_pass": true,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 202277931332049120381371955546250138027,
+          "inc": 125963189408967010850903596267545544763
+        },
+        "has_uint32": 0,
+        "uinteger": 36648515
+      },
+      "jit_and_zero_proposal_startup_seconds": 0.5845435000082944,
+      "sampling_compute_seconds": 0.07230110000818968,
+      "target_function_wall_seconds": 0.7906179999990854,
+      "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+      "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference.",
+      "case_receipt_sha256": "f0e292d545d650d84167f7ac944d2de22babfd79bac346847f8e56bb58616c4c",
+      "case_directory": "n48_patch_fixed"
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_relaxed",
+      "seed": 202611120702,
+      "status": "completed",
+      "completed": true,
+      "proposals_completed": 200,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "actual_link": null,
+      "natural_turns": 0.0,
+      "physical_C": 0.2,
+      "patch_factor": 1.0,
+      "patch_edge_range": null,
+      "radius": 0.0015,
+      "record_stride": 50,
+      "snapshot_stride": 50,
+      "proposal_chunk": 50,
+      "max_depth": 6,
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "counters": [
+        149,
+        17
+      ],
+      "parent_npz_sha256": "86c74882c4d822a546b271c8356c12861e2934005b21eecf62ef796f90b708f5",
+      "parent_case_receipt_sha256": "13b81cbfe59269b9322d73966ad6162ed6334e5b1b6d89ded1c88b6d18a2608d",
+      "npz_sha256": "5de1c250aad374b934b9fc80c9676e9d1721b978cad6c7e6150ff8508eaca903",
+      "geometry": {
+        "passed": true,
+        "max_bond_drift": 1.2520193215515008e-13,
+        "clearance": 0.012607509825886374,
+        "independent_scalar_errors": [
+          6.661338147750939e-16,
+          0.0,
+          0.0,
+          1.3877787807814457e-17,
+          5.551115123125783e-17
+        ],
+        "twist_energy": 0.0,
+        "torque_over_kbt": 0.0
+      },
+      "invariant_pass": true,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 75433685664541757830029358911835602203,
+          "inc": 27830466526740447300657850159614183571
+        },
+        "has_uint32": 0,
+        "uinteger": 4135136416
+      },
+      "jit_and_zero_proposal_startup_seconds": 0.5694178000267129,
+      "sampling_compute_seconds": 0.07043739999062382,
+      "target_function_wall_seconds": 0.7775415999931283,
+      "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+      "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference.",
+      "case_receipt_sha256": "e01d7247039d090a7159f329f2fa707b1ea44605cd5381fcd3cdecad9568d7e2",
+      "case_directory": "n48_bare_relaxed"
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_relaxed",
+      "seed": 202611120703,
+      "status": "completed",
+      "completed": true,
+      "proposals_completed": 200,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "actual_link": null,
+      "natural_turns": 0.0,
+      "physical_C": 0.2,
+      "patch_factor": 1.6626188030963334,
+      "patch_edge_range": [
+        0,
+        12
+      ],
+      "radius": 0.0015,
+      "record_stride": 50,
+      "snapshot_stride": 50,
+      "proposal_chunk": 50,
+      "max_depth": 6,
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "counters": [
+        145,
+        16
+      ],
+      "parent_npz_sha256": "86c74882c4d822a546b271c8356c12861e2934005b21eecf62ef796f90b708f5",
+      "parent_case_receipt_sha256": "13b81cbfe59269b9322d73966ad6162ed6334e5b1b6d89ded1c88b6d18a2608d",
+      "npz_sha256": "38f0d46fe856cb1e49b3e8194e167394d5ca606d0160f108ac985bf3a197d3d9",
+      "geometry": {
+        "passed": true,
+        "max_bond_drift": 1.2639542190662212e-13,
+        "clearance": 0.009185284017550942,
+        "independent_scalar_errors": [
+          1.7763568394002505e-15,
+          7.105427357601002e-15,
+          7.105427357601002e-15,
+          1.3877787807814457e-17,
+          2.7755575615628914e-17
+        ],
+        "twist_energy": 0.0,
+        "torque_over_kbt": 0.0
+      },
+      "invariant_pass": true,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 302099097890247428960442226490545976705,
+          "inc": 64179941571997036717877645153800916821
+        },
+        "has_uint32": 0,
+        "uinteger": 4062196837
+      },
+      "jit_and_zero_proposal_startup_seconds": 0.5687119000067469,
+      "sampling_compute_seconds": 0.0724447000247892,
+      "target_function_wall_seconds": 0.783630699996138,
+      "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+      "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference.",
+      "case_receipt_sha256": "2c88e18de443d11ece109b7ba7a71f90037d32d5153b4075e5dfb87a7f7029a3",
+      "case_directory": "n48_patch_relaxed"
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "seed": 202611120800,
+      "status": "completed",
+      "completed": true,
+      "proposals_completed": 200,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "actual_link": 2,
+      "natural_turns": 0.0,
+      "physical_C": 0.2,
+      "patch_factor": 1.0,
+      "patch_edge_range": null,
+      "radius": 0.0015,
+      "record_stride": 50,
+      "snapshot_stride": 50,
+      "proposal_chunk": 50,
+      "max_depth": 6,
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "counters": [
+        134,
+        5
+      ],
+      "parent_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+      "parent_case_receipt_sha256": "c9ecbbd185ea16f0c26d0dedb4e11f9e50bd8c009f3e367069c5d37f23ddfffc",
+      "npz_sha256": "e069db4374173b32a020c850ab19e2919217c84da246245b4a5497ce2a0dbd42",
+      "geometry": {
+        "passed": true,
+        "max_bond_drift": 1.1613279782274333e-13,
+        "clearance": 0.004017294939022778,
+        "independent_scalar_errors": [
+          5.329070518200751e-15,
+          0.0,
+          1.4210854715202004e-14,
+          2.7755575615628914e-17,
+          0.0
+        ],
+        "twist_energy": 1.0781880120978466,
+        "torque_over_kbt": 0.6567154671843901
+      },
+      "invariant_pass": true,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 271980588306114454178413910127746525042,
+          "inc": 76823391821752523398755467117411677437
+        },
+        "has_uint32": 0,
+        "uinteger": 1146695498
+      },
+      "jit_and_zero_proposal_startup_seconds": 0.5683598000032362,
+      "sampling_compute_seconds": 0.2585319000063464,
+      "target_function_wall_seconds": 1.0065800999873318,
+      "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+      "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference.",
+      "case_receipt_sha256": "6020f0be6594abf13d6fed21f493c0c2c8043aa6490195fb6d33f3e2ca7c2383",
+      "case_directory": "n96_bare_fixed"
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "seed": 202611120801,
+      "status": "completed",
+      "completed": true,
+      "proposals_completed": 200,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "actual_link": 2,
+      "natural_turns": 0.0,
+      "physical_C": 0.2,
+      "patch_factor": 1.6626188030963334,
+      "patch_edge_range": [
+        0,
+        24
+      ],
+      "radius": 0.0015,
+      "record_stride": 50,
+      "snapshot_stride": 50,
+      "proposal_chunk": 50,
+      "max_depth": 6,
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "counters": [
+        145,
+        6
+      ],
+      "parent_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+      "parent_case_receipt_sha256": "c9ecbbd185ea16f0c26d0dedb4e11f9e50bd8c009f3e367069c5d37f23ddfffc",
+      "npz_sha256": "12d609d9a6107c116fde47fa62f45f8dfb3666e24f1feb3e12cb1449344ad655",
+      "geometry": {
+        "passed": true,
+        "max_bond_drift": 1.1536951949331353e-13,
+        "clearance": 0.003722703585334203,
+        "independent_scalar_errors": [
+          1.9984014443252818e-15,
+          2.842170943040401e-14,
+          2.842170943040401e-14,
+          1.3877787807814457e-17,
+          0.0
+        ],
+        "twist_energy": 0.5559845227200706,
+        "torque_over_kbt": 0.4715864810276741
+      },
+      "invariant_pass": true,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 123221036033239340700327926522002691316,
+          "inc": 235635564525048979991922873102846712935
+        },
+        "has_uint32": 0,
+        "uinteger": 4257737865
+      },
+      "jit_and_zero_proposal_startup_seconds": 0.5807651000213809,
+      "sampling_compute_seconds": 0.25146210004459135,
+      "target_function_wall_seconds": 1.0077015999995638,
+      "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+      "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference.",
+      "case_receipt_sha256": "89a473de5e4732ad50138c935d37d7e1a3b094ec2c80f7ccd4aa38b5478ec0b1",
+      "case_directory": "n96_patch_fixed"
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "seed": 202611120802,
+      "status": "completed",
+      "completed": true,
+      "proposals_completed": 200,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "actual_link": null,
+      "natural_turns": 0.0,
+      "physical_C": 0.2,
+      "patch_factor": 1.0,
+      "patch_edge_range": null,
+      "radius": 0.0015,
+      "record_stride": 50,
+      "snapshot_stride": 50,
+      "proposal_chunk": 50,
+      "max_depth": 6,
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "counters": [
+        141,
+        1
+      ],
+      "parent_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+      "parent_case_receipt_sha256": "c9ecbbd185ea16f0c26d0dedb4e11f9e50bd8c009f3e367069c5d37f23ddfffc",
+      "npz_sha256": "51c49f64f3f2d16aea7b2e2a78abe7e70435b117583bdd1c7db70a8c9e722586",
+      "geometry": {
+        "passed": true,
+        "max_bond_drift": 1.1609289918279586e-13,
+        "clearance": 0.010416666666550629,
+        "independent_scalar_errors": [
+          5.773159728050814e-15,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          1.3877787807814457e-17,
+          8.326672684688674e-17
+        ],
+        "twist_energy": 0.0,
+        "torque_over_kbt": 0.0
+      },
+      "invariant_pass": true,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 271315416401981731917204160786116703803,
+          "inc": 27736734565569743638847187310929999889
+        },
+        "has_uint32": 0,
+        "uinteger": 3688331010
+      },
+      "jit_and_zero_proposal_startup_seconds": 0.561104400025215,
+      "sampling_compute_seconds": 0.2614908999821637,
+      "target_function_wall_seconds": 0.9919242000032682,
+      "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+      "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference.",
+      "case_receipt_sha256": "4388dbb1944579bd2f251b9cee4f6e1dd5f6a328f15fd5b64c72d8fccbc2a643",
+      "case_directory": "n96_bare_relaxed"
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "seed": 202611120803,
+      "status": "completed",
+      "completed": true,
+      "proposals_completed": 200,
+      "fields": [
+        "writhe",
+        "energy_kbt",
+        "bending_energy_kbt",
+        "rg",
+        "mean_chord_quarter"
+      ],
+      "actual_link": null,
+      "natural_turns": 0.0,
+      "physical_C": 0.2,
+      "patch_factor": 1.6626188030963334,
+      "patch_edge_range": [
+        0,
+        24
+      ],
+      "radius": 0.0015,
+      "record_stride": 50,
+      "snapshot_stride": 50,
+      "proposal_chunk": 50,
+      "max_depth": 6,
+      "counter_order": [
+        "accepted",
+        "sweep_rejected"
+      ],
+      "counters": [
+        148,
+        1
+      ],
+      "parent_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+      "parent_case_receipt_sha256": "c9ecbbd185ea16f0c26d0dedb4e11f9e50bd8c009f3e367069c5d37f23ddfffc",
+      "npz_sha256": "75885748379bc4374673f49f84febb089f70b4e456d2ad728fd7f0097a8e2a18",
+      "geometry": {
+        "passed": true,
+        "max_bond_drift": 1.1731934868031146e-13,
+        "clearance": 0.010416666666549402,
+        "independent_scalar_errors": [
+          7.327471962526033e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "twist_energy": 0.0,
+        "torque_over_kbt": 0.0
+      },
+      "invariant_pass": true,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 284326143612721111023032718050721957228,
+          "inc": 182303148164322584483372599602888909601
+        },
+        "has_uint32": 0,
+        "uinteger": 3267706048
+      },
+      "jit_and_zero_proposal_startup_seconds": 0.5662977999891154,
+      "sampling_compute_seconds": 0.2562108999409247,
+      "target_function_wall_seconds": 0.9922025999985635,
+      "timer_scope": "Target-function time excludes worker import/spawn; campaign wall time includes them.",
+      "interpretation": "One changed-Hamiltonian execution fixture from a shared parent endpoint; no equilibrium inference.",
+      "case_receipt_sha256": "aa60e1fecbc1a290cf22924c08b7f21ce1d2923577b8dafb5c5c587e3f539acd",
+      "case_directory": "n96_patch_relaxed"
+    }
+  ],
+  "scope": "Stage 1 execution/cost only; no equilibrium estimate or chromosome fit.",
+  "wall_seconds": 11.562000000005355,
+  "patch_source": {
+    "relative_path_from_project": "analysis/source_grounded_revision/source_values.json",
+    "sha256": "0c68d79dde4e56c0cc067a0ac611756b4a66eeb0f1700f3b9fbed56595db7f89",
+    "rows": [
+      49,
+      54
+    ],
+    "ratio": 1.6626188030963334,
+    "scope": "Data-informed sensitivity factor; not an occupancy or chromosome calibration."
+  },
+  "all_completed": true,
+  "all_invariants_passed": true,
+  "completed_proposals": 1600
+}

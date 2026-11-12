@@ -4,6 +4,14 @@
 confirmed overall project brief and the user's request to explore the earlier
 GitHub research directions. Base inspected: `361aea2`.
 
+**Subsequent confirmed Stage 1:** the
+[localized prototype and execution checks](LOCALIZED_STAGE1_RESULTS_20261112.md)
+have completed: 43 tests and eight 200-proposal pilot cases pass; independent
+energy replay matches the saved data. The
+[larger sampling brief](LOCALIZED_SAMPLING_BRIEF_20261112.md) is a separate,
+unexecuted checkpoint. This earlier review's proposed controls remain its
+scientific rationale; no material-effect result follows from the pilot.
+
 ## Scope of this pass
 
 Review GitHub issues/discussion documents and existing implementations;

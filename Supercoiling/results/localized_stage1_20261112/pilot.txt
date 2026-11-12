@@ -1,0 +1,13 @@
+{"vertices": 48, "condition": "bare_fixed", "completed": true, "proposals_completed": 200, "invariant_pass": true, "error": null}
+{"vertices": 48, "condition": "patch_fixed", "completed": true, "proposals_completed": 200, "invariant_pass": true, "error": null}
+{"vertices": 48, "condition": "bare_relaxed", "completed": true, "proposals_completed": 200, "invariant_pass": true, "error": null}
+{"vertices": 48, "condition": "patch_relaxed", "completed": true, "proposals_completed": 200, "invariant_pass": true, "error": null}
+{"vertices": 96, "condition": "bare_fixed", "completed": true, "proposals_completed": 200, "invariant_pass": true, "error": null}
+{"vertices": 96, "condition": "patch_fixed", "completed": true, "proposals_completed": 200, "invariant_pass": true, "error": null}
+{"vertices": 96, "condition": "bare_relaxed", "completed": true, "proposals_completed": 200, "invariant_pass": true, "error": null}
+{"vertices": 96, "condition": "patch_relaxed", "completed": true, "proposals_completed": 200, "invariant_pass": true, "error": null}
+{
+  "status": "completed_execution_pilot",
+  "completed_proposals": 1600,
+  "wall_seconds": 11.562000000005355
+}

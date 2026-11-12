@@ -1,0 +1,23 @@
+test_circle_interface_convention_and_mesh_limit (test_localized_domain.LocalizedControls.test_circle_interface_convention_and_mesh_limit) ... ok
+test_empty_compilation_call_has_no_invented_records (test_localized_domain.LocalizedControls.test_empty_compilation_call_has_no_invented_records) ... ok
+test_expired_pilot_checkpoint_contains_only_finite_numeric_arrays (test_localized_domain.LocalizedControls.test_expired_pilot_checkpoint_contains_only_finite_numeric_arrays) ... ok
+test_fixed_twist_minimum_against_independent_constrained_quadratic (test_localized_domain.LocalizedControls.test_fixed_twist_minimum_against_independent_constrained_quadratic) ... ok
+test_frozen_screen_reversal_and_sampled_sweep_with_patch (test_localized_domain.LocalizedControls.test_frozen_screen_reversal_and_sampled_sweep_with_patch) ... ok
+test_heterogeneous_energy_and_local_readout_against_independent_numpy (test_localized_domain.LocalizedControls.test_heterogeneous_energy_and_local_readout_against_independent_numpy) ... ok
+test_homogeneous_trajectory_reduction_with_identical_proposals (test_localized_domain.LocalizedControls.test_homogeneous_trajectory_reduction_with_identical_proposals) ... ok
+test_invalid_material_link_geometry_and_schedule_are_rejected (test_localized_domain.LocalizedControls.test_invalid_material_link_geometry_and_schedule_are_rejected) ... ok
+test_length_scaling_and_signed_reflection (test_localized_domain.LocalizedControls.test_length_scaling_and_signed_reflection) ... ok
+test_matched_compliance_natural_turn_profiles_have_equal_energy (test_localized_domain.LocalizedControls.test_matched_compliance_natural_turn_profiles_have_equal_energy) ... ok
+test_pilot_auditor_rejects_changed_source_before_scientific_analysis (test_localized_domain.LocalizedControls.test_pilot_auditor_rejects_changed_source_before_scientific_analysis) ... ok
+test_profile_indices_and_material_patch_are_explicit (test_localized_domain.LocalizedControls.test_profile_indices_and_material_patch_are_explicit) ... ok
+test_recording_preserves_rejections_partial_tail_and_input (test_localized_domain.LocalizedControls.test_recording_preserves_rejections_partial_tail_and_input) ... ok
+test_relaxed_is_independent_of_twist_material_but_not_closed_zero_excess (test_localized_domain.LocalizedControls.test_relaxed_is_independent_of_twist_material_but_not_closed_zero_excess) ... ok
+test_relaxed_trajectory_against_independent_metropolis_reference (test_localized_domain.LocalizedControls.test_relaxed_trajectory_against_independent_metropolis_reference) ... ok
+test_rotation_translation_and_material_relabeling (test_localized_domain.LocalizedControls.test_rotation_translation_and_material_relabeling) ... ok
+test_torque_is_derivative_of_the_same_energy (test_localized_domain.LocalizedControls.test_torque_is_derivative_of_the_same_energy) ... ok
+test_zero_patch_is_exact_trajectory_identity (test_localized_domain.LocalizedControls.test_zero_patch_is_exact_trajectory_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 7.043s
+
+OK

@@ -1,12 +1,22 @@
 # AdvBiophysProject
 
+**Localized model Stage 1 completed:**
+[results and validation](docs/LOCALIZED_STAGE1_RESULTS_20261112.md).
+The separate local-stiffness/torque-relaxed prototype passes 43 tests and
+an eight-case execution pilot; all 1600 proposals replay against independent
+NumPy energies with matching counters and saved geometry. These short runs
+do not estimate an equilibrium effect. A
+[costed independent-chain study](docs/LOCALIZED_SAMPLING_BRIEF_20261112.md)
+is proposed and requires its separate confirmation.
+
 **Original supercoiling direction:** the
 [GitHub direction review and concrete test](docs/SUPERCOILING_TEST_DIRECTION_20261112.md)
 connects the earlier recruitment/topology hypothesis to a localized-stiffness
 fixed-link versus torque-relaxed comparison. It also corrects the Table S1
 availability claim: selected bending/contour/BLI excerpts were already retained.
 The [next implementation/pilot brief](docs/LOCALIZED_SUPERCOILING_BRIEF_20261112.md)
-is reviewable; its new model and production sampling have not been launched.
+has now been confirmed and executed as Stage 1. Production sampling has not
+been launched.
 
 **Latest 12 November saved-data study:**
 [adjacent-domain correlations](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)
