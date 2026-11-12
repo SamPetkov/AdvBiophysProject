@@ -1,0 +1,108 @@
+{
+  "generated_utc": "2026-11-12T16:08:54.735293+00:00",
+  "base_commit": "361aea25c15a23f06da6dc2869db25987875990b",
+  "scope": "Read-only provenance check of retained comparison and prior direction inputs; no new raw-ensemble postprocessing or biological data.",
+  "github_context": [
+    {
+      "url": "https://github.com/SamPetkov/AdvBiophysProject/issues/1",
+      "title": "Implement coupled NAP\u2013torsional-load moving-front model",
+      "state_observed": "open",
+      "last_updated_observed": "2026-11-09T12:28:26Z",
+      "comments_read": 2
+    },
+    {
+      "url": "https://github.com/SamPetkov/AdvBiophysProject/issues/2",
+      "title": "Audit relaxation-time identifiability and arm heterogeneity",
+      "comments_read": 1
+    }
+  ],
+  "recorded_baseline_inputs_authenticated": [
+    {
+      "path": "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_0.npz",
+      "sha256": "d2a73469b90603a97baf3b302d2f61731c4f33fb6315d70ea9634af145afe22e",
+      "bytes": 24701
+    },
+    {
+      "path": "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_10.npz",
+      "sha256": "bf2ae03a3c5db915b34c7c9d69c9538951c8e2c66babcc39f54aa26f0fe3b686",
+      "bytes": 26890
+    },
+    {
+      "path": "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_30.npz",
+      "sha256": "db2943af3c9c9148397ad22262120a66cde3ccf8e1047d6e8db0dcb378b5583e",
+      "bytes": 34145
+    },
+    {
+      "path": "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_45.npz",
+      "sha256": "45af0412a1017426040204fefe202076a9c0e969a154804afc5fd8de7c8bb462",
+      "bytes": 38834
+    },
+    {
+      "path": "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_60.npz",
+      "sha256": "0eea3f066b144c9a24900cb28d6c5fb8d87e72a3467f684cdedc807cc1022dbf",
+      "bytes": 44591
+    },
+    {
+      "path": "Reproduction/results/20261109/raw_ensembles/Full_MaxEnt_correct_oridist_75.npz",
+      "sha256": "87eec76fb87ae3d05fecae8ecd59e45b6b22cc64f4112e7e4fa0938f920a0867",
+      "bytes": 48865
+    },
+    {
+      "path": "Reproduction/Figure3/results/20261109/ori_only_author_summary.npz",
+      "sha256": "fa4d47a8a238507cdb9321062e82b9dc78efaad71a5d78a35fb31fd42fba42dd",
+      "bytes": 529919
+    },
+    {
+      "path": "Reproduction/Figure3/results/20261109/ori_smc_author_summary.npz",
+      "sha256": "5bb09a29b48dce42cdeee3a3755ff77f3f8d800a4a64f8c2c4f576ce60edc32a",
+      "bytes": 531795
+    }
+  ],
+  "recorded_baseline_analysis_sources_authenticated": {
+    "Supercoiling/check_baseline_hypotheses.py": "b271752decbc855991af4b959147d17f86d28a76bba59bda7be46ad3baa9a17e",
+    "Supercoiling/plot_baseline_hypotheses.py": "21295c8ac530a5794d46dabd164f74bfaddbc1fcccd5a09b4c602fe90de28d2a"
+  },
+  "selected_retained_60min_40kb_rows": [
+    {
+      "model": "ori_smc",
+      "time_min": "60",
+      "scale_kb": "40",
+      "arm": "right",
+      "observed_ahead_near_minus_far_pp": "-5.54624636829418",
+      "predicted_ahead_near_minus_far_pp": "-2.861785820610445",
+      "observed_wake_minus_far_ahead_pp": "2.4032060330711507",
+      "predicted_wake_minus_far_ahead_pp": "-5.1667774628541965",
+      "ahead_rmse_pp": "2.794090399774175",
+      "wake_rmse_pp": "11.051513946982466"
+    },
+    {
+      "model": "ori_smc",
+      "time_min": "60",
+      "scale_kb": "40",
+      "arm": "left",
+      "observed_ahead_near_minus_far_pp": "-2.7022620320696586",
+      "predicted_ahead_near_minus_far_pp": "-0.1015164360363717",
+      "observed_wake_minus_far_ahead_pp": "6.816291591017154",
+      "predicted_wake_minus_far_ahead_pp": "2.996911062473037",
+      "ahead_rmse_pp": "3.662940853392302",
+      "wake_rmse_pp": "9.515628318381482"
+    }
+  ],
+  "review_input_sha256": {
+    "analysis/source_grounded_revision/source_values.json": "0c68d79dde4e56c0cc067a0ac611756b4a66eeb0f1700f3b9fbed56595db7f89",
+    "analysis/source_grounded_revision/results/wei_mechanics_audit.csv": "e573e62a0c9727c3e95d84bc7f5f2dca6fcbcd4178587e676c891112746067f9",
+    "analysis/coupled_front/results/controls_at_45min.csv": "e70d00317f00ac15ed7b32b551341ff2561bae4cc241fd3744dc021dc5867e29",
+    "analysis/coupled_front/results/run_record.json": "09142044ff6570e6ccb6d809c3e708f62ea6b444fe42617f662e0059e90152b6",
+    "Supercoiling/results/baseline_hypotheses_20261109/contrasts.csv": "03df78977929c2f2e34f82112885c9a4c9213e4e55c4e36c2bf09ed244a27617",
+    "Supercoiling/results/endpoint_correlation_study_20261112/analysis/summary.json": "d9b57cfc2898576836abcd1701395ecc21272d2c1658e23c51a77dfd5693a8f6",
+    "docs/research_directions.md": "016821ab303a13c53e67f296d2494e0c6dc4338a020321bbf3ffb7746b8ce91b",
+    "docs/discussion_guide_20261107.md": "7b5e687e13585c7c6cbd05fca6aa8d0943953d3ed90f1178ec4387dc4051739f",
+    "docs/uploaded_sources_revision_20261025.md": "c546b1e8011feeaadaeddb5542445c919ef19d8f9d9c240b91cae9162bf16a7a",
+    "Supercoiling/3D_MODEL_SPEC.md": "4a6e4752988591a088bd0e2e6d21d1f77e2b43eaee121f2a83ea7c2991d1cf47"
+  },
+  "limitations": [
+    "The contrast CSV is retained output, not a fresh rerun of the original inference or MD.",
+    "The input/source digests match the recorded November 9 comparison.",
+    "Issue text/comments and tracked review documents were inspected; no issue state was changed."
+  ]
+}

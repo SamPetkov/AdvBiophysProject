@@ -7,6 +7,15 @@ branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
 
+**Return to the original GitHub direction:**
+[supercoiling test design](docs/SUPERCOILING_TEST_DIRECTION_20261112.md)
+reconciles issues #1/#2 and the older research branches. It recovers already
+retained Table S1 bending/contour excerpts, checks 32 old scoped tests and
+48 small twist fixtures, and proposes a localized-patch fixed-link versus
+torque-relaxed test. The [implementation/pilot brief](docs/LOCALIZED_SUPERCOILING_BRIEF_20261112.md)
+is awaiting confirmation; no new production was run. A closed ring with
+zero effective excess linking is not a nicked/torque-relaxed control.
+
 **Latest work:** [endpoint-correlation results](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)
 and [paper-informed improvements](docs/MODEL_IMPROVEMENTS_RESEARCH_20261112.md).
 Seven newly added papers, two revisited sources and a checked correction
@@ -214,5 +223,7 @@ C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBio
 Primary literature and reading status are under
 [literature/supercoiling_20261109](literature/supercoiling_20261109/README.md).
 The prior handoff provides the detailed Harju/GapR evidence map and missing
-calibration inputs. Table S1, a validated multiscale readout and production
-mechanistic chromosome ensembles remain unresolved.
+calibration inputs. Selected Table S1 numeric excerpts are already retained
+and re-audited; the original full workbook and complete torsional calibration,
+a validated multiscale readout and production mechanistic chromosome
+ensembles remain unresolved.

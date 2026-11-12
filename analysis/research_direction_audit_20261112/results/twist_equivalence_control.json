@@ -1,0 +1,492 @@
+{
+  "scope": "Exact fixed-profile Gaussian twist minimization; no geometric sampling.",
+  "length_unit": "arbitrary common contour/persistence unit; L=1",
+  "angular_units": "theta radians; N,W,H turns; energies kBT",
+  "fixture_parameters_are_calibration": false,
+  "cases": [
+    {
+      "link": -2,
+      "writhe": -2.3,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 1.408680187894664e-31,
+      "energy_formula": 1.2512804563955304e-31,
+      "absolute_error": 1.5739973149913354e-32
+    },
+    {
+      "link": -2,
+      "writhe": -2.3,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 2.061452524963709e-31,
+      "energy_formula": 1.2512804563955304e-31,
+      "absolute_error": 8.101720685681785e-32
+    },
+    {
+      "link": -2,
+      "writhe": -2.3,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 2.061452524963709e-31,
+      "energy_formula": 1.2512804563955304e-31,
+      "absolute_error": 8.101720685681785e-32
+    },
+    {
+      "link": -2,
+      "writhe": -2.3,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 1.5864002865995886e-31,
+      "energy_formula": 1.2512804563955304e-31,
+      "absolute_error": 3.351198302040581e-32
+    },
+    {
+      "link": -2,
+      "writhe": -0.75,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 10.839645519367846,
+      "energy_formula": 10.839645519367856,
+      "absolute_error": 1.0658141036401503e-14
+    },
+    {
+      "link": -2,
+      "writhe": -0.75,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 10.839645519367851,
+      "energy_formula": 10.839645519367856,
+      "absolute_error": 5.329070518200751e-15
+    },
+    {
+      "link": -2,
+      "writhe": -0.75,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 10.839645519367851,
+      "energy_formula": 10.839645519367856,
+      "absolute_error": 5.329070518200751e-15
+    },
+    {
+      "link": -2,
+      "writhe": -0.75,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 10.839645519367851,
+      "energy_formula": 10.839645519367856,
+      "absolute_error": 5.329070518200751e-15
+    },
+    {
+      "link": -2,
+      "writhe": 0.4,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 32.891161638373234,
+      "energy_formula": 32.89116163837322,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "link": -2,
+      "writhe": 0.4,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 32.891161638373234,
+      "energy_formula": 32.89116163837322,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "link": -2,
+      "writhe": 0.4,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 32.891161638373234,
+      "energy_formula": 32.89116163837322,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "link": -2,
+      "writhe": 0.4,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 32.891161638373234,
+      "energy_formula": 32.89116163837322,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "link": -2,
+      "writhe": 1.3,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 58.47317624599689,
+      "energy_formula": 58.47317624599683,
+      "absolute_error": 5.684341886080802e-14
+    },
+    {
+      "link": -2,
+      "writhe": 1.3,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 58.473176245996854,
+      "energy_formula": 58.47317624599683,
+      "absolute_error": 2.1316282072803006e-14
+    },
+    {
+      "link": -2,
+      "writhe": 1.3,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 58.473176245996854,
+      "energy_formula": 58.47317624599683,
+      "absolute_error": 2.1316282072803006e-14
+    },
+    {
+      "link": -2,
+      "writhe": 1.3,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 58.473176245996854,
+      "energy_formula": 58.47317624599683,
+      "absolute_error": 2.1316282072803006e-14
+    },
+    {
+      "link": 0,
+      "writhe": -0.3,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.0,
+      "energy_formula": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "link": 0,
+      "writhe": -0.3,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 3.6977854932234934e-33,
+      "energy_formula": 0.0,
+      "absolute_error": 3.6977854932234934e-33
+    },
+    {
+      "link": 0,
+      "writhe": -0.3,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 3.6977854932234934e-33,
+      "energy_formula": 0.0,
+      "absolute_error": 3.6977854932234934e-33
+    },
+    {
+      "link": 0,
+      "writhe": -0.3,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 3.0814879110195774e-33,
+      "energy_formula": 0.0,
+      "absolute_error": 3.0814879110195774e-33
+    },
+    {
+      "link": 0,
+      "writhe": -0.75,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.9136433788437011,
+      "energy_formula": 0.9136433788437006,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "link": 0,
+      "writhe": -0.75,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.9136433788437005,
+      "energy_formula": 0.9136433788437006,
+      "absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "link": 0,
+      "writhe": -0.75,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.9136433788437005,
+      "energy_formula": 0.9136433788437006,
+      "absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "link": 0,
+      "writhe": -0.75,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.9136433788437004,
+      "energy_formula": 0.9136433788437006,
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "link": 0,
+      "writhe": 0.4,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 2.210791385844016,
+      "energy_formula": 2.2107913858440162,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "link": 0,
+      "writhe": 0.4,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 2.2107913858440162,
+      "energy_formula": 2.2107913858440162,
+      "absolute_error": 0.0
+    },
+    {
+      "link": 0,
+      "writhe": 0.4,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 2.2107913858440162,
+      "energy_formula": 2.2107913858440162,
+      "absolute_error": 0.0
+    },
+    {
+      "link": 0,
+      "writhe": 0.4,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 2.2107913858440162,
+      "energy_formula": 2.2107913858440162,
+      "absolute_error": 0.0
+    },
+    {
+      "link": 0,
+      "writhe": 1.3,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 11.550257036246284,
+      "energy_formula": 11.55025703624629,
+      "absolute_error": 5.329070518200751e-15
+    },
+    {
+      "link": 0,
+      "writhe": 1.3,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 11.550257036246286,
+      "energy_formula": 11.55025703624629,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "link": 0,
+      "writhe": 1.3,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 11.550257036246286,
+      "energy_formula": 11.55025703624629,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "link": 0,
+      "writhe": 1.3,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 11.550257036246286,
+      "energy_formula": 11.55025703624629,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "link": 2,
+      "writhe": 1.7,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 5.6347207515786556e-33,
+      "energy_formula": 1.390311618217256e-32,
+      "absolute_error": 8.268395430593905e-33
+    },
+    {
+      "link": 2,
+      "writhe": 1.7,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 7.546501006578555e-35,
+      "energy_formula": 1.390311618217256e-32,
+      "absolute_error": 1.3827651172106773e-32
+    },
+    {
+      "link": 2,
+      "writhe": 1.7,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 7.546501006578555e-35,
+      "energy_formula": 1.390311618217256e-32,
+      "absolute_error": 1.3827651172106773e-32
+    },
+    {
+      "link": 2,
+      "writhe": 1.7,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 6.288750838815462e-35,
+      "energy_formula": 1.390311618217256e-32,
+      "absolute_error": 1.3840228673784406e-32
+    },
+    {
+      "link": 2,
+      "writhe": -0.75,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 27.082194476589166,
+      "energy_formula": 27.0821944765892,
+      "absolute_error": 3.552713678800501e-14
+    },
+    {
+      "link": 2,
+      "writhe": -0.75,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 27.082194476589187,
+      "energy_formula": 27.0821944765892,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "link": 2,
+      "writhe": -0.75,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 27.082194476589187,
+      "energy_formula": 27.0821944765892,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "link": 2,
+      "writhe": -0.75,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 27.082194476589187,
+      "energy_formula": 27.0821944765892,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "link": 2,
+      "writhe": 0.4,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 7.62497437158447,
+      "energy_formula": 7.624974371584465,
+      "absolute_error": 4.440892098500626e-15
+    },
+    {
+      "link": 2,
+      "writhe": 0.4,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 7.624974371584463,
+      "energy_formula": 7.624974371584465,
+      "absolute_error": 2.6645352591003757e-15
+    },
+    {
+      "link": 2,
+      "writhe": 0.4,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 7.624974371584463,
+      "energy_formula": 7.624974371584465,
+      "absolute_error": 2.6645352591003757e-15
+    },
+    {
+      "link": 2,
+      "writhe": 0.4,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 7.624974371584461,
+      "energy_formula": 7.624974371584465,
+      "absolute_error": 4.440892098500626e-15
+    },
+    {
+      "link": 2,
+      "writhe": 1.3,
+      "profile": 0,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.7218910647653934,
+      "energy_formula": 0.7218910647653929,
+      "absolute_error": 5.551115123125783e-16
+    },
+    {
+      "link": 2,
+      "writhe": 1.3,
+      "profile": 1,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.7218910647653929,
+      "energy_formula": 0.7218910647653929,
+      "absolute_error": 0.0
+    },
+    {
+      "link": 2,
+      "writhe": 1.3,
+      "profile": 2,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.7218910647653929,
+      "energy_formula": 0.7218910647653929,
+      "absolute_error": 0.0
+    },
+    {
+      "link": 2,
+      "writhe": 1.3,
+      "profile": 3,
+      "H": 0.3,
+      "S": 4.375,
+      "energy_kkt": 0.7218910647653929,
+      "energy_formula": 0.7218910647653929,
+      "absolute_error": 0.0
+    }
+  ],
+  "maximum_absolute_energy_error": 5.684341886080802e-14,
+  "zero_effective_link_closed_energy_at_writhe_point4": 0.7218910647653932,
+  "torque_relaxed_minimum_twist_energy": 0.0,
+  "implication": "At fixed A and common geometry measure, equal H and S give identical normalized shape targets. Delta=0 closed is not torque-relaxed."
+}

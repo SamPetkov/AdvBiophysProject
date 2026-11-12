@@ -1,5 +1,13 @@
 # AdvBiophysProject
 
+**Original supercoiling direction:** the
+[GitHub direction review and concrete test](docs/SUPERCOILING_TEST_DIRECTION_20261112.md)
+connects the earlier recruitment/topology hypothesis to a localized-stiffness
+fixed-link versus torque-relaxed comparison. It also corrects the Table S1
+availability claim: selected bending/contour/BLI excerpts were already retained.
+The [next implementation/pilot brief](docs/LOCALIZED_SUPERCOILING_BRIEF_20261112.md)
+is reviewable; its new model and production sampling have not been launched.
+
 **Latest 12 November saved-data study:**
 [adjacent-domain correlations](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)
 show that independently randomizing directions overpredicts the coarse

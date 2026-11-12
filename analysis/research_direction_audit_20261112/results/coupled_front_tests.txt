@@ -1,0 +1,11 @@
+test_binding_against_independent_ode (test_model.ModelTests.test_binding_against_independent_ode) ... ok
+test_closed_and_supplied_protein_and_load_budgets (test_model.ModelTests.test_closed_and_supplied_protein_and_load_budgets) ... ok
+test_feedback_and_mechanical_linearity (test_model.ModelTests.test_feedback_and_mechanical_linearity) ... ok
+test_invalid_parameters (test_model.ModelTests.test_invalid_parameters) ... ok
+test_no_affinity_cannot_localize_identical_unreplicated_sites (test_model.ModelTests.test_no_affinity_cannot_localize_identical_unreplicated_sites) ... ok
+test_uncoupled_load_length (test_model.ModelTests.test_uncoupled_load_length) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.005s
+
+OK

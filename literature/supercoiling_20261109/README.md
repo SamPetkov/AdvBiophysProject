@@ -4,6 +4,12 @@ This folder is the GitHub reading collection. Zotero was explicitly dropped
 at the user's request. `references.json` contains DOI-resolved bibliographic
 metadata; full-text downloads remain in the ignored `.cache/papers/`.
 
+**Source-availability correction:** selected Wei Table S1 numeric excerpts
+were already retained from an earlier user-supplied workbook. Recent failed
+downloads did not recover the full original file. See the
+[re-audit and original-direction test design](../../docs/SUPERCOILING_TEST_DIRECTION_20261112.md)
+for available bending/contour/BLI rows and unresolved calibration gaps.
+
 **12 November reading update:** the
 [focused methods collection](../model_improvements_20261112/README.md) adds
 seven papers, revisits two earlier sources and checks the TORCphysics

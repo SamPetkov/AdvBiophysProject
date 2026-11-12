@@ -1,5 +1,17 @@
 # Harju project — continue here, not from chat memory
 
+**Original-direction review — 12 November 2026:**
+[SUPERCOILING_TEST_DIRECTION_20261112.md](docs/SUPERCOILING_TEST_DIRECTION_20261112.md)
+returns to GitHub issues #1/#2 and the prior branches. The next proposed
+mechanical discriminator is localized stiffness crossed with fixed-link
+versus genuinely torque-relaxed conditions. Equal-H/S twist-profile controls
+and the distinction from zero effective linking are explicit. Selected Wei
+Table S1 excerpts were already retained; recent blanket missing-data claims
+are corrected. Thirty-two existing scoped tests, 16 excerpt rows and 48 small
+twist fixtures pass their audit. The separate
+[new-model/pilot brief](docs/LOCALIZED_SUPERCOILING_BRIEF_20261112.md) awaits
+confirmation before implementation; no new stochastic production was run.
+
 **Latest analysis and reading — 12 November 2026:**
 [ENDPOINT_CORRELATION_RESULTS_20261112.md](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md)
 records the confirmed, completed saved-data study: 13,200 polygons, eight

@@ -122,8 +122,14 @@ conditions. A quadratic block
 `A2>0`, `C>0`, `A2*C-G^2>0`. All three coefficients have length units.
 The zero-coupling limit must recover the existing model. This is a proposed
 calibration/control route; no GapR-specific `G` or new biological fit follows.
-Wei Table S1 is still unavailable, so its approximate mechanical endpoints
-remain sensitivity inputs rather than a complete molecular calibration.
+The [subsequent source reconciliation](SUPERCOILING_TEST_DIRECTION_20261112.md)
+found that selected Table S1 Fig.3c/d and BLI measurements had already been
+archived in October. The blanket missing-data statement was too broad.
+Those [numeric excerpts](../analysis/source_grounded_revision/source_values.json)
+support limited bending/contour arithmetic, with two summary discrepancies
+and unknown pairing preserved. The complete original workbook, matched
+torsional/natural-twist data and joint calibration remain unavailable here;
+these measurements do not by themselves calibrate the chromosome rod.
 
 Starr, Bryant and Spakowitz motivate a separate contour/loop-scale check:
 their model's response to supercoiling depends on loop length. The primary

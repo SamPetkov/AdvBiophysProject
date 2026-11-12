@@ -1,5 +1,12 @@
 # Latest chromosome-project work — 12 November 2026
 
+**Original-direction checkpoint:**
+[supercoiling hypothesis and discriminating test](docs/SUPERCOILING_TEST_DIRECTION_20261112.md).
+The earlier issue #1 remains a mechanics/topology/geometry question. Re-audited
+archived Table S1 excerpts correct the broad missing-data claim. Thirty-two
+existing scoped tests and 48 small twist fixtures pass; a new localized-patch
+model/pilot is proposed and awaits confirmation.
+
 **Latest completed saved-data analysis:**
 [adjacent-domain correlation test](docs/ENDPOINT_CORRELATION_RESULTS_20261112.md).
 Independent direction randomization overpredicts the coarse baseline

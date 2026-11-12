@@ -5,6 +5,15 @@
 unavailable, not zero. This is **not** a recovery of Supplementary Table S1,
 and it must not be presented as a concentration-resolved reproduction.
 
+**12 November reconciliation:** the later blanket missing-Table-S1 statements
+overlooked the [selected numeric excerpts already retained in October](../../analysis/source_grounded_revision/source_values.json).
+Those include bending/contour and BLI measurements with cell ranges and a
+historical workbook hash. They have [now been re-audited](../../docs/SUPERCOILING_TEST_DIRECTION_20261112.md).
+The complete original workbook has not been freshly recovered/authenticated;
+the two summary discrepancies, unknown pairing and missing complete torsional
+calibration remain explicit. This older approximate ledger is not a substitute
+for those excerpts or for the original workbook.
+
 ## What a small mechanical test may establish
 
 Use a stretched, intact duplex at 0.25 pN as the cleanest first test. Keep

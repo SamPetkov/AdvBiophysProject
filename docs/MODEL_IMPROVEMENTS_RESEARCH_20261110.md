@@ -1,5 +1,12 @@
 # Literature-supported improvements to the GapR–supercoiling model
 
+**Later evidence correction, 12 November:** selected Table S1 bending/contour
+and BLI excerpts were already archived in October. The statements below about
+absence were too broad; the missing object in the recent retrieval attempts
+was the full original supplement/workbook. See the
+[reconciliation and new test design](SUPERCOILING_TEST_DIRECTION_20261112.md).
+No frozen numerical result below is altered by this correction.
+
 Prepared and primary sources retrieved **10 November 2026**, Europe/Paris.
 Remote baseline inspected: `364e2fe5fd6d5b5df01fc88ac12aee5f57ca13b3`.
 Local work uses an authenticated partial snapshot of that remote tree;

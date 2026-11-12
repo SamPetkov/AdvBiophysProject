@@ -88,8 +88,12 @@ motor work and catalytic chemical work must be accounted separately.
 
 1. Authenticate source inputs; complete original 3D execution and estimate
    production cost. Keep realization counts and source scheduling explicit.
-2. Recover Wei Table S1 and match force, substrate, preparation, units and
-   linking reference. Resolve or bracket the source P-normalisation question.
+2. Reuse/audit the [retained Table S1 excerpts](../analysis/source_grounded_revision/source_values.json)
+   and recover the complete original workbook/missing calibration inputs.
+   The [source reconciliation](../docs/SUPERCOILING_TEST_DIRECTION_20261112.md)
+   preserves two summary discrepancies and unknown pairing. Match force,
+   substrate, preparation, units and linking reference. Resolve or bracket
+   the source P-normalisation question.
    Reserve a force or slope not used for calibration.
 3. Validate straight/twisted/plectonemic or closed-ring limits, the torque and
    force derivatives of one energy, signed linking accounting, and the

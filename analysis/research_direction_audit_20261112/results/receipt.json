@@ -1,0 +1,104 @@
+{
+  "started_utc": "2026-11-12T15:57:43.296829+00:00",
+  "command": [
+    "analysis/research_direction_audit_20261112/run.py",
+    "--output",
+    "analysis/research_direction_audit_20261112/results"
+  ],
+  "status": "completed",
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "source_sha256": "3ea65c6505fc71ac9a8e8cd4af40c3d4459f51100130025b5af1a405df7d25aa",
+  "max_seconds_per_test_command": 120,
+  "tests": [
+    {
+      "directory": "analysis/source_grounded_revision",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/source_grounded_revision",
+        "-p",
+        "test*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "count": 14,
+      "log": "source_grounded_revision_tests.txt",
+      "log_sha256": "e063199e512df56edba672b8a8b8d5c0ead4833d91e2079015df4b1b51634b24",
+      "wall_seconds": 0.8509458999906201,
+      "source_sha256": {
+        "analysis\\source_grounded_revision\\make_figures.py": "4d0a34443f85e3265ddfd9f7efff18d98801829d9c4f2c162ca8d80b6fbf63c3",
+        "analysis\\source_grounded_revision\\model.py": "a2e4067d2b06e1301a19da4feb7f2879213e9f2434c642e532aacaf4f6badc15",
+        "analysis\\source_grounded_revision\\run.py": "c76b62415dc69b26071fb18505883df27aeebd5ec0ff1c12ef1df7b4f558074b",
+        "analysis\\source_grounded_revision\\test_model.py": "283d4b56a183340b75921efd81495dd7ce43b8e4e3e7cc143cd2270933b63444"
+      }
+    },
+    {
+      "directory": "analysis/coupled_front",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/coupled_front",
+        "-p",
+        "test*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "count": 6,
+      "log": "coupled_front_tests.txt",
+      "log_sha256": "e333bc73c0550ba8b95d99c2b6760152c7a54b8312d33530140627790136e3e2",
+      "wall_seconds": 5.192211400019005,
+      "source_sha256": {
+        "analysis\\coupled_front\\inspect_data.py": "f3bc9c1f086f1a6d0f305357982a1b39343ef103d5bbd0a77bb0b907d088ba7f",
+        "analysis\\coupled_front\\model.py": "aec0940408d51c1b2c6db74ad6a53b06db8fe2f426603e9746628c6e4ffe3ab4",
+        "analysis\\coupled_front\\run_experiments.py": "d8178ea6efe4173ed6bd41a2a2b75907b1d6872022dd98f9e6a9af7e0f647b8a",
+        "analysis\\coupled_front\\test_model.py": "3577e6243f67e72c265f7720782fb78842a70aab381bf93e19b1fe638a686375"
+      }
+    },
+    {
+      "directory": "analysis/mechanism_discrimination",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "analysis/mechanism_discrimination",
+        "-p",
+        "test*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "count": 12,
+      "log": "mechanism_discrimination_tests.txt",
+      "log_sha256": "8041ea9d95c3ffa63ea7b9751281065e486795911e06165de16838aece9e13d0",
+      "wall_seconds": 2.022360100003425,
+      "source_sha256": {
+        "analysis\\mechanism_discrimination\\null_models.py": "95ffacf72e0f8d64a935bf0babef75c280b1f2cdb863be1852ae89fb8f6773ad",
+        "analysis\\mechanism_discrimination\\run_examples.py": "9c435a3dc440f0a1866dd05f94a93a9f98b44aa0544ff4a869faf504697090b3",
+        "analysis\\mechanism_discrimination\\test_null_models.py": "181b936f043f44b7b63cf675520a64c6864459306c513a47049170584c0e3e3a"
+      }
+    }
+  ],
+  "new_stochastic_production": false,
+  "wall_seconds": 8.20125630000257,
+  "tests_passed": 32,
+  "retained_mechanics_rows": 16,
+  "twist_fixture_cases": 48,
+  "artifact_sha256": {
+    "retained_wei_excerpts_audit.json": "6c8c3bf3b209b13998c14d931c9b3a5f326d9f584041783d2773938294c077af",
+    "twist_equivalence_control.json": "37f4b243869fcc1b587b3f0f1e892d9c8eaa52e8f897b3a7f1efc3723268b44b"
+  }
+}

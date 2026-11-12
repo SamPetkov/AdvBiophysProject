@@ -1,0 +1,19 @@
+test_bad_rate (test_model.SourceGroundedChecks.test_bad_rate) ... ok
+test_cycle_conservation (test_model.SourceGroundedChecks.test_cycle_conservation) ... ok
+test_division_inherits_density (test_model.SourceGroundedChecks.test_division_inherits_density) ... ok
+test_erasure_control (test_model.SourceGroundedChecks.test_erasure_control) ... ok
+test_exact_supply_ledger (test_model.SourceGroundedChecks.test_exact_supply_ledger) ... ok
+test_exchange_reduces_history (test_model.SourceGroundedChecks.test_exchange_reduces_history) ... ok
+test_flat_first_round_ahead (test_model.SourceGroundedChecks.test_flat_first_round_ahead) ... ok
+test_history_contrast (test_model.SourceGroundedChecks.test_history_contrast) ... ok
+test_inherited_difference_decay (test_model.SourceGroundedChecks.test_inherited_difference_decay) ... ok
+test_mechanical_identity (test_model.SourceGroundedChecks.test_mechanical_identity) ... ok
+test_mechanical_sign (test_model.SourceGroundedChecks.test_mechanical_sign) ... ok
+test_nonnegative (test_model.SourceGroundedChecks.test_nonnegative) ... ok
+test_refinement (test_model.SourceGroundedChecks.test_refinement) ... ok
+test_uniform_stays_uniform (test_model.SourceGroundedChecks.test_uniform_stays_uniform) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.324s
+
+OK
