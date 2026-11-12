@@ -48,6 +48,10 @@ Acceptance: all focused tests pass; both replay routes match archived arrays,
 saved coordinates, counters and final RNG state exactly in the recorded
 environment; retained prefixes survive restart/error/crash; modified source
 or payloads fail authentication; the synthetic ledger verifies in full. Each
+production-grid boundary is additionally checked with a temporary, explicitly
+synthetic constant-state kernel stub: XYZ at 1000-step multiples and one profile
+row just beyond the 50k warmup boundary. This is a storage-layout test, not a
+physical trajectory, and its temporary database is not published. Each
 test, replay and storage subprocess has a 120-second cap and one BLAS/OpenMP
 thread. Preserve failures and do not relax a gate to obtain success. Evidence
 is numerical/software validation, not a proof of topology, target invariance,

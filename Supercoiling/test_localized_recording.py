@@ -9,6 +9,7 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 
@@ -198,6 +199,29 @@ class RecordingTests(unittest.TestCase):
         self.assertEqual(len(arrays['steps']), 0)
         self.assertEqual(arrays['frames'].shape, (0, config['vertices'], 3))
         self.assertEqual(config['purpose'], 'production')
+
+    def test_synthetic_layout_crosses_xyz_and_warmup_boundaries(self):
+        # This is a constant-state recording fixture, not a sampler. The real
+        # transition kernel is replaced only inside this temporary test. It
+        # exercises production grids without generating new physical draws.
+        path = self.make(fixture=False)
+        row, old = self.cases[0]
+        measured = recording.reference(old['initial'], old['A_edges'], old['C_edges'],
+                                       old['theta0_radians'], row['actual_link'])
+        def constant_state(vertices, *args, **kwargs):
+            return dict(state=vertices.copy(), draws=measured['scalars'][None, :],
+                        quarter_chords=measured['quarter_chords'][None, :],
+                        half_chords=measured['half_chords'][None, :], counters=np.zeros(2, dtype=np.int64))
+        with patch.object(recording, 'advance', side_effect=constant_state) as synthetic:
+            recording.advance_to(path, 50050)
+            self.assertEqual(synthetic.call_count, 1001)
+        config, _, _, arrays = recording.read(path)
+        np.testing.assert_array_equal(arrays['steps'], np.arange(50, 50051, 50))
+        np.testing.assert_array_equal(arrays['frame_steps'], np.arange(1000, 50001, 1000))
+        self.assertEqual(np.count_nonzero(arrays['steps'] <= config['warmup']), 1000)
+        np.testing.assert_array_equal(arrays['steps'][arrays['steps'] > config['warmup']], [50050])
+        self.assertEqual(arrays['frames'].shape, (50, config['vertices'], 3))
+        np.testing.assert_array_equal(arrays['counters'], [0, 0])
 
 
 if __name__ == '__main__':
