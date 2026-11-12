@@ -51,7 +51,7 @@ def event_arrays(warm,production):
     return dict(swap_stage=np.asarray([s for s,e in events],dtype=np.int8),
         swap_steps=np.asarray([e['step'] for s,e in events],dtype=np.int64),
         swap_pairs=np.asarray([e['pair'] for s,e in events],dtype=np.int64).reshape((-1,2)),
-        swap_accepted=np.asarray([e['accepted'] for s,e in events],dtype=bool),
+        swap_accepted=np.asarray([e['accepted'] for s,e in events],dtype=np.int8),
         swap_log_ratio=np.asarray([e['log_ratio'] for s,e in events]),
         swap_log_uniform=np.asarray([e['log_uniform'] for s,e in events]),
         swap_energies=np.asarray([e['energies'] for s,e in events]).reshape((-1,4)),

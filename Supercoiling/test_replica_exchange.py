@@ -61,6 +61,16 @@ class ExchangeMeasure(unittest.TestCase):
 
 
 class ExchangeRecording(unittest.TestCase):
+    def test_swap_archive_uses_finite_numeric_flags_for_strict_verifier(self):
+        from run_replica_exchange_comparison import event_arrays
+        p=circle(16)
+        _,events=swap_round([p.copy(),p.copy()],[2,2],np.arange(2),np.random.default_rng(1),.1,.2,.0015,parity=0)
+        events[0]['step']=100
+        arrays=event_arrays({'events':events},{'events':[]})
+        self.assertEqual(arrays['swap_accepted'].dtype,np.dtype('int8'))
+        self.assertTrue(all(np.issubdtype(a.dtype,np.number) and np.isfinite(a).all() for a in arrays.values()))
+        np.testing.assert_array_equal(arrays['swap_accepted'],[1])
+
     def test_zero_swap_reduction_matches_original_local_kernel_exactly(self):
         initial=circle(16);seeds=[123,456]
         result=stage([initial,initial],[2,0],[np.random.default_rng(s) for s in seeds],
