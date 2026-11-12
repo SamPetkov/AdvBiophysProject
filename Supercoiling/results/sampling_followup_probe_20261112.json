@@ -1,0 +1,112 @@
+{
+  "generated_utc": "2026-11-12T08:33:20.112126+00:00",
+  "parent_receipt_sha256": "3dbf55d44b36390d1181173fd6f936d6b3d578b7c22a8582fafb241b1d23642a",
+  "probe_code_sha256": "76ad31530109a0ebd96155c1a08ad666d5a827765b073e62b8b7efb5a3a34c9c",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "authenticated_files": 14,
+  "compile_seconds": 0.5721755000122357,
+  "tolerance_units": "L=1; writhe in turns, energies in kBT, coordinates/size in L",
+  "tolerances": {
+    "writhe": 1e-10,
+    "energy_kbt": 1e-08,
+    "bending_energy_kbt": 1e-08,
+    "rg": 1e-11,
+    "mean_chord_quarter": 1e-11,
+    "coordinate": 1e-11
+  },
+  "replays": [
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 0,
+      "proposals": 1000,
+      "seconds": 0.994045899991761,
+      "max_absolute_errors": {
+        "writhe": 1.021405182655144e-13,
+        "energy_kbt": 7.830180948076304e-12,
+        "bending_energy_kbt": 7.958078640513122e-12,
+        "rg": 1.1102230246251565e-15,
+        "mean_chord_quarter": 8.881784197001252e-16,
+        "coordinate": 4.285460875053104e-14
+      },
+      "tolerance_pass": true,
+      "replay_counters": [
+        754,
+        41
+      ]
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 1,
+      "proposals": 1000,
+      "seconds": 1.0091704000078607,
+      "max_absolute_errors": {
+        "writhe": 9.725553695716371e-14,
+        "energy_kbt": 1.0587086762825493e-11,
+        "bending_energy_kbt": 1.0459189070388675e-11,
+        "rg": 2.7755575615628914e-16,
+        "mean_chord_quarter": 5.551115123125783e-16,
+        "coordinate": 1.9539925233402755e-14
+      },
+      "tolerance_pass": true,
+      "replay_counters": [
+        737,
+        51
+      ]
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 2,
+      "proposals": 1000,
+      "seconds": 1.0961266999947838,
+      "max_absolute_errors": {
+        "writhe": 4.907185768843192e-14,
+        "energy_kbt": 1.0189182830799837e-11,
+        "bending_energy_kbt": 1.0018652574217413e-11,
+        "rg": 7.771561172376096e-16,
+        "mean_chord_quarter": 1.1657341758564144e-15,
+        "coordinate": 1.2656542480726785e-14
+      },
+      "tolerance_pass": true,
+      "replay_counters": [
+        729,
+        25
+      ]
+    },
+    {
+      "vertices": 96,
+      "condition": "baseline",
+      "chain": 3,
+      "proposals": 1000,
+      "seconds": 0.9972688000125345,
+      "max_absolute_errors": {
+        "writhe": 1.1479706074624119e-13,
+        "energy_kbt": 2.3945290195115376e-11,
+        "bending_energy_kbt": 2.4002133613976184e-11,
+        "rg": 5.134781488891349e-16,
+        "mean_chord_quarter": 8.326672684688674e-16,
+        "coordinate": 2.2648549702353193e-14
+      },
+      "tolerance_pass": true,
+      "replay_counters": [
+        698,
+        81
+      ]
+    }
+  ],
+  "all_replays_pass": true,
+  "projected_wall_seconds": {
+    "400000": 1126.1266999947838,
+    "200000": 578.0633499973919,
+    "100000": 304.03167499869596
+  },
+  "selected_additional_proposals_per_chain": 100000,
+  "cost_rule": "30 s startup + 2.5 times worst one-worker replay seconds/proposal; require <=520 s estimate before a 600 s/four-worker cap",
+  "no_new_retained_samples": true,
+  "limitation": "Cross-platform numerical replay only; archived prefixes remain exact bytes. Future floating-point trajectories are not promised bitwise identical across platforms."
+}
