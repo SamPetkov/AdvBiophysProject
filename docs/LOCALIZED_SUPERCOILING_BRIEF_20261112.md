@@ -1,6 +1,8 @@
 # Proposed next model: does a local stiffness effect depend on supercoiling?
 
-12 November 2026. **Awaiting confirmation for implementation/pilot only.**
+12 November 2026. **Confirmed for Stage 1 implementation/pilot:** the user
+replied "Go on" after this brief was linked and summarized. Production
+sampling remains a separate checkpoint.
 This follows the [original-direction review](SUPERCOILING_TEST_DIRECTION_20261112.md).
 It changes the governing material model from homogeneous to heterogeneous
 and adds an explicit torque-relaxed ensemble. The user's AGENTS.md therefore
