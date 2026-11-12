@@ -71,3 +71,15 @@ replica exchange, new protein law or whole-chromosome production is included.
 If this one extension still fails, report failure and propose a new concrete
 algorithm/compute brief before a broader campaign. A new Hamiltonian or
 substantial multiscale model requires its own confirmation checkpoint.
+
+## Measured gate and fixed execution choice
+
+The four archived end-chunk replays passed on the current Windows runtime;
+maximum coordinate disagreement was `4.29e-14 L` and energy disagreement
+`2.40e-11 kBT`. The cost rule selects **100,000 additional proposals per
+chain**, making **500,000 total** per chain. Its conservative projected
+wall time is 304.03 s. This count is fixed before production; there will be
+no second extension triggered by the resulting diagnostics in this study.
+The extension driver's JSON writer now explicitly uses LF so Git cannot
+silently change receipt bytes at check-in. The sampler/Hamiltonian files
+and transition rule are unchanged.

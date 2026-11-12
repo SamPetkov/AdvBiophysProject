@@ -34,7 +34,7 @@ def sha256(path):
 
 def write_json(path, data):
     path=Path(path);temporary=path.with_name(path.name+'.tmp')
-    temporary.write_text(json.dumps(data,indent=2,allow_nan=False)+'\n',encoding='utf-8')
+    temporary.write_text(json.dumps(data,indent=2,allow_nan=False)+'\n',encoding='utf-8',newline='\n')
     temporary.replace(path)
 
 
