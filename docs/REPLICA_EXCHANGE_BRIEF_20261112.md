@@ -1,6 +1,7 @@
 # Proposed next experiment: an equal-budget exchange-sampler comparison
 
-12 November 2026. **Draft awaiting user confirmation.** This changes the
+12 November 2026. **Confirmed by the user:** "Approve the bounded comparison".
+This changes the
 sampling algorithm, so the user's supplied AGENTS.md research checkpoint
 applies before major implementation or production. The completed
 [fixed-kernel follow-up](PROGRESS_20261112.md) remains a separate result.
