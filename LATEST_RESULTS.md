@@ -1,5 +1,11 @@
 # Latest chromosome-project work — 12 November 2026
 
+**Latest preparation:** [recording/restart validation](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
+passes twelve tests, exact archived replay and synthetic storage gates. The
+failed first attempt is retained; no new equilibrium production was launched.
+[Analytical response identities](docs/LOCALIZED_RESPONSE_IDENTITIES_20261112.md)
+show why a negative interaction alone does not establish actual compaction.
+
 **Latest completed implementation/pilot:**
 [localized stiffness and torque relaxation](docs/LOCALIZED_STAGE1_RESULTS_20261112.md).
 43 tests pass; eight cases x 200 proposals complete within the pilot cap,

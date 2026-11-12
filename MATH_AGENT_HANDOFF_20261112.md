@@ -7,6 +7,25 @@ branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
 
+**Latest continuation work:** the
+[transactional recording gate](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
+passes twelve focused tests at source `03feb4a`. Uninterrupted and restarted
+routes exactly reproduce every archived Stage 1 state/profile/scalar/counter
+and final RNG; a hard process exit recovers the preceding complete transaction.
+The final receipt is `Supercoiling/results/localized_recording_validation_20261112_r3/receipt.json`.
+Earlier failed/intermediate receipts are retained; none are new independent
+physical trajectories. `localized_recording.py` and its six scientific-source
+digests are frozen for these databases. Next: implement the separate bounded
+36-block production runner and aggregate four-chain/profile diagnostics.
+
+The [new response-identity note](docs/LOCALIZED_RESPONSE_IDENTITIES_20261112.md)
+derives `partial_f <d>=-Cov(d,V)` and the fixed/relaxed interaction as an
+integral of the third cumulant kappa(d,V,Q), conditional on a common fixed
+measure/support and differentiation assumptions. It gives an exact two-state
+counterexample: I<0 while both endpoint distances increase. Thus report both
+Delta_fixed and Delta_relaxed alongside I; no desired compaction sign is
+guaranteed. Finite-state numerical checks are algebra fixtures, not rod data.
+
 **Latest implementation milestone:**
 [localized-rod Stage 1](docs/LOCALIZED_STAGE1_RESULTS_20261112.md) passes 43
 formal tests. All eight 48/96-vertex bare/patch x fixed/torque-relaxed cases

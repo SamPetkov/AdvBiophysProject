@@ -1,0 +1,90 @@
+{
+  "started_utc": "2026-11-12T21:28:18.309419+00:00",
+  "status": "completed_recording_validation",
+  "scope": "Recording preparation only: archived-variate replays and synthetic I/O; no new equilibrium production.",
+  "execution_parent_commit": "03feb4abe69a327d6f45776318a68ef92502efca",
+  "source_sha256": {
+    "localized_recording.py": "f59dfbb82f00a0da9df88cb7bd70e2c6288718915fab9db9719b4ec1b1da9bd6",
+    "localized_domain.py": "46a59debcf809286dd4f845c1f2475734d543ad55ddeddd5191c7363aad7824a",
+    "localized_reference.py": "5dbdc74dac58bfea3ffb20a7f9c679c66d27a2b3512c6bf016f5334ff40f684a",
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "test_localized_recording.py": "f59525f8e5ebe815e334f5e6f7593305264f202bcd45d675a2c872f531f0c58e",
+    "validate_localized_recording.py": "fa5cf1949b1c3a4c7dea2fe1b9f3ae1163b34878701595cef63e47a44e7856bc",
+    "run_localized_stage1.py": "be2d291ed2c5cdc5634858764cc73f2f17ccb214f94e1d685054bedce8b4b24f",
+    "requirements-sampling.txt": "fc60c32acd7b652797c5c831f3567a172b1a2eb2809a34a1bb6727aa2e0a6851"
+  },
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "sqlite": "3.53.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "commands": [
+    {
+      "name": "recording_tests",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+        "-p",
+        "test_localized_recording.py",
+        "-v"
+      ],
+      "cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 14.438317799998913,
+      "tests": 12,
+      "log": "recording_tests.txt",
+      "log_sha256": "c008f3af9f3855ac9b80a3d6f246ebdb4b3bae1678decb2020e61763e31aae10"
+    },
+    {
+      "name": "archived_replay",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\validate_localized_recording.py",
+        "--worker",
+        "replay",
+        "--output",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_recording_validation_20261112_r3\\replay"
+      ],
+      "cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 6.917167300009169,
+      "tests": null,
+      "log": "archived_replay.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "synthetic_storage",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\validate_localized_recording.py",
+        "--worker",
+        "storage",
+        "--output",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_recording_validation_20261112_r3\\storage"
+      ],
+      "cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 7.51864980001119,
+      "tests": null,
+      "log": "synthetic_storage.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "stage_receipt_sha256": "a56d7b39a98b7f28c121e730ff1b07987f9d5c596f21d46a3be977cc39cb48a2",
+  "wall_seconds": 29.097083400003612,
+  "tests_passed": 12,
+  "replay_summary_sha256": "77b27b84bf87d2388d6047e1c7f5c6c0834ef17395fcc7d33205d572ffed90de",
+  "storage_summary_sha256": "5ceed3c66572a3901c8b8587483d195a503c91ff425c99c56850789c9821535c",
+  "new_independent_trajectories": 0,
+  "production_launched": false
+}

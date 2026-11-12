@@ -1,0 +1,748 @@
+test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) ... 
+  test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=48, condition='bare_fixed') ... ERROR
+  test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=48, condition='patch_fixed') ... ERROR
+  test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=48, condition='bare_relaxed') ... ERROR
+  test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=48, condition='patch_relaxed') ... ERROR
+  test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=96, condition='bare_fixed') ... ERROR
+  test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=96, condition='patch_fixed') ... ERROR
+  test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=96, condition='bare_relaxed') ... ERROR
+  test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=96, condition='patch_relaxed') ... ERROR
+test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) ... ERROR
+test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) ... 
+  test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=48, condition='bare_fixed') ... ERROR
+  test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=48, condition='patch_fixed') ... ERROR
+  test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=48, condition='bare_relaxed') ... ERROR
+  test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=48, condition='patch_relaxed') ... ERROR
+  test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=96, condition='bare_fixed') ... ERROR
+  test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=96, condition='patch_fixed') ... ERROR
+  test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=96, condition='bare_relaxed') ... ERROR
+  test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=96, condition='patch_relaxed') ... ERROR
+test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) ... ERROR
+test_exception_rolls_back_data_and_rng_together (test_localized_recording.RecordingTests.test_exception_rolls_back_data_and_rng_together) ... ERROR
+test_exception_rolls_back_data_and_rng_together (test_localized_recording.RecordingTests.test_exception_rolls_back_data_and_rng_together) ... ERROR
+test_expired_deadline_and_completed_resume_consume_no_new_variates (test_localized_recording.RecordingTests.test_expired_deadline_and_completed_resume_consume_no_new_variates) ... ERROR
+test_expired_deadline_and_completed_resume_consume_no_new_variates (test_localized_recording.RecordingTests.test_expired_deadline_and_completed_resume_consume_no_new_variates) ... ERROR
+test_hard_process_exit_recovers_only_committed_prefix (test_localized_recording.RecordingTests.test_hard_process_exit_recovers_only_committed_prefix) ... ERROR
+test_hard_process_exit_recovers_only_committed_prefix (test_localized_recording.RecordingTests.test_hard_process_exit_recovers_only_committed_prefix) ... ERROR
+test_invalid_grid_rewind_overwrite_and_unsafe_inputs (test_localized_recording.RecordingTests.test_invalid_grid_rewind_overwrite_and_unsafe_inputs) ... ok
+test_new_process_resume_matches_archived_stream (test_localized_recording.RecordingTests.test_new_process_resume_matches_archived_stream) ... ERROR
+test_new_process_resume_matches_archived_stream (test_localized_recording.RecordingTests.test_new_process_resume_matches_archived_stream) ... ERROR
+test_payload_and_chain_tampering_are_rejected (test_localized_recording.RecordingTests.test_payload_and_chain_tampering_are_rejected) ... ERROR
+test_payload_and_chain_tampering_are_rejected (test_localized_recording.RecordingTests.test_payload_and_chain_tampering_are_rejected) ... ERROR
+test_production_schedule_declared_without_production_sampling (test_localized_recording.RecordingTests.test_production_schedule_declared_without_production_sampling) ... ERROR
+test_production_schedule_declared_without_production_sampling (test_localized_recording.RecordingTests.test_production_schedule_declared_without_production_sampling) ... ERROR
+test_source_tamper_is_rejected_before_sampling (test_localized_recording.RecordingTests.test_source_tamper_is_rejected_before_sampling) ... ERROR
+test_source_tamper_is_rejected_before_sampling (test_localized_recording.RecordingTests.test_source_tamper_is_rejected_before_sampling) ... ERROR
+test_sql_immutability_and_second_writer (test_localized_recording.RecordingTests.test_sql_immutability_and_second_writer) ... ERROR
+test_sql_immutability_and_second_writer (test_localized_recording.RecordingTests.test_sql_immutability_and_second_writer) ... ERROR
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=48, condition='bare_fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 84, in test_all_eight_cases_match_the_archived_pilot
+    result = recording.advance_to(path, 200)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=48, condition='patch_fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 84, in test_all_eight_cases_match_the_archived_pilot
+    result = recording.advance_to(path, 200)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=48, condition='bare_relaxed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 84, in test_all_eight_cases_match_the_archived_pilot
+    result = recording.advance_to(path, 200)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=48, condition='patch_relaxed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 84, in test_all_eight_cases_match_the_archived_pilot
+    result = recording.advance_to(path, 200)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=96, condition='bare_fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 84, in test_all_eight_cases_match_the_archived_pilot
+    result = recording.advance_to(path, 200)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=96, condition='patch_fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 84, in test_all_eight_cases_match_the_archived_pilot
+    result = recording.advance_to(path, 200)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=96, condition='bare_relaxed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 84, in test_all_eight_cases_match_the_archived_pilot
+    result = recording.advance_to(path, 200)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot) (mesh=96, condition='patch_relaxed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 84, in test_all_eight_cases_match_the_archived_pilot
+    result = recording.advance_to(path, 200)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_cases_match_the_archived_pilot (test_localized_recording.RecordingTests.test_all_eight_cases_match_the_archived_pilot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_gluj5asn\\full4.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_gluj5asn\\full4.sqlite'
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=48, condition='bare_fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 92, in test_all_eight_stop_new_connection_resume_prefixes
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=48, condition='patch_fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 92, in test_all_eight_stop_new_connection_resume_prefixes
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=48, condition='bare_relaxed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 92, in test_all_eight_stop_new_connection_resume_prefixes
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=48, condition='patch_relaxed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 92, in test_all_eight_stop_new_connection_resume_prefixes
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=96, condition='bare_fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 92, in test_all_eight_stop_new_connection_resume_prefixes
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=96, condition='patch_fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 92, in test_all_eight_stop_new_connection_resume_prefixes
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=96, condition='bare_relaxed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 92, in test_all_eight_stop_new_connection_resume_prefixes
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes) (mesh=96, condition='patch_relaxed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 92, in test_all_eight_stop_new_connection_resume_prefixes
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_all_eight_stop_new_connection_resume_prefixes (test_localized_recording.RecordingTests.test_all_eight_stop_new_connection_resume_prefixes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_k1fca43g\\split7.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_k1fca43g\\split7.sqlite'
+
+======================================================================
+ERROR: test_exception_rolls_back_data_and_rng_together (test_localized_recording.RecordingTests.test_exception_rolls_back_data_and_rng_together)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 113, in test_exception_rolls_back_data_and_rng_together
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_exception_rolls_back_data_and_rng_together (test_localized_recording.RecordingTests.test_exception_rolls_back_data_and_rng_together)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_0wswloar\\chain.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_0wswloar\\chain.sqlite'
+
+======================================================================
+ERROR: test_expired_deadline_and_completed_resume_consume_no_new_variates (test_localized_recording.RecordingTests.test_expired_deadline_and_completed_resume_consume_no_new_variates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 139, in test_expired_deadline_and_completed_resume_consume_no_new_variates
+    self.assertEqual(recording.advance_to(path, 200, deadline=time.monotonic()-1)['step'], 0)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_expired_deadline_and_completed_resume_consume_no_new_variates (test_localized_recording.RecordingTests.test_expired_deadline_and_completed_resume_consume_no_new_variates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_busry3ll\\chain.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_busry3ll\\chain.sqlite'
+
+======================================================================
+ERROR: test_hard_process_exit_recovers_only_committed_prefix (test_localized_recording.RecordingTests.test_hard_process_exit_recovers_only_committed_prefix)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 128, in test_hard_process_exit_recovers_only_committed_prefix
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_hard_process_exit_recovers_only_committed_prefix (test_localized_recording.RecordingTests.test_hard_process_exit_recovers_only_committed_prefix)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_mg18qso0\\chain.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_mg18qso0\\chain.sqlite'
+
+======================================================================
+ERROR: test_new_process_resume_matches_archived_stream (test_localized_recording.RecordingTests.test_new_process_resume_matches_archived_stream)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 105, in test_new_process_resume_matches_archived_stream
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_new_process_resume_matches_archived_stream (test_localized_recording.RecordingTests.test_new_process_resume_matches_archived_stream)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_5jy_tqsp\\chain.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_5jy_tqsp\\chain.sqlite'
+
+======================================================================
+ERROR: test_payload_and_chain_tampering_are_rejected (test_localized_recording.RecordingTests.test_payload_and_chain_tampering_are_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 157, in test_payload_and_chain_tampering_are_rejected
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_payload_and_chain_tampering_are_rejected (test_localized_recording.RecordingTests.test_payload_and_chain_tampering_are_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_6nlq2_5t\\chain.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_6nlq2_5t\\chain.sqlite'
+
+======================================================================
+ERROR: test_production_schedule_declared_without_production_sampling (test_localized_recording.RecordingTests.test_production_schedule_declared_without_production_sampling)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 194, in test_production_schedule_declared_without_production_sampling
+    config, _, _, arrays = recording.read(path)
+                           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 283, in read
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_production_schedule_declared_without_production_sampling (test_localized_recording.RecordingTests.test_production_schedule_declared_without_production_sampling)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_hnw9iujf\\chain.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_hnw9iujf\\chain.sqlite'
+
+======================================================================
+ERROR: test_source_tamper_is_rejected_before_sampling (test_localized_recording.RecordingTests.test_source_tamper_is_rejected_before_sampling)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 151, in test_source_tamper_is_rejected_before_sampling
+    recording.advance_to(path, 50)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_source_tamper_is_rejected_before_sampling (test_localized_recording.RecordingTests.test_source_tamper_is_rejected_before_sampling)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_r49n70pf\\chain.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_r49n70pf\\chain.sqlite'
+
+======================================================================
+ERROR: test_sql_immutability_and_second_writer (test_localized_recording.RecordingTests.test_sql_immutability_and_second_writer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\test_localized_recording.py", line 183, in test_sql_immutability_and_second_writer
+    recording.advance_to(path, 100)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 227, in advance_to
+    with writer(path) as (connection, config, base, state):
+         ^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 198, in writer
+    connection = _connect(path)
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_recording.py", line 71, in _connect
+    connection.execute('PRAGMA journal_mode=DELETE')
+sqlite3.OperationalError: database is locked
+
+======================================================================
+ERROR: test_sql_immutability_and_second_writer (test_localized_recording.RecordingTests.test_sql_immutability_and_second_writer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_9o1ygecv\\chain.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\petko\\OneDrive - Université Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\localized_recording_9o1ygecv\\chain.sqlite'
+
+----------------------------------------------------------------------
+Ran 11 tests in 6.103s
+
+FAILED (errors=34)

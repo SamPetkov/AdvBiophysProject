@@ -6,6 +6,11 @@ This is its separate production checkpoint, required by the user's AGENTS.md
 and the Stage 1 brief before a long campaign. The complete model, data,
 recording implementation and cost checks must be reviewable before launch.
 
+**Preparation update:** the [recording/restart gate](LOCALIZED_RECORDING_RESULTS_20261112.md)
+has passed twelve focused tests, exact archived replay and synthetic storage
+checks. The separate campaign runner and aggregate diagnostics remain to be
+implemented and validated. Production has not started.
+
 ## Question and deliverables
 
 Does a local bending-stiffness patch have a different mean Euclidean
@@ -58,6 +63,12 @@ at quarter contour. Primary interaction is
 I(g) = [E d_q(g)|patch,fixed - E d_q(g)|bare,fixed]
        -[E d_q(g)|patch,relaxed - E d_q(g)|bare,relaxed].
 ```
+
+Report both constituent changes, Delta_fixed and Delta_relaxed, alongside I.
+The [exact response identities and sign counterexample](LOCALIZED_RESPONSE_IDENTITIES_20261112.md)
+show why I<0 alone does not establish compaction: both distances can increase.
+Compaction of the constrained rod separately requires Delta_fixed<0 with its
+own diagnostic/uncertainty checks. Neither claim identifies a GapR mechanism.
 
 Predeclare primary midpoints **g/L=1/8** (chord spans the patch) and
 **g/L=5/8** (opposite chord). Retain complete quarter/half profiles and

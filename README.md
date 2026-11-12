@@ -1,5 +1,13 @@
 # AdvBiophysProject
 
+**Recording/restart preparation completed:**
+[twelve focused tests and exact archived replay](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
+validate transactional checkpoints, crash recovery, production observation
+grids and bounded synthetic storage. No new equilibrium production was run.
+The [analytical response note](docs/LOCALIZED_RESPONSE_IDENTITIES_20261112.md)
+also separates actual compaction from a negative fixed-versus-relaxed contrast.
+The next implementation step is the campaign runner and aggregate diagnostics.
+
 **Localized model Stage 1 completed:**
 [results and validation](docs/LOCALIZED_STAGE1_RESULTS_20261112.md).
 The separate local-stiffness/torque-relaxed prototype passes 43 tests and

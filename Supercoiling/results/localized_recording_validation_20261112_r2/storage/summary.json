@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "purpose": "synthetic_io_fixture_not_physical",
+  "meshes": [
+    {
+      "vertices": 48,
+      "committed_checkpoints": 450,
+      "verified_checkpoints": 450,
+      "represented_profile_records": 9000,
+      "represented_xyz_records": 450,
+      "append_wall_seconds": 1.8163965999847278,
+      "median_checkpoint_seconds": 0.003955599982873537,
+      "p95_checkpoint_seconds": 0.005134550014918203,
+      "max_checkpoint_seconds": 0.013802100002067164,
+      "first_50_median_seconds": 0.0037842500023543835,
+      "last_50_median_seconds": 0.004174449990387075,
+      "min_payload_bytes": 19705,
+      "max_payload_bytes": 19764,
+      "database_bytes": 9224192,
+      "database_sha256": "d28b4055fda25059ffb4dd19eb80b5cae3dd66a888e2ca38160f32ceae23a87a",
+      "tail_digest": "93b802c3f2406f1d7e4d22e74895477e851524f349bdad379ec6ba07df9267cd",
+      "fixtures_removed_after_validation": true
+    },
+    {
+      "vertices": 96,
+      "committed_checkpoints": 450,
+      "verified_checkpoints": 450,
+      "represented_profile_records": 9000,
+      "represented_xyz_records": 450,
+      "append_wall_seconds": 2.703099200007273,
+      "median_checkpoint_seconds": 0.005914399996981956,
+      "p95_checkpoint_seconds": 0.0071409800148103325,
+      "max_checkpoint_seconds": 0.013858800026355311,
+      "first_50_median_seconds": 0.00584645000344608,
+      "last_50_median_seconds": 0.0060441500099841505,
+      "min_payload_bytes": 36333,
+      "max_payload_bytes": 36421,
+      "database_bytes": 16596992,
+      "database_sha256": "54827a59c5862f6c263b03b9d836733f0c82766d11ea0117dae12be90b10f512",
+      "tail_digest": "c1bafec28c7c8219a01692e873adb61a85d0227367baf5770be61518a0a09469",
+      "fixtures_removed_after_validation": true
+    }
+  ],
+  "projected_32_chain_database_bytes": 413138944,
+  "maximum_payload_proposals": 1000,
+  "physical_proposals_executed": 0,
+  "limitations": [
+    "These random arrays are storage fixtures, not rod trajectories.",
+    "Serial per-chain timing does not measure four-worker I/O contention.",
+    "SQLite/file compression, journal recovery and filesystem behavior may differ elsewhere.",
+    "The synthetic database is discarded; code, seed, digests, sizes and timing summaries are retained.",
+    "No long-run steric cost or statistical adequacy is inferred."
+  ]
+}

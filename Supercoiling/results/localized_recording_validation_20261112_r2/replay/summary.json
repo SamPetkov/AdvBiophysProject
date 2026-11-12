@@ -1,0 +1,422 @@
+{
+  "passed": true,
+  "stage_receipt_sha256": "a56d7b39a98b7f28c121e730ff1b07987f9d5c596f21d46a3be977cc39cb48a2",
+  "cases": [
+    {
+      "vertices": 48,
+      "condition": "bare_fixed",
+      "source_npz_sha256": "5dbf5844d31a721d25845192f89a294b5ae86e3be4c211e45f6774eee4951b25",
+      "routes": [
+        {
+          "variant": "uninterrupted",
+          "file": "n48_bare_fixed_uninterrupted.sqlite",
+          "database_sha256": "f0a2935aa6ab3c63848ec116cd94b8002306c656caf60b858936b958acdc3df6",
+          "tail_digest": "4b87bf0f11385af322fcb5fe5d4c9b343d17d94ea2cf0caa4d49011bf50c82fa",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": false,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "4b87bf0f11385af322fcb5fe5d4c9b343d17d94ea2cf0caa4d49011bf50c82fa",
+            "counters": [
+              156,
+              9
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        },
+        {
+          "variant": "restarted",
+          "file": "n48_bare_fixed_restarted.sqlite",
+          "database_sha256": "e13e099ad09fcbe9bdf4aa32baaa564bc905e2aa895585ce6ac87835c31b5011",
+          "tail_digest": "ddc19f27a27d37ce5fdd128cfaf89a0a5a804ed2275189a3fdf48f38d472118e",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": true,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "ddc19f27a27d37ce5fdd128cfaf89a0a5a804ed2275189a3fdf48f38d472118e",
+            "counters": [
+              156,
+              9
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        }
+      ]
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_fixed",
+      "source_npz_sha256": "7711b18e56bfc7d73df34cc4d83ad550509d1ebc00ec72177630885c7bf0879e",
+      "routes": [
+        {
+          "variant": "uninterrupted",
+          "file": "n48_patch_fixed_uninterrupted.sqlite",
+          "database_sha256": "475321013507f6e3010e1e804657ee2f4452ae8ad74b7b422d0ea3ce1f4d2a74",
+          "tail_digest": "de9fbed1d6758f584c0914fd5289e0bd517b90a553203d64a36a8bf45ad8aab8",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": false,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "de9fbed1d6758f584c0914fd5289e0bd517b90a553203d64a36a8bf45ad8aab8",
+            "counters": [
+              140,
+              13
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        },
+        {
+          "variant": "restarted",
+          "file": "n48_patch_fixed_restarted.sqlite",
+          "database_sha256": "d35c0f25cb74c798c941ff1285194cb1e72d8222bfa30a7ae69dc3e42c582ea0",
+          "tail_digest": "9fd90f66911773b0fb7dd9aeaacc2ad1b58a63a9d713eb33df159120b66c0a04",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": true,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "9fd90f66911773b0fb7dd9aeaacc2ad1b58a63a9d713eb33df159120b66c0a04",
+            "counters": [
+              140,
+              13
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        }
+      ]
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_relaxed",
+      "source_npz_sha256": "5de1c250aad374b934b9fc80c9676e9d1721b978cad6c7e6150ff8508eaca903",
+      "routes": [
+        {
+          "variant": "uninterrupted",
+          "file": "n48_bare_relaxed_uninterrupted.sqlite",
+          "database_sha256": "33297112b2cb9a9c5c70d1cb9a9bd0d9274cf7d434fdb28ebbf5f33efdbade37",
+          "tail_digest": "166b75a6497739da4a93b6f9e9e4f6d4b88dac1c114e02de8a47d071c2252491",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": false,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "166b75a6497739da4a93b6f9e9e4f6d4b88dac1c114e02de8a47d071c2252491",
+            "counters": [
+              149,
+              17
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        },
+        {
+          "variant": "restarted",
+          "file": "n48_bare_relaxed_restarted.sqlite",
+          "database_sha256": "0d3ab43dcf02bbdab3ebb746397204a39e11ebd79aa873ee59fe95e83163e4d9",
+          "tail_digest": "30389ae1274fcb1ec7c7cfe6cff764b4eca2d9caedfba11a900b1f0489c346ad",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": true,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "30389ae1274fcb1ec7c7cfe6cff764b4eca2d9caedfba11a900b1f0489c346ad",
+            "counters": [
+              149,
+              17
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        }
+      ]
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_relaxed",
+      "source_npz_sha256": "38f0d46fe856cb1e49b3e8194e167394d5ca606d0160f108ac985bf3a197d3d9",
+      "routes": [
+        {
+          "variant": "uninterrupted",
+          "file": "n48_patch_relaxed_uninterrupted.sqlite",
+          "database_sha256": "818c7319d3125658eb93603bcebbafe9e50643df94bf5c76660d5f89e2dac683",
+          "tail_digest": "0d9b93c8fa24aec94813a461bf0a369e53551335bde907438e5f03e4322b238f",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": false,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "0d9b93c8fa24aec94813a461bf0a369e53551335bde907438e5f03e4322b238f",
+            "counters": [
+              145,
+              16
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        },
+        {
+          "variant": "restarted",
+          "file": "n48_patch_relaxed_restarted.sqlite",
+          "database_sha256": "11f42f9d86c0fe4ea74bd2293698d6784157020b9419b46be5ddb222bcb8fde2",
+          "tail_digest": "623433b9282cf2bd0b5b72792756687ffa9e7717442cc73f1e89e37913e76187",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": true,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "623433b9282cf2bd0b5b72792756687ffa9e7717442cc73f1e89e37913e76187",
+            "counters": [
+              145,
+              16
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        }
+      ]
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "source_npz_sha256": "e069db4374173b32a020c850ab19e2919217c84da246245b4a5497ce2a0dbd42",
+      "routes": [
+        {
+          "variant": "uninterrupted",
+          "file": "n96_bare_fixed_uninterrupted.sqlite",
+          "database_sha256": "8e10561514fce3bbd90c87731df9ed7bdab04422258aaf76fdff7c8360098ffd",
+          "tail_digest": "6aed5a2ab1176678d0c681a04ff34093bcd5f58121d9acbb4dbfe8f589e31735",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": false,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "6aed5a2ab1176678d0c681a04ff34093bcd5f58121d9acbb4dbfe8f589e31735",
+            "counters": [
+              134,
+              5
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        },
+        {
+          "variant": "restarted",
+          "file": "n96_bare_fixed_restarted.sqlite",
+          "database_sha256": "7e9411a6b6e11e01fa9839d0debf424ff3d55736b72e5e3c548f83afb1e9ff37",
+          "tail_digest": "147fc99282267014ddeb8ea4e8ce239f5b6d3f989e027ce2a120d28510dd4a77",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": true,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "147fc99282267014ddeb8ea4e8ce239f5b6d3f989e027ce2a120d28510dd4a77",
+            "counters": [
+              134,
+              5
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        }
+      ]
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "source_npz_sha256": "12d609d9a6107c116fde47fa62f45f8dfb3666e24f1feb3e12cb1449344ad655",
+      "routes": [
+        {
+          "variant": "uninterrupted",
+          "file": "n96_patch_fixed_uninterrupted.sqlite",
+          "database_sha256": "4d695b0bed3e8488800de9644be8ac873e1c3e5f3055b5192b88d3d97d6a7cde",
+          "tail_digest": "a1fd0e94ecfdec47f4b77b01b63db06ae0292f4669234e3513ba80ccc2458de7",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": false,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "a1fd0e94ecfdec47f4b77b01b63db06ae0292f4669234e3513ba80ccc2458de7",
+            "counters": [
+              145,
+              6
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        },
+        {
+          "variant": "restarted",
+          "file": "n96_patch_fixed_restarted.sqlite",
+          "database_sha256": "0fa4bf55a5e54cee7d5952e2250554afedd9847b997feb1c8db0d078049f8abb",
+          "tail_digest": "f995b532c77c6eb6f4affd0b099f2f89302282927f7b7d47803918920287c1e9",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": true,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "f995b532c77c6eb6f4affd0b099f2f89302282927f7b7d47803918920287c1e9",
+            "counters": [
+              145,
+              6
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        }
+      ]
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "source_npz_sha256": "51c49f64f3f2d16aea7b2e2a78abe7e70435b117583bdd1c7db70a8c9e722586",
+      "routes": [
+        {
+          "variant": "uninterrupted",
+          "file": "n96_bare_relaxed_uninterrupted.sqlite",
+          "database_sha256": "d4e7e189b9e41235b5f88e2677ea1652d5b455e060c766138b859be5028c42e7",
+          "tail_digest": "4d477077c5d93c97d90d9af0ef112952ab81366eafc85d15d8c90a243b76159d",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": false,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "4d477077c5d93c97d90d9af0ef112952ab81366eafc85d15d8c90a243b76159d",
+            "counters": [
+              141,
+              1
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        },
+        {
+          "variant": "restarted",
+          "file": "n96_bare_relaxed_restarted.sqlite",
+          "database_sha256": "6bb38b629fecc0ee81114d78c450ee4b373c7bd7c2132cd8854dd2badf120aac",
+          "tail_digest": "a303d0c63b838ba3970b9963fdb479af59fd7eac632170de5d4a694b77606c1d",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": true,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "a303d0c63b838ba3970b9963fdb479af59fd7eac632170de5d4a694b77606c1d",
+            "counters": [
+              141,
+              1
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        }
+      ]
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "source_npz_sha256": "75885748379bc4374673f49f84febb089f70b4e456d2ad728fd7f0097a8e2a18",
+      "routes": [
+        {
+          "variant": "uninterrupted",
+          "file": "n96_patch_relaxed_uninterrupted.sqlite",
+          "database_sha256": "ecdc1b6a435cfc8351e90af851bc54dfb959489e19d8209aef745f9eb1cf95b1",
+          "tail_digest": "40669721befc05984278fd27cfaae96feccfcec9248d39bfe9415e6ed00f4fbf",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": false,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "40669721befc05984278fd27cfaae96feccfcec9248d39bfe9415e6ed00f4fbf",
+            "counters": [
+              148,
+              1
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        },
+        {
+          "variant": "restarted",
+          "file": "n96_patch_relaxed_restarted.sqlite",
+          "database_sha256": "0fe8e7c4220335ea66226ffefcc48da8b4cf8fefcc093aa5d1234250b8451c86",
+          "tail_digest": "4143da6482f053e5c1086fe5429a4a791b4b5c8fbf79f84ad0ba790d49251f11",
+          "proposals_replayed": 200,
+          "saved_polygons_compared": 4,
+          "exact_archived_arrays": true,
+          "exact_rng": true,
+          "exact_counters": true,
+          "prefix_preserved": true,
+          "result": {
+            "step": 200,
+            "complete": true,
+            "tail_digest": "4143da6482f053e5c1086fe5429a4a791b4b5c8fbf79f84ad0ba790d49251f11",
+            "counters": [
+              148,
+              1
+            ],
+            "purpose": "archived_pilot_replay"
+          }
+        }
+      ]
+    }
+  ],
+  "archived_variates_per_route": 1600,
+  "routes": 2,
+  "new_independent_trajectories": 0,
+  "limitations": [
+    "Both routes call the same frozen transition kernel.",
+    "Exact agreement is recorded-environment evidence, not a cross-platform guarantee.",
+    "This validates recording/continuation, not production mixing or a material effect."
+  ]
+}

@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# Preserve the failed unittest transcript's original emitted trailing spaces.
+Supercoiling/results/localized_recording_validation_20261112/recording_tests.txt -whitespace

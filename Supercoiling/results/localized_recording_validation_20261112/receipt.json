@@ -1,0 +1,49 @@
+{
+  "started_utc": "2026-11-12T21:25:20.481292+00:00",
+  "status": "failed_or_incomplete",
+  "scope": "Recording preparation only: archived-variate replays and synthetic I/O; no new equilibrium production.",
+  "execution_parent_commit": "ca4e09bc659ce44115e21281afea68216bcbb024",
+  "source_sha256": {
+    "localized_recording.py": "4c5610ac4392d3fe799c2c2f140b31205fb0f239201ce4fd2396529db163b506",
+    "localized_domain.py": "46a59debcf809286dd4f845c1f2475734d543ad55ddeddd5191c7363aad7824a",
+    "localized_reference.py": "5dbdc74dac58bfea3ffb20a7f9c679c66d27a2b3512c6bf016f5334ff40f684a",
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "test_localized_recording.py": "a479086dc5055134241cccac030b67eca4e526788ce95ce66c3bff17652522c9",
+    "validate_localized_recording.py": "a013e823c6b05564b0befc47e878744add13b22c2b248d0ebb75bc37c450d86f",
+    "run_localized_stage1.py": "be2d291ed2c5cdc5634858764cc73f2f17ccb214f94e1d685054bedce8b4b24f",
+    "requirements-sampling.txt": "fc60c32acd7b652797c5c831f3567a172b1a2eb2809a34a1bb6727aa2e0a6851"
+  },
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "sqlite": "3.53.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "commands": [
+    {
+      "name": "recording_tests",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-W",
+        "error::RuntimeWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+        "-p",
+        "test_localized_recording.py",
+        "-v"
+      ],
+      "cap_seconds": 120,
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_seconds": 8.27857049999875,
+      "tests": 11,
+      "log": "recording_tests.txt",
+      "log_sha256": "e8a64daa847213ac0ead4ce4a1225451f9fcd0dae222e4e39098a15df9ce3426"
+    }
+  ],
+  "stage_receipt_sha256": "a56d7b39a98b7f28c121e730ff1b07987f9d5c596f21d46a3be977cc39cb48a2",
+  "wall_seconds": 8.565016200009268
+}

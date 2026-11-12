@@ -1,0 +1,73 @@
+{
+  "generated_utc": "2026-11-12T21:31:43.236038+00:00",
+  "passed": true,
+  "purpose": "finite_ensemble_algebra_fixture_not_rod_data",
+  "source_sha256": "a4a677d1857a71cf996889f56b2c8462b3cb892f20bec9688ad73684043275ac",
+  "inputs": {
+    "baseline": [
+      0.2,
+      0.8,
+      -0.1,
+      0.4
+    ],
+    "distance_L": [
+      0.08,
+      0.2,
+      0.12,
+      0.23
+    ],
+    "patch_score": [
+      0.3,
+      1.2,
+      0.7,
+      0.9
+    ],
+    "twist_score": [
+      0.5,
+      0.1,
+      2.0,
+      1.1
+    ],
+    "factor": 1.6626188030963334,
+    "f": 1.3,
+    "eta": 0.6,
+    "difference_h": 0.0001,
+    "quadrature_order_each_axis": 32
+  },
+  "finite_difference_errors": {
+    "first_derivative": 6.699710231039546e-12,
+    "mixed_derivative": 3.2410323643622396e-10,
+    "patch_monotonicity_identity": 3.789057956282704e-11,
+    "double_integral": 2.949029909160572e-17
+  },
+  "mixed_cumulant": -0.006745831995143273,
+  "interaction": -0.004599403559374465,
+  "integrated_cumulant": -0.004599403559374436,
+  "two_state_counterexample": {
+    "distance_L": [
+      0.2,
+      0.1
+    ],
+    "patch_score": [
+      1,
+      2
+    ],
+    "twist_score": [
+      0,
+      2
+    ],
+    "bare_energy": [
+      0,
+      0
+    ],
+    "equal_reference_weights": true,
+    "delta_fixed_L": 0.005398741912009864,
+    "delta_relaxed_L": 0.015984842065309857,
+    "interaction_L": -0.010586100153299994
+  },
+  "limitations": [
+    "These finite states are not authenticated rod conformations or a GapR model.",
+    "The general response identities are conditional analytic derivations in the linked note.",
+    "Quadrature/differences are numerical checks, not proofs of those general identities."
+  ]
+}

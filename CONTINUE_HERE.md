@@ -1,5 +1,20 @@
 # Harju project — continue here, not from chat memory
 
+**Recording gate completed — 12 November 2026:**
+[LOCALIZED_RECORDING_RESULTS_20261112.md](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
+records twelve passing tests, two exact archived-pilot replay routes, crash
+recovery and synthetic full-chain storage checks. Final source `03feb4a`;
+result folder `localized_recording_validation_20261112_r3`. The first failed
+attempt and the eleven-test intermediate pass are retained separately.
+`localized_recording.py` is now source-frozen for those native replay databases;
+do not edit it without a new validation/version. No new independent physical
+trajectory was generated. Next implement the 36-block runner and aggregate
+diagnostics before the separate long-production launch checkpoint.
+The [response identities](docs/LOCALIZED_RESPONSE_IDENTITIES_20261112.md)
+require reporting both distance changes as well as their interaction: a
+negative interaction alone does not prove compaction. The scheduled one-time
+resumption should read this latest checkpoint and not repeat completed work.
+
 **Stage 1 completed — 12 November 2026:**
 [LOCALIZED_STAGE1_RESULTS_20261112.md](docs/LOCALIZED_STAGE1_RESULTS_20261112.md)
 records the separate heterogeneous bending/torque-relaxed prototype: 43 tests
