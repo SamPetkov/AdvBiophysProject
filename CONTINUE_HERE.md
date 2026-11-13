@@ -1,5 +1,14 @@
 # Harju project — continue here, not from chat memory
 
+**Active production — 13 November 2026:** the approved matrix is currently
+running in `Supercoiling/results/localized_production_20261113` through
+`localized_campaign.py`. Do not start a second controller, delete its lock,
+reset native files or repeat completed blocks. The live terminal ledger and
+progress JSON are in the working tree; see the timestamped
+[published progress snapshot](docs/LOCALIZED_PRODUCTION_PROGRESS_20261113.md).
+Complete this same invocation, then run native analysis under its 1200-s cap.
+No effect is inferred until the required matrix and diagnostic gates are checked.
+
 **Production confirmed — 13 November 2026:** the user explicitly answered
 "Approve the bounded study". See the [approval record](docs/LOCALIZED_PRODUCTION_APPROVAL_20261113.md).
 Execute the unchanged 36-block matrix in the fresh

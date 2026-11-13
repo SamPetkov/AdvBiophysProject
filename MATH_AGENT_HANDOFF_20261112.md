@@ -7,6 +7,13 @@ branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
 
+**The user explicitly approved production on 13 November; it is now active.**
+Continue the existing controller in `Supercoiling/results/localized_production_20261113`;
+do not duplicate, reset or clear its lock. Follow its terminal receipts and
+native analysis cap. The [approval](docs/LOCALIZED_PRODUCTION_APPROVAL_20261113.md)
+supersedes older awaiting-confirmation paragraphs. Execution progress alone
+does not settle mixing, a material interaction, compaction or GapR causality.
+
 **Campaign execution and analysis are now implemented and software-validated:**
 [final gate](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md) passes eleven
 integration tests at source `dc19ec1`, exact four-worker archived replay,

@@ -1,11 +1,16 @@
 # AdvBiophysProject
 
+**Approved production is running:** the fixed 32-chain study is underway.
+See the [approval](docs/LOCALIZED_PRODUCTION_APPROVAL_20261113.md) and
+[timestamped execution snapshot](docs/LOCALIZED_PRODUCTION_PROGRESS_20261113.md).
+Live outputs remain in the working tree until a consistent final snapshot is
+published. No new equilibrium or biological effect is inferred yet.
+
 **Campaign runner and native analysis validated:**
 [eleven integration tests and the complete software gate](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md)
 pass, including exact four-worker archived replay and full-size synthetic
-diagnostics. The physical production matrix is unlaunched and awaits actual
-confirmation of the updated brief: 6 h of sampling-block caps plus a separate
-20-min analysis cap. No new equilibrium GapR/supercoiling result is claimed.
+diagnostics. The subsequently approved production retains 6 h of sampling-block
+caps plus a separate 20-min analysis cap. No new biological result is claimed.
 
 **13 November preparation:** the
 [fixed campaign plan and gated contrasts](docs/LOCALIZED_PLAN_PREPARATION_20261113.md)
