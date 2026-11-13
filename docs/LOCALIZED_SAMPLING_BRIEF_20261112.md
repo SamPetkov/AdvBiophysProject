@@ -131,6 +131,15 @@ on at most four local CPU workers. No paid service, GPU or remote submission.
 The estimates are uncertain: 200 proposals/case, validation-warmed caches and
 tiny archives do not bound future adaptive-screen/storage costs.
 
+**Native-analysis cost clarification (13 November):** the proposed execution
+software adds a separate 1200-s cap for native-chain authentication and full
+aggregate diagnostics after sampling. The sum of block caps remains 6 h;
+block plus analysis caps sum to 6 h 20 min, excluding preparation and small
+termination/receipt overhead. The 1.94/4.41-h estimates describe sampling
+planning, not the measured whole workflow. Full native audit cost is not
+inferred from synthetic IID diagnostic timings. See the
+[software-gate brief](LOCALIZED_CAMPAIGN_SOFTWARE_BRIEF_20261113.md).
+
 Before stochastic production, validate source-frozen recording/continuation,
 the planned storage layout and bounded cost checks against archived variates
 or explicit synthetic storage fixtures, clearly labelled as such. If that
