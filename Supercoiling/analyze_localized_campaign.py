@@ -117,7 +117,7 @@ if __name__ == '__main__':
                 write(args.output, dict(status='failed_analysis', error=repr(exc), production_complete=False, inference_allowed=False))
             raise
     else:
-        if args.output.exists() or args.output.with_suffix('.wrapper.json').exists():
+        if any(path.exists() for path in [args.output, args.output.with_suffix('.wrapper.json'), args.output.with_suffix('.log.txt')]):
             raise FileExistsError('Choose fresh analysis and wrapper outputs')
         tick = time.perf_counter()
         code, log, timeout = bounded([sys.executable, str(Path(__file__)), '--root', str(args.root.resolve()),

@@ -1,9 +1,11 @@
 """Native-empty/archived/synthetic integration tests; no new production."""
 import copy
 import json
+import os
 from pathlib import Path
 import shutil
 import tempfile
+import sys
 import unittest
 from unittest.mock import patch
 
@@ -134,6 +136,19 @@ class CampaignIntegrationTests(unittest.TestCase):
         for mesh in result['meshes'].values():
             for key in ['primary_patch', 'primary_opposite']:
                 self.assertIsNone(mesh['contrasts'][key]['interaction']['pointwise_two_mcse_interval_L'])
+
+    def test_analysis_preserves_an_existing_orphaned_log(self):
+        output = Path(self.temp.name)/'previous.json'
+        log = output.with_suffix('.log.txt')
+        log.write_bytes(b'Preserved previous interrupted command\n')
+        code, text, timeout = campaign.bounded([sys.executable, str(ROOT/'analyze_localized_campaign.py'),
+                '--root', str(self.root), '--output', str(output)], 10,
+                dict(os.environ, PYTHONUTF8='1', OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1'))
+        self.assertFalse(timeout)
+        self.assertNotEqual(code, 0)
+        self.assertIn('FileExistsError', text)
+        self.assertEqual(log.read_bytes(), b'Preserved previous interrupted command\n')
+        self.assertFalse(output.exists())
 
     def test_pointwise_gate_does_not_override_failed_global_or_incomplete_matrix(self):
         data = synthetic_group()
