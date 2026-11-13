@@ -1,13 +1,25 @@
 # Harju project — continue here, not from chat memory
 
+**Campaign software gate completed — 13 November 2026:**
+[runner/native-analysis validation](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md)
+passes eleven integration tests at source `dc19ec1`, four-worker archived
+dispatch, native empty preparation and full-size synthetic profile diagnostics.
+Final receipt: `Supercoiling/results/localized_campaign_software_20261113_r2/receipt.json`.
+The execution/analysis code is concrete and reviewable. No new production was
+launched. Next obtain actual confirmation of the updated sampling brief,
+then prepare a fresh root and run its unchanged matrix. Sampling caps sum to
+6 h plus a separate 20-min native-analysis cap. Keep all historical empty and
+replay fixtures intact. The one-time scheduled resumption has been handled;
+do not create recurring retries or silently execute without approval.
+
 **Plan/contrast core — 13 November 2026:**
 [bounded preparation](docs/LOCALIZED_PLAN_PREPARATION_20261113.md) passes seven
 deterministic tests. The exported 36-block schedule fixes contiguous histories,
 all 32 seeds, warmup totals and caps. Contrast arithmetic requires both global
 and pointwise gates, propagates independent conditional MCSE and separates
 fixed-target compaction from a negative interaction. No physical proposals
-were executed. Full block execution and the native-data diagnostic aggregator
-remain pending; do not label this helper as a completed campaign runner.
+were executed. The runner and aggregator were pending at this checkpoint and
+are implemented in the later gate above; the helper itself is not a runner.
 
 **Recording gate completed — 12 November 2026:**
 [LOCALIZED_RECORDING_RESULTS_20261112.md](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)

@@ -1,0 +1,9 @@
+Process SpawnProcess-17:
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\localized_campaign.py", line 187, in work_task
+    raise RuntimeError('Worker failed/incomplete; checkpoint preserved')
+RuntimeError: Worker failed/incomplete; checkpoint preserved

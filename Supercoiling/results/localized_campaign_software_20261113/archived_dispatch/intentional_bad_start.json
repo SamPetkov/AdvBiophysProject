@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "vertices": 96,
+    "condition": "bare_fixed",
+    "seed": 202611120800,
+    "provenance": {
+      "archived_npz_sha256": "e069db4374173b32a020c850ab19e2919217c84da246245b4a5497ce2a0dbd42",
+      "fixture": "dispatch_only_not_independent_groups"
+    },
+    "genesis": "9f334e857f82de808001d6f0a9fea926994a96f6aab7a3197044e6150828774f",
+    "purpose": "archived_pilot_replay",
+    "chain": 0,
+    "file": "n96_bare_fixed.sqlite"
+  },
+  "start": 150,
+  "end": 200,
+  "status": "failed",
+  "error": "IntegrityError('Worker start differs from exact block boundary')",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\localized_campaign.py\", line 176, in work_task\n    raise IntegrityError('Worker start differs from exact block boundary')\nanalyze_sampling_campaign.IntegrityError: Worker start differs from exact block boundary\n",
+  "wall_seconds": 0.05819750000955537
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "purpose": "native_preparation_fixture_preserve_do_not_execute",
+  "prepared_chains": 32,
+  "physical_proposals": 0,
+  "manifest_sha256": "f4eec2f8e75c35ce0490ee7caef56d1e354ef68c2c198b2f9fe7a333703402f6",
+  "analysis_sha256": "e7706f500c9fe4d01047ef0efd6bbb43d39e91800f495fdc0f019a4bdb1b67ab",
+  "limitation": "Keep this historical empty example intact; prepare a fresh root for an approved campaign."
+}

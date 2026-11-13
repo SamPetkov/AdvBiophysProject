@@ -1,0 +1,118 @@
+{
+  "started_utc": "2026-11-13T02:01:03.603088+00:00",
+  "status": "completed_campaign_software_gate",
+  "execution_parent_commit": "db59261ef531ec7dd692308fc9761da304ea1ac6",
+  "sources": {
+    "analyze_localized_campaign.py": "354d9a6ba2d1606f90bb3c3a085fb9894bb35cb854f776ce0634b432bb7e8b8e",
+    "analyze_sampling_campaign.py": "62a653c653962984ff48be1bd4e5f5447a443cb4755f6c34e774973a7c56f19b",
+    "audit_localized_pilot.py": "7149d429e211120ebb87e1e95f71566475b6665d7d112411167d6cf025b5f287",
+    "closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "localized_campaign.py": "dbd9da7a26cf1276c8103687c736eb5427e1786fdb1cd16b668c35cb6adacff9",
+    "localized_campaign_plan.py": "05ea3bed8a550d006e760f44617b141806f6c3e7831bf9e7bce39f7234fe4f66",
+    "localized_domain.py": "46a59debcf809286dd4f845c1f2475734d543ad55ddeddd5191c7363aad7824a",
+    "localized_recording.py": "f59dfbb82f00a0da9df88cb7bd70e2c6288718915fab9db9719b4ec1b1da9bd6",
+    "localized_reference.py": "5dbdc74dac58bfea3ffb20a7f9c679c66d27a2b3512c6bf016f5334ff40f684a",
+    "requirements-sampling.txt": "fc60c32acd7b652797c5c831f3567a172b1a2eb2809a34a1bb6727aa2e0a6851",
+    "run_localized_pilot.py": "7931dce46d490e9c2dd9f469f177af8c6e7563b552fe5209bc4758d17e8398d4",
+    "run_localized_stage1.py": "be2d291ed2c5cdc5634858764cc73f2f17ccb214f94e1d685054bedce8b4b24f",
+    "run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e",
+    "test_closed_domain.py": "6490551bfb633d59e4e66ce73bc74ca8878f0d6e9cd47d7021a2af7da7a999a5",
+    "test_fast_closed_domain.py": "b5858a6b857d7aea1c28ba18a1ed1eb81941a6fa08ca88425a74e10b6caab51e",
+    "test_localized_campaign.py": "54a111e91317e51a77d5d34c517863049238c0b9239cf0946f14f9dbf370e45a",
+    "test_localized_domain.py": "4074687dab237996ac69cfc977d1060f50da9505f58bc0165ce026425822c166",
+    "test_localized_recording.py": "f59525f8e5ebe815e334f5e6f7593305264f202bcd45d675a2c872f531f0c58e",
+    "validate_localized_campaign.py": "c3d8cf82590bee513b1f7e8cf321fd96b98f2da54ba367ec4244cf39d1f7c9b6"
+  },
+  "commands": [
+    {
+      "name": "integration_tests",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+        "-p",
+        "test_localized_campaign.py",
+        "-v"
+      ],
+      "cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 16.8534525000141,
+      "tests": 10,
+      "log": "integration_tests.txt",
+      "log_sha256": "ada06b46120e679fe01d986f71bd05b863cdff7018f79aa7a9f824dee73eff2f"
+    },
+    {
+      "name": "archived_dispatch",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\validate_localized_campaign.py",
+        "--worker",
+        "archived_dispatch",
+        "--output",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_campaign_software_20261113\\archived_dispatch"
+      ],
+      "cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 28.267282299988437,
+      "tests": null,
+      "log": "archived_dispatch.txt",
+      "log_sha256": "1fe60098ad0ee78d6487eca84dfd0c8cd4b3c444bba4ee9b29ddf0219ca82d52"
+    },
+    {
+      "name": "native_empty",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\validate_localized_campaign.py",
+        "--worker",
+        "native_empty",
+        "--output",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_campaign_software_20261113\\native_empty"
+      ],
+      "cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 7.606586799985962,
+      "tests": null,
+      "log": "native_empty.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "synthetic_profiles",
+      "command": [
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\validate_localized_campaign.py",
+        "--worker",
+        "synthetic_profiles",
+        "--output",
+        "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\results\\localized_campaign_software_20261113\\synthetic_profiles"
+      ],
+      "cap_seconds": 120,
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_seconds": 39.165861899993615,
+      "tests": null,
+      "log": "synthetic_profiles.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "sqlite": "3.53.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scope": "Campaign software validation only; archived dispatch and synthetic/empty fixtures; no new production.",
+  "wall_seconds": 92.00711979999323,
+  "new_physical_proposals": 0,
+  "production_launched": false,
+  "phase_summaries": {
+    "archived_dispatch": "6523ce2b6deeaff9eb47e93422b3e8df39b4ff226aaea365471b40d192694dc0",
+    "native_empty": "7a20e3f3aa1918dbe0ec50e1891231feaff7306155f05e5ca5d5ca0171e90cb3",
+    "synthetic_profiles": "b4bfb67c5a9468c1e4a82773d738648fff06fbbb32e39f83e2ec397bb9c019d8"
+  }
+}

@@ -1,4 +1,10 @@
-# Latest chromosome-project work — 12 November 2026
+# Latest chromosome-project work — 13 November 2026
+
+**Latest completed software milestone:**
+[campaign runner/native analysis](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md)
+passes eleven integration tests, archived dispatch and synthetic full-size
+diagnostics. No new production matrix was run. The updated launch brief is
+concrete and awaits human confirmation.
 
 **Latest preparation:** [recording/restart validation](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
 passes twelve tests, exact archived replay and synthetic storage gates. The

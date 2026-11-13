@@ -1,19 +1,30 @@
 # Mathematical handoff: closed DNA domains and chromosome readout
 
-Updated 12 November 2026 after the user-approved exchange comparison and
-the subsequently confirmed saved-data endpoint study.
+Updated 13 November 2026 with the campaign software gate, following the
+user-approved exchange comparison and saved-data endpoint study.
 Repository: [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
 branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
+
+**Campaign execution and analysis are now implemented and software-validated:**
+[final gate](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md) passes eleven
+integration tests at source `dc19ec1`, exact four-worker archived replay,
+native empty 32-chain wiring and full-size synthetic profile diagnostics.
+Read `Supercoiling/results/localized_campaign_software_20261113_r2/receipt.json`.
+This is software validation, not a new physical trajectory or material result.
+Next is actual human confirmation of the updated production brief, followed
+by fresh-root execution and honest native diagnostics. Block caps sum to 6 h;
+native analysis has a separate 1200-s cap. Commands and caveats are in the
+gate report. Never run or mutate the retained historical empty example.
 
 **13 November bounded preparation:**
 [fixed schedule and contrast helper](docs/LOCALIZED_PLAN_PREPARATION_20261113.md)
 passes seven deterministic tests at source `2468ede`. Its explicit schedule
 does not execute any of the 36 blocks. Contrast MCSE assumes independent
 conditional group mean errors; all contributing global/pointwise gates are
-required. The actual block runner and native-data aggregator remain the next
-implementation tasks. No new physical trajectory or material result exists.
+required. The actual block runner and native-data aggregator were then pending
+and are implemented in the later gate above. No new material result exists.
 
 **Latest continuation work:** the
 [transactional recording gate](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)

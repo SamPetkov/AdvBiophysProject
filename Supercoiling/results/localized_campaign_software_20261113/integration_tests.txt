@@ -1,0 +1,15 @@
+test_actual_approval_note_required_and_failed_block_stops_matrix (test_localized_campaign.CampaignIntegrationTests.test_actual_approval_note_required_and_failed_block_stops_matrix) ... ok
+test_duplicate_missing_and_traversing_chain_paths_are_rejected (test_localized_campaign.CampaignIntegrationTests.test_duplicate_missing_and_traversing_chain_paths_are_rejected) ... ok
+test_forged_completion_json_cannot_replace_native_prefixes (test_localized_campaign.CampaignIntegrationTests.test_forged_completion_json_cannot_replace_native_prefixes) ... ok
+test_interrupted_attempt_and_second_controller_are_not_restarted (test_localized_campaign.CampaignIntegrationTests.test_interrupted_attempt_and_second_controller_are_not_restarted) ... ok
+test_native_preparation_binds_32_empty_histories_and_parents (test_localized_campaign.CampaignIntegrationTests.test_native_preparation_binds_32_empty_histories_and_parents) ... ok
+test_plan_source_and_brief_tampering_fail_closed (test_localized_campaign.CampaignIntegrationTests.test_plan_source_and_brief_tampering_fail_closed) ... ok
+test_pointwise_gate_does_not_override_failed_global_or_incomplete_matrix (test_localized_campaign.CampaignIntegrationTests.test_pointwise_gate_does_not_override_failed_global_or_incomplete_matrix) ... ok
+test_prepared_native_matrix_is_descriptive_without_intervals (test_localized_campaign.CampaignIntegrationTests.test_prepared_native_matrix_is_descriptive_without_intervals) ... ok
+test_profile_coordinates_and_scalar_mismatch_are_checked (test_localized_campaign.CampaignIntegrationTests.test_profile_coordinates_and_scalar_mismatch_are_checked) ... ok
+test_worker_boundaries_and_caps_cannot_expand (test_localized_campaign.CampaignIntegrationTests.test_worker_boundaries_and_caps_cannot_expand) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 13.277s
+
+OK

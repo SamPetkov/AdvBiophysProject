@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "vertices": 48,
+    "condition": "bare_fixed",
+    "seed": 202611120700,
+    "provenance": {
+      "archived_npz_sha256": "5dbf5844d31a721d25845192f89a294b5ae86e3be4c211e45f6774eee4951b25",
+      "fixture": "dispatch_only_not_independent_groups"
+    },
+    "genesis": "3ecd9d600f4e6d0104136d88decbf799dd50598992c3d9cfd299ebc80fdf34fc",
+    "purpose": "archived_pilot_replay",
+    "chain": 0,
+    "file": "n48_bare_fixed.sqlite"
+  },
+  "start": 0,
+  "end": 100,
+  "status": "completed",
+  "start_tail": "3ecd9d600f4e6d0104136d88decbf799dd50598992c3d9cfd299ebc80fdf34fc",
+  "result": {
+    "step": 100,
+    "complete": false,
+    "tail_digest": "ac9b7d38817e441f5f69f1412f7f772a88ead7c57a18b6b819a15eb9e910b616",
+    "counters": [
+      77,
+      5
+    ],
+    "purpose": "archived_pilot_replay"
+  },
+  "database_sha256": "f7f8fc9b25f1e4602dd04e0be37be98acbd4321b0dc69122ce825e3438fad4ac",
+  "wall_seconds": 0.6607855999900494
+}

@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "purpose": "archived_dispatch_fixture_not_new_production",
+  "cases": [
+    {
+      "vertices": 48,
+      "condition": "bare_fixed",
+      "archived_npz_sha256": "5dbf5844d31a721d25845192f89a294b5ae86e3be4c211e45f6774eee4951b25",
+      "file": "n48_bare_fixed.sqlite",
+      "database_sha256": "23be1dfd6b612c43fb9499ed6ca6b350fb86c9ff8037f80e568d089a228fdbf4",
+      "tail_digest": "ce5469c1f13c9f172e56c928fc48716f401eddea443f22aaa5c4a3fce768d071",
+      "prefix_100": "ac9b7d38817e441f5f69f1412f7f772a88ead7c57a18b6b819a15eb9e910b616",
+      "exact_archived_arrays_and_counters": true
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_fixed",
+      "archived_npz_sha256": "7711b18e56bfc7d73df34cc4d83ad550509d1ebc00ec72177630885c7bf0879e",
+      "file": "n48_patch_fixed.sqlite",
+      "database_sha256": "046a78d0d8a0131229fd54d4358237218f9b8346ca087f66767f3d0888e15abb",
+      "tail_digest": "fd9563d2f536037f75cdf7dcbac63ea48c04b39f3b51623bcef1ad01b9f1cf69",
+      "prefix_100": "5ef65f496c3934b1ecee363d223312f63b455f74b528625548572a152f3477d4",
+      "exact_archived_arrays_and_counters": true
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_relaxed",
+      "archived_npz_sha256": "5de1c250aad374b934b9fc80c9676e9d1721b978cad6c7e6150ff8508eaca903",
+      "file": "n48_bare_relaxed.sqlite",
+      "database_sha256": "e05ec58cc8bf673e019f065da6c071036c508a8d1260be4b38e5e438e036b896",
+      "tail_digest": "8bb367d8b698193b9653a0e8b73686e6e67f1b0b3e5f22f359c4e2994305bf2a",
+      "prefix_100": "264519c36c6a6d2a6766dde00a16d573176c5a54c44547633b8475828b4d64b1",
+      "exact_archived_arrays_and_counters": true
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_relaxed",
+      "archived_npz_sha256": "38f0d46fe856cb1e49b3e8194e167394d5ca606d0160f108ac985bf3a197d3d9",
+      "file": "n48_patch_relaxed.sqlite",
+      "database_sha256": "3c1cf4bb1888207fd8b66b0b818f9c853be4e0de63899cbf61d66ea5341985fc",
+      "tail_digest": "a3aa6ac4219505c34cabd7ca24571fb41c878a1c19937c17db536e396978f6e6",
+      "prefix_100": "34c40ddebc986065e8526d1227808a327bf418606c4b307bc59be34f2636a3a2",
+      "exact_archived_arrays_and_counters": true
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "archived_npz_sha256": "e069db4374173b32a020c850ab19e2919217c84da246245b4a5497ce2a0dbd42",
+      "file": "n96_bare_fixed.sqlite",
+      "database_sha256": "2b8ce995410244fcdd40133dc718ba7554f4cdee5d3d261171f008048a1966bd",
+      "tail_digest": "fdded531b5327ba63a997644a9e00d0e7e52e7f325525aa5c95e2769d7a26873",
+      "prefix_100": "186c223bc556677c059edb52b0ca8708dd8ba1f93b01d2611a6a23a235b75e96",
+      "exact_archived_arrays_and_counters": true
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "archived_npz_sha256": "12d609d9a6107c116fde47fa62f45f8dfb3666e24f1feb3e12cb1449344ad655",
+      "file": "n96_patch_fixed.sqlite",
+      "database_sha256": "e2434a867473bc39df0d38c9b7bbd3601724fe11e0e9d40136ce5c4d0dc6d369",
+      "tail_digest": "f83f2065d8cce405bc45293bf8c3a096aedc5aea429d7d66d0d17dea7f15e207",
+      "prefix_100": "40ac3a6d34ada2236bbcd804d1833e89d6890515792746e1a9dfc11d5ccb89e3",
+      "exact_archived_arrays_and_counters": true
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "archived_npz_sha256": "51c49f64f3f2d16aea7b2e2a78abe7e70435b117583bdd1c7db70a8c9e722586",
+      "file": "n96_bare_relaxed.sqlite",
+      "database_sha256": "e8145dee2bb48ef4039ab3e4be77cc7fcb966118811897bc0c700dbd3d0c78f5",
+      "tail_digest": "8ecd0195fad0836e5e83e1cba81b17b8037f3ba9a37557d961521dc9b4b069f3",
+      "prefix_100": "c4df2e4c28d24f605352f3c9a5aba14875ce3f150ef218018f56e2d0132b1e39",
+      "exact_archived_arrays_and_counters": true
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "archived_npz_sha256": "75885748379bc4374673f49f84febb089f70b4e456d2ad728fd7f0097a8e2a18",
+      "file": "n96_patch_relaxed.sqlite",
+      "database_sha256": "ec9ca226bd6908b8f6e62e4cd21c6c70837517406097ed837c6ecc324e0b20d0",
+      "tail_digest": "36ec40581fb6234e665f4ca182c28df80e277eae5ecbc55fc3c3f7b5012c6076",
+      "prefix_100": "f1428f42d04d9ca803b6208f81579d4118c97b45f5258f8ff4e8c92bb2244ee3",
+      "exact_archived_arrays_and_counters": true
+    }
+  ],
+  "archived_proposals_replayed": 1600,
+  "saved_polygons_compared": 32,
+  "max_workers": 4,
+  "wrong_start_rejected": true,
+  "expired_dispatch_stopped": true,
+  "negative_worker": {
+    "completed": false,
+    "workers": [
+      {
+        "exit_code": 1,
+        "receipt": "intentional_bad_start.json",
+        "receipt_sha256": "4250ce1fd5aa1f0e1fcd84cb419ff9c991b02f23c8fe7c9e73101fce44135f20",
+        "row": {
+          "identity": {
+            "vertices": 96,
+            "condition": "bare_fixed",
+            "seed": 202611120800,
+            "provenance": {
+              "archived_npz_sha256": "e069db4374173b32a020c850ab19e2919217c84da246245b4a5497ce2a0dbd42",
+              "fixture": "dispatch_only_not_independent_groups"
+            },
+            "genesis": "9f334e857f82de808001d6f0a9fea926994a96f6aab7a3197044e6150828774f",
+            "purpose": "archived_pilot_replay",
+            "chain": 0,
+            "file": "n96_bare_fixed.sqlite"
+          },
+          "start": 150,
+          "end": 200,
+          "status": "failed",
+          "error": "IntegrityError('Worker start differs from exact block boundary')",
+          "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling\\localized_campaign.py\", line 176, in work_task\n    raise IntegrityError('Worker start differs from exact block boundary')\nanalyze_sampling_campaign.IntegrityError: Worker start differs from exact block boundary\n",
+          "wall_seconds": 0.04418180001084693
+        }
+      }
+    ]
+  },
+  "expired_worker": {
+    "completed": false,
+    "workers": [
+      {
+        "exit_code": -15,
+        "receipt": "expired_worker.json",
+        "receipt_sha256": null,
+        "row": {
+          "status": "missing_worker_receipt"
+        }
+      }
+    ]
+  },
+  "new_independent_trajectories": 0,
+  "limitation": "The dispatch fixture mixes existing target labels to test scheduling, not a four-chain physical comparison."
+}

@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "vertices": 96,
+    "condition": "patch_relaxed",
+    "seed": 202611120803,
+    "provenance": {
+      "archived_npz_sha256": "75885748379bc4374673f49f84febb089f70b4e456d2ad728fd7f0097a8e2a18",
+      "fixture": "dispatch_only_not_independent_groups"
+    },
+    "genesis": "eb1bde72485024ca9569294b35d2c999b0bdcb7201a0d2a405721c283f5bc563",
+    "purpose": "archived_pilot_replay",
+    "chain": 0,
+    "file": "n96_patch_relaxed.sqlite"
+  },
+  "start": 100,
+  "end": 200,
+  "status": "completed",
+  "start_tail": "f1428f42d04d9ca803b6208f81579d4118c97b45f5258f8ff4e8c92bb2244ee3",
+  "result": {
+    "step": 200,
+    "complete": true,
+    "tail_digest": "36ec40581fb6234e665f4ca182c28df80e277eae5ecbc55fc3c3f7b5012c6076",
+    "counters": [
+      148,
+      1
+    ],
+    "purpose": "archived_pilot_replay"
+  },
+  "database_sha256": "ec9ca226bd6908b8f6e62e4cd21c6c70837517406097ed837c6ecc324e0b20d0",
+  "wall_seconds": 0.7590198999969289
+}

@@ -9,7 +9,10 @@ recording implementation and cost checks must be reviewable before launch.
 **Preparation update:** the [recording/restart gate](LOCALIZED_RECORDING_RESULTS_20261112.md)
 has passed twelve focused tests, exact archived replay and synthetic storage
 checks. The separate campaign runner and aggregate diagnostics remain to be
-implemented and validated. Production has not started.
+implemented and validated at that earlier checkpoint. They have now passed
+the [13 November campaign software gate](LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md),
+with eleven integration tests, archived dispatch and full-size synthetic
+diagnostics. Production has not started; this brief still awaits confirmation.
 
 ## Question and deliverables
 

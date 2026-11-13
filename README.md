@@ -1,9 +1,16 @@
 # AdvBiophysProject
 
+**Campaign runner and native analysis validated:**
+[eleven integration tests and the complete software gate](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md)
+pass, including exact four-worker archived replay and full-size synthetic
+diagnostics. The physical production matrix is unlaunched and awaits actual
+confirmation of the updated brief: 6 h of sampling-block caps plus a separate
+20-min analysis cap. No new equilibrium GapR/supercoiling result is claimed.
+
 **13 November preparation:** the
 [fixed campaign plan and gated contrasts](docs/LOCALIZED_PLAN_PREPARATION_20261113.md)
-pass seven deterministic tests. No physical proposals were run; the full
-campaign runner and native-data aggregate diagnostics remain pending.
+pass seven deterministic tests. No physical proposals were run in that
+preparation; the later software gate above completes the runner and aggregator.
 
 **Recording/restart preparation completed:**
 [twelve focused tests and exact archived replay](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
@@ -11,7 +18,7 @@ validate transactional checkpoints, crash recovery, production observation
 grids and bounded synthetic storage. No new equilibrium production was run.
 The [analytical response note](docs/LOCALIZED_RESPONSE_IDENTITIES_20261112.md)
 also separates actual compaction from a negative fixed-versus-relaxed contrast.
-The next implementation step is the campaign runner and aggregate diagnostics.
+The campaign runner and aggregate diagnostics subsequently passed the gate above.
 
 **Localized model Stage 1 completed:**
 [results and validation](docs/LOCALIZED_STAGE1_RESULTS_20261112.md).
