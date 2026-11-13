@@ -1,0 +1,29 @@
+{
+  "block": {
+    "vertices": 96,
+    "condition": "patch_fixed",
+    "block_index": 2,
+    "start": 150000,
+    "end": 225000,
+    "proposals_per_chain": 75000,
+    "warmup_per_chain": 0,
+    "retained_per_chain": 75000,
+    "seeds": [
+      202611123100,
+      202611123101,
+      202611123102,
+      202611123103
+    ],
+    "chain_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "max_workers": 4,
+    "hard_cap_seconds": 600
+  },
+  "approval_note": "User confirmation on 13 November 2026: Approve the bounded study; updated brief with 32 chains, 14.4 million proposals, at most four CPU workers, 36 blocks capped at 600 seconds and native analysis capped at 1200 seconds. See docs/LOCALIZED_PRODUCTION_APPROVAL_20261113.md.",
+  "started_utc": "2026-11-13T07:23:51.278565+00:00",
+  "previous": "9bcefe8eb080570f3dd4f0d5ee60c8902b04d5ed1f910dd94ea8bd465a2ef3f4"
+}

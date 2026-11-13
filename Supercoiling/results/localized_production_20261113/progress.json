@@ -1,5 +1,6 @@
 {
-  "status": "prepared_no_proposals",
+  "status": "completed_fixed_matrix_awaiting_analysis",
+  "completed_blocks": 36,
   "manifest_sha256": "22f582c2cb30428497b70424ce41cffe4f7691affdafd4c2def296813de8aecb",
-  "completed_blocks": 0
+  "final_block_receipt_sha256": "80e56ef6d3e7a823123efa81a11278071666203afa69c2152be14da7e9a8445e"
 }

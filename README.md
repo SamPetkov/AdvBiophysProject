@@ -1,10 +1,12 @@
 # AdvBiophysProject
 
-**Approved production is running:** the fixed 32-chain study is underway.
-See the [approval](docs/LOCALIZED_PRODUCTION_APPROVAL_20261113.md) and
-[timestamped execution snapshot](docs/LOCALIZED_PRODUCTION_PROGRESS_20261113.md).
-Live outputs remain in the working tree until a consistent final snapshot is
-published. No new equilibrium or biological effect is inferred yet.
+**Completed production: supercoiling interaction remains inconclusive.**
+[The full 32-chain study](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md)
+completed 14.4 million proposals and native authentication/analysis. Only
+two of eight groups pass all tracked diagnostics; all primary interaction
+intervals are withheld. The valid coarse torque-relaxed comparison resolves
+patch-associated expansion. Raw outputs, failed gates, tables and figures are
+retained. No additional sampling or biological calibration is claimed.
 
 **Campaign runner and native analysis validated:**
 [eleven integration tests and the complete software gate](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md)

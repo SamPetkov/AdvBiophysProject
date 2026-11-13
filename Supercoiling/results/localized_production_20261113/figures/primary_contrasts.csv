@@ -1,0 +1,13 @@
+vertices,profile,origin,midpoint_fraction_L,contrast,estimate_L,mcse_L,two_mcse_lower_L,two_mcse_upper_L,diagnostic_pass,resolved_sign,resolution_met
+48,quarter,0,0.125,delta_fixed,0.03623630857571358,,,,False,inconclusive,
+48,quarter,0,0.125,delta_relaxed,0.024597112900416856,0.0019327051324963937,0.02073170263542407,0.028462523165409644,True,positive,
+48,quarter,0,0.125,interaction,0.011639195675296726,,,,False,inconclusive,
+48,quarter,24,0.625,delta_fixed,0.014564402082772626,,,,False,inconclusive,
+48,quarter,24,0.625,delta_relaxed,0.005605014583518503,0.0020556004045812052,0.0014938137743560924,0.009716215392680912,True,positive,
+48,quarter,24,0.625,interaction,0.008959387499254123,,,,False,inconclusive,
+96,quarter,0,0.125,delta_fixed,0.04142556115637064,,,,False,inconclusive,
+96,quarter,0,0.125,delta_relaxed,0.025960886904262487,,,,False,inconclusive,
+96,quarter,0,0.125,interaction,0.015464674252108151,,,,False,inconclusive,
+96,quarter,48,0.625,delta_fixed,0.006120594584190842,,,,False,inconclusive,
+96,quarter,48,0.625,delta_relaxed,0.009378100017524565,,,,False,inconclusive,
+96,quarter,48,0.625,interaction,-0.003257505433333724,,,,False,inconclusive,

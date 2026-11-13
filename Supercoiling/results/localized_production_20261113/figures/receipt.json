@@ -1,0 +1,18 @@
+{
+  "input_analysis_sha256": "0615b65b212887644d651a6fe3b2f522c1dd3dca74fd45c6f97dcd7b32ea8f95",
+  "renderer_sha256": "4eadcbda8acb5688b01d9e6f23f955ca2b243e72a88c2ac36a1f9b0efd7c8db1",
+  "matplotlib": "3.10.8",
+  "production_complete": true,
+  "csv_group_rows": 1152,
+  "csv_contrast_rows": 864,
+  "csv_primary_rows": 12,
+  "scope": "Rendering of existing authenticated analysis only; no new sampling or changed gates.",
+  "files": {
+    "group_profiles.csv": "9d33bdaf6c2fa44e4633ac8628539411834a884662c6cc94ffe5a8562341d118",
+    "primary_contrasts.csv": "788ef311113e69e37816c61b5a5db49fa37c1bd12b54e995f61cc4caf60d2eef",
+    "profile_contrasts.csv": "4957a7c28c3ad6ead8b61e3645b8debdeaa4d03ba4ecf0564f336d9429de77d6",
+    "quarter_profiles.pdf": "be5676e155fc6f7cfb35337d3fc2bbff00ebd5d0e5061cf0a89b8f88e8029a06",
+    "quarter_profiles.png": "181880021b268ebc546f5097b16fd8dadcefd2ab5a3708255592f163ee570a7d",
+    "quarter_profiles.svg": "11c132965875010c7252bb203682a700e6ed0141fce62fb4d68d8d8e096f81e4"
+  }
+}

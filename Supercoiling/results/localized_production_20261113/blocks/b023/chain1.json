@@ -1,0 +1,32 @@
+{
+  "identity": {
+    "vertices": 96,
+    "condition": "patch_fixed",
+    "chain": 1,
+    "seed": 202611123101,
+    "file": "chains/n96_patch_fixed_chain1.sqlite",
+    "genesis": "e4d448b1cc9ae3b0e02e5cf289ca112b114a60b387bd4d1c8696c3a54b8e777a",
+    "provenance": {
+      "parent_npz_sha256": "840356436fd63c35bbcb0fa9fcb5bf25dc5d8edc4aee514f26b9b2c9f97d4d66",
+      "parent_chain": 1,
+      "parent_receipt_sha256": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055"
+    },
+    "prepared_database_sha256": "8151c4040bdb96c758c2c2f7969db401f9b5b811092d6dae7499a49c516b66c4"
+  },
+  "start": 375000,
+  "end": 450000,
+  "status": "completed",
+  "start_tail": "e1e2acdc249ca83fbcca10fa7d018c062772c386c5a5508c62911a91a72cb5cd",
+  "result": {
+    "step": 450000,
+    "complete": true,
+    "tail_digest": "6311c0ae01e2e151b9e225ae346942849c096383c9876a4fdb70c2dd43993e8a",
+    "counters": [
+      326882,
+      16154
+    ],
+    "purpose": "production"
+  },
+  "database_sha256": "b368831047716e28959e37a1560f14c22f84383b9a0f96784865b1ac9f968855",
+  "wall_seconds": 115.92622199998004
+}

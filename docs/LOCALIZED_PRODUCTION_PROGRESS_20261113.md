@@ -1,5 +1,10 @@
 # Approved localized production: progress snapshot
 
+**Subsequently completed:** see the
+[final study and diagnostic limits](LOCALIZED_PRODUCTION_RESULTS_20261113.md).
+The timestamped partial accounting below is historical; no controller remains
+active for this study.
+
 2026-11-13T07:06:34.452669+00:00 (UTC). The approved campaign is running.
 
 10/36 terminal block receipts are complete, accounting for 6,000,000 proposals including warmup. Every reported completed block is within its 600-second cap. This snapshot is execution accounting, not an equilibrium or material-effect result.

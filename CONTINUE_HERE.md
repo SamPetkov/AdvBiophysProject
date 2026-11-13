@@ -1,13 +1,20 @@
 # Harju project — continue here, not from chat memory
 
-**Active production — 13 November 2026:** the approved matrix is currently
-running in `Supercoiling/results/localized_production_20261113` through
-`localized_campaign.py`. Do not start a second controller, delete its lock,
-reset native files or repeat completed blocks. The live terminal ledger and
-progress JSON are in the working tree; see the timestamped
-[published progress snapshot](docs/LOCALIZED_PRODUCTION_PROGRESS_20261113.md).
-Complete this same invocation, then run native analysis under its 1200-s cap.
-No effect is inferred until the required matrix and diagnostic gates are checked.
+**Approved production completed — 13 November 2026:**
+[full result and limits](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md).
+All 36 blocks/32 chains/14.4 million proposals completed. Native authentication
+and diagnostics also completed in 431.84 s. Only the two n=48 torque-relaxed
+groups pass all tracked gates. All four primary supercoiling interactions are
+inconclusive; their inferential intervals are withheld. The coarse relaxed
+patch-spanning change is +0.024597 L with pointwise two-MCSE interval
+[+0.020732,+0.028463] L. This is expansion in a rod control, not Harju validation.
+No additional sampling is running or authorized. Keep the completed root and
+all failed diagnostic gates intact; do not repeat blocks or extend counts.
+The runner's progress JSON retains its execution-stage "awaiting_analysis"
+label; use the completed analysis wrapper and summary as the final evidence.
+Next mathematical work should address local-readout mixing and the fine
+global failures, with separately reviewed measure/support/acceptance arguments
+before a new sampler or estimator is used. The result report details candidates.
 
 **Production confirmed — 13 November 2026:** the user explicitly answered
 "Approve the bounded study". See the [approval record](docs/LOCALIZED_PRODUCTION_APPROVAL_20261113.md).

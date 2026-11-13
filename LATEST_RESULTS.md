@@ -1,5 +1,13 @@
 # Latest chromosome-project work — 13 November 2026
 
+**Latest completed physical study:**
+[localized stiffness crossed with torsional constraint](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md).
+All 14.4 million proposals and native authentication/analysis completed. Only
+two coarse torque-relaxed groups pass the tracked gates; primary supercoiling
+interactions remain inconclusive. Their intervals are withheld. The valid
+coarse relaxed comparison resolves expansion at the patch. No extra sampling
+was used to obtain a passing threshold.
+
 **Latest completed software milestone:**
 [campaign runner/native analysis](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md)
 passes eleven integration tests, archived dispatch and synthetic full-size

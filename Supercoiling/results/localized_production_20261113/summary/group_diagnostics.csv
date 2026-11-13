@@ -1,0 +1,9 @@
+vertices,condition,eligible_for_inference,max_tracked_rhat,min_tracked_bulk_ess,min_tracked_tail_ess,failed_tracked,quarter_points_failing,half_points_failing
+48,bare_fixed,False,1.028392139738516,239.0813151512298,712.2221057178848,quarter_patch;quarter_opposite,48,48
+48,patch_fixed,False,1.011172969791074,217.14570795969456,472.11124007841283,rg;quarter_patch;quarter_opposite,48,48
+48,bare_relaxed,True,1.0067056104424794,592.6858709055765,1126.7571210870326,,0,0
+48,patch_relaxed,True,1.008695621680042,599.8223000615623,1059.5230407095423,,0,0
+96,bare_fixed,False,1.0414150955632893,94.83629738551721,353.28490762981284,rg;mean_chord_half;quarter_patch;quarter_opposite,96,96
+96,patch_fixed,False,1.012947424407663,132.8335076290789,244.70591494768107,rg;mean_chord_quarter;mean_chord_half;quarter_patch;quarter_opposite,96,96
+96,bare_relaxed,False,1.0170480575567542,272.3808632968946,560.8724101720478,writhe;energy_kbt;bending_energy_kbt;quarter_patch;quarter_opposite,64,96
+96,patch_relaxed,False,1.0150288307737887,250.1678138899435,553.0404055830663,writhe;rg;mean_chord_quarter;quarter_patch,70,96

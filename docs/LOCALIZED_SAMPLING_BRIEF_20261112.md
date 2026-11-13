@@ -4,6 +4,13 @@ Prepared 12 November 2026. **Confirmed 13 November 2026:** the user answered
 "Approve the bounded study" to the updated costed brief. See the
 [approval record](LOCALIZED_PRODUCTION_APPROVAL_20261113.md). Production
 will execute in a fresh root under the unchanged matrix and caps below.
+
+**Executed:** all 36 blocks and 14.4 million proposals completed, followed by
+native authentication and diagnostics. The
+[completed report](LOCALIZED_PRODUCTION_RESULTS_20261113.md) retains six
+groups' tracked diagnostic failures and withholds all primary interaction
+intervals. The fixed-count study is complete; the supercoiling interaction
+remains inconclusive. No extension was launched.
 The [confirmed Stage 1](LOCALIZED_STAGE1_RESULTS_20261112.md) is complete.
 This is its separate production checkpoint, required by the user's AGENTS.md
 and the Stage 1 brief before a long campaign. The complete model, data,

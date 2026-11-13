@@ -1,0 +1,18 @@
+{
+  "generated_utc": "2026-11-13T08:12:27.571669+00:00",
+  "status": "completed_fixed_count_study_primary_interactions_inconclusive",
+  "chains": 32,
+  "completed_blocks": 36,
+  "total_proposals": 14400000,
+  "eligible_groups": 2,
+  "primary_interactions_eligible": 0,
+  "background_sampling_active": false,
+  "approval_record_sha256": "731429ac1758cfe5630fbb103acdea15c61ba148353ccd2c298f902253b71f0c",
+  "manifest_sha256": "22f582c2cb30428497b70424ce41cffe4f7691affdafd4c2def296813de8aecb",
+  "analysis_sha256": "0615b65b212887644d651a6fe3b2f522c1dd3dca74fd45c6f97dcd7b32ea8f95",
+  "analysis_wrapper_sha256": "f8d98e624d214ec81e5c43842a77311976c5413661e885ff4b2744f6245fcaa7",
+  "summary_sha256": "cce1afbf490f37d31001f7418fd7de952e02173855bf25e170f7e6e6ea4c6eb1",
+  "figure_receipt_sha256": "815824a4f533ccdfdb363c6937fb69fd7676c5eded494a66ad913b7e7d2a240a",
+  "results_report_sha256": "386e3679e0f4059f76e7169b4922e50fd878b392da87fb4cb542e53603f56c22",
+  "note": "The original runner progress label describes execution only. Native analysis and postprocessing subsequently completed; no failed convergence gate is overridden."
+}

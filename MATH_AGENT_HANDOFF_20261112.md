@@ -7,12 +7,29 @@ branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
 
-**The user explicitly approved production on 13 November; it is now active.**
-Continue the existing controller in `Supercoiling/results/localized_production_20261113`;
-do not duplicate, reset or clear its lock. Follow its terminal receipts and
-native analysis cap. The [approval](docs/LOCALIZED_PRODUCTION_APPROVAL_20261113.md)
-supersedes older awaiting-confirmation paragraphs. Execution progress alone
-does not settle mixing, a material interaction, compaction or GapR causality.
+**Approved production and native analysis are complete — 13 November.**
+Read [the full results](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md) and
+`Supercoiling/results/localized_production_20261113/summary/summary.json`.
+All 36 blocks/32 chains/14.4 million proposals executed without cap failure;
+14,400 geometry checkpoints authenticate/recheck. Only the two coarse
+torque-relaxed groups pass all tracked gates. All four primary interactions
+are inconclusive. Valid n=48 relaxed changes: +0.024597 L at g/L=.125,
+two-MCSE [+0.020732,+0.028463]; +0.005605 L at .625,
+[+0.001494,+0.009716]. Fixed-link changes and all fine comparisons are
+descriptive. No new physical campaign is authorized or running.
+
+The next mathematical bottleneck is adequacy of the local readout estimator
+and sampler, plus fine global mixing. In coarse bare-fixed data the original
+global fields pass but both marked local chords fail. A candidate cyclic
+geometry map T_k(p)_i=p_(i+k mod n) needs an explicit audit of the conditioned
+reference measure, hard support and declared component, inverse probabilities,
+Jacobian and correct acceptance with material coefficients held fixed. Do not
+silently rotate the patch with geometry or accept heterogeneous moves at unit
+probability. A separate homogeneous-control symmetry estimator needs its own
+proof/brief; it must not replace the preregistered failed gates retroactively.
+Cyclic shifts do not directly alter Rg/writhe, so they cannot be assumed to
+fix the fine global failures. None of these routes has been implemented or
+shown to improve mixing. Preserve the old failed exchange comparison too.
 
 **Campaign execution and analysis are now implemented and software-validated:**
 [final gate](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md) passes eleven

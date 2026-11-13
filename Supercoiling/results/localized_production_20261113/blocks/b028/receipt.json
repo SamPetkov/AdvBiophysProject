@@ -1,0 +1,34 @@
+{
+  "previous": "3b1d24f9f2a86f3573127d0651d80cbd5f690dcc4129112a4d3336919a131b36",
+  "block": {
+    "vertices": 96,
+    "condition": "bare_relaxed",
+    "block_index": 4,
+    "start": 300000,
+    "end": 375000,
+    "proposals_per_chain": 75000,
+    "warmup_per_chain": 0,
+    "retained_per_chain": 75000,
+    "seeds": [
+      202611123200,
+      202611123201,
+      202611123202,
+      202611123203
+    ],
+    "chain_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "max_workers": 4,
+    "hard_cap_seconds": 600
+  },
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 123.49391350001679,
+  "completed": true,
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "started_sha256": "553c589d36bd533ae9800514c18538f1e31c3f78194f8153e4cb0570a3ee1c17",
+  "worker_receipt_sha256": "3f64aa8996064f4ca9ffaf0b8fb8d40df2285da480810804455cb26666565bc4"
+}

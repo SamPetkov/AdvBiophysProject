@@ -1,0 +1,335 @@
+{
+  "generated_utc": "2026-11-13T08:04:21.879979+00:00",
+  "status": "completed_fixed_count_study",
+  "summarizer_sha256": "6b3f67311e5684ef9c84c33321439c0263d6c5e4a4e89a0a8e4d6765efd179af",
+  "manifest_sha256": "22f582c2cb30428497b70424ce41cffe4f7691affdafd4c2def296813de8aecb",
+  "analysis_sha256": "0615b65b212887644d651a6fe3b2f522c1dd3dca74fd45c6f97dcd7b32ea8f95",
+  "analysis_wrapper_sha256": "f8d98e624d214ec81e5c43842a77311976c5413661e885ff4b2744f6245fcaa7",
+  "total_proposals": 14400000,
+  "warmup_proposals": 1600000,
+  "retained_proposals": 12800000,
+  "independent_chains": 32,
+  "retained_rows": 256000,
+  "sum_block_wall_seconds": 3657.2930183999997,
+  "max_block_wall_seconds": 124.63309489999665,
+  "analysis_wall_seconds": 431.8418307999964,
+  "native_database_bytes": 337440768,
+  "producer_geometry": {
+    "checkpoints": 14400,
+    "maximum_scalar_discrepancies": [
+      2.1538326677728037e-14,
+      1.2789769243681803e-13,
+      1.2789769243681803e-13,
+      5.551115123125783e-17,
+      1.942890293094024e-16
+    ],
+    "max_bond_drift_L": 5.681254078293563e-13,
+    "min_clearance_L": 0.003006891712538943,
+    "scope": "Recorded independent-reference checks authenticated/rechecked by native analysis; not a full proposal-by-proposal replay or topology proof."
+  },
+  "counters": {
+    "accepted": 11008506,
+    "sweep_rejected": 354605,
+    "metropolis_rejected": 3036889
+  },
+  "eligible_groups": 2,
+  "group_gates": [
+    {
+      "vertices": 48,
+      "condition": "bare_fixed",
+      "eligible_for_inference": false,
+      "max_tracked_rhat": 1.028392139738516,
+      "min_tracked_bulk_ess": 239.0813151512298,
+      "min_tracked_tail_ess": 712.2221057178848,
+      "failed_tracked": "quarter_patch;quarter_opposite",
+      "quarter_points_failing": 48,
+      "half_points_failing": 48
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_fixed",
+      "eligible_for_inference": false,
+      "max_tracked_rhat": 1.011172969791074,
+      "min_tracked_bulk_ess": 217.14570795969456,
+      "min_tracked_tail_ess": 472.11124007841283,
+      "failed_tracked": "rg;quarter_patch;quarter_opposite",
+      "quarter_points_failing": 48,
+      "half_points_failing": 48
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_relaxed",
+      "eligible_for_inference": true,
+      "max_tracked_rhat": 1.0067056104424794,
+      "min_tracked_bulk_ess": 592.6858709055765,
+      "min_tracked_tail_ess": 1126.7571210870326,
+      "failed_tracked": "",
+      "quarter_points_failing": 0,
+      "half_points_failing": 0
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_relaxed",
+      "eligible_for_inference": true,
+      "max_tracked_rhat": 1.008695621680042,
+      "min_tracked_bulk_ess": 599.8223000615623,
+      "min_tracked_tail_ess": 1059.5230407095423,
+      "failed_tracked": "",
+      "quarter_points_failing": 0,
+      "half_points_failing": 0
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "eligible_for_inference": false,
+      "max_tracked_rhat": 1.0414150955632893,
+      "min_tracked_bulk_ess": 94.83629738551721,
+      "min_tracked_tail_ess": 353.28490762981284,
+      "failed_tracked": "rg;mean_chord_half;quarter_patch;quarter_opposite",
+      "quarter_points_failing": 96,
+      "half_points_failing": 96
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "eligible_for_inference": false,
+      "max_tracked_rhat": 1.012947424407663,
+      "min_tracked_bulk_ess": 132.8335076290789,
+      "min_tracked_tail_ess": 244.70591494768107,
+      "failed_tracked": "rg;mean_chord_quarter;mean_chord_half;quarter_patch;quarter_opposite",
+      "quarter_points_failing": 96,
+      "half_points_failing": 96
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "eligible_for_inference": false,
+      "max_tracked_rhat": 1.0170480575567542,
+      "min_tracked_bulk_ess": 272.3808632968946,
+      "min_tracked_tail_ess": 560.8724101720478,
+      "failed_tracked": "writhe;energy_kbt;bending_energy_kbt;quarter_patch;quarter_opposite",
+      "quarter_points_failing": 64,
+      "half_points_failing": 96
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "eligible_for_inference": false,
+      "max_tracked_rhat": 1.0150288307737887,
+      "min_tracked_bulk_ess": 250.1678138899435,
+      "min_tracked_tail_ess": 553.0404055830663,
+      "failed_tracked": "writhe;rg;mean_chord_quarter;quarter_patch",
+      "quarter_points_failing": 70,
+      "half_points_failing": 96
+    }
+  ],
+  "primary": [
+    {
+      "vertices": 48,
+      "midpoint_fraction_L": 0.125,
+      "delta_fixed": {
+        "estimate_L": 0.03623630857571358,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": null,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_fixed",
+          "patch_fixed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "delta_relaxed": {
+        "estimate_L": 0.024597112900416856,
+        "diagnostic_pass": true,
+        "mcse_L": 0.0019327051324963937,
+        "pointwise_two_mcse_interval_L": [
+          0.02073170263542407,
+          0.028462523165409644
+        ],
+        "resolved_sign": "positive",
+        "resolution_target_L": null,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_relaxed",
+          "patch_relaxed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "interaction": {
+        "estimate_L": 0.011639195675296726,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": 0.005,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_fixed",
+          "patch_fixed",
+          "bare_relaxed",
+          "patch_relaxed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "fixed_compaction_resolved": false
+    },
+    {
+      "vertices": 48,
+      "midpoint_fraction_L": 0.625,
+      "delta_fixed": {
+        "estimate_L": 0.014564402082772626,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": null,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_fixed",
+          "patch_fixed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "delta_relaxed": {
+        "estimate_L": 0.005605014583518503,
+        "diagnostic_pass": true,
+        "mcse_L": 0.0020556004045812052,
+        "pointwise_two_mcse_interval_L": [
+          0.0014938137743560924,
+          0.009716215392680912
+        ],
+        "resolved_sign": "positive",
+        "resolution_target_L": null,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_relaxed",
+          "patch_relaxed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "interaction": {
+        "estimate_L": 0.008959387499254123,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": 0.005,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_fixed",
+          "patch_fixed",
+          "bare_relaxed",
+          "patch_relaxed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "fixed_compaction_resolved": false
+    },
+    {
+      "vertices": 96,
+      "midpoint_fraction_L": 0.125,
+      "delta_fixed": {
+        "estimate_L": 0.04142556115637064,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": null,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_fixed",
+          "patch_fixed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "delta_relaxed": {
+        "estimate_L": 0.025960886904262487,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": null,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_relaxed",
+          "patch_relaxed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "interaction": {
+        "estimate_L": 0.015464674252108151,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": 0.005,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_fixed",
+          "patch_fixed",
+          "bare_relaxed",
+          "patch_relaxed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "fixed_compaction_resolved": false
+    },
+    {
+      "vertices": 96,
+      "midpoint_fraction_L": 0.625,
+      "delta_fixed": {
+        "estimate_L": 0.006120594584190842,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": null,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_fixed",
+          "patch_fixed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "delta_relaxed": {
+        "estimate_L": 0.009378100017524565,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": null,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_relaxed",
+          "patch_relaxed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "interaction": {
+        "estimate_L": -0.003257505433333724,
+        "diagnostic_pass": false,
+        "mcse_L": null,
+        "pointwise_two_mcse_interval_L": null,
+        "resolved_sign": "inconclusive",
+        "resolution_target_L": 0.005,
+        "resolution_met": null,
+        "contributing_groups": [
+          "bare_fixed",
+          "patch_fixed",
+          "bare_relaxed",
+          "patch_relaxed"
+        ],
+        "uncertainty_scope": "Conditional numerical MCSE with independent group mean errors; not biological uncertainty or a simultaneous band."
+      },
+      "fixed_compaction_resolved": false
+    }
+  ],
+  "limitations": [
+    "Diagnostic failures withhold inferential intervals even if descriptive means differ.",
+    "Numerical MCSE is conditional, not biological/model uncertainty or a simultaneous band.",
+    "Fixed-count execution does not prove equilibrium, continuum convergence or a GapR mechanism."
+  ]
+}

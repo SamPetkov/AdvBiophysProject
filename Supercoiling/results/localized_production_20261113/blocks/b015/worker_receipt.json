@@ -1,0 +1,153 @@
+{
+  "completed": true,
+  "workers": [
+    {
+      "exit_code": 0,
+      "receipt": "chain0.json",
+      "receipt_sha256": "f820d5101ed9999a684b87c62e2ffeaf58fae0b2242d39c8f2fb81c24d48e443",
+      "row": {
+        "identity": {
+          "vertices": 96,
+          "condition": "bare_fixed",
+          "chain": 0,
+          "seed": 202611123000,
+          "file": "chains/n96_bare_fixed_chain0.sqlite",
+          "genesis": "9f6c1427127fe915c3691fa34d65f82f15ced09aaac20ec8f3b5a5df7e84dc60",
+          "provenance": {
+            "parent_npz_sha256": "3683946bb672bf65de6d966b942a170d49381bdc356dd1cc3c7c25206e812b48",
+            "parent_chain": 0,
+            "parent_receipt_sha256": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055"
+          },
+          "prepared_database_sha256": "65aabbb992d6a617a39d18b054d59bad9168ffe64c8f446757c283caa2a98672"
+        },
+        "start": 225000,
+        "end": 300000,
+        "status": "completed",
+        "start_tail": "9b1dda9d0b0dda82fc714b33ca576be2e8b08f2ff3272fbf3caf1c98258f66b5",
+        "result": {
+          "step": 300000,
+          "complete": false,
+          "tail_digest": "8a860b62c63cdf7b6f616e523150c5cf5eaf765b494f4bcf6230f24152aaefcb",
+          "counters": [
+            221179,
+            11105
+          ],
+          "purpose": "production"
+        },
+        "database_sha256": "a695f3e0aeaddf516546bf4f858f847022f6f5a1bc472f9e0ee3be04e8fe96aa",
+        "wall_seconds": 107.09935110001243
+      }
+    },
+    {
+      "exit_code": 0,
+      "receipt": "chain1.json",
+      "receipt_sha256": "3c8f65b2e6e8cf96ac97204e9d89b707142549d7023d66195db522f6396a88b8",
+      "row": {
+        "identity": {
+          "vertices": 96,
+          "condition": "bare_fixed",
+          "chain": 1,
+          "seed": 202611123001,
+          "file": "chains/n96_bare_fixed_chain1.sqlite",
+          "genesis": "16c687be0725f88d06c0b1663dde9a84af30ae9315931803b43fd6137a3d7117",
+          "provenance": {
+            "parent_npz_sha256": "840356436fd63c35bbcb0fa9fcb5bf25dc5d8edc4aee514f26b9b2c9f97d4d66",
+            "parent_chain": 1,
+            "parent_receipt_sha256": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055"
+          },
+          "prepared_database_sha256": "55750288fa405436f1da058a36fccbe8b325bb6c2e201150c1c6e0964aef5b67"
+        },
+        "start": 225000,
+        "end": 300000,
+        "status": "completed",
+        "start_tail": "589830376c40619ac77ac213268e63fb5f5b477de358dc4719c05a51be8fab67",
+        "result": {
+          "step": 300000,
+          "complete": false,
+          "tail_digest": "4df7b29e0cdc025196590837b706bb0da0ef2b14f1a251ecbe5e9e1b9b2bc1ba",
+          "counters": [
+            219854,
+            11879
+          ],
+          "purpose": "production"
+        },
+        "database_sha256": "ecf1c8642aeb4645a99e894846b2a41142f13ae91985f6da60127c49cd857248",
+        "wall_seconds": 106.72037559997989
+      }
+    },
+    {
+      "exit_code": 0,
+      "receipt": "chain2.json",
+      "receipt_sha256": "9da99592e806e68bed6d2b8882fcf9d0a7a73c735c8bf575634830a359f3e1d8",
+      "row": {
+        "identity": {
+          "vertices": 96,
+          "condition": "bare_fixed",
+          "chain": 2,
+          "seed": 202611123002,
+          "file": "chains/n96_bare_fixed_chain2.sqlite",
+          "genesis": "aeaa8f8316a19bc046939cf92536f95b5b356b83e95517b6e7d75c651a174ab8",
+          "provenance": {
+            "parent_npz_sha256": "80e3f3c987549b140f6f66fbfe1c5246cf5f21bc58be95270b175c8457a6423a",
+            "parent_chain": 2,
+            "parent_receipt_sha256": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055"
+          },
+          "prepared_database_sha256": "54dd6eac81808fa9f6f79d6fb8bb1f6cc5342fe4f2e9d4187b3f16f47e44ae61"
+        },
+        "start": 225000,
+        "end": 300000,
+        "status": "completed",
+        "start_tail": "582f720ee086007e6fb68193cb967f9dd4ef81fa8bd46cb3f276f72e510d9ccf",
+        "result": {
+          "step": 300000,
+          "complete": false,
+          "tail_digest": "b8824a1e7b3e26c7bbd28372664e85563f49a649cba45d54b23e116ed1b889a3",
+          "counters": [
+            220493,
+            12141
+          ],
+          "purpose": "production"
+        },
+        "database_sha256": "3547b81154de0446e618c2855b8f8040cabb24d73e29de6cb2882a3dfaf438b6",
+        "wall_seconds": 107.58310799999163
+      }
+    },
+    {
+      "exit_code": 0,
+      "receipt": "chain3.json",
+      "receipt_sha256": "b4f01c57929a13cf7150e588a9430329a66d70b09e8d0c0a2e22b6455cd8f91d",
+      "row": {
+        "identity": {
+          "vertices": 96,
+          "condition": "bare_fixed",
+          "chain": 3,
+          "seed": 202611123003,
+          "file": "chains/n96_bare_fixed_chain3.sqlite",
+          "genesis": "06832edba5621338d02f9dc1facb1c318e9e58d92856955452585e99624ae85a",
+          "provenance": {
+            "parent_npz_sha256": "25f619353f178735cb5f64c726447d4dea5f6522394472a42086b2192ccb9974",
+            "parent_chain": 3,
+            "parent_receipt_sha256": "a87ef8997bf1bf705bcb9c80529253101aee73619b0197a7d79c2c8cc6157055"
+          },
+          "prepared_database_sha256": "928fd9b24f9dcd47e347fc5e68d66fdb3983ecaac6c3c9856cf3bcb9164230e1"
+        },
+        "start": 225000,
+        "end": 300000,
+        "status": "completed",
+        "start_tail": "2e8b1e2e961d27b193de5f04e959dcd9be6c4a6946076d0e6ece66d3fb378808",
+        "result": {
+          "step": 300000,
+          "complete": false,
+          "tail_digest": "ff16d966ff3bf08d390788647988e87cad6a505c1620da45cb230ce8371c742c",
+          "counters": [
+            220376,
+            11312
+          ],
+          "purpose": "production"
+        },
+        "database_sha256": "5c397d3c1c90615528b18997747f0550e1fddb6d3dc8912b4fcd16ec7e551b2d",
+        "wall_seconds": 107.50290580000728
+      }
+    }
+  ]
+}
