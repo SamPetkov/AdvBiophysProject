@@ -1,0 +1,12 @@
+test_all_histories_contiguous_and_seeds_distinct (test_localized_campaign_plan.CampaignPreparationTests.test_all_histories_contiguous_and_seeds_distinct) ... ok
+test_exact_fixed_counts_and_caps (test_localized_campaign_plan.CampaignPreparationTests.test_exact_fixed_counts_and_caps) ... ok
+test_failed_global_group_gate_blocks_local_interaction (test_localized_campaign_plan.CampaignPreparationTests.test_failed_global_group_gate_blocks_local_interaction) ... ok
+test_invalid_inputs_and_true_compaction (test_localized_campaign_plan.CampaignPreparationTests.test_invalid_inputs_and_true_compaction) ... ok
+test_mcse_is_independent_error_propagation_and_resolution_is_half_width (test_localized_campaign_plan.CampaignPreparationTests.test_mcse_is_independent_error_propagation_and_resolution_is_half_width) ... ok
+test_missing_mean_stuck_or_zero_uncertainty_is_inconclusive (test_localized_campaign_plan.CampaignPreparationTests.test_missing_mean_stuck_or_zero_uncertainty_is_inconclusive) ... ok
+test_negative_interaction_does_not_label_expansion_as_compaction (test_localized_campaign_plan.CampaignPreparationTests.test_negative_interaction_does_not_label_expansion_as_compaction) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

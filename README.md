@@ -1,5 +1,10 @@
 # AdvBiophysProject
 
+**13 November preparation:** the
+[fixed campaign plan and gated contrasts](docs/LOCALIZED_PLAN_PREPARATION_20261113.md)
+pass seven deterministic tests. No physical proposals were run; the full
+campaign runner and native-data aggregate diagnostics remain pending.
+
 **Recording/restart preparation completed:**
 [twelve focused tests and exact archived replay](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
 validate transactional checkpoints, crash recovery, production observation

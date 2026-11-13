@@ -7,6 +7,14 @@ branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
 
+**13 November bounded preparation:**
+[fixed schedule and contrast helper](docs/LOCALIZED_PLAN_PREPARATION_20261113.md)
+passes seven deterministic tests at source `2468ede`. Its explicit schedule
+does not execute any of the 36 blocks. Contrast MCSE assumes independent
+conditional group mean errors; all contributing global/pointwise gates are
+required. The actual block runner and native-data aggregator remain the next
+implementation tasks. No new physical trajectory or material result exists.
+
 **Latest continuation work:** the
 [transactional recording gate](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
 passes twelve focused tests at source `03feb4a`. Uninterrupted and restarted

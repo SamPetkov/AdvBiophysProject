@@ -1,0 +1,31 @@
+{
+  "generated_utc": "2026-11-13T00:26:18.226494+00:00",
+  "status": "passed_preparation",
+  "execution_parent_commit": "2468ede38535df2e9cd5997f03050747585b915e",
+  "sources": {
+    "localized_campaign_plan.py": "05ea3bed8a550d006e760f44617b141806f6c3e7831bf9e7bce39f7234fe4f66",
+    "test_localized_campaign_plan.py": "d0ce33a33a08676b9b5ba8f24468e78f821b954e1e4a5b55cfbe1fadfda100c2",
+    "validate_localized_campaign_plan.py": "5404c914e4ec2ba7268478070ea3dd63af35caa0cc4aac8b0b71f0b07c500a51",
+    "run_localized_stage1.py": "be2d291ed2c5cdc5634858764cc73f2f17ccb214f94e1d685054bedce8b4b24f"
+  },
+  "command": [
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\Supercoiling",
+    "-p",
+    "test_localized_campaign_plan.py",
+    "-v"
+  ],
+  "cap_seconds": 120,
+  "wall_seconds": 0.3976703000080306,
+  "exit_code": 0,
+  "timed_out": false,
+  "log_sha256": "08842e5bf0ccf2b5b07588aaf6735d42599cb2335b956ffefb358e72342dc021",
+  "new_physical_proposals": 0,
+  "production_launched": false,
+  "scope": "Declarative 36-block plan and gated contrast arithmetic only; full runner and aggregate data loader remain pending.",
+  "plan_sha256": "c699c683591952ab1d1c13ed14e49bf559bb705574489d6de574d827ed727083"
+}

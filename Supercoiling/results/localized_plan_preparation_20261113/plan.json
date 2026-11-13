@@ -1,0 +1,878 @@
+{
+  "status": "proposed_not_executed",
+  "blocks": [
+    {
+      "vertices": 48,
+      "condition": "bare_fixed",
+      "block_index": 0,
+      "start": 0,
+      "end": 150000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 50000,
+      "retained_per_chain": 100000,
+      "seeds": [
+        202611122000,
+        202611122001,
+        202611122002,
+        202611122003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_fixed",
+      "block_index": 1,
+      "start": 150000,
+      "end": 300000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 150000,
+      "seeds": [
+        202611122000,
+        202611122001,
+        202611122002,
+        202611122003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_fixed",
+      "block_index": 2,
+      "start": 300000,
+      "end": 450000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 150000,
+      "seeds": [
+        202611122000,
+        202611122001,
+        202611122002,
+        202611122003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_fixed",
+      "block_index": 0,
+      "start": 0,
+      "end": 150000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 50000,
+      "retained_per_chain": 100000,
+      "seeds": [
+        202611122100,
+        202611122101,
+        202611122102,
+        202611122103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_fixed",
+      "block_index": 1,
+      "start": 150000,
+      "end": 300000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 150000,
+      "seeds": [
+        202611122100,
+        202611122101,
+        202611122102,
+        202611122103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_fixed",
+      "block_index": 2,
+      "start": 300000,
+      "end": 450000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 150000,
+      "seeds": [
+        202611122100,
+        202611122101,
+        202611122102,
+        202611122103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_relaxed",
+      "block_index": 0,
+      "start": 0,
+      "end": 150000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 50000,
+      "retained_per_chain": 100000,
+      "seeds": [
+        202611122200,
+        202611122201,
+        202611122202,
+        202611122203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_relaxed",
+      "block_index": 1,
+      "start": 150000,
+      "end": 300000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 150000,
+      "seeds": [
+        202611122200,
+        202611122201,
+        202611122202,
+        202611122203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "bare_relaxed",
+      "block_index": 2,
+      "start": 300000,
+      "end": 450000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 150000,
+      "seeds": [
+        202611122200,
+        202611122201,
+        202611122202,
+        202611122203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_relaxed",
+      "block_index": 0,
+      "start": 0,
+      "end": 150000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 50000,
+      "retained_per_chain": 100000,
+      "seeds": [
+        202611122300,
+        202611122301,
+        202611122302,
+        202611122303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_relaxed",
+      "block_index": 1,
+      "start": 150000,
+      "end": 300000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 150000,
+      "seeds": [
+        202611122300,
+        202611122301,
+        202611122302,
+        202611122303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 48,
+      "condition": "patch_relaxed",
+      "block_index": 2,
+      "start": 300000,
+      "end": 450000,
+      "proposals_per_chain": 150000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 150000,
+      "seeds": [
+        202611122300,
+        202611122301,
+        202611122302,
+        202611122303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "block_index": 0,
+      "start": 0,
+      "end": 75000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 50000,
+      "retained_per_chain": 25000,
+      "seeds": [
+        202611123000,
+        202611123001,
+        202611123002,
+        202611123003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "block_index": 1,
+      "start": 75000,
+      "end": 150000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123000,
+        202611123001,
+        202611123002,
+        202611123003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "block_index": 2,
+      "start": 150000,
+      "end": 225000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123000,
+        202611123001,
+        202611123002,
+        202611123003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "block_index": 3,
+      "start": 225000,
+      "end": 300000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123000,
+        202611123001,
+        202611123002,
+        202611123003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "block_index": 4,
+      "start": 300000,
+      "end": 375000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123000,
+        202611123001,
+        202611123002,
+        202611123003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_fixed",
+      "block_index": 5,
+      "start": 375000,
+      "end": 450000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123000,
+        202611123001,
+        202611123002,
+        202611123003
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "block_index": 0,
+      "start": 0,
+      "end": 75000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 50000,
+      "retained_per_chain": 25000,
+      "seeds": [
+        202611123100,
+        202611123101,
+        202611123102,
+        202611123103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "block_index": 1,
+      "start": 75000,
+      "end": 150000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123100,
+        202611123101,
+        202611123102,
+        202611123103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "block_index": 2,
+      "start": 150000,
+      "end": 225000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123100,
+        202611123101,
+        202611123102,
+        202611123103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "block_index": 3,
+      "start": 225000,
+      "end": 300000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123100,
+        202611123101,
+        202611123102,
+        202611123103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "block_index": 4,
+      "start": 300000,
+      "end": 375000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123100,
+        202611123101,
+        202611123102,
+        202611123103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_fixed",
+      "block_index": 5,
+      "start": 375000,
+      "end": 450000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123100,
+        202611123101,
+        202611123102,
+        202611123103
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "block_index": 0,
+      "start": 0,
+      "end": 75000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 50000,
+      "retained_per_chain": 25000,
+      "seeds": [
+        202611123200,
+        202611123201,
+        202611123202,
+        202611123203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "block_index": 1,
+      "start": 75000,
+      "end": 150000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123200,
+        202611123201,
+        202611123202,
+        202611123203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "block_index": 2,
+      "start": 150000,
+      "end": 225000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123200,
+        202611123201,
+        202611123202,
+        202611123203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "block_index": 3,
+      "start": 225000,
+      "end": 300000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123200,
+        202611123201,
+        202611123202,
+        202611123203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "block_index": 4,
+      "start": 300000,
+      "end": 375000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123200,
+        202611123201,
+        202611123202,
+        202611123203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "bare_relaxed",
+      "block_index": 5,
+      "start": 375000,
+      "end": 450000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123200,
+        202611123201,
+        202611123202,
+        202611123203
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "block_index": 0,
+      "start": 0,
+      "end": 75000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 50000,
+      "retained_per_chain": 25000,
+      "seeds": [
+        202611123300,
+        202611123301,
+        202611123302,
+        202611123303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "block_index": 1,
+      "start": 75000,
+      "end": 150000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123300,
+        202611123301,
+        202611123302,
+        202611123303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "block_index": 2,
+      "start": 150000,
+      "end": 225000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123300,
+        202611123301,
+        202611123302,
+        202611123303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "block_index": 3,
+      "start": 225000,
+      "end": 300000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123300,
+        202611123301,
+        202611123302,
+        202611123303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "block_index": 4,
+      "start": 300000,
+      "end": 375000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123300,
+        202611123301,
+        202611123302,
+        202611123303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    },
+    {
+      "vertices": 96,
+      "condition": "patch_relaxed",
+      "block_index": 5,
+      "start": 375000,
+      "end": 450000,
+      "proposals_per_chain": 75000,
+      "warmup_per_chain": 0,
+      "retained_per_chain": 75000,
+      "seeds": [
+        202611123300,
+        202611123301,
+        202611123302,
+        202611123303
+      ],
+      "chain_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_workers": 4,
+      "hard_cap_seconds": 600
+    }
+  ],
+  "block_count": 36,
+  "chain_count": 32,
+  "total_proposals": 14400000,
+  "total_warmup_proposals": 1600000,
+  "total_retained_proposals": 12800000,
+  "maximum_sum_block_caps_seconds": 21600,
+  "record_stride": 50,
+  "xyz_stride": 1000,
+  "scope": "Declarative plan only; no production runner or authorization token."
+}

@@ -1,5 +1,14 @@
 # Harju project — continue here, not from chat memory
 
+**Plan/contrast core — 13 November 2026:**
+[bounded preparation](docs/LOCALIZED_PLAN_PREPARATION_20261113.md) passes seven
+deterministic tests. The exported 36-block schedule fixes contiguous histories,
+all 32 seeds, warmup totals and caps. Contrast arithmetic requires both global
+and pointwise gates, propagates independent conditional MCSE and separates
+fixed-target compaction from a negative interaction. No physical proposals
+were executed. Full block execution and the native-data diagnostic aggregator
+remain pending; do not label this helper as a completed campaign runner.
+
 **Recording gate completed — 12 November 2026:**
 [LOCALIZED_RECORDING_RESULTS_20261112.md](docs/LOCALIZED_RECORDING_RESULTS_20261112.md)
 records twelve passing tests, two exact archived-pilot replay routes, crash
