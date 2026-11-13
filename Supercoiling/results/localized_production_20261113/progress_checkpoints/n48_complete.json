@@ -1,0 +1,77 @@
+{
+  "observed_utc": "2026-11-13T07:11:19.615572+00:00",
+  "status": "partial_published_snapshot_not_completed_study",
+  "published_terminal_blocks": 12,
+  "published_proposals_including_warmup": 7200000,
+  "published_complete_chains": 16,
+  "manifest_sha256": "22f582c2cb30428497b70424ce41cffe4f7691affdafd4c2def296813de8aecb",
+  "blocks": [
+    {
+      "block": 0,
+      "receipt_sha256": "92db679781f9c63ca81d9722113a37d723bc0afc4adc4fb3a5eed6e62e7efea5"
+    },
+    {
+      "block": 1,
+      "receipt_sha256": "7d99bf351821f24056ae58ac5edaa5e790346b1bdf8e7f957788562631befc83"
+    },
+    {
+      "block": 2,
+      "receipt_sha256": "8e1e11f025e81c809f3f66f5a021d4d64f1aed37bbf6da508ca10e259431b1d1"
+    },
+    {
+      "block": 3,
+      "receipt_sha256": "b1a71f741a3ae1e3408e3a8fa69d009cc159a2a3b7468ccb54b3f4694024cdd7"
+    },
+    {
+      "block": 4,
+      "receipt_sha256": "bc947d6a45093fbf731f0f5552cdda8e6a6998a99fd44a76571f1243c8f6468f"
+    },
+    {
+      "block": 5,
+      "receipt_sha256": "8dc99748860e02ae38b42b50ca518dd628f6ac20d6e673057dc730e5d6820b7e"
+    },
+    {
+      "block": 6,
+      "receipt_sha256": "422872dd2a5715de50936e8d9880070a204cc484ec7d8038b8dccb90633735b3"
+    },
+    {
+      "block": 7,
+      "receipt_sha256": "81f9d371d2f8388614fd07888c48fe044b2b905dd4f2f3e9a41a3dd08f79b96e"
+    },
+    {
+      "block": 8,
+      "receipt_sha256": "17d1d439db4192cc603b0bf7f62542556bb0c768ff6c63f6720706ee16d394ca"
+    },
+    {
+      "block": 9,
+      "receipt_sha256": "433580e1f3d900dbbd16fc0828ecc4bbb8ca9872b85c959447a83f4cdfe30948"
+    },
+    {
+      "block": 10,
+      "receipt_sha256": "bf97e64ed248ca84c4de019451659690c1e2947b20e2e6d04a97c33095cea749"
+    },
+    {
+      "block": 11,
+      "receipt_sha256": "777349a32943578269bd53a827c653c255c8df42e6945d5808cd1abe8b003fa4"
+    }
+  ],
+  "native_files": {
+    "chains/n48_bare_fixed_chain0.sqlite": "3695774edd09dead3432e02327a47d29ed775eca4bbda062622d552151cd1a33",
+    "chains/n48_bare_fixed_chain1.sqlite": "09bf96865dc19a34633d07df56be2238f27d1397b7d2da44e3be05c7a8833192",
+    "chains/n48_bare_fixed_chain2.sqlite": "1c6a93e254691f88191804960794d259cd7d9f8fe91806e51676ef8f73589208",
+    "chains/n48_bare_fixed_chain3.sqlite": "ec566c75696cd5a4796be6963e1cda1646ba57361cc3d54efbbda3c887c83c84",
+    "chains/n48_patch_fixed_chain0.sqlite": "41ce5c56fcb3c0b17766f80d35c016db605ea0899ad2991e8ff234af7bb1c2a3",
+    "chains/n48_patch_fixed_chain1.sqlite": "386c56ddbfc0883f582e3f9f6093d7b672cfeee543b1c18552489f9fd749d781",
+    "chains/n48_patch_fixed_chain2.sqlite": "bb54df5188b1e21abfa32a04e3946b6eeb76ff4bc6bac3b9b942749a890a7132",
+    "chains/n48_patch_fixed_chain3.sqlite": "f0e6a0787b332b46d1cb1fb263f470fe6297a09367b1ba3844dd7fcca3cbfe42",
+    "chains/n48_bare_relaxed_chain0.sqlite": "80965c96b42dc03f8313f36f94ca775c7cf2ae45326ab830a2473a751f83afb2",
+    "chains/n48_bare_relaxed_chain1.sqlite": "624539c236e0edc87067d462a43d1f074408d5047f98ee468e36fc748d5c4a86",
+    "chains/n48_bare_relaxed_chain2.sqlite": "fcb1251f80b3e685b125aa4f65320bc3a27276feaa55f0c9421874388e6c2c56",
+    "chains/n48_bare_relaxed_chain3.sqlite": "3a8d545233afda3b98bb90e098b0608f2baa45b0c2627d06e4fe51f3e4265177",
+    "chains/n48_patch_relaxed_chain0.sqlite": "b6b639413c21d1d73b388e39d27cc3a2b8507c749fc6615a4e03734037fc6bf4",
+    "chains/n48_patch_relaxed_chain1.sqlite": "c2174840ac6d67394863c3acc5c0b66eef0af02d37ce6354ae9663f4eb019a87",
+    "chains/n48_patch_relaxed_chain2.sqlite": "7d92a2258404a3c6ec13a6508cca3078aa51a2b6098d30041bf542abdcfd32f7",
+    "chains/n48_patch_relaxed_chain3.sqlite": "0b76d0ff6532c587efba50e703737552593139220b045c7e5859ef6cef7ae6cc"
+  },
+  "note": "Fine-chain execution continues in the working tree. This publication contains only the complete coarse ledger prefix and coarse native endpoints. The evolving working-tree progress JSON is not staged here; the immutable terminal ledger and this timestamped checkpoint define the published prefix. No inferential result is claimed."
+}

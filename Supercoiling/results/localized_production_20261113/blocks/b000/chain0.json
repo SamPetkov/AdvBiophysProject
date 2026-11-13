@@ -1,0 +1,32 @@
+{
+  "identity": {
+    "vertices": 48,
+    "condition": "bare_fixed",
+    "chain": 0,
+    "seed": 202611122000,
+    "file": "chains/n48_bare_fixed_chain0.sqlite",
+    "genesis": "b12d9503ed809e3e0b3ce88f8c6fcf43f144e157d6184d7b4952bc8b9e33c0e8",
+    "provenance": {
+      "parent_npz_sha256": "86c74882c4d822a546b271c8356c12861e2934005b21eecf62ef796f90b708f5",
+      "parent_chain": 0,
+      "parent_receipt_sha256": "b9071f9a795e533350ea23ad806c1edf0f2a193669bd9263ed7ee2bbbf798e97"
+    },
+    "prepared_database_sha256": "92796ec1197a482e638ec57af0ed464456702a5cc5561e741963cd32b3bacf42"
+  },
+  "start": 0,
+  "end": 150000,
+  "status": "completed",
+  "start_tail": "b12d9503ed809e3e0b3ce88f8c6fcf43f144e157d6184d7b4952bc8b9e33c0e8",
+  "result": {
+    "step": 150000,
+    "complete": false,
+    "tail_digest": "b77e69d5dc328adf5156a272c036ac4bacd0e00933a25b47eedd2588fe001534",
+    "counters": [
+      115349,
+      7524
+    ],
+    "purpose": "production"
+  },
+  "database_sha256": "dde9554661e7718e19f25a634bdadec19d6aae297f1c744bebd41020b8dce1a3",
+  "wall_seconds": 60.9691249000025
+}
