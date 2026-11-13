@@ -1,5 +1,13 @@
 # Harju project — continue here, not from chat memory
 
+**Production confirmed — 13 November 2026:** the user explicitly answered
+"Approve the bounded study". See the [approval record](docs/LOCALIZED_PRODUCTION_APPROVAL_20261113.md).
+Execute the unchanged 36-block matrix in the fresh
+`Supercoiling/results/localized_production_20261113` root, then the capped
+native analysis. No replacement chains, automatic retries, count extensions
+or altered diagnostic thresholds are authorized. Retain failures and report
+incomplete outcomes honestly. This supersedes older pending-approval text.
+
 **Campaign software gate completed — 13 November 2026:**
 [runner/native-analysis validation](docs/LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md)
 passes eleven integration tests at source `dc19ec1`, four-worker archived

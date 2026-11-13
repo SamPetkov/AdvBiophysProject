@@ -1,6 +1,9 @@
-# Proposed fixed-count localized-stiffness / torsion comparison
+# Confirmed fixed-count localized-stiffness / torsion comparison
 
-12 November 2026. **Proposed, not approved or executed.**
+Prepared 12 November 2026. **Confirmed 13 November 2026:** the user answered
+"Approve the bounded study" to the updated costed brief. See the
+[approval record](LOCALIZED_PRODUCTION_APPROVAL_20261113.md). Production
+will execute in a fresh root under the unchanged matrix and caps below.
 The [confirmed Stage 1](LOCALIZED_STAGE1_RESULTS_20261112.md) is complete.
 This is its separate production checkpoint, required by the user's AGENTS.md
 and the Stage 1 brief before a long campaign. The complete model, data,
@@ -12,7 +15,7 @@ checks. The separate campaign runner and aggregate diagnostics remain to be
 implemented and validated at that earlier checkpoint. They have now passed
 the [13 November campaign software gate](LOCALIZED_CAMPAIGN_SOFTWARE_RESULTS_20261113.md),
 with eleven integration tests, archived dispatch and full-size synthetic
-diagnostics. Production has not started; this brief still awaits confirmation.
+diagnostics. The separate long-run approval has now been supplied.
 
 ## Question and deliverables
 
