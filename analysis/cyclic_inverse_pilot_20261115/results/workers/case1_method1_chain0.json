@@ -1,0 +1,63 @@
+{
+  "status": "completed_fixed_count",
+  "config": {
+    "schema": 1,
+    "case": 1,
+    "method": 1,
+    "chain": 0,
+    "vertices": 96,
+    "condition": "bare_fixed",
+    "seed": 202611160100,
+    "parent": {
+      "file": "chains/n96_bare_fixed_chain0.sqlite",
+      "sha256": "17f198df350baa7ae3b5dfbee9a23e47b9be340333363e00aa12a41a3dd9a194",
+      "endpoint_digest": "a24341677f8a84c3032e57191797ad2d5c6703725b43f697a8146dd187910aec"
+    },
+    "target": 100000,
+    "warmup": 20000,
+    "record_stride": 100,
+    "xyz_stride": 1000,
+    "sources": {
+      "analysis/cyclic_inverse_pilot_20261115/common.py": "d9bc25a44d3a34cc1c0fed8f15235625a2d086739beb73234c8bd11fdf9264da",
+      "analysis/cyclic_inverse_pilot_20261115/kernel.py": "d141e05c82cc68df9699545b83985f6580d140f974ae10e1f8b8a7662cbd0588",
+      "analysis/cyclic_inverse_pilot_20261115/validate.py": "aaab3777575e2c5e6c3a66ca078b6a1f1d46a424a3ccbabf1b6562c473cbb75d",
+      "analysis/cyclic_inverse_pilot_20261115/run.py": "9465ba6142d0defa3e7362e798be548a449aa93e716d5898b1573c3f4e98a88c",
+      "Supercoiling/localized_domain.py": "46a59debcf809286dd4f845c1f2475734d543ad55ddeddd5191c7363aad7824a",
+      "Supercoiling/localized_reference.py": "5dbdc74dac58bfea3ffb20a7f9c679c66d27a2b3512c6bf016f5334ff40f684a",
+      "Supercoiling/fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+      "Supercoiling/closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+      "Supercoiling/run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+      "Supercoiling/sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e"
+    },
+    "source_freeze_sha256": "9803747eaf9fca420529a91920f06549cc0b91ee8dbebd2c8a301374f82af505"
+  },
+  "wall_seconds": 119.51347910001641,
+  "crankshaft_attempts": 100000,
+  "cyclic_attempts": 25000,
+  "counters": [
+    73398,
+    3729,
+    25000,
+    25000
+  ],
+  "database_sha256": "3656da4edb500502f65574074f8174b7a79cf894f4b4d6d743c2087540909778",
+  "tail_digest": "aa285047dba9138f55148c4c194aa81785e1cf65c7a2e073e8335f419f121704",
+  "local_rng": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 244397762892923451594534480710135507769,
+      "inc": 183431941011200378292337574506209077567
+    },
+    "has_uint32": 0,
+    "uinteger": 2509546015
+  },
+  "cyclic_rng": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 304932550772851469106173643700996609838,
+      "inc": 105912684343518614954353910809382489627
+    },
+    "has_uint32": 0,
+    "uinteger": 135265374
+  }
+}

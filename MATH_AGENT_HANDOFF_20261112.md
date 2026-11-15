@@ -1,11 +1,47 @@
 # Mathematical handoff: closed DNA domains and chromosome readout
 
-Updated 15 November 2026 with the completed signed-supercoiling mathematical
-and deterministic follow-up; historical checkpoints below are retained.
+Updated 15 November 2026 with the completed cyclic pilot and torque inverse;
+historical checkpoints below are retained and superseded where stated.
 Repository: [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
 branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
+
+**Latest completed investigation — cyclic pilot and inverse:**
+[Report/figures](docs/CYCLIC_PILOT_AND_INVERSE_RESULTS_20261115.md),
+[native data and replay](analysis/cyclic_inverse_pilot_20261115/README.md),
+[measure audit](docs/CRANKSHAFT_MEASURE_AUDIT_20261115.md) and
+[inverse derivation](docs/TORQUE_INVERSE_DERIVATION_20261115.md).
+Sixteen chains/1.8 million attempts finish at the predeclared count. The
+composition K_local^4 K_cyclic improves local-chord ESS/second descriptively
+but leaves zero of four groups eligible under all eight tracked gates.
+The finite homogeneous local chords can individually pass while Rg still
+fails. Do not pool cyclic origins as independent samples, retroactively
+replace production gates or infer a compaction effect from this pilot.
+
+Ideal crankshaft stationarity is now derived for the declared compatible
+closure-conditioned product bond-direction measure, not a uniform Cartesian
+surface measure. Conditional rotation and the reverse-symmetric swept-screen
+predicate preserve that target; the cyclic material shift uses its bending
+MH ratio. This supersedes the older statement below that no audit or sampler
+exists. It does not prove irreducibility, finite-precision topology, global
+mixing or equivalence of arbitrary discrete reachable classes. Eleven
+preparation checks include exact old-kernel parity, independent hybrid replay
+and exact native restart. All eight original parent hashes and sixteen pilot
+histories remain available. The failed first import is retained.
+
+The analytic tether inverse keeps both mechanical signs and verifies 914
+admissible roots with 1,828 forward calls. Even fixed force/material admits
+opposite torques for identical extension after positive turn injection. The
+zero-extension plateau is an interval inverse, not an isolated root. These
+are model nonidentifiability results, not fitted cellular torque ranges.
+
+Next mathematical work should address (1) structure-changing proposals with
+an explicit support/measure/acceptance argument and (2) the observation map
+from local fork topology to mean Euclidean genomic endpoint distance. Any
+new physical campaign needs a separately confirmed brief and fixed budget.
+No further production or count extension is authorized. The completed pilot
+used 433.47 s summed command wall under its 3,000-s cap; no job is running.
 
 **15 November bounded follow-up complete:** read
 [the new derivations](docs/SIGNED_SUPERCOILING_DERIVATIONS_20261115.md) and

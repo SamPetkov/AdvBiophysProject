@@ -1,0 +1,63 @@
+{
+  "status": "completed_fixed_count",
+  "config": {
+    "schema": 1,
+    "case": 1,
+    "method": 0,
+    "chain": 3,
+    "vertices": 96,
+    "condition": "bare_fixed",
+    "seed": 202611160003,
+    "parent": {
+      "file": "chains/n96_bare_fixed_chain3.sqlite",
+      "sha256": "da2739395ddf8519f3bcc044f6387997a5269bcb4ed18528a49ff9bbacff80ce",
+      "endpoint_digest": "c33b886532bc8a60734710b03cb59b22ce269f744f1db2d693cc6e97b5b1dc60"
+    },
+    "target": 100000,
+    "warmup": 20000,
+    "record_stride": 100,
+    "xyz_stride": 1000,
+    "sources": {
+      "analysis/cyclic_inverse_pilot_20261115/common.py": "d9bc25a44d3a34cc1c0fed8f15235625a2d086739beb73234c8bd11fdf9264da",
+      "analysis/cyclic_inverse_pilot_20261115/kernel.py": "d141e05c82cc68df9699545b83985f6580d140f974ae10e1f8b8a7662cbd0588",
+      "analysis/cyclic_inverse_pilot_20261115/validate.py": "aaab3777575e2c5e6c3a66ca078b6a1f1d46a424a3ccbabf1b6562c473cbb75d",
+      "analysis/cyclic_inverse_pilot_20261115/run.py": "9465ba6142d0defa3e7362e798be548a449aa93e716d5898b1573c3f4e98a88c",
+      "Supercoiling/localized_domain.py": "46a59debcf809286dd4f845c1f2475734d543ad55ddeddd5191c7363aad7824a",
+      "Supercoiling/localized_reference.py": "5dbdc74dac58bfea3ffb20a7f9c679c66d27a2b3512c6bf016f5334ff40f684a",
+      "Supercoiling/fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+      "Supercoiling/closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+      "Supercoiling/run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+      "Supercoiling/sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e"
+    },
+    "source_freeze_sha256": "9803747eaf9fca420529a91920f06549cc0b91ee8dbebd2c8a301374f82af505"
+  },
+  "wall_seconds": 132.01684469997417,
+  "crankshaft_attempts": 100000,
+  "cyclic_attempts": 0,
+  "counters": [
+    73845,
+    3935,
+    0,
+    0
+  ],
+  "database_sha256": "c4fac60dc9263ad7c87b3d70fb63b094508da7d90a8d7ad5d4aacf5d20b86045",
+  "tail_digest": "85d7db6af5bf3b13b847890d9cd37ac35d8ec34d969a0428a270e16ba8177493",
+  "local_rng": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 285597712770472794491029479730791669636,
+      "inc": 321181013502753673474338831348597498301
+    },
+    "has_uint32": 0,
+    "uinteger": 1653359107
+  },
+  "cyclic_rng": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 38126154832138568197638424521249297188,
+      "inc": 103952912378407399279320770810577710965
+    },
+    "has_uint32": 0,
+    "uinteger": 0
+  }
+}

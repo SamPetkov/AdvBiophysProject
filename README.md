@@ -1,5 +1,14 @@
 # AdvBiophysProject
 
+**15 November cyclic pilot and inverse study completed:**
+[results, three figures and full replay package](docs/CYCLIC_PILOT_AND_INVERSE_RESULTS_20261115.md).
+Sixteen chains/1.8 million attempts improve descriptive local-distance
+sampling with cyclic moves, but none of four groups passes all convergence
+gates. The separate inverse verifies 914 tether roots and demonstrates
+opposite-torque solutions for the same extension. These results identify
+structural mixing and the chromosome observation map as remaining gaps;
+they do not establish a GapR compaction effect or cellular torque.
+
 **15 November mathematical/numerical follow-up completed:**
 [three presentation figures, derivations and reproducible tables](docs/NUMERICAL_MATH_RESULTS_20261115.md)
 give conditional positive/negative sign symmetry, a cancellation/recompaction

@@ -1,25 +1,35 @@
 # Harju project — continue here, not from chat memory
 
-**Approved cyclic pilot — 15 November 2026, source frozen:**
-[Approval](docs/CYCLIC_PILOT_APPROVAL_20261115.md) authorizes the fixed
-16-chain comparison and deterministic inverse study. The new preparation
-passes eleven checks with 1,188 fixture attempts, exact plain-kernel parity,
-independent hybrid replay and exact native restart. An import collision before
-any proposals is retained as the first failed attempt. The source freeze in
-`analysis/cyclic_inverse_pilot_20261115/results/source_freeze.json` binds eight
-authenticated parent endpoints and sixteen seeds. Numerical source is frozen;
-run four one-time pilot batches under their 600-s caps, then the separately
-capped analysis/inverse. Do not restart or extend a pilot failure.
+**Cyclic pilot and inverse study completed — 15 November 2026:**
+[Results, three figures and interpretation](docs/CYCLIC_PILOT_AND_INVERSE_RESULTS_20261115.md)
+execute the [confirmed brief](docs/CYCLIC_PILOT_APPROVAL_20261115.md).
+All sixteen chains/1.8 million attempts completed in their fixed counts.
+Cyclic moves improve descriptive local-chord ESS/second by 5.3–5.9 times
+(48 patch) and 16.5–43.4 times (96 bare), but **zero of four groups passes
+every tracked diagnostic**. No equilibrium effect or biological fit follows.
+The inverse retains 914 admissible tether roots with 1,828 forward checks;
+one fixed case gives the same extension at opposite torque signs. The summed
+numerical command wall time is 433.47 s under the 3,000-s cap.
+[Source, sixteen native histories and audit/replay commands](analysis/cyclic_inverse_pilot_20261115/README.md)
+preserve all seeds, failures, counters, RNG and failed gates. No sampling is
+running; no count extension or further production is authorized.
 
-**Interpretation review / next proposal — 15 November 2026:**
+The [measure audit](docs/CRANKSHAFT_MEASURE_AUDIT_20261115.md) resolves ideal
+stationarity for the newly declared compatible closure-conditioned
+bond-direction measure and support. It does not establish irreducibility or
+global equilibration. The next bottlenecks are structural mixing and a
+calibrated forward map to Harju's mean Euclidean genomic endpoint distance.
+Keep cyclic registration as a candidate component, not a complete remedy.
+
+**Interpretation review / approved proposal — 15 November 2026:**
 [Raphaël's mechanism and scale comments](docs/RAPHAEL_MECHANISM_REVIEW_20261115.md)
 are assessed against primary sources: stiffness does not imply shrinkage,
 GapR stimulates existing topoisomerase activity, and mesh count alone sets
 no genomic scale. The [next cyclic-pilot and inverse-solution brief](docs/CYCLIC_PILOT_AND_INVERSE_BRIEF_20261115.md)
-is proposed and awaits confirmation. It specifies a correctness-gated,
+was confirmed and completed above. It specifies a correctness-gated,
 16-chain sampler comparison (1.8 million pilot attempts) and <=2,500 inverse
 forward checks, with 50 minutes summed numerical caps and <=4 sampling CPUs.
-No new sampler code, physical pilot or inverse run has been launched.
+The original brief and preparation source remain frozen as provenance.
 
 **Completed mathematics/numerical follow-up — 15 November 2026:**
 [Results and three presentation figures](docs/NUMERICAL_MATH_RESULTS_20261115.md)

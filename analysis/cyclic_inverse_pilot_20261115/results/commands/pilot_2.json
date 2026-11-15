@@ -1,0 +1,32 @@
+{
+  "name": "pilot_2",
+  "stage": "pilot",
+  "index": 2,
+  "command": [
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\analysis\\cyclic_inverse_pilot_20261115\\run.py",
+    "pilot",
+    "--index",
+    "2",
+    "--child"
+  ],
+  "cap_seconds": 600,
+  "wall_seconds": 138.07391000003554,
+  "previous_wall_seconds": 120.1191360000521,
+  "exit_code": 0,
+  "timed_out": false,
+  "sources": {
+    "analysis/cyclic_inverse_pilot_20261115/common.py": "d9bc25a44d3a34cc1c0fed8f15235625a2d086739beb73234c8bd11fdf9264da",
+    "analysis/cyclic_inverse_pilot_20261115/kernel.py": "d141e05c82cc68df9699545b83985f6580d140f974ae10e1f8b8a7662cbd0588",
+    "analysis/cyclic_inverse_pilot_20261115/validate.py": "aaab3777575e2c5e6c3a66ca078b6a1f1d46a424a3ccbabf1b6562c473cbb75d",
+    "analysis/cyclic_inverse_pilot_20261115/run.py": "9465ba6142d0defa3e7362e798be548a449aa93e716d5898b1573c3f4e98a88c",
+    "Supercoiling/localized_domain.py": "46a59debcf809286dd4f845c1f2475734d543ad55ddeddd5191c7363aad7824a",
+    "Supercoiling/localized_reference.py": "5dbdc74dac58bfea3ffb20a7f9c679c66d27a2b3512c6bf016f5334ff40f684a",
+    "Supercoiling/fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "Supercoiling/closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "Supercoiling/run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "Supercoiling/sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e"
+  },
+  "log_sha256": "88af42f46c32a7f2fbc48904c10d999b9eb36d601f4dadbb840b8eed0e70db15",
+  "worker_limit": 4
+}

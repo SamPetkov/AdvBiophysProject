@@ -1,5 +1,17 @@
 # Latest chromosome-project work — 15 November 2026
 
+**Latest completed physical pilot and inverse audit:**
+[cyclic sampler comparison, torque solution sets and three figures](docs/CYCLIC_PILOT_AND_INVERSE_RESULTS_20261115.md).
+All sixteen fixed-count chains/1.8 million attempts authenticate. Local-chord
+ESS per batch second improves by 5.3–5.9 times (48 patch) and 16.5–43.4 times
+(96 bare), descriptively; all four groups still fail global eligibility.
+No equilibrium interaction is inferred. The tether inverse verifies 914
+roots using 1,828 calls and gives an explicit opposite-torque ambiguity at
+fixed force/material. Total bounded numerical wall time: 433.47 s.
+The [measure audit](docs/CRANKSHAFT_MEASURE_AUDIT_20261115.md) supplies conditional
+ideal stationarity for the declared continuous reference measure; global
+mixing and mapping to Harju remain open. No additional production is running.
+
 **Completed mathematical/deterministic study:**
 [signed-supercoiling results and three presentation figures](docs/NUMERICAL_MATH_RESULTS_20261115.md).
 22,812 forward/objective evaluations, 72 parameter curves, 6,440 passing final
@@ -9,7 +21,7 @@ target/estimator rules and physical-scale limits are explicit. Initial failed
 boundary checks and their justified correction remain retained. All original
 production gates below stand; no biological GapR mechanism is established.
 
-**Latest completed physical study:**
+**Earlier completed production study — 13 November:**
 [localized stiffness crossed with torsional constraint](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md).
 All 14.4 million proposals and native authentication/analysis completed. Only
 two coarse torque-relaxed groups pass the tracked gates; primary supercoiling

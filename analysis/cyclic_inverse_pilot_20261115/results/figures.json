@@ -1,0 +1,29 @@
+{
+  "source_sha256": "c4ef65821c87086f3b949cfa1030bb350cbaa6dd774e3f302363217ed94282de",
+  "exports": [
+    {
+      "file": "figures/sampler_diagnostics.png",
+      "sha256": "a5bcbc6736b5bbf8d150e569c83e0689bb853a87f16fb815d29be074dbc3ed1e"
+    },
+    {
+      "file": "figures/sampler_diagnostics.pdf",
+      "sha256": "a577328d98e880f53d0ba23563f66e46177c1f79d9b5ebc2333a1e1fcfa7f387"
+    },
+    {
+      "file": "figures/pilot_geometry.png",
+      "sha256": "875c6d04fb0f54f88abb5bf743ddcef9d066630e505a4b4aafbef2d611b295e8"
+    },
+    {
+      "file": "figures/pilot_geometry.pdf",
+      "sha256": "4fa1ca1aee1a0d54ef88b924b1cc81a5a0d6459f3464d7360d7793d4bf4cf9d2"
+    },
+    {
+      "file": "figures/inverse_solution_sets.png",
+      "sha256": "1390a18233002783aaa9442e12967a5b0ebc148eb7da2f16ba1986e530ce74f9"
+    },
+    {
+      "file": "figures/inverse_solution_sets.pdf",
+      "sha256": "978dd99c3b52281eb8a5e6bdb32f2fcac3ad26b9c5dcff4d72a1a9337e88a2fb"
+    }
+  ]
+}
