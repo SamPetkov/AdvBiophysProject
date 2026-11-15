@@ -1,5 +1,13 @@
 # AdvBiophysProject
 
+**15 November mathematical/numerical follow-up completed:**
+[three presentation figures, derivations and reproducible tables](docs/NUMERICAL_MATH_RESULTS_20261115.md)
+give conditional positive/negative sign symmetry, a cancellation/recompaction
+threshold, and an offline cyclic-sampling audit. All 72 deterministic curves
+and 128 archived-shape checks complete within the approved caps. These are
+model constraints and numerical controls; the biological mechanism and the
+production interaction below remain unresolved.
+
 **Completed production: supercoiling interaction remains inconclusive.**
 [The full 32-chain study](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md)
 completed 14.4 million proposals and native authentication/analysis. Only

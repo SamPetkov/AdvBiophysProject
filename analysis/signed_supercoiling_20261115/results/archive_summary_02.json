@@ -1,0 +1,64 @@
+{
+  "batch": 2,
+  "status": "passed",
+  "geometries": 16,
+  "orbit_rows": 768,
+  "inputs": [
+    {
+      "file": "chains/n48_patch_fixed_chain0.sqlite",
+      "database_sha256": "41ce5c56fcb3c0b17766f80d35c016db605ea0899ad2991e8ff234af7bb1c2a3",
+      "hash_unchanged": true,
+      "selected_steps": [
+        51000,
+        184000,
+        317000,
+        450000
+      ]
+    },
+    {
+      "file": "chains/n48_patch_fixed_chain1.sqlite",
+      "database_sha256": "386c56ddbfc0883f582e3f9f6093d7b672cfeee543b1c18552489f9fd749d781",
+      "hash_unchanged": true,
+      "selected_steps": [
+        51000,
+        184000,
+        317000,
+        450000
+      ]
+    },
+    {
+      "file": "chains/n48_patch_fixed_chain2.sqlite",
+      "database_sha256": "bb54df5188b1e21abfa32a04e3946b6eeb76ff4bc6bac3b9b942749a890a7132",
+      "hash_unchanged": true,
+      "selected_steps": [
+        51000,
+        184000,
+        317000,
+        450000
+      ]
+    },
+    {
+      "file": "chains/n48_patch_fixed_chain3.sqlite",
+      "database_sha256": "f0e6a0787b332b46d1cb1fb263f470fe6297a09367b1ba3844dd7fcca3cbfe42",
+      "hash_unchanged": true,
+      "selected_steps": [
+        51000,
+        184000,
+        317000,
+        450000
+      ]
+    }
+  ],
+  "max_residuals": {
+    "energy": 2.842170943040401e-14,
+    "writhe": 5.773159728050814e-15,
+    "lengths": 0.0,
+    "torque": 7.256348300010984e-15,
+    "cyclic_energy": 3.552713678800501e-14,
+    "cyclic_profile": 4.6629367034256575e-15
+  },
+  "failures": [],
+  "manifest_sha256": "22f582c2cb30428497b70424ce41cffe4f7691affdafd4c2def296813de8aecb",
+  "original_analysis_sha256": "0615b65b212887644d651a6fe3b2f522c1dd3dca74fd45c6f97dcd7b32ea8f95",
+  "scope": "Deterministic archive identities; not independent samples or mixing performance."
+}

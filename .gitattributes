@@ -3,3 +3,6 @@
 Supercoiling/results/localized_recording_validation_20261112/recording_tests.txt -whitespace
 # Preserve the exact byte-hashed Windows SVG export in the completed study.
 Supercoiling/results/localized_production_20261113/figures/quarter_profiles.svg -text -whitespace
+# Preserve exact byte-hashed CSV tables and emitted Windows command logs.
+analysis/signed_supercoiling_20261115/results/*.csv -text -whitespace
+analysis/signed_supercoiling_20261115/results/commands/*.log.txt -text -whitespace

@@ -1,4 +1,13 @@
-# Latest chromosome-project work — 13 November 2026
+# Latest chromosome-project work — 15 November 2026
+
+**Completed mathematical/deterministic study:**
+[signed-supercoiling results and three presentation figures](docs/NUMERICAL_MATH_RESULTS_20261115.md).
+22,812 forward/objective evaluations, 72 parameter curves, 6,440 passing final
+checks and 128 authenticated archived geometries; no new physical sampling.
+Conditional sign symmetry, cancellation/recompaction inequalities, cyclic
+target/estimator rules and physical-scale limits are explicit. Initial failed
+boundary checks and their justified correction remain retained. All original
+production gates below stand; no biological GapR mechanism is established.
 
 **Latest completed physical study:**
 [localized stiffness crossed with torsional constraint](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md).

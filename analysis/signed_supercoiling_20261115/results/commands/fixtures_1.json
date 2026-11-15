@@ -1,0 +1,17 @@
+{
+  "stage": "fixtures",
+  "batch": null,
+  "started_utc": "2026-11-15T17:55:41.709722+00:00",
+  "command": [
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\analysis\\signed_supercoiling_20261115\\fixtures.py"
+  ],
+  "cap_seconds": 120.0,
+  "wall_seconds": 0.6619241000153124,
+  "exit_code": 0,
+  "timed_out": false,
+  "child_script_sha256": "c7f985e22937601127e38d3eef3aa14db55476fae487f5f2fd6f62a0b628dab1",
+  "wrapper_sha256": "3f59930c3b7331c06a40c882cad86be01efce75d8b839c7e11cbba27a306d5eb",
+  "log_sha256": "dd5e684233b3afaf3411023865089f9dabb92cdea44f6d933d2839bf4d3b1c64",
+  "previous_wall_seconds": 61.91230109997559
+}

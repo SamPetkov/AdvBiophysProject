@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "forward_and_objective_evaluations": 22812,
+  "evaluation_kinds": {
+    "forward_equilibrium": 21896,
+    "independent_fraction_objective": 916
+  },
+  "thermodynamic_checks": 6440,
+  "archived_shapes": 128,
+  "cyclic_orbit_rows": 9216,
+  "native_databases_unchanged": 32,
+  "retained_initial_failed_checks": 144,
+  "outcome_counts": {
+    "-0.02": {
+      "cases": 72,
+      "zero_baseline": 8,
+      "expansion_and_recompaction": 64,
+      "expansion_only": 0
+    },
+    "-0.03": {
+      "cases": 72,
+      "zero_baseline": 18,
+      "expansion_and_recompaction": 54,
+      "expansion_only": 0
+    },
+    "-0.04": {
+      "cases": 72,
+      "zero_baseline": 44,
+      "expansion_and_recompaction": 28,
+      "expansion_only": 0
+    },
+    "-0.06": {
+      "cases": 72,
+      "zero_baseline": 65,
+      "expansion_and_recompaction": 6,
+      "expansion_only": 1
+    }
+  },
+  "recorded_wall_seconds_before_this_command": 114.6227949000313,
+  "source_versions": {
+    "5c30c6ab6b46f7638c5b0c5c69e8d76a266ae106461c6e3eb2ac771a5ed1255b": [
+      "archive.py"
+    ],
+    "d780df0c55c41a8623550934c2761cc8efd1b64456996915e5f1a49c6965e0ee": [
+      "common.py"
+    ],
+    "f2f4171a0154ca601e13722f97c86092aeb2b4f6854e00218663c2c3b302339b": [
+      "curves.py"
+    ],
+    "c7f985e22937601127e38d3eef3aa14db55476fae487f5f2fd6f62a0b628dab1": [
+      "fixtures.py"
+    ],
+    "fdb4fe6d2df23cbe01765086deceb1620dde999caa5f235a55262b35164d0781": [
+      "render.py"
+    ],
+    "a5a75748134d31f99fd3578023ec0e846e720ff70f3f596d82ea910976c97c2e": [
+      "run_bounded.py"
+    ],
+    "f1aea894824088fe0356435128a5ee73d4c7483f1fe7e5dfa45082b92824b410": [
+      "verify.py"
+    ],
+    "213026372cc36b9e3e3e1d9af56363557209babce2cdfcf416aa8b4fb88fb8bb": [
+      "history\\common_initial.py"
+    ],
+    "c57d9f09d514b47495474424f4b4f6d7c970a22f2f6f1a8b911850e26869ef8b": [
+      "history\\curves_initial.py"
+    ],
+    "57a94283f4f9ac70174e573fc03fde39a4ecb2532f4cf2467f2744248328a646": [
+      "history\\render_initial.py"
+    ],
+    "e80ac42fc940c5047cf496c2fbef62026dbf09da84824e16bb34f6fc4ad2c487": [
+      "history\\render_second.py"
+    ],
+    "c5a8df3f3f2d5aad5bb410e0cf31fc7e2be41953613e92074ace59c58287c392": [
+      "history\\render_third.py"
+    ],
+    "3f59930c3b7331c06a40c882cad86be01efce75d8b839c7e11cbba27a306d5eb": [
+      "history\\run_bounded_initial.py"
+    ]
+  },
+  "artifact_snapshot": {
+    "archive.py": "5c30c6ab6b46f7638c5b0c5c69e8d76a266ae106461c6e3eb2ac771a5ed1255b",
+    "common.py": "d780df0c55c41a8623550934c2761cc8efd1b64456996915e5f1a49c6965e0ee",
+    "curves.py": "f2f4171a0154ca601e13722f97c86092aeb2b4f6854e00218663c2c3b302339b",
+    "fixtures.py": "c7f985e22937601127e38d3eef3aa14db55476fae487f5f2fd6f62a0b628dab1",
+    "render.py": "fdb4fe6d2df23cbe01765086deceb1620dde999caa5f235a55262b35164d0781",
+    "run_bounded.py": "a5a75748134d31f99fd3578023ec0e846e720ff70f3f596d82ea910976c97c2e",
+    "verify.py": "f1aea894824088fe0356435128a5ee73d4c7483f1fe7e5dfa45082b92824b410",
+    "history/common_initial.py": "213026372cc36b9e3e3e1d9af56363557209babce2cdfcf416aa8b4fb88fb8bb",
+    "history/curves_initial.py": "c57d9f09d514b47495474424f4b4f6d7c970a22f2f6f1a8b911850e26869ef8b",
+    "history/render_initial.py": "57a94283f4f9ac70174e573fc03fde39a4ecb2532f4cf2467f2744248328a646",
+    "history/render_second.py": "e80ac42fc940c5047cf496c2fbef62026dbf09da84824e16bb34f6fc4ad2c487",
+    "history/render_third.py": "c5a8df3f3f2d5aad5bb410e0cf31fc7e2be41953613e92074ace59c58287c392",
+    "history/run_bounded_initial.py": "3f59930c3b7331c06a40c882cad86be01efce75d8b839c7e11cbba27a306d5eb",
+    "results/archived_geometries_00.csv": "3c2857cb7f123cd9129e122bc804b3aa5f39b28942fc3d2bd96fe1f3abc67f9b",
+    "results/archived_geometries_01.csv": "d8a2bd273a54fd8e5bdc8d7add2a487b3f32d209948f753fe536150eb4ebe2e3",
+    "results/archived_geometries_02.csv": "7e10f6b6e7309148d137aefedb98ddb405987e9bf4fa44edf830f86401f83ea2",
+    "results/archived_geometries_03.csv": "f77546b864aebb95e96add4e2542b156aa64c638a1deca731734802da8540b36",
+    "results/archived_geometries_04.csv": "8b89645ba8bf741b4c28bfc1b0c314093dc7c886d75cc55aee77f11b030454bc",
+    "results/archived_geometries_05.csv": "fb0b785cd9b1de119760cb72bdacac35c713c9cb0379e389230f73ee731e9446",
+    "results/archived_geometries_06.csv": "9a0d1d5838e259fb318d94c407e0e6ffe4e11038eb4c8e14ebd7b537882fd91d",
+    "results/archived_geometries_07.csv": "1a408af8881a4ecd34f01accacb502d437eb48977b21c168f0f5f6d16cbbc5ce",
+    "results/archive_summary_00.json": "8e6861c91d481523c283960067653257a0082e528d71865cc28b7403a75c68df",
+    "results/archive_summary_01.json": "eae1148887329504ab3e487699cd6a7933486962d6091ba5ced0803ddd02cad4",
+    "results/archive_summary_02.json": "9988bfd332e5b4ffdb71a2f42dafc9dac45db6ca64add176f4fa3d123dce753c",
+    "results/archive_summary_03.json": "35aa5a59ddb69051e8afb75ed79adace6af4ba1dfd7771456474d7bafbce3ca6",
+    "results/archive_summary_04.json": "da59d8afa6c9d37a28b8cde2484e6542794d69f231b0a0ea71be88b46bd7c146",
+    "results/archive_summary_05.json": "5dff79f5c069f5fea43a226945b5f3d53fe3872586b82b2c73c828fc816866df",
+    "results/archive_summary_06.json": "3512342fc69336f3340d60af0cc693ec062fa2a07d10daad945b43a7378bbea6",
+    "results/archive_summary_07.json": "d2f8ae5b3e1565376ae620460d7e3690c3c96f9bcd5b760257caa8af5cfcc446",
+    "results/cancellation_scenarios.csv": "d4dc7468d7160fffc09b4dc7c9896689b93844b32651b5d4be05bf92e035b0ca",
+    "results/curves.csv": "d33957cdba0ee096d47edb257366a06c9eb1e46c7ffb4c3de391beeb47b376f6",
+    "results/curves_summary.json": "ac6da1c097a995a844bc5d1bb237ea5b9c6a4e1c53aed6c6d226c1a4c5e937fc",
+    "results/curves_summary_initial.json": "9806b0e282fa233ba57002dd43d19a5268c9dbfce4d9a21e5396a2de511c2ff9",
+    "results/curve_parameters.csv": "a37bb3aebaed830d95a0c8e4bb349f34193317fc36b7fb94dd3aa2ca89a13e3f",
+    "results/cyclic_orbits_00.csv": "255388eed4fed282624ccbc1dac0d6b5d1439d24f2e85fdaba42aaf35157dbae",
+    "results/cyclic_orbits_01.csv": "9b6c295c4206ee517ca9ab8fb1451d37320aebc6bb2dbf186e717dab3774a9e6",
+    "results/cyclic_orbits_02.csv": "317e62c5a158af6db0c9f573f1a1f5cf2cc421a848c8d3e58c3475f3ef711dfe",
+    "results/cyclic_orbits_03.csv": "d44f49ed890641650b297b16da1c989985fe259a51a97eb826af565c39a37b0f",
+    "results/cyclic_orbits_04.csv": "2fb65667601b5b398d06b3e30299bf28130db9be3720c36fc469674add75d88f",
+    "results/cyclic_orbits_05.csv": "4aeaf068b294043f236d97f9ce630c10f644fd33f5a793b417ca43e16abc24ee",
+    "results/cyclic_orbits_06.csv": "031238103d56ced13b20aa5abf0e53f892ef3bc1d1515239c2df3fde4ab14bec",
+    "results/cyclic_orbits_07.csv": "d30e35f858a56623a2130eaf9eefcf5158d8e2d164ffb0d15d6f1903ccd3a031",
+    "results/evaluation_budget.jsonl": "c23deea8f06365248811d167a215c99194151558bafc9acc94c4697738edfda0",
+    "results/figure_regime_codes.csv": "31508273b3a3f1084b2cd8b87b3861efc99a7e66676d830723c82d8a4179877c",
+    "results/finite_orbit_fixture.json": "a657b46c8df8457f7a17d190125bd21881521cf0867f2e9f07989b072955d3a2",
+    "results/fixtures_summary.json": "af9f758dca5bf872d8cec1f2fd3719cb476ff9375d5f2e22574b02d93a26668b",
+    "results/forward_cache.jsonl": "ca29d7ec545acba235a321616aab03d389a6b5af910f89c83934f0e00f9995c3",
+    "results/objective_cache.jsonl": "cd7a7b784aa693ab96aefb6462904076f60d23dbb09e9757d1e713565cd5d605",
+    "results/offline_group_summary.csv": "ae47065b2973c501fed206fe5e9e28d3d66a2f384491309a3db0f3f02891f042",
+    "results/presentation_summary.json": "38ab6bfd7b34aca0feeabad3b3a20229ac7934d296a6117cd5917dbf0f8e7854",
+    "results/presentation_summary_initial.json": "ce393a31461cad9e9d063078590706b0c82b3c958d7eb50da48e7eed299a4eaf",
+    "results/scale_mappings.csv": "4c6a11a55b0852c7f0ca1676023ee054a21b1648e6e88079560b0291a91c67a4",
+    "results/thermodynamic_checks.json": "fab1b15f61600359b0131e5d40def254533a104f3dec25c9fb00d79aba704edd",
+    "results/thermodynamic_checks_initial.json": "ce0fc7775120a85a38ca172e7528893b69a406665e988b5761227564d1fd1091",
+    "results/commands/archive_00_1.json": "b9d24ae46e2ed544acb0d0146b16636593eba2e8ae5fcfc7974689b8bdee76fd",
+    "results/commands/archive_00_1.log.txt": "c7b4199465c29e698ea8cbb749903e3dafe389ab8433b95cb355c91bb1c8cdeb",
+    "results/commands/archive_01_1.json": "e573cb98d46b8fb811b268f6070f110a2b59794a6591423c0931c3bae4dd8cba",
+    "results/commands/archive_01_1.log.txt": "22acb0684f84c75e6bdd5f08a8873c155e829f463322c616c6e8afdd92d592cd",
+    "results/commands/archive_02_1.json": "d5eaef21eb5271133d7c9d619c3a0bafd2a55b019001af1998b46b61e2625cc7",
+    "results/commands/archive_02_1.log.txt": "0a77089fdc1e6059b5c32521135ce316ad985569ed99d0f67ffdc101293f9dea",
+    "results/commands/archive_03_1.json": "b15d54fe5b670d709c3e86b0820fc8ec13d09351b08481c90549d551caa488c4",
+    "results/commands/archive_03_1.log.txt": "382e5708e195d6f9c0a65d90849ce6175036a641bfc271f65b9a1a20506b22fd",
+    "results/commands/archive_04_1.json": "b6c45560770c6dd402dbfa2e9d65091b3871c5096782a316b9e7dbb59a23b281",
+    "results/commands/archive_04_1.log.txt": "4c17a831099a7d3dc3235e5e3e05a2fcd23f262e6bbca5a540b7d5d54ec1e3d2",
+    "results/commands/archive_05_1.json": "2237b6f718be2666fb1b4a81c1895c77f82b17d44b70b727b9ba0ff287eff788",
+    "results/commands/archive_05_1.log.txt": "150fbbc2586da20fac7e3eab712ba0b0fd70a5e690bdb3040c057d4e1424c489",
+    "results/commands/archive_06_1.json": "71de93f4b64f0f024d1bcbfe5712c8b74becd43c6470122c36e2bef222965b47",
+    "results/commands/archive_06_1.log.txt": "76d68d3af272dee43d3290ceb611ddf09315e1e050b6b9b18c0cf36a7a09a005",
+    "results/commands/archive_07_1.json": "ef5cbfa47b7d29cc93708911ff4eb99916b31f33e5019736cb748c7497d621ff",
+    "results/commands/archive_07_1.log.txt": "ed756f183a2b7659421ddc81e52d22151d04b82d1b0c5b23dc230955b97a6b6f",
+    "results/commands/curves_1.json": "50a45b8735636c2517188eb828a5643027dad2ef9d1fbc08e27533d948d735f4",
+    "results/commands/curves_1.log.txt": "972bbfb07a342499bc525e05f34332ab75c4ff3287a57dc0e8bd56de94854ed9",
+    "results/commands/curves_2.json": "7331edfc84501fb9d6ae21d42f2c8f8f9346750f0399ba5ad8a4c03f03a25628",
+    "results/commands/curves_2.log.txt": "6808593064711e6ad63fd02e7a6782bba6f52363343d3a2b9564b966a0d42d8e",
+    "results/commands/fixtures_1.json": "6e66d0367814067b368a8f3154f8893dd80ffe664aa5ceee447f5f8882ce8217",
+    "results/commands/fixtures_1.log.txt": "dd5e684233b3afaf3411023865089f9dabb92cdea44f6d933d2839bf4d3b1c64",
+    "results/commands/render_1.json": "50384685785a0371cf7e157f94c3d812b5dae7aa1678122da698a74382434563",
+    "results/commands/render_1.log.txt": "af3e6b3d9915342c2bbbd4df34bb4b33e0888c033f25d83ec09352d53756d9a0",
+    "results/commands/render_2.json": "6e722646fad4e0c7d55503285f801a7a25942ec0ae38e4271444e2fe78e26067",
+    "results/commands/render_2.log.txt": "aa32cce43359c691830be0595222422598b26bb57c5cac549304b67951151608",
+    "results/commands/render_3.json": "6f3999affb4d054746b3fe27feb259e6e459162c7941d7a44e77e8116ac55c04",
+    "results/commands/render_3.log.txt": "e45d6d95b371be6342940a4184f353780bea5160710fcd72656874749fa29d4c",
+    "results/commands/render_4.json": "b6fb81b9b01419182c1660290b6838774577a8e113594ead544bf62bf67777b2",
+    "results/commands/render_4.log.txt": "f4f341bb309a45eedf744edc7a5280643b1d2536755c772fd12b6b7b43bd52f1",
+    "results/figures/archive_and_orbits.pdf": "0dc0873fe80e1ceb11b2fbc035573e8c4f001bac84a8873b3fbc53e0ecf1436b",
+    "results/figures/archive_and_orbits.png": "715ca7eb7cd83671191f0525c7751468b52fcb5deb1b82f4452bb5072132abf9",
+    "results/figures/regimes_and_scale.pdf": "96b6abbb5e8e4dabd2bd93c4218d43ceb69875c669d6596e6d8ada3710054823",
+    "results/figures/regimes_and_scale.png": "b20c0ec528b095ef470828d4fb6825e19eca883c6574953142dbe24dd9b70240",
+    "results/figures/signed_response.pdf": "f10a69735096a19b6e7e117f09883707949fa441bfdf8b06a4ce62bb864905f3",
+    "results/figures/signed_response.png": "48b486ac664993ec77ab0b2865c4e3620bb84b45435a6af607ac6d25b064a2ba"
+  },
+  "environment": {
+    "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "numba": "0.68.1",
+    "matplotlib": "3.10.8",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "brief_sha256": "7015469bc836eb37751bd8dfb2300b0e13700149823ea9b3be36d655d9cca8cd",
+  "approval_sha256": "a688513d7f46f455b8fd6fc106133bda94680543016210518075ff0ed7a325e1",
+  "execution_parent_commit": "e26d2d6a3f982d3df4d57ce7062c797190861497",
+  "scope": "Verification of retained evidence, not another forward-model or Monte Carlo run."
+}

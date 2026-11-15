@@ -1,0 +1,17 @@
+{
+  "stage": "render",
+  "batch": null,
+  "started_utc": "2026-11-15T17:57:25.376799+00:00",
+  "command": [
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\analysis\\signed_supercoiling_20261115\\render.py"
+  ],
+  "cap_seconds": 120.0,
+  "wall_seconds": 12.091365300002508,
+  "exit_code": 0,
+  "timed_out": false,
+  "child_script_sha256": "e80ac42fc940c5047cf496c2fbef62026dbf09da84824e16bb34f6fc4ad2c487",
+  "wrapper_sha256": "3f59930c3b7331c06a40c882cad86be01efce75d8b839c7e11cbba27a306d5eb",
+  "log_sha256": "aa32cce43359c691830be0595222422598b26bb57c5cac549304b67951151608",
+  "previous_wall_seconds": 74.40230549999978
+}

@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "figures": [
+    {
+      "file": "figures\\signed_response.png",
+      "sha256": "452bb266e7b6e1938f1b9a7f3102297df68742d7f28c984099849106ef03043c"
+    },
+    {
+      "file": "figures\\signed_response.pdf",
+      "sha256": "8676d68e171320474e64a28d1ad53a83f73af99562fecc2d9782dbb83ae98fab"
+    },
+    {
+      "file": "figures\\archive_and_orbits.png",
+      "sha256": "e4c7f0f5a055330d8e33acc68fb842d89f4fdad22c62fc62eaa2ce3842c8db63"
+    },
+    {
+      "file": "figures\\archive_and_orbits.pdf",
+      "sha256": "9369971fec727bcebe459cc4a0c0d17902877f3b4a0d8002104f57638710febc"
+    },
+    {
+      "file": "figures\\regimes_and_scale.png",
+      "sha256": "b20c0ec528b095ef470828d4fb6825e19eca883c6574953142dbe24dd9b70240"
+    },
+    {
+      "file": "figures\\regimes_and_scale.pdf",
+      "sha256": "ebe32622fe72ff74bbc7422b800d99133df4d292c04d2aeb3e66e78dfc9e7899"
+    }
+  ],
+  "geometries": 128,
+  "orbit_rows": 9216,
+  "native_databases": 32,
+  "all_native_hashes_unchanged": true,
+  "maximum_residuals": {
+    "energy": 9.947598300641403e-14,
+    "writhe": 6.8833827526759706e-15,
+    "lengths": 0.0,
+    "torque": 8.548717289613705e-15,
+    "cyclic_energy": 8.526512829121202e-14,
+    "cyclic_profile": 1.0880185641326534e-14
+  },
+  "input_hashes": {
+    "archived_geometries_00.csv": "3c2857cb7f123cd9129e122bc804b3aa5f39b28942fc3d2bd96fe1f3abc67f9b",
+    "archived_geometries_01.csv": "d8a2bd273a54fd8e5bdc8d7add2a487b3f32d209948f753fe536150eb4ebe2e3",
+    "archived_geometries_02.csv": "7e10f6b6e7309148d137aefedb98ddb405987e9bf4fa44edf830f86401f83ea2",
+    "archived_geometries_03.csv": "f77546b864aebb95e96add4e2542b156aa64c638a1deca731734802da8540b36",
+    "archived_geometries_04.csv": "8b89645ba8bf741b4c28bfc1b0c314093dc7c886d75cc55aee77f11b030454bc",
+    "archived_geometries_05.csv": "fb0b785cd9b1de119760cb72bdacac35c713c9cb0379e389230f73ee731e9446",
+    "archived_geometries_06.csv": "9a0d1d5838e259fb318d94c407e0e6ffe4e11038eb4c8e14ebd7b537882fd91d",
+    "archived_geometries_07.csv": "1a408af8881a4ecd34f01accacb502d437eb48977b21c168f0f5f6d16cbbc5ce",
+    "cancellation_scenarios.csv": "d4dc7468d7160fffc09b4dc7c9896689b93844b32651b5d4be05bf92e035b0ca",
+    "curves.csv": "d33957cdba0ee096d47edb257366a06c9eb1e46c7ffb4c3de391beeb47b376f6",
+    "curve_parameters.csv": "a37bb3aebaed830d95a0c8e4bb349f34193317fc36b7fb94dd3aa2ca89a13e3f",
+    "cyclic_orbits_00.csv": "255388eed4fed282624ccbc1dac0d6b5d1439d24f2e85fdaba42aaf35157dbae",
+    "cyclic_orbits_01.csv": "9b6c295c4206ee517ca9ab8fb1451d37320aebc6bb2dbf186e717dab3774a9e6",
+    "cyclic_orbits_02.csv": "317e62c5a158af6db0c9f573f1a1f5cf2cc421a848c8d3e58c3475f3ef711dfe",
+    "cyclic_orbits_03.csv": "d44f49ed890641650b297b16da1c989985fe259a51a97eb826af565c39a37b0f",
+    "cyclic_orbits_04.csv": "2fb65667601b5b398d06b3e30299bf28130db9be3720c36fc469674add75d88f",
+    "cyclic_orbits_05.csv": "4aeaf068b294043f236d97f9ce630c10f644fd33f5a793b417ca43e16abc24ee",
+    "cyclic_orbits_06.csv": "031238103d56ced13b20aa5abf0e53f892ef3bc1d1515239c2df3fde4ab14bec",
+    "cyclic_orbits_07.csv": "d30e35f858a56623a2130eaf9eefcf5158d8e2d164ffb0d15d6f1903ccd3a031",
+    "figure_regime_codes.csv": "31508273b3a3f1084b2cd8b87b3861efc99a7e66676d830723c82d8a4179877c",
+    "offline_group_summary.csv": "ae47065b2973c501fed206fe5e9e28d3d66a2f384491309a3db0f3f02891f042",
+    "scale_mappings.csv": "4c6a11a55b0852c7f0ca1676023ee054a21b1648e6e88079560b0291a91c67a4"
+  },
+  "source_sha256": "57a94283f4f9ac70174e573fc03fde39a4ecb2532f4cf2467f2744248328a646"
+}

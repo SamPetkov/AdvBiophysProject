@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "grid_rows": 20232,
+  "curves": 72,
+  "valid_points": 20232,
+  "invalid_points": 0,
+  "checks": 6440,
+  "failed_checks": [],
+  "evaluations": 22812,
+  "evaluation_kinds": {
+    "forward_equilibrium": 21896,
+    "independent_fraction_objective": 916
+  },
+  "numerical_tolerances": {
+    "rtol": 1e-05,
+    "atol": 1e-07
+  },
+  "scenarios": 288,
+  "zero_baseline_scenarios": 135,
+  "expansion_and_recompaction_scenarios": 152,
+  "source_sha256": "2aa2e90c1c430f9ff7624eda3aeb1f36cba773718e165c4b58633a2e33010e05",
+  "limitations": [
+    "Force-clamp axial extension is not Harju mean endpoint distance.",
+    "Two-phase low-force approximation; no melting, end-loop or chromosome calibration.",
+    "Sensitivity cases are not a measured joint material distribution."
+  ]
+}

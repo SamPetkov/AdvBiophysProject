@@ -1,11 +1,27 @@
 # Mathematical handoff: closed DNA domains and chromosome readout
 
-Updated 13 November 2026 with the campaign software gate, following the
-user-approved exchange comparison and saved-data endpoint study.
+Updated 15 November 2026 with the completed signed-supercoiling mathematical
+and deterministic follow-up; historical checkpoints below are retained.
 Repository: [SamPetkov/AdvBiophysProject](https://github.com/SamPetkov/AdvBiophysProject),
 branch `main`. Read this together with the more extensive
 [10 November context/notation/evidence ledger](MATH_AGENT_HANDOFF_20261110.md).
 This document supersedes its sampling status, not its scientific definitions.
+
+**15 November bounded follow-up complete:** read
+[the new derivations](docs/SIGNED_SUPERCOILING_DERIVATIONS_20261115.md) and
+[results/three presentation figures](docs/NUMERICAL_MATH_RESULTS_20261115.md).
+The approved study used 22,812 forward/objective evaluations, 72 force-clamped
+curves, 6,440 passing final checks, 128 archived geometries and 9,216 cyclic
+registrations. All original native hashes/gates are unchanged. Under explicit
+measure/support invariance, reflection pairs N with 2H-N; local distance/Rg
+are even, torque/Wr odd. Cancellation/recompaction inequalities require an
+even monotone response and are proved for the two-phase axial law, not a local
+chord. Cyclic component preservation, MH acceptance and weighted finite-orbit
+conditional expectation are derived. Existing local-kernel measure invariance,
+cyclic invariance of its discrete reachable class, and global mixing remain
+open. No new Markov chain or deployed sampler follows. The initial validator's
+144 boundary-test failures and its unchanged-tolerance correction are retained.
+Next work needs a new target/support-aware pilot brief before physical sampling.
 
 **Approved production and native analysis are complete — 13 November.**
 Read [the full results](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md) and

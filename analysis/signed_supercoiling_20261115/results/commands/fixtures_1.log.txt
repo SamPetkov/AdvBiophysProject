@@ -1,0 +1,1 @@
+{"status": "passed", "weighted_mean": "12/7", "naive_mean": "7/3", "detailed_balance_error": 0.0, "scale_rows": 4}

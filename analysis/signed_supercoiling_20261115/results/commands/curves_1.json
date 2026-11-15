@@ -1,0 +1,17 @@
+{
+  "stage": "curves",
+  "batch": null,
+  "started_utc": "2026-11-15T17:48:55.455375+00:00",
+  "command": [
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\.cache\\sampling_env_20261112\\Scripts\\python.exe",
+    "C:\\Users\\petko\\OneDrive - Universit\u00e9 Paris Sciences et Lettres\\Documents\\AdvBioPhys\\AdvBiophysProject\\analysis\\signed_supercoiling_20261115\\curves.py"
+  ],
+  "cap_seconds": 120.0,
+  "wall_seconds": 29.829638900002465,
+  "exit_code": 1,
+  "timed_out": false,
+  "child_script_sha256": "c57d9f09d514b47495474424f4b4f6d7c970a22f2f6f1a8b911850e26869ef8b",
+  "wrapper_sha256": "3f59930c3b7331c06a40c882cad86be01efce75d8b839c7e11cbba27a306d5eb",
+  "log_sha256": "972bbfb07a342499bc525e05f34332ab75c4ff3287a57dc0e8bd56de94854ed9",
+  "previous_wall_seconds": 0
+}

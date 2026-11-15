@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "finite_orbit": {
+    "exact_target_weights": [
+      "4/7",
+      "2/7",
+      "1/7"
+    ],
+    "observable": [
+      "1",
+      "2",
+      "4"
+    ],
+    "exact_weighted_expectation": "12/7",
+    "incorrect_unweighted_expectation": "7/3",
+    "unweighted_bias": "13/21",
+    "transition": [
+      [
+        0.75,
+        0.16666666666666666,
+        0.08333333333333333
+      ],
+      [
+        0.3333333333333333,
+        0.5,
+        0.16666666666666666
+      ],
+      [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.33333333333333337
+      ]
+    ],
+    "detailed_balance_max_error": 0.0,
+    "weighted_orbit_values": [
+      1.7142857142857142,
+      1.7142857142857142,
+      1.7142857142857142
+    ],
+    "marginal_variance_raw": 1.0612244897959182,
+    "marginal_variance_conditioned": 0.0,
+    "passed": true
+  },
+  "scale_mappings": [
+    {
+      "mapping": "Match bare duplex A=40 nm",
+      "vertices": 48,
+      "contour_nm": 400.0,
+      "contour_bp": 1176.4705882352941,
+      "quarter_contour_nm": 100.0,
+      "quarter_contour_bp": 294.11764705882354,
+      "bending_persistence_nm": 40.0,
+      "twist_persistence_nm": 80.0,
+      "bending_ratio_to_40nm": 1.0,
+      "twist_ratio_to_90nm": 0.8888888888888888,
+      "edge_nm": 8.333333333333334,
+      "edge_bp": 24.509803921568626,
+      "toy_quarter_over_A": 2.5,
+      "duplex_40kb_over_40nm": 340.00000000000006
+    },
+    {
+      "mapping": "Match bare duplex A=40 nm",
+      "vertices": 96,
+      "contour_nm": 400.0,
+      "contour_bp": 1176.4705882352941,
+      "quarter_contour_nm": 100.0,
+      "quarter_contour_bp": 294.11764705882354,
+      "bending_persistence_nm": 40.0,
+      "twist_persistence_nm": 80.0,
+      "bending_ratio_to_40nm": 1.0,
+      "twist_ratio_to_90nm": 0.8888888888888888,
+      "edge_nm": 4.166666666666667,
+      "edge_bp": 12.254901960784313,
+      "toy_quarter_over_A": 2.5,
+      "duplex_40kb_over_40nm": 340.00000000000006
+    },
+    {
+      "mapping": "Match toy quarter contour to 40 kb",
+      "vertices": 48,
+      "contour_nm": 54400.00000000001,
+      "contour_bp": 160000.0,
+      "quarter_contour_nm": 13600.000000000002,
+      "quarter_contour_bp": 40000.0,
+      "bending_persistence_nm": 5440.000000000001,
+      "twist_persistence_nm": 10880.000000000002,
+      "bending_ratio_to_40nm": 136.00000000000003,
+      "twist_ratio_to_90nm": 120.88888888888891,
+      "edge_nm": 1133.3333333333335,
+      "edge_bp": 3333.333333333334,
+      "toy_quarter_over_A": 2.5,
+      "duplex_40kb_over_40nm": 340.00000000000006
+    },
+    {
+      "mapping": "Match toy quarter contour to 40 kb",
+      "vertices": 96,
+      "contour_nm": 54400.00000000001,
+      "contour_bp": 160000.0,
+      "quarter_contour_nm": 13600.000000000002,
+      "quarter_contour_bp": 40000.0,
+      "bending_persistence_nm": 5440.000000000001,
+      "twist_persistence_nm": 10880.000000000002,
+      "bending_ratio_to_40nm": 136.00000000000003,
+      "twist_ratio_to_90nm": 120.88888888888891,
+      "edge_nm": 566.6666666666667,
+      "edge_bp": 1666.666666666667,
+      "toy_quarter_over_A": 2.5,
+      "duplex_40kb_over_40nm": 340.00000000000006
+    }
+  ],
+  "scope": "Exact finite-state audit and units; no rod equilibrium inference."
+}

@@ -1,14 +1,19 @@
 # Harju project — continue here, not from chat memory
 
-**Proposed next study — 15 November 2026:**
-[signed-supercoiling mathematics and deterministic numerical brief](docs/NUMERICAL_MATH_BRIEF_20261115.md)
-awaits user confirmation. It proposes an exact reflection/scale audit,
-force-clamped cancellation/recompaction curves using the existing two-phase
-model, and a proof/offline feasibility audit for cyclic material registration.
-Caps: 25,000 two-phase evaluations, 128 archived geometries, one CPU worker,
-120 seconds per numerical command, 20 minutes aggregate numerical wall time.
-No new physical sampling or revised equilibrium claim is authorized by this
-proposal; the completed production and all failed gates below remain intact.
+**Completed mathematics/numerical follow-up — 15 November 2026:**
+[Results and three presentation figures](docs/NUMERICAL_MATH_RESULTS_20261115.md)
+execute the [confirmed brief](docs/NUMERICAL_MATH_APPROVAL_20261115.md).
+22,812 forward/objective evaluations, 72 curves, 6,440 passing final checks,
+128 archived geometries and 9,216 finite cyclic registrations complete in
+121.12 s summed command wall time, including the retained failed first
+boundary check and correction. All 32 native input hashes remain unchanged.
+[Derivations](docs/SIGNED_SUPERCOILING_DERIVATIONS_20261115.md) establish
+conditional reflection symmetry, a cancellation/recompaction threshold, and
+cyclic target/estimator rules under explicit measure/support assumptions.
+The rod's scale mapping to Harju and the existing sampler's discrete support/
+measure invariance remain open. No new Markov chain was run or sampler
+integrated; no later stochastic production is authorized. Old gates below
+remain intact. Read the report's validity limits before proposing a pilot.
 
 **Approved production completed — 13 November 2026:**
 [full result and limits](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md).
