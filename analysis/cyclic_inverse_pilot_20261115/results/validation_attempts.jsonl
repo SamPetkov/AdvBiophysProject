@@ -1,0 +1,9 @@
+{"count":200,"cumulative":200,"label":"plain parity n=48: new100+old100"}
+{"count":20,"cumulative":220,"label":"hybrid replay n=48: 2*(8 local+2 cyclic)"}
+{"count":24,"cumulative":244,"label":"sweep inverse n=48: <=12 forward+12 reverse"}
+{"count":100,"cumulative":344,"label":"rejection holds n=48"}
+{"count":200,"cumulative":544,"label":"plain parity n=96: new100+old100"}
+{"count":20,"cumulative":564,"label":"hybrid replay n=96: 2*(8 local+2 cyclic)"}
+{"count":24,"cumulative":588,"label":"sweep inverse n=96: <=12 forward+12 reverse"}
+{"count":100,"cumulative":688,"label":"rejection holds n=96"}
+{"count":500,"cumulative":1188,"label":"hybrid restart: uninterrupted250 + split125+125 attempts"}

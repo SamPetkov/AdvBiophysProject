@@ -6,3 +6,6 @@ Supercoiling/results/localized_production_20261113/figures/quarter_profiles.svg 
 # Preserve exact byte-hashed CSV tables and emitted Windows command logs.
 analysis/signed_supercoiling_20261115/results/*.csv -text -whitespace
 analysis/signed_supercoiling_20261115/results/commands/*.log.txt -text -whitespace
+# Preserve exact emitted bytes in the new fixed cyclic-pilot command receipts.
+analysis/cyclic_inverse_pilot_20261115/results/commands/*.log.txt -text -whitespace
+analysis/cyclic_inverse_pilot_20261115/results/fixtures/*.log.txt -text -whitespace

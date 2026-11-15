@@ -1,0 +1,149 @@
+{
+  "sources": {
+    "analysis/cyclic_inverse_pilot_20261115/common.py": "d9bc25a44d3a34cc1c0fed8f15235625a2d086739beb73234c8bd11fdf9264da",
+    "analysis/cyclic_inverse_pilot_20261115/kernel.py": "d141e05c82cc68df9699545b83985f6580d140f974ae10e1f8b8a7662cbd0588",
+    "analysis/cyclic_inverse_pilot_20261115/validate.py": "aaab3777575e2c5e6c3a66ca078b6a1f1d46a424a3ccbabf1b6562c473cbb75d",
+    "analysis/cyclic_inverse_pilot_20261115/run.py": "9465ba6142d0defa3e7362e798be548a449aa93e716d5898b1573c3f4e98a88c",
+    "Supercoiling/localized_domain.py": "46a59debcf809286dd4f845c1f2475734d543ad55ddeddd5191c7363aad7824a",
+    "Supercoiling/localized_reference.py": "5dbdc74dac58bfea3ffb20a7f9c679c66d27a2b3512c6bf016f5334ff40f684a",
+    "Supercoiling/fast_closed_domain.py": "042d11a796a7f061960a5b3965c11c18be81b32235f81e6f4fd2a67676304aa5",
+    "Supercoiling/closed_domain.py": "e3a472c6ba44af543a47a2004dcc69cc26ded46666bd0dcece35c875e48849d1",
+    "Supercoiling/run_sampling_campaign.py": "0620f8150cc4878d0b7aaac6f65e8cd470f9f5f0bb821e9943f185f70bcb4e56",
+    "Supercoiling/sampling_diagnostics.py": "79c491ccac751f0bfabfa0447c2b089bbc99b0be42bfb90e78210a6717a7fe4e"
+  },
+  "validation_receipts": [
+    "validate_1"
+  ],
+  "brief_sha256": "c7e19207f5d3013b1e4bdb9987af293894cbeda877802c2535b0f573a19755a9",
+  "approval_sha256": "844c44655fd17ff09fa778816a2d95cb66d5c9d3efd5e2a566202039e5161399",
+  "measure_audit_sha256": "1032917792b4128393a6292802f2002296889ab54ace4a0bd1c4884727fd28db",
+  "targets": [
+    [
+      48,
+      "patch_fixed"
+    ],
+    [
+      96,
+      "bare_fixed"
+    ]
+  ],
+  "seed_rule": "202611150000+10000*case+100*method+chain",
+  "prepared_parent_commit": "fbf74c458fe7630a8362e8350ac0b69d8e94a6a8",
+  "frozen_inputs": [
+    {
+      "case": 0,
+      "chain": 0,
+      "parent": {
+        "file": "chains/n48_patch_fixed_chain0.sqlite",
+        "sha256": "41ce5c56fcb3c0b17766f80d35c016db605ea0899ad2991e8ff234af7bb1c2a3",
+        "endpoint_digest": "2876245e5cfd94e6c3d0a7e058de6c00ebf10e49dd10d44f1b01e07270389dd3"
+      },
+      "xyz_sha256": "9e718ef4dab9368d33d997752c65f2b9f73b35654ef4cb56745f63017b017c22",
+      "seeds": {
+        "0": 202611150000,
+        "1": 202611150100
+      }
+    },
+    {
+      "case": 0,
+      "chain": 1,
+      "parent": {
+        "file": "chains/n48_patch_fixed_chain1.sqlite",
+        "sha256": "386c56ddbfc0883f582e3f9f6093d7b672cfeee543b1c18552489f9fd749d781",
+        "endpoint_digest": "d38222df75d65a9d766167180f22851e432d69a0feff811a5b3306a7e32024d6"
+      },
+      "xyz_sha256": "672ebb3b08dd2504862cbe6b898eeec17521b5695e8ce75cd645e8053baf6993",
+      "seeds": {
+        "0": 202611150001,
+        "1": 202611150101
+      }
+    },
+    {
+      "case": 0,
+      "chain": 2,
+      "parent": {
+        "file": "chains/n48_patch_fixed_chain2.sqlite",
+        "sha256": "bb54df5188b1e21abfa32a04e3946b6eeb76ff4bc6bac3b9b942749a890a7132",
+        "endpoint_digest": "a0decfcf5ec3f740d25fd6bdd9ff3cd69d0d014e981be81929f537aaa2fc840e"
+      },
+      "xyz_sha256": "e53a296671cfb356a25e771ed6c78253272ea9c1bc609148e88bc134447e5666",
+      "seeds": {
+        "0": 202611150002,
+        "1": 202611150102
+      }
+    },
+    {
+      "case": 0,
+      "chain": 3,
+      "parent": {
+        "file": "chains/n48_patch_fixed_chain3.sqlite",
+        "sha256": "f0e6a0787b332b46d1cb1fb263f470fe6297a09367b1ba3844dd7fcca3cbfe42",
+        "endpoint_digest": "331befc5347c28afdabb2ff3d9fd2a76f42f66ba5ec5e2916d492b36bdc65bf2"
+      },
+      "xyz_sha256": "76734d7686e4453ff87e0149ff0cdfbb6cec4ad7efb3c7dd3e8f075db84c3a8c",
+      "seeds": {
+        "0": 202611150003,
+        "1": 202611150103
+      }
+    },
+    {
+      "case": 1,
+      "chain": 0,
+      "parent": {
+        "file": "chains/n96_bare_fixed_chain0.sqlite",
+        "sha256": "17f198df350baa7ae3b5dfbee9a23e47b9be340333363e00aa12a41a3dd9a194",
+        "endpoint_digest": "a24341677f8a84c3032e57191797ad2d5c6703725b43f697a8146dd187910aec"
+      },
+      "xyz_sha256": "88e7441c9c6aaa17be11d51820f00298a17327d02789bbbee8234dffedc7724b",
+      "seeds": {
+        "0": 202611160000,
+        "1": 202611160100
+      }
+    },
+    {
+      "case": 1,
+      "chain": 1,
+      "parent": {
+        "file": "chains/n96_bare_fixed_chain1.sqlite",
+        "sha256": "ceb5bdb5a417074b82ca2fbb2259f5b0f94ea4dbd4d7339efcb4572be0dd5b0d",
+        "endpoint_digest": "65b6876c282a0ba31f02c4ed9c895444aa7b594f0a505b45753213f6f8174384"
+      },
+      "xyz_sha256": "16861f89ebf2d612c8434a9d55d330abb6c1f766280e22f53ead6cf1e6a73875",
+      "seeds": {
+        "0": 202611160001,
+        "1": 202611160101
+      }
+    },
+    {
+      "case": 1,
+      "chain": 2,
+      "parent": {
+        "file": "chains/n96_bare_fixed_chain2.sqlite",
+        "sha256": "416905ad4ae1fef4c546fa3df8406bf40ad4f18cb79440aa51acf0e34c97b261",
+        "endpoint_digest": "e0a57f4c936a15a36ea9b8901a26220b7f13f9155073318a0bda1d2fb15e3d22"
+      },
+      "xyz_sha256": "d01c01958cd48e50b5d10d73367bddce5ea7ce103689b6ee69622c0de51917e8",
+      "seeds": {
+        "0": 202611160002,
+        "1": 202611160102
+      }
+    },
+    {
+      "case": 1,
+      "chain": 3,
+      "parent": {
+        "file": "chains/n96_bare_fixed_chain3.sqlite",
+        "sha256": "da2739395ddf8519f3bcc044f6387997a5269bcb4ed18528a49ff9bbacff80ce",
+        "endpoint_digest": "c33b886532bc8a60734710b03cb59b22ce269f744f1db2d693cc6e97b5b1dc60"
+      },
+      "xyz_sha256": "89320993eea419d105e21eccbd6db13ae63db053f63bb690a5dac06ace8bc57c",
+      "seeds": {
+        "0": 202611160003,
+        "1": 202611160103
+      }
+    }
+  ],
+  "parent_analysis_sha256": "0615b65b212887644d651a6fe3b2f522c1dd3dca74fd45c6f97dcd7b32ea8f95",
+  "parent_manifest_sha256": "22f582c2cb30428497b70424ce41cffe4f7691affdafd4c2def296813de8aecb",
+  "input_binding_note": "All eight endpoints and sixteen seed roots fixed before the first pilot batch."
+}

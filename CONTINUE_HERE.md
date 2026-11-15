@@ -1,5 +1,16 @@
 # Harju project — continue here, not from chat memory
 
+**Approved cyclic pilot — 15 November 2026, source frozen:**
+[Approval](docs/CYCLIC_PILOT_APPROVAL_20261115.md) authorizes the fixed
+16-chain comparison and deterministic inverse study. The new preparation
+passes eleven checks with 1,188 fixture attempts, exact plain-kernel parity,
+independent hybrid replay and exact native restart. An import collision before
+any proposals is retained as the first failed attempt. The source freeze in
+`analysis/cyclic_inverse_pilot_20261115/results/source_freeze.json` binds eight
+authenticated parent endpoints and sixteen seeds. Numerical source is frozen;
+run four one-time pilot batches under their 600-s caps, then the separately
+capped analysis/inverse. Do not restart or extend a pilot failure.
+
 **Interpretation review / next proposal — 15 November 2026:**
 [Raphaël's mechanism and scale comments](docs/RAPHAEL_MECHANISM_REVIEW_20261115.md)
 are assessed against primary sources: stiffness does not imply shrinkage,

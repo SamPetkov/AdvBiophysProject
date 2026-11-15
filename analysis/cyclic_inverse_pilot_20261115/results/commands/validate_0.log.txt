@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\cyclic_inverse_pilot_20261115\validate.py", line 13, in <module>
+    from run import append,block,bounded,connection,create,generators,read
+ImportError: cannot import name 'append' from 'run' (C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\Supercoiling\run.py)
