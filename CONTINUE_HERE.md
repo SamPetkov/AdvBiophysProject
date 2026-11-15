@@ -1,5 +1,15 @@
 # Harju project — continue here, not from chat memory
 
+**Proposed next study — 15 November 2026:**
+[signed-supercoiling mathematics and deterministic numerical brief](docs/NUMERICAL_MATH_BRIEF_20261115.md)
+awaits user confirmation. It proposes an exact reflection/scale audit,
+force-clamped cancellation/recompaction curves using the existing two-phase
+model, and a proof/offline feasibility audit for cyclic material registration.
+Caps: 25,000 two-phase evaluations, 128 archived geometries, one CPU worker,
+120 seconds per numerical command, 20 minutes aggregate numerical wall time.
+No new physical sampling or revised equilibrium claim is authorized by this
+proposal; the completed production and all failed gates below remain intact.
+
 **Approved production completed — 13 November 2026:**
 [full result and limits](docs/LOCALIZED_PRODUCTION_RESULTS_20261113.md).
 All 36 blocks/32 chains/14.4 million proposals completed. Native authentication
