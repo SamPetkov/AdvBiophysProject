@@ -1,5 +1,15 @@
 # Harju project — continue here, not from chat memory
 
+**Interpretation review / next proposal — 15 November 2026:**
+[Raphaël's mechanism and scale comments](docs/RAPHAEL_MECHANISM_REVIEW_20261115.md)
+are assessed against primary sources: stiffness does not imply shrinkage,
+GapR stimulates existing topoisomerase activity, and mesh count alone sets
+no genomic scale. The [next cyclic-pilot and inverse-solution brief](docs/CYCLIC_PILOT_AND_INVERSE_BRIEF_20261115.md)
+is proposed and awaits confirmation. It specifies a correctness-gated,
+16-chain sampler comparison (1.8 million pilot attempts) and <=2,500 inverse
+forward checks, with 50 minutes summed numerical caps and <=4 sampling CPUs.
+No new sampler code, physical pilot or inverse run has been launched.
+
 **Completed mathematics/numerical follow-up — 15 November 2026:**
 [Results and three presentation figures](docs/NUMERICAL_MATH_RESULTS_20261115.md)
 execute the [confirmed brief](docs/NUMERICAL_MATH_APPROVAL_20261115.md).
