@@ -1,0 +1,119 @@
+{
+ "method": "re-implementation; periodic Gaussian SD 35 bins; derivative extrema",
+ "data_inferred_kb": {
+  "10": [
+   405.0,
+   285.0
+  ],
+  "30": [
+   715.0,
+   695.0
+  ],
+  "45": [
+   1145.0,
+   1185.0
+  ],
+  "60": [
+   1585.0,
+   1535.0
+  ],
+  "75": [
+   1715.0,
+   1525.0
+  ]
+ },
+ "harju_published_S2C_by_eye_kb": {
+  "30": [
+   750,
+   770
+  ],
+  "45": [
+   1130,
+   1140
+  ],
+  "60": [
+   1520,
+   1510
+  ],
+  "note": "read by eye from SI Fig. S2C; approximate"
+ },
+ "harju_model_fork_kb": {
+  "10": 195.0,
+  "30": 745.0,
+  "45": 1155.0,
+  "60": 1575.0,
+  "75": 1985.0
+ },
+ "synthetic_synchronous": [
+  {
+   "true_kb": 300,
+   "inferred_right_kb": 395.0,
+   "inferred_left_kb": 395.0,
+   "bias_right_kb": 95.0
+  },
+  {
+   "true_kb": 600,
+   "inferred_right_kb": 605.0,
+   "inferred_left_kb": 605.0,
+   "bias_right_kb": 5.0
+  },
+  {
+   "true_kb": 900,
+   "inferred_right_kb": 895.0,
+   "inferred_left_kb": 895.0,
+   "bias_right_kb": -5.0
+  },
+  {
+   "true_kb": 1200,
+   "inferred_right_kb": 1195.0,
+   "inferred_left_kb": 1205.0,
+   "bias_right_kb": -5.0
+  },
+  {
+   "true_kb": 1500,
+   "inferred_right_kb": 1485.0,
+   "inferred_left_kb": 1485.0,
+   "bias_right_kb": -15.0
+  },
+  {
+   "true_kb": 1650,
+   "inferred_right_kb": 1595.0,
+   "inferred_left_kb": 1595.0,
+   "bias_right_kb": -55.0
+  },
+  {
+   "true_kb": 1800,
+   "inferred_right_kb": 1645.0,
+   "inferred_left_kb": 1645.0,
+   "bias_right_kb": -155.0
+  },
+  {
+   "true_kb": 1900,
+   "inferred_right_kb": 1665.0,
+   "inferred_left_kb": 1665.0,
+   "bias_right_kb": -235.0
+  }
+ ],
+ "synthetic_from_async_fit": {
+  "30": {
+   "median_fork_right_kb": 627.7000877051989,
+   "inferred_right_kb": 645.0,
+   "inferred_left_kb": 635.0
+  },
+  "45": {
+   "median_fork_right_kb": 1157.3004295684134,
+   "inferred_right_kb": 1155.0,
+   "inferred_left_kb": 1155.0
+  },
+  "60": {
+   "median_fork_right_kb": 1686.9007714316278,
+   "inferred_right_kb": 1565.0,
+   "inferred_left_kb": 1555.0
+  },
+  "75": {
+   "median_fork_right_kb": 2025.0,
+   "inferred_right_kb": 1655.0,
+   "inferred_left_kb": 1645.0
+  }
+ }
+}

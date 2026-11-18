@@ -1,0 +1,5 @@
+V1-B worst after offset (pp): 0.0
+coh held-out contrast {'n': 36, 'rms_diff_pp': 19.800223075302192, 'max_abs_diff_pp': 59.644281513587394, 'frac_within_2pp': 0.2777777777777778, 'frac_sign_agree': 1.0} | held-out absolute {'n': 66, 'rms_diff_pp': 16.837631375179186, 'max_abs_diff_pp': 66.34301678977675, 'frac_within_2pp': 0.24242424242424243, 'frac_sign_agree': 0.9090909090909091} | FAIL
+coh cal contrast {'n': 36, 'rms_diff_pp': 7.106387503437155, 'max_abs_diff_pp': 18.06765614747046, 'frac_within_2pp': 0.1388888888888889, 'frac_sign_agree': 0.8611111111111112}
+topo held-out contrast {'n': 36, 'rms_diff_pp': 21.25264363205603, 'max_abs_diff_pp': 63.770935686310345, 'frac_within_2pp': 0.3888888888888889, 'frac_sign_agree': 0.9444444444444444} | held-out absolute {'n': 66, 'rms_diff_pp': 18.131292526045453, 'max_abs_diff_pp': 70.27224757162506, 'frac_within_2pp': 0.21212121212121213, 'frac_sign_agree': 0.6060606060606061} | FAIL
+topo cal contrast {'n': 36, 'rms_diff_pp': 4.631001074273316, 'max_abs_diff_pp': 10.843763524767157, 'frac_within_2pp': 0.25, 'frac_sign_agree': 0.8611111111111112}

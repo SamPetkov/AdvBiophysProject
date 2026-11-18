@@ -1,0 +1,109 @@
+{
+ "GRID": {
+  "sigma0": [
+   -0.03,
+   -0.04,
+   -0.05
+  ],
+  "D_kb2_per_s": [
+   0.9,
+   3.0,
+   9.0,
+   30.0,
+   90.0
+  ],
+  "k_per_min": [
+   0.0,
+   0.01,
+   0.03,
+   0.1,
+   0.3,
+   1.0
+  ],
+  "phi": [
+   0.0,
+   0.5,
+   0.8,
+   0.9,
+   0.95,
+   0.98
+  ],
+  "sigma_cap": [
+   0.06,
+   0.12,
+   Infinity
+  ]
+ },
+ "DAUGHTER_GRID": {
+  "k_d": [
+   0.02,
+   0.04,
+   0.07,
+   0.1,
+   0.15,
+   0.25,
+   0.4
+  ],
+  "D_d": [
+   0.0,
+   600.0,
+   Infinity
+  ]
+ },
+ "M_SHAPES": [
+  1,
+  2
+ ],
+ "FIXED": {
+  "gapr_stim": 3.0,
+  "gapr_twist": 0.013,
+  "gapr_mid": 0.0,
+  "gapr_width": 0.01,
+  "sigma_born": 0.0,
+  "dx": 1.0,
+  "dt": 0.02,
+  "L_half": 2025.0
+ },
+ "CAL_BEHIND": {
+  "times": [
+   30,
+   45
+  ],
+  "scale": 40,
+  "xi": [
+   -300.0,
+   -40.0
+  ]
+ },
+ "CAL_AHEAD": {
+  "times": [
+   30,
+   45
+  ],
+  "scale": 40,
+  "xi": [
+   25.0,
+   195.0
+  ]
+ },
+ "OBS": [
+  10.0,
+  30.0,
+  45.0,
+  60.0,
+  75.0
+ ],
+ "NEAR": [
+  25.0,
+  105.0
+ ],
+ "FAR": [
+  195.0,
+  305.0
+ ],
+ "comparators": [
+  "N0 zero",
+  "N1 Harju Eq.5 (A=0.1, 100 kb ahead from t_init+5; 0.1, 600 kb behind)",
+  "N2 fitted constant exponential ahead"
+ ]
+}

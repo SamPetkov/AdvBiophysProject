@@ -1,0 +1,47 @@
+fork v=27.60 kb/min, t_init=3.41 min, records=5935
+stage1 m=1: c0=0.3097 k_d=0.15 D_d=inf cal 2.62 pp, held-out behind 60/75 2.47 pp
+stage1 m=2: c0=0.3770 k_d=0.4 D_d=inf cal 2.61 pp, held-out behind 60/75 2.47 pp
+stage2: 1620 parent configurations x 2 shapes
+stage2 wall 252.6 s
+{
+ "best": {
+  "sigma0": -0.03,
+  "D_kb2_per_s": 90.0,
+  "k_per_min": 0.01,
+  "phi": 0.0,
+  "sigma_cap": 0.12,
+  "m": 1,
+  "c0": 0.30970702524318694,
+  "cal_ahead_30_45_40kb_rms_pp": 3.1149312836419254,
+  "heldout_ahead_10_40kb_rms_pp": 45.04972999577506,
+  "heldout_ahead_60_40kb_rms_pp": 4.10941246183468,
+  "heldout_ahead_20kb_10to60_rms_pp": 21.893370621007794,
+  "heldout_ahead_80kb_10to60_rms_pp": 23.80446160037806,
+  "ter75_raw_rms_pp": 33.73040659503055,
+  "model_near_R_t10_pp": -42.631328281103954,
+  "model_near_R_t30_pp": -1.8162424558741952,
+  "model_near_R_t45_pp": -0.6357244069850942,
+  "model_near_R_t60_pp": 5.551115123125783e-15,
+  "sigma_front_t10": 0.12,
+  "sigma_front_t30": 0.12,
+  "sigma_front_t45": 0.12,
+  "sigma_front_t60": 0.12,
+  "sigma_front_t75": 0.12,
+  "sigma_front_max": 0.12,
+  "torque_front_max_pN_nm_P24": 20.78203140257046,
+  "ledger_rel_err": 1.6717478023424496e-12
+ },
+ "n_good": 9,
+ "data_near_R_pp": {
+  "10": 3.236421899930216,
+  "30": -1.996931475239724,
+  "45": -5.4145738724965575,
+  "60": -4.792883295918559
+ },
+ "good_set_fraction_positive_near_t10": 0.1111111111111111,
+ "all_fraction_positive_near_t10": 0.8895061728395062,
+ "max_ledger_rel_err": 1.65224292042203e-11
+}
+{'name': 'N0_zero', 'cal_ahead_30_45_40kb_rms_pp': 3.4487303724802416, 'heldout_ahead_10_40kb_rms_pp': 3.4253807376832137, 'heldout_ahead_60_40kb_rms_pp': 4.109412461834676, 'heldout_ahead_20kb_10to60_rms_pp': 2.7544282911190905, 'heldout_ahead_80kb_10to60_rms_pp': 3.943262262356427, 'ter75_raw_rms_pp': 7.902930365994494, 'near_R_t10_pp': 0.0, 'near_R_t30_pp': 0.0, 'near_R_t45_pp': 0.0, 'near_R_t60_pp': 0.0}
+{'name': 'N1_harju_eq5', 'cal_ahead_30_45_40kb_rms_pp': 2.5728076343315665, 'heldout_ahead_10_40kb_rms_pp': 6.3963885497530555, 'heldout_ahead_60_40kb_rms_pp': 1.9003089507448545, 'heldout_ahead_20kb_10to60_rms_pp': 3.404319035068841, 'heldout_ahead_80kb_10to60_rms_pp': 4.167232713656936, 'ter75_raw_rms_pp': 1.5590408751739975, 'near_R_t10_pp': -4.553602670150701, 'near_R_t30_pp': -4.553602670150381, 'near_R_t45_pp': -4.553602670150682, 'near_R_t60_pp': -4.553602670150682}
+{'name': 'N2_fit_A0.070_lam150', 'cal_ahead_30_45_40kb_rms_pp': 2.3649006256499927, 'heldout_ahead_10_40kb_rms_pp': 5.526288966981753, 'heldout_ahead_60_40kb_rms_pp': 2.177668502907423, 'heldout_ahead_20kb_10to60_rms_pp': 2.8229831190244723, 'heldout_ahead_80kb_10to60_rms_pp': 3.93009540296665, 'ter75_raw_rms_pp': 2.545252653282868, 'near_R_t10_pp': -3.2575259619051264, 'near_R_t30_pp': -3.2575259619049604, 'near_R_t45_pp': -3.2575259619049475, 'near_R_t60_pp': -3.2575259619049475}

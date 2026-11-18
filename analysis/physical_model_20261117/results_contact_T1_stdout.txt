@@ -1,0 +1,7 @@
+baseline done 53 s
+gain_a=1 done 82 s
+sd=3 done 95 s
+sd=9 done 125 s
+tau_coh_x0.5 done 159 s
+tau_coh_x2 done 195 s
+no_cohesion done 230 s
