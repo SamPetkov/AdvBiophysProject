@@ -1,0 +1,3 @@
+lin_length 292
+length 22
+mean_separations begin 1220 0.0 end

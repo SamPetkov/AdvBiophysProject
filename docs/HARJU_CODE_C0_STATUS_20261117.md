@@ -1,5 +1,7 @@
 # C0 status: the authors' inference code (interrupted, 17 November 2026)
 
+**Superseded (18 Nov):** C0 was completed on Procida; see [HARJU_CODE_C0_RESULTS_20261118.md](HARJU_CODE_C0_RESULTS_20261118.md).
+
 Stopped part-way through because the usage limit was reached.
 
 ## Done
