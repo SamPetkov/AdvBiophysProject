@@ -1,0 +1,6 @@
+r_c = 2.2138  (t=0 uniform-chain fit, rms log 0.233)
+V1 worst |E err| (pp): 1.0714158532999507
+coh absolute {'n': 114, 'rms_diff_pp': 33.9246456448553, 'max_abs_diff_pp': 69.3804401106294, 'frac_within_2pp': 0.017543859649122806, 'frac_sign_agree': 0.956140350877193}
+coh contrast {'n': 72, 'rms_diff_pp': 47.797587525398455, 'max_abs_diff_pp': 75.27559251545426, 'frac_within_2pp': 0.06944444444444445, 'frac_sign_agree': 0.9861111111111112}
+topo absolute {'n': 114, 'rms_diff_pp': 21.249770636666042, 'max_abs_diff_pp': 49.05382043358013, 'frac_within_2pp': 0.03508771929824561, 'frac_sign_agree': 0.956140350877193}
+topo contrast {'n': 72, 'rms_diff_pp': 28.667044114261166, 'max_abs_diff_pp': 54.41486215536428, 'frac_within_2pp': 0.05555555555555555, 'frac_sign_agree': 0.9861111111111112}

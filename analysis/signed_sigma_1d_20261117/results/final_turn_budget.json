@@ -1,0 +1,14 @@
+{
+ "A": {
+  "fork_local": 0.889432994581162,
+  "distributed": 0.0,
+  "swivel_to_precatenanes": 0.110567005418838,
+  "max_ledger_rel_err": 4.086185945346107e-14
+ },
+ "B": {
+  "fork_local": 0.0,
+  "distributed": 0.0,
+  "swivel_to_precatenanes": 1.0,
+  "max_ledger_rel_err": 4.5144830557648206e-15
+ }
+}
