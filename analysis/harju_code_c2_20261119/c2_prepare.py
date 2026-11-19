@@ -77,8 +77,71 @@ def main():
             stage_dir(name, t, None, real if src == "real" else None)
             man["runs"][name] = dict(stage=t, stage_lin_length=THEIRS[t], fork_table=None, role=role,
                                      target=("real processed map" if src == "real" else f"fwd_{src}_{t} contacts, rounds 30-59"))
+        # ---- C2-A (19 Nov): truth = the authors' model WITHOUT sister-sister interaction energies (c1_make
+        # C1_NO_TRANS=1), each copy keeping the t = 0 organisation; inference = their unmodified model.
+        for src in ("spread", "single"):
+            table = spread if src == "spread" else None
+            stage_dir(f"fwdA_{src}_{t}", t, table, real)
+            man["runs"][f"fwdA_{src}_{t}"] = dict(stage=t, stage_lin_length=THEIRS[t], fork_table=table,
+                                                 role=f"truth A ({src}): t=0 energies, no sister-sister energy")
+            stage_dir(f"infA_{src}_{t}", t, None, None)
+            man["runs"][f"infA_{src}_{t}"] = dict(stage=t, stage_lin_length=THEIRS[t], fork_table=None,
+                                                 role=f"C2-A inference on truth A ({src})", target=f"fwdA_{src}_{t} contacts, rounds 30-59")
+        # ---- C2-B (19 Nov): truth = our Gaussian population layer (no mechanics), analysed by their inference
+        for src in ("spread", "single"):
+            d = OUT / f"infB_{src}_{t}"
+            stage_dir(f"infB_{src}_{t}", t, None, None)
+            gaussian_target(t, src, d / f"processed_{t}min.txt")
+            man["runs"][f"infB_{src}_{t}"] = dict(stage=t, stage_lin_length=THEIRS[t], fork_table=None,
+                                                 role=f"C2-B inference on Gaussian truth ({src})",
+                                                 target="analysis/physical_model_20261117 population layer, all cells replicate")
     (OUT / "manifest.json").write_text(json.dumps(man, indent=1))
     print("prepared", sorted(man["runs"]))
+
+
+_POOL = None
+
+
+def gaussian_target(t, src, out_file):
+    """Gaussian population Hi-C (no mechanics) in the authors' input format.
+
+    spread: the measured initiation spread (sd 6.44 min, fitted fork speeds), all cells replicating, median fork on
+    the authors' fork at 30 min (as in C1 `spreadc`) and the fit median at 45 min (equal to theirs); single: one sharp
+    fork at the authors' position (n = 73 / 114 bins). Sister cohesion tau = (2, 25) min in both. Then: rotate to the
+    model's coordinates (ori at bin 305), zero |i-j| <= 1 and the corner pairs, symmetrise, rescale to a total of N.
+    """
+    global _POOL
+    import os
+    os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+    import sys
+    import numpy as np
+    sys.path.insert(0, str(ROOT / "analysis/physical_model_20261117"))
+    import gnet as G
+    import population as POP
+    rc = json.loads((ROOT / "analysis/physical_model_20261117/results/validation.json").read_text())["rc"]
+    pop = POP.dispersion_params()
+    pop["a"] = 1.0
+    v = 0.5 * (pop["vR"] + pop["vL"])
+    n_fork = {30: 73, 45: 114}[t]
+    if src == "spread":
+        if t == 30:
+            pop["m"] = t - THEIRS[t] * 2.5 / v          # centre the spread on the authors' fork (730 kb)
+        if _POOL is None:
+            _POOL = POP.make_pool(6)
+        C, _ = POP.population_map(t, pop, rc, tau=(2.0, 25.0), pool=_POOL)
+    else:
+        rep = G.harju_rep(n_fork)
+        T = G.Topo(rep)
+        x = G.x_harju(G.IDX)
+        ages = np.where(rep, (G.BIN * (n_fork + 0.5) - x) / v, np.nan)
+        C = G.cell_map(T, np.ones(T.n), rc, G.cohesion_weight(ages, x, 2.0, 25.0))
+    M = np.roll(np.roll(C, 305, axis=0), 305, axis=1)
+    i, j = np.meshgrid(np.arange(G.N), np.arange(G.N), indexing="ij")
+    mask = np.abs(i - j) > 1
+    mask[0, G.N - 1] = mask[G.N - 1, 0] = False
+    M = np.where(mask, 0.5 * (M + M.T), 0.0)
+    M *= G.N / M.sum()
+    np.savetxt(out_file, M, fmt="%.8g")
 
 
 if __name__ == "__main__":
