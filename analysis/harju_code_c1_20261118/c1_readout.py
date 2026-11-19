@@ -15,6 +15,7 @@ Output: results/c1_readout.json
 from __future__ import annotations
 
 import json
+import os
 import pathlib
 import sys
 import types
@@ -40,9 +41,10 @@ except SyntaxError:  # Python < 3.8 (Procida): the same two functions, extracted
 import hic  # noqa: E402
 
 N, RED, ORI_BIN = 405, 4, 305
-RUNS = ROOT / ".cache/harju_c1/runs"
+RUNS = pathlib.Path(os.environ.get("C1_RUNS", str(ROOT / ".cache/harju_c1/runs")))   # C2 reuses this readout
 USE = 20          # last rounds used for the ensemble
-MANIFEST = json.loads((HERE / "c1_inputs/manifest.json").read_text())
+MANIFEST = json.loads(pathlib.Path(os.environ.get("C1_MANIFEST", str(HERE / "c1_inputs/manifest.json"))).read_text())
+WARM_FMT = os.environ.get("C1_WARM_FMT", str(HERE / "c1_inputs/warm{t}/Energies/energies_0.txt"))
 
 
 def fitmask():
@@ -73,14 +75,15 @@ def main():
     out = {}
     for run_dir in sorted(p for p in RUNS.iterdir() if p.is_dir()):
         name = run_dir.name
-        base = name[:-5] if name.endswith("_cont") else name   # continuation runs share the parent's inputs
+        base = name[:-5] if name.endswith("_cont") else name.split("__")[0]   # continuations / variants share inputs
         info = MANIFEST["runs"][base]
         t = info["stage"]
         res_dir = next(run_dir.glob("2026-*"), None)
         if res_dir is None:
             continue
         steps = sorted(int(p.stem.split("_")[1]) for p in (res_dir / "Contacts").glob("contacts_*.txt"))
-        T = norm(np.loadtxt(ROOT / f".cache/harju_processed_inputs/processed_{t}min.txt"))
+        own = run_dir / "Input" / f"processed_{t}min.txt"     # the run's own target (synthetic for C2)
+        T = norm(np.loadtxt(own if own.exists() else ROOT / f".cache/harju_processed_inputs/processed_{t}min.txt"))
         conv = []
         prevE = None
         for s in steps:
@@ -88,9 +91,11 @@ def main():
             Ef = res_dir / "Energies" / f"energies_{s}.txt"
             E = np.loadtxt(Ef) if Ef.exists() else None
             dE = float(np.mean(np.abs(E - prevE)[MASK])) if (E is not None and prevE is not None) else None
-            conv.append(dict(step=s, fit_near=rms_log(C, T, 8), fit_all=rms_log(C, T), mean_abs_dE=dE))
+            sf = res_dir / "Positions" / f"separations_{s}_site1220.txt"
+            sep = float(np.loadtxt(sf).ravel()[0]) if sf.exists() else None   # ori separation / cell length
+            conv.append(dict(step=s, fit_near=rms_log(C, T, 8), fit_all=rms_log(C, T), mean_abs_dE=dE, ori_sep=sep))
             prevE = E
-        warm = np.loadtxt(ROOT / f"analysis/harju_code_c1_20261118/c1_inputs/warm{t}/Energies/energies_0.txt")
+        warm = np.loadtxt(WARM_FMT.format(t=t))
         Elast = np.loadtxt(res_dir / "Energies" / f"energies_{steps[-1]}.txt")
         forks = info["fork_table"] or [info["stage_lin_length"]] * MANIFEST["threads"]
         def bands_for(use):
@@ -138,8 +143,9 @@ def main():
     pub = hic.harju_E()
     out["published"] = {t: {f"{s}|{b}|{a}": 100 * v for s, d in hic.SCALES.items()
                             for (b, a), v in hic.band_means(pub[t][s], hic.HARJU_N[t], d).items()} for t in (10, 30, 45)}
-    (HERE / "results").mkdir(exist_ok=True)
-    (HERE / "results/c1_readout.json").write_text(json.dumps(out, indent=1, default=float))
+    outf = pathlib.Path(os.environ.get("C1_OUT", str(HERE / "results/c1_readout.json")))
+    outf.parent.mkdir(parents=True, exist_ok=True)
+    outf.write_text(json.dumps(out, indent=1, default=float))
     for name, r in out.items():
         if name == "published":
             continue
