@@ -1,4 +1,6 @@
-# C2 results: protocol validated; "no mechanics" truth from t = 0 energies fails
+# C2 results: the authors' inference creates the fork-local pattern from no-mechanics data
+
+**Update, 19 Nov evening.** Options A and B below were both run (section "C2-A and C2-B"). Both give an answer. The first attempt (t = 0 energies on a replicating chromosome) remains documented as a failed truth.
 
 19 November 2026. Code is in [`analysis/harju_code_c2_20261119/`](../analysis/harju_code_c2_20261119/). Runs: Procida `~/harju_c2/runs/` (not copied). Readout: `results/c2_readout.json`.
 
@@ -52,3 +54,68 @@ The truth must be a realistic no-mechanics replicating chromosome. Options:
   - This is cheap; the Layer B maps already exist.
   - Its contact-vs-distance shape differs from real Hi-C, but the spread-minus-null difference isolates the artefact.
 - **C.** Skip a synthetic truth. C1 already tests fork spread inside the authors' inference on the real data.
+
+
+## C2-A and C2-B (run 19 Nov, after "explore both directions")
+
+**Truths.**
+- **A.** The authors' model with t = 0 energies and **no sister–sister interaction energy**, applied in the truth runs only (`c1_make.py`, `C1_NO_TRANS=1`).
+  - Contacts are still counted, and parent DNA keeps its energies with both sisters.
+  - Ori separation is learned to the microscopy target. Rounds 30–59 form the target.
+- **B.** Our Gaussian population layer, with no mechanics, all cells replicating and cohesion τ = (2, 25) min, converted to the authors' input format.
+
+**Fork models.**
+- *spread*: the measured spread, centred on the authors' fork at 30 min, at the fit median (= their fork) at 45 min.
+- *single*: one sharp fork at their position. This is the null.
+
+**Inference.** The authors' unmodified model with their single fork, as in the validated `inf_real` runs: cold start from t = 0 energies, Hi-C learning 0.05, 120 × 2e7 moves.
+
+**Realism and fit (near-diagonal RMS log error, mean of the last 40 rounds).**
+
+| | Truth vs real map | Inference vs its target |
+|---|---|---|
+| A | 0.31–0.41 (first attempt: 1.9–2.4) | 0.04–0.10 |
+| B | — | 0.17–0.19 |
+| Real-map validation | — | 0.12–0.14 |
+
+**40-kb contrasts, pp: last window (previous window), right / left.**
+
+| Run | Near − far | Behind − far |
+|---|---|---|
+| Truth A, spread 30 (no inference) | +0.7 (+1.5) / +1.7 (+2.6) | +2.9 (+2.4) / +1.7 (+3.0) |
+| **A, spread 30** | **−5.2 (−3.6) / −5.6 (−5.9)** | **+4.1 (+4.6) / +4.6 (+2.9)** |
+| A, single 30 (null) | −0.1 (+3.5) / +0.6 (−0.3) | +0.4 (+3.3) / +1.9 (+2.0) |
+| **B, spread 30** | **−6.3 (−3.1) / −7.9 (−7.8)** | **+4.2 (+7.8) / +4.5 (+2.4)** |
+| B, single 30 (null) | −2.2 (+0.8) / −3.5 (−3.6) | +2.0 (+1.5) / +1.2 (−0.3) |
+| Real map, same protocol (`inf_real_30`) | −0.2 (−1.7) / −5.2 (−1.8) | +11.1 (+11.9) / +8.8 (+9.7) |
+| Published 30 min | −0.9 / −3.1 | +12.3 / +10.4 |
+| Truth A, spread 45 (no inference) | +3.0 (+5.1) / +1.9 (+4.2) | +0.6 (−0.3) / +1.2 (+1.4) |
+| **A, spread 45** | **−1.9 (−0.2) / −2.4 (−4.0)** | **+4.0 (+5.2) / +3.8 (+4.4)** |
+| A, single 45 (null) | +4.7 (+3.2) / +4.0 (+3.8) | +1.4 (+1.0) / +1.7 (+1.8) |
+| **B, spread 45** | **−5.2 (−4.9) / −9.7 (−6.7)** | **+3.6 (+2.7) / +0.3 (+2.5)** |
+| B, single 45 (null) | −0.3 (−1.1) / −3.2 (−3.1) | −1.5 (−1.5) / −1.3 (−2.4) |
+| Real map, same protocol (`inf_real_45`) | −4.8 (−7.1) / −2.4 (−2.3) | +5.3 (+1.8) / +7.8 (+7.3) |
+| Published 45 min | −7.0 / −3.9 | +3.3 / +8.3 |
+
+### What this shows
+
+1. **The pattern appears from no-mechanics data.**
+   - The authors' single-fork inference, applied to no-mechanics Hi-C with the measured fork spread, **produces compaction ahead of the fork and extension behind it**.
+   - The truth itself has neither: truth A shows near − far +0.7 to +3.0 pp.
+   - This holds with two independent truths (their own model and a Gaussian polymer) and at both times.
+2. **Size, relative to the single-fork null.**
+   - Near − far: A −5.1 / −6.2 (30 min) and −6.6 / −6.4 (45 min); B −4.1 / −4.4 and −4.9 / −6.5 pp.
+   - Behind − far: A +3.7 / +2.7 and +2.6 / +2.1; B +2.2 / +3.3 and +5.1 / +1.6 pp.
+3. **Compared with the real data analysed the same way.**
+   - **Compaction ahead:** the artefact is as large as the real signal or larger. Real minus null: −0.1 / −5.8 at 30 min, −9.5 / −6.4 at 45 min. This is about 70–100 % at 45 min, and more than the real signal on the 30-min right arm.
+   - **Extension behind:** the artefact accounts for **34–67 % (truth A)** and **21–48 % (truth B)**, with one B value at 131 % (45 min, right arm). Real minus null: +10.7 / +6.9 at 30 min, +3.9 / +6.1 at 45 min.
+4. **This agrees with C1 from the other direction.** Adding the spread to the inference removes the pattern from real data. Adding the spread to no-mechanics data creates it.
+
+### Caveats
+
+- **What "no mechanics" means here:**
+  - In A it is "t = 0 energies, no sister–sister energy". This is a declared change to the truth model only, and its maps differ from the real ones (RMS log error 0.31–0.41).
+  - In B it is a Gaussian polymer, which the authors' model fits less well (0.17–0.19).
+- **The nulls are not zero:** e.g. A single 45 gives near − far +4.7 / +4.0. The artefact is therefore stated relative to the null.
+- **Noise:** single contrasts differ by 2–4 pp between windows, and each condition is a single run.
+- **Coverage:** only 30 and 45 min, with all cells replicating.

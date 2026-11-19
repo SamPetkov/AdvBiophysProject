@@ -66,6 +66,77 @@
    "role": "protocol validation",
    "target": "real processed map"
   },
+  "fwdA_spread_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": [
+    484,
+    440,
+    416,
+    400,
+    388,
+    372,
+    364,
+    352,
+    344,
+    336,
+    328,
+    320,
+    312,
+    304,
+    296,
+    288,
+    280,
+    272,
+    264,
+    256,
+    248,
+    240,
+    232,
+    220,
+    212,
+    196,
+    184,
+    168,
+    144,
+    100
+   ],
+   "role": "truth A (spread): t=0 energies, no sister-sister energy"
+  },
+  "infA_spread_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2-A inference on truth A (spread)",
+   "target": "fwdA_spread_30 contacts, rounds 30-59"
+  },
+  "fwdA_single_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "truth A (single): t=0 energies, no sister-sister energy"
+  },
+  "infA_single_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2-A inference on truth A (single)",
+   "target": "fwdA_single_30 contacts, rounds 30-59"
+  },
+  "infB_spread_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2-B inference on Gaussian truth (spread)",
+   "target": "analysis/physical_model_20261117 population layer, all cells replicate"
+  },
+  "infB_single_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2-B inference on Gaussian truth (single)",
+   "target": "analysis/physical_model_20261117 population layer, all cells replicate"
+  },
   "fwd_spread_45": {
    "stage": 45,
    "stage_lin_length": 456,
@@ -116,6 +187,77 @@
    "fork_table": null,
    "role": "protocol validation",
    "target": "real processed map"
+  },
+  "fwdA_spread_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": [
+    656,
+    612,
+    588,
+    568,
+    556,
+    544,
+    532,
+    524,
+    512,
+    504,
+    496,
+    488,
+    480,
+    472,
+    464,
+    456,
+    452,
+    444,
+    436,
+    428,
+    420,
+    408,
+    400,
+    392,
+    380,
+    368,
+    352,
+    336,
+    312,
+    268
+   ],
+   "role": "truth A (spread): t=0 energies, no sister-sister energy"
+  },
+  "infA_spread_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2-A inference on truth A (spread)",
+   "target": "fwdA_spread_45 contacts, rounds 30-59"
+  },
+  "fwdA_single_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "truth A (single): t=0 energies, no sister-sister energy"
+  },
+  "infA_single_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2-A inference on truth A (single)",
+   "target": "fwdA_single_45 contacts, rounds 30-59"
+  },
+  "infB_spread_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2-B inference on Gaussian truth (spread)",
+   "target": "analysis/physical_model_20261117 population layer, all cells replicate"
+  },
+  "infB_single_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2-B inference on Gaussian truth (single)",
+   "target": "analysis/physical_model_20261117 population layer, all cells replicate"
   }
  }
 }

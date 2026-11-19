@@ -88,4 +88,24 @@ f = (build / 'files.h').read_text()
 old = '    std::remove(fn_old.str().c_str());'
 assert f.count(old) == 1
 (build / 'files.h').write_text(f.replace(old, '    // C1: keep all configurations (upstream deletes the previous round here)'))
+if os.environ.get('C1_NO_TRANS', '0') == '1':
+    # C2-A truth model only: no interaction energy between the two SISTER copies (a replicated ring monomer and a
+    # linear-copy monomer). Contacts are still counted; parent (unreplicated) monomers keep their energies with
+    # both sisters (Eq. S1 cis-like pairs). The moving copy is identified by the polymer reference passed in.
+    e = (build / 'energy_changes.h').read_text()
+    old_e = '    double energy_change = 0;\n'
+    assert e.count(old_e) == 1
+    e = e.replace(old_e, old_e + '    const bool c2_moving_ring = (&polym == &polymer[thread_num]); // C2-A\n', 1)
+    ring_hdrs = ['for (auto elem : locations[thread_num][{ prop_move1[0],prop_move1[1],prop_move1[2] }]) {',
+                 'for (auto elem : locations[thread_num][{ polym[(site + 1) % pol_length][0],polym[(site + 1) % pol_length][1],polym[(site + 1) % pol_length][2] }]) {']
+    lin_hdrs = ['for (auto elem : locations_lin[thread_num][{ prop_move1[0],prop_move1[1],prop_move1[2] }]) {',
+                'for (auto elem : locations_lin[thread_num][{ polym[(site + 1) % pol_length][0],polym[(site + 1) % pol_length][1],polym[(site + 1) % pol_length][2] }]) {']
+    for h in ring_hdrs:
+        assert e.count(h) == 1, h
+        e = e.replace(h, h + ' if (!c2_moving_ring && is_replicated[thread_num][elem*reduction_factor]) continue; // C2-A: no sister-sister energy')
+    for h in lin_hdrs:
+        assert e.count(h) == 1, h
+        e = e.replace(h, h + ' if (c2_moving_ring && is_replicated[thread_num][(site+1)%pol_length]) continue; // C2-A: no sister-sister energy')
+    (build / 'energy_changes.h').write_text(e)
+    print('C2-A: sister-sister interaction energies removed (truth model)')
 print('configured', build)
