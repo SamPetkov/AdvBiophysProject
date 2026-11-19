@@ -27,6 +27,8 @@ OUT = HERE / "c1_inputs"
 THREADS = 30
 THEIRS = {10: 72, 30: 292, 45: 456}
 CELL_LEN = {10: 19, 30: 22, 45: 24}
+SEP_TARGET = {10: 0.732, 30: 0.791, 45: 0.852}   # Experimental_validation_data/12oclock_mean_distances.txt (fraction of cell length)
+A_GAIN = 0.438                                   # fitted read-count gain = replicating fraction in the mixture variant
 DEP = ROOT / ".cache/harju_c0/deposited/Raw_ME_configs/Full_MaxEnt_correct_oridist"
 CONV = ROOT / ".cache/4D_MaxEnt_analysis/Converged_energies/Full MaxEnt model"
 WARM_SRC = {10: ("dep", DEP / "2021-11-26_182016_10/Energies", "0"),
@@ -62,6 +64,16 @@ def main():
         if t == 30:   # same spread, centred on the authors' fork (data's copy-number step) instead of the fit median
             x0 = THEIRS[t] * 2.5
             variants["spreadc"] = (THEIRS[t], [lin_from_kb(x0 - v * sd * qk) for qk in q])
+        # mixture (read-gain bracket): round(a * 30) replicating threads carrying quantiles of the same spread, listed
+        # first so that thread 0 has a fork (the code's separation update checks thread 0), plus non-replicating threads
+        nr = int(round(A_GAIN * THREADS))
+        qm = ndtri((np.arange(nr) + 0.5) / nr)
+        if t == 30:
+            mix = [lin_from_kb(THEIRS[t] * 2.5 - v * sd * qk) for qk in qm]
+            variants["mixc"] = (THEIRS[t], sorted(mix, reverse=True) + [0] * (THREADS - nr))
+        if t == 45:
+            mix = [lin_from_kb(v * (t - (m + sd * qk))) for qk in qm]
+            variants["mix"] = (THEIRS[t], sorted(mix, reverse=True) + [0] * (THREADS - nr))
         if med > 0:
             variants["median"] = (med, None)
         for var, (stage_lin, table) in variants.items():
@@ -74,6 +86,11 @@ def main():
                 (d / "fork_distributions").mkdir()
                 (d / "fork_distributions" / f"c1_stage_{t}.txt").write_text(
                     "".join(f"1 {x}\n" for x in table) + "-1 0\n")
+            # copy with the microscopy ori-separation target (only used when separation learning is on)
+            ds = OUT / f"input_{var}_{t}_sep"
+            shutil.copytree(d, ds)
+            (ds / "crescentus_separations_3" / f"crescentus_separations_3_stage_{t}.txt").write_text(
+                f"lin_length {stage_lin}\nlength {CELL_LEN[t]}\nmean_separations begin 1220 {SEP_TARGET[t]} end\n")
             manifest["runs"][f"{var}_{t}"] = dict(stage=t, stage_lin_length=stage_lin, fork_table=table,
                                                   warm_start=f"{kind}:{src.name}:iteration {it}",
                                                   fork_kb=[x * 2.5 for x in table] if table else stage_lin * 2.5)

@@ -73,19 +73,65 @@ Nothing else was changed (`c1_make.py` asserts each edit).
 
 ## Caveats (stated plainly)
 
-- **The spread models fit the Hi-C less well and have not settled.**
-  - Near-diagonal (20–80 kb) RMS log error to the Hi-C target at the last round: single fork 0.045–0.063; spread 0.12 (30 min), 0.13–0.19 (45 min), 0.26 (`spreadc_30`).
-  - Their fit fluctuates from round to round (e.g. `spread_45_cont`: 0.13–0.23).
+- **The spread models fit the Hi-C less well.**
+  - *Corrected 19 Nov:* the per-round fit is noisy (round-to-round SD 0.04–0.07), so means over the last 40 rounds replace the single last-round values first quoted here (0.045–0.063 vs 0.12–0.26).
+  - Near-diagonal (20–80 kb) RMS log error, mean of the last 40 rounds:
+
+    | Time | Single fork | Spread |
+    |---|---|---|
+    | 10 min | 0.046 | 0.085 |
+    | 30 min | 0.067 | 0.149–0.187 |
+    | 45 min | 0.131 | 0.207 |
+
+    The gap is about 0.04–0.10.
   - So this shows the pattern **depends on** the fork model. It does not show that the spread model is the better description. A model that fits as well as theirs, with the fork spread included, has not been obtained.
 - **Not tested:** the non-replicating fraction (read gain a = 0.44) or a causal initiation distribution. With all cells replicating, the model has more two-copy DNA than the coverage profile indicates, which may explain part of the worse fit.
 - **The ori-separation energy was kept fixed** at the published values; it was not re-learned for the spread.
 - **Fork table discretisation:** 30 threads, 10-kb bins. Forks under 20 kb are dropped (affects 10 min).
 - **Window-to-window variation** of single contrasts is up to ~4 pp. The 45-min conclusion (a change of 5–10 pp, the same sign in all four spread windows) exceeds it; the 30-min ahead change (~2–4 pp) is borderline.
 
+## Round 3, "settling" (19 Nov)
+
+**What changed.**
+- **Ori-separation learning on**, at the authors' rate (0.5), towards the microscopy targets (0.791 / 0.852 of cell length).
+  - The released code averages the measured separation over *all* threads, which dilutes it once some threads carry no fork. The average is restricted to replicated threads, as the authors' removed weighting code did.
+  - This is identical when all threads replicate.
+- **80-round continuations** (2e7 moves per round) of `spread_45_cont`, `spreadc_30`, `theirs_45` and `theirs_30`.
+- **New read-gain mixture runs** (120 rounds): 13 replicating threads spread as measured, plus 17 non-replicating threads (a = 0.44). `mix_45` uses the fit median; `mixc_30` is centred on their fork.
+
+**Settled?** The criterion, declared before the runs: over the last 40 rounds, fit slope below 0.001 per round and the two 20-round windows agreeing within 2 pp.
+
+| Run | Ori separation (target) | Fit, last-40 mean ± SD (slope per round) | Settled |
+|---|---|---|---|
+| `theirs_30__sep` | 0.770 (0.791) | 0.084 ± 0.048 (−0.0005) | yes (behind-band windows differ by 2.05 pp) |
+| `spreadc_30__sep` | 0.784 | 0.169 ± 0.047 (+0.0010) | borderline (left near − far windows differ by 2.9 pp) |
+| `mixc_30__sep` | 0.822 | 0.164 ± 0.085 (−0.0012) | no (right near − far windows differ by 3.0 pp) |
+| `theirs_45__sep` | 0.836 (0.852) | 0.155 ± 0.062 (−0.0011) | no (right near − far windows differ by 3.7 pp) |
+| `spread_45__sep` | 0.857 | 0.198 ± 0.068 (−0.0007) | **yes** |
+| `mix_45__sep` | 0.867 | 0.209 ± 0.094 (+0.0025) | no |
+
+**40-kb contrasts (last window | previous window; published in brackets).**
+
+| Run | Near − far, R | Near − far, L | Behind − far, R | Behind − far, L |
+|---|---|---|---|---|
+| `theirs_30__sep` | −0.0 \| +1.8 (−0.9) | −2.3 \| −3.3 (−3.1) | +11.2 \| +13.3 (+12.3) | +9.8 \| +9.1 (+10.4) |
+| `spreadc_30__sep` | +1.3 \| −0.2 | +0.5 \| −2.4 | **+2.8 \| +3.9** | **+2.5 \| +2.9** |
+| `mixc_30__sep` | +1.6 \| −1.4 | +0.1 \| −1.7 | **+1.9 \| +2.5** | **+2.1 \| +2.0** |
+| `theirs_45__sep` | −3.0 \| −6.6 (−7.0) | −4.3 \| −5.2 (−3.9) | +5.7 \| +4.1 (+3.3) | +6.1 \| +5.9 (+8.3) |
+| `spread_45__sep` | **−1.3 \| −1.6** | **−0.5 \| −1.1** | **−2.5 \| −2.8** | **−2.7 \| −3.7** |
+| `mix_45__sep` | +0.5 \| −1.6 | −2.4 \| +2.4 | −6.5 \| −5.0 | −1.8 \| −1.1 |
+
+**What changes, and what does not.**
+- **45 min.** The settled spread run (`spread_45__sep`) confirms the earlier result under ori-separation learning:
+  - compaction ahead −1.3 / −0.5, against −3.0 to −6.6 / −4.3 to −5.2 in the matching single-fork control;
+  - the extension behind turns negative: −2.5 / −2.7 against +5.7 / +6.1.
+- **30 min.** The extension behind collapses robustly with the spread, with or without the mixture: +1.9 to +3.9 against +9.1 to +13.3 in the control. The compaction ahead is too small at 30 min, even in the control, to tell apart from the 2–3 pp difference between windows.
+- **Read-gain mixture.** It does not improve the fit (0.164 / 0.209 vs 0.169 / 0.198 with all cells replicating) and does not change the conclusions. The single-fork model still fits the near-diagonal Hi-C better, by about 0.04–0.07.
+
+So **a spread-fork model that fits as well as their single fork has still not been found**. The C1 conclusion therefore stays as stated: the published pattern **depends on** the single-fork assumption.
+
 ## Not done
 
-- the gain-mixture variant;
-- re-learning the ori-separation energy;
-- longer runs until the spread fits settle;
-- 60 and 75 min;
-- C2 (the authors' inference on simulated no-mechanics Hi-C).
+- 60 and 75 min.
+- Longer runs for the unsettled spread variants.
+- C2 (the authors' inference on Hi-C simulated by their own model with no mechanics): launched 19 Nov, see the C2 note when complete.

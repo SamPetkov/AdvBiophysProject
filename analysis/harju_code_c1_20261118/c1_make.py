@@ -12,9 +12,13 @@ Edits (each asserted):
     the authors' schedule mc_moves*sqrt(step+1) with 80 rounds unless --const;
  6. keep every round's configuration (upstream deletes the previous round).
 usage: python3 c1_make.py RUNDIR STAGE THREADS IT_STEPS MC_MOVES BURN_IN LR FORKTABLE(yes|no) SCHEDULE(sqrt|const) [INIT_DIR INIT_ITER]
+ 8. optional (env C1_SEP_LR > 0): learn the ori-separation energy at that rate (the authors' default is 0.5),
+    averaging the measured separation over threads whose ori is replicated (the released code divides by all
+    threads, diluting it once some threads carry no fork; the authors' removed weighting code restricted it);
  7. optional continuation: start configurations AND energies from INIT_DIR (relative to RUNDIR) at round INIT_ITER
     (the authors' own initConfig / initEnerg readers; the previous run must have kept its configurations).
 """
+import os
 import pathlib
 import shutil
 import sys
@@ -61,7 +65,17 @@ rep('std::string HiC_file = dir + "Input/GSM1120456_Laublab_BglII_HiC_NA1000_cel
     f'std::string HiC_file = dir + "Input/processed_{stage}min.txt";')
 rep('double learning_rate{ 0.05 };', f'double learning_rate{{ {lr} }};')
 rep('double learning_rate_means { 0.5 };', 'double learning_rate_means { 0 };')
-rep('double learning_rate_separations { 0.5 };', 'double learning_rate_separations { 0 };')
+sep_lr = float(os.environ.get('C1_SEP_LR', '0'))
+rep('double learning_rate_separations { 0.5 };', f'double learning_rate_separations {{ {sep_lr} }};')
+if sep_lr > 0:
+    rep('z_separation_data_tot[l%number_of_stages][i] += z_separation_data[l][i]/number_of_threads*number_of_stages/',
+        'z_separation_data_tot[l%number_of_stages][i] += z_separation_data[l][i]/std::max(1, c1_n_rep_sep[i])/')
+    rep('        for (int l=0; l < number_of_threads; l++) { //JM: calculation of average z coordinates',
+        '        std::vector<int> c1_n_rep_sep(sites_constrained_separation.size(), 0); // C1: replicated threads per site\n'
+        '        for (int l = 0; l < number_of_threads; l++)\n'
+        '            for (int i = 0; i < (int)sites_constrained_separation.size(); i++)\n'
+        '                if (is_replicated[l][sites_constrained_separation[i]]) c1_n_rep_sep[i]++;\n'
+        '        for (int l=0; l < number_of_threads; l++) { //JM: calculation of average z coordinates')
 rep('lin_length[l%number_of_stages]', 'lin_length[l]', count=6)
 rep('bool initEnerg =true;', 'bool initEnerg =true;\nbool use_fork_distribution = false; // C1 build fix: definition removed upstream (8b8ca43), still referenced in files.h')
 if forktable:
