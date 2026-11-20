@@ -258,6 +258,34 @@
    "fork_table": null,
    "role": "C2-B inference on Gaussian truth (single)",
    "target": "analysis/physical_model_20261117 population layer, all cells replicate"
+  },
+  "infM_T1gain_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + T1 {}, cohesion x1.0, read gain a=0.43829356752190063",
+   "target": "Gaussian population layer, spread as C2-B, gain a=0.43829356752190063"
+  },
+  "infM_T1gain_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + T1 {}, cohesion x1.0, read gain a=0.43829356752190063",
+   "target": "Gaussian population layer, spread as C2-B, gain a=0.43829356752190063"
+  },
+  "infM_M2k04_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + M2 {'kappa': -0.4}, cohesion x1.0, read gain a=1.0",
+   "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
+  },
+  "infM_M2k04_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + M2 {'kappa': -0.4}, cohesion x1.0, read gain a=1.0",
+   "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
   }
  }
 }

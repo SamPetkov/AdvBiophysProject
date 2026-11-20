@@ -174,4 +174,33 @@ def lam_sum(topo, cell, parts=(), **kw):
     return v
 
 
-REGISTRY = {"N1": lam_N1, "P1": lam_P1, "P1G": lam_P1G, "P2": lam_P2, "P3": lam_P3, "SUM": lam_sum}
+# ---------------------------------------------------------------- behind-fork-only candidates (brief 20 Nov)
+def lam_M1(topo, cell, tau_g=10.0, **kw):
+    """M1: daughter DNA born relaxed (sigma = 0), gyrase restores sigma0 with time constant tau_g.
+    lambda = L(sigma_d) / L(sigma0) on both daughter copies (Joyeux 2020 compaction map); parent DNA lambda = 1."""
+    rep = cell["rep"]
+    if not rep.any():
+        return np.ones(topo.n)
+    Lref = L_of(np.array(SIGMA0))
+    sd = SIGMA0 * (1.0 - np.exp(-np.nan_to_num(cell["ages"], nan=0.0) / tau_g))
+    v_beh = (L_of(sd) / Lref) ** 2
+    return _nodes(topo, np.where(rep, v_beh, 1.0), v_beh)
+
+
+def lam_M2(topo, cell, kappa=-0.3, tau_off=110.0, **kw):
+    """M2: NAP (HU / GapR) evicted at the fork, daughters re-loaded from a conserved pool with slow exchange
+    (tau_off = 110 min); lambda = 1 + kappa (theta_d - 1) on daughters only; parent DNA kept at lambda = 1."""
+    rep = cell["rep"]
+    if not rep.any():
+        return np.ones(topo.n)
+    tau_c = cell["t"] - cell["ti"]
+    v = 0.5 * (cell["vR"] + cell["vL"])
+    ts, th_u, U, k = _p2_tables(tau_off, v)
+    ages = np.nan_to_num(cell["ages"], nan=0.0)
+    thd = np.exp(-k * tau_c) * (np.interp(tau_c, ts, U) - np.interp(np.maximum(tau_c - ages, 0.0), ts, U))
+    lam_d = np.maximum(1.0 + kappa * (thd - 1.0), 0.05)
+    return _nodes(topo, np.where(rep, lam_d ** 2, 1.0), lam_d ** 2)
+
+
+REGISTRY = {"N1": lam_N1, "P1": lam_P1, "P1G": lam_P1G, "P2": lam_P2, "P3": lam_P3, "SUM": lam_sum,
+            "M1": lam_M1, "M2": lam_M2}
