@@ -1,0 +1,48 @@
+t= 0 n=4043 sum=1000000.0 mean=247.34 min=0.0 max=5034.6 n_zero=17 last=290.3 last/median=1.247
+t=10 n=4043 sum=1000000.0 mean=247.34 min=0.0 max=493.5 n_zero=17 last=365.0 last/median=1.491
+t=30 n=4043 sum=1000000.0 mean=247.34 min=0.0 max=476.9 n_zero=17 last=276.2 last/median=1.173
+t=45 n=4043 sum=1000000.0 mean=247.34 min=0.0 max=474.2 n_zero=17 last=248.7 last/median=1.010
+t=60 n=4043 sum=1000000.0 mean=247.34 min=0.0 max=429.8 n_zero=17 last=206.9 last/median=0.823
+t=75 n=4043 sum=1000000.0 mean=247.34 min=0.0 max=390.1 n_zero=17 last=215.3 last/median=0.860
+1e6/4042.929 = 247.34542704064305  (expected mean if RPKM with all reads mapped to 1-kb bins)
+Hi-C shape (405, 405)
+t=0: bins>1.6x mean: [18, 43, 47, 48, 77, 118, 208, 305]  bins<0.5: []  range [0.550,5.498]  bins >1.4x running-median(21): [18, 43, 47, 48, 67, 69, 77, 90, 117, 118, 191, 208, 305, 378]
+t=10: bins>1.6x mean: [0, 3, 403]  bins<0.5: [286, 379]  range [0.455,1.692]  bins >1.4x running-median(21): []
+t=30: bins>1.6x mean: []  bins<0.5: [286]  range [0.396,1.472]  bins >1.4x running-median(21): []
+t=45: bins>1.6x mean: []  bins<0.5: [191, 286]  range [0.415,1.451]  bins >1.4x running-median(21): []
+t=60: bins>1.6x mean: []  bins<0.5: [191, 286, 379]  range [0.455,1.274]  bins >1.4x running-median(21): []
+t=75: bins>1.6x mean: []  bins<0.5: [286, 379]  range [0.438,1.228]  bins >1.4x running-median(21): []
+0m spike values: {18: 1.74, 43: 2.64, 47: 5.5, 48: 4.19, 77: 2.62, 118: 2.78, 208: 1.98, 305: 1.7}
+bin 18: 0m 1-kb/median = [3.74, 6.72, 0.95, 1.08, 1.03, 1.0, 0.93, 0.95, 1.03, 1.07]  | 30m 1-kb/median = [1.27, 1.29, 1.63, 1.52, 1.74, 1.36, 1.39, 1.53, 1.61, 1.51]
+bin 43: 0m 1-kb/median = [1.04, 0.95, 1.01, 0.93, 1.01, 16.15, 4.14, 0.79, 0.99, 1.0]  | 30m 1-kb/median = [1.45, 1.28, 1.23, 1.05, 1.21, 0.86, 0.88, 0.69, 1.07, 1.16]
+bin 47: 0m 1-kb/median = [0.0, 0.82, 1.01, 3.15, 1.14, 1.13, 4.61, 8.68, 21.62, 16.26]  | 30m 1-kb/median = [0.0, 0.92, 1.57, 1.34, 1.14, 1.43, 1.52, 1.52, 1.28, 1.3]
+bin 48: 0m 1-kb/median = [5.06, 1.41, 16.62, 6.77, 1.41, 6.62, 2.52, 1.03, 2.1, 0.97]  | 30m 1-kb/median = [1.45, 1.29, 1.49, 1.23, 1.27, 1.44, 1.64, 1.54, 1.44, 1.59]
+bin 77: 0m 1-kb/median = [2.95, 1.68, 2.39, 14.73, 1.07, 0.9, 1.02, 0.98, 1.05, 1.04]  | 30m 1-kb/median = [1.0, 1.09, 1.01, 0.9, 1.06, 1.0, 1.11, 0.97, 1.29, 1.26]
+bin 118: 0m 1-kb/median = [1.01, 0.96, 0.91, 0.97, 0.99, 0.96, 0.96, 8.54, 5.89, 8.34]  | 30m 1-kb/median = [1.02, 0.95, 0.91, 0.84, 0.86, 0.72, 0.62, 1.05, 0.91, 0.97]
+bin 208: 0m 1-kb/median = [0.99, 1.05, 0.99, 0.99, 1.0, 1.0, 11.99, 1.0, 0.96, 1.02]  | 30m 1-kb/median = [1.15, 0.92, 0.99, 0.85, 0.83, 0.79, 0.78, 0.79, 0.94, 0.97]
+bin 305: 0m 1-kb/median = [1.03, 1.02, 1.07, 0.92, 0.99, 0.95, 9.09, 0.98, 1.0, 0.99]  | 30m 1-kb/median = [1.0, 1.09, 1.03, 0.93, 0.94, 1.07, 0.87, 1.1, 1.08, 1.1]
+same bins at other times (10-kb, rel to running median):
+0 [1.81, 2.81, 5.78, 4.4, 2.78, 2.83, 2.09, 1.81]
+10 [1.04, 0.88, 1.07, 1.28, 1.11, 1.0, 1.06, 1.11]
+30 [1.06, 0.84, 0.96, 1.16, 1.03, 0.94, 1.06, 1.1]
+45 [1.06, 0.83, 0.95, 1.13, 1.04, 0.96, 1.06, 1.08]
+60 [1.08, 0.8, 0.92, 1.13, 1.02, 0.91, 1.03, 1.12]
+75 [1.06, 0.81, 0.93, 1.14, 1.05, 0.93, 1.03, 1.1]
+t=0: gDNA direct argmax=50 argmin=283 max/min=1.749 | HiC colsum argmax=396 argmin=284
+t=10: gDNA direct argmax=404 argmin=304 max/min=1.740 | g/g0 argmax=404 argmin=83 | HiC colsum argmax=396 argmin=284
+t=30: gDNA direct argmax=2 argmin=206 max/min=1.737 | g/g0 argmax=28 argmin=203 | HiC colsum argmax=396 argmin=284
+t=45: gDNA direct argmax=20 argmin=206 max/min=2.008 | g/g0 argmax=29 argmin=203 | HiC colsum argmax=396 argmin=284
+t=60: gDNA direct argmax=19 argmin=203 max/min=1.820 | g/g0 argmax=30 argmin=203 | HiC colsum argmax=396 argmin=208
+t=75: gDNA direct argmax=1 argmin=206 max/min=1.282 | g/g0 argmax=29 argmin=203 | HiC colsum argmax=396 argmin=284
+t=30: top shifts (corr, shift, reflected): [(np.float64(0.7525), 6, False), (np.float64(0.7417), 9, False), (np.float64(0.7374), 5, False)]
+   direct g_t vs HiC_t colsum: top [(np.float64(0.325), 0), (np.float64(0.2956), 1)]
+t=45: top shifts (corr, shift, reflected): [(np.float64(0.8148), 402, True), (np.float64(0.8115), 5, False), (np.float64(0.8115), 4, True)]
+   direct g_t vs HiC_t colsum: top [(np.float64(0.3556), 0), (np.float64(0.336), 1)]
+t=60: top shifts (corr, shift, reflected): [(np.float64(0.5912), 402, True), (np.float64(0.5778), 4, True), (np.float64(0.5615), 401, True)]
+   direct g_t vs HiC_t colsum: top [(np.float64(0.2175), 0), (np.float64(0.1852), 3)]
+t=0: direct gDNA zone means ori5-35=0.977 35-70=1.105 70-115=0.996 115-160=0.970 ter175-230=0.978; HiC colsum ori=1.088 ter=0.998
+t=10: direct gDNA zone means ori5-35=1.187 35-70=0.987 70-115=0.909 115-160=0.948 ter175-230=0.969; HiC colsum ori=1.088 ter=1.049
+t=30: direct gDNA zone means ori5-35=1.289 35-70=1.185 70-115=0.926 115-160=0.865 ter175-230=0.813; HiC colsum ori=1.255 ter=0.874
+t=45: direct gDNA zone means ori5-35=1.281 35-70=1.252 70-115=1.070 115-160=0.800 ter175-230=0.689; HiC colsum ori=1.290 ter=0.759
+t=60: direct gDNA zone means ori5-35=1.119 35-70=1.119 70-115=1.034 115-160=0.984 ter175-230=0.729; HiC colsum ori=1.096 ter=0.781
+t=75: direct gDNA zone means ori5-35=1.049 35-70=1.033 70-115=0.980 115-160=0.997 ter175-230=0.931; HiC colsum ori=1.001 ter=1.000

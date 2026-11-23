@@ -1,0 +1,4 @@
+t=10: gDNA g/g0 symmetry axis at 10.0 kb (corr 0.927); ter-side axis = +2031 kb | Hi-C h/h0 axis at bin 401.5 -> 4020 kb (corr 0.420)
+t=30: gDNA g/g0 symmetry axis at 4016.5 kb (corr 0.943); ter-side axis = +1995 kb | Hi-C h/h0 axis at bin 4.0 -> 45 kb (corr 0.799)
+t=45: gDNA g/g0 symmetry axis at 2038.0 kb (corr 0.980); ter-side axis = +17 kb | Hi-C h/h0 axis at bin 203.5 -> 2040 kb (corr 0.894)
+t=60: gDNA g/g0 symmetry axis at 1984.0 kb (corr 0.938); ter-side axis = +4005 kb | Hi-C h/h0 axis at bin 200.0 -> 2005 kb (corr 0.852)
