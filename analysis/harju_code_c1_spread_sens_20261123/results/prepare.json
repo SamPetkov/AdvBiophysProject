@@ -1,0 +1,77 @@
+{
+ "design": "C1 spread sensitivity (docs/HARJU_CODE_C1_SPREAD_SENSITIVITY_20261123.md): fork tables for alternative\nfork-spread models, built with exactly the C1 conventions (analysis/harju_code_c1_20261118/c1_prepare.py):\n30 threads; thread k carries the mid-quantile initiation time t_k = m + sd * Phi^-1((k + 0.5) / 30); fork\nX_k = v (t - t_k)+ on both arms; rounded to 10-kb bins (lattice monomers = 2.5 kb, multiples of 4); forks under\ntwo bins -> 0 (unreplicated thread); cap 800 monomers. Threads with a fork are listed first (the code's\nseparation update checks thread 0).\n\nSpread models (parameters from the round-4 review, analysis/carbon_review4_20261123/gdna_check/e_extra.out):\n  gdna   gDNA direct fit, 30/45/60 min (Gemini's fit, reproduced): m 20.75, sd 11.04, v 43.1 (mean of 43.9 / 42.3)\n  gdnaw  gDNA direct fit, 10-75 min window:                          m 8.36,  sd 10.53, v 31.0 (mean of 31.5 / 30.5)\n  gdnac  'gdna' at 30 min with the replicating threads shifted so that their mean fork equals the authors' fork\n         (730 kb), as C1's 'spreadc' was centred on it; unreplicated threads kept.\nReference (C1): Hi-C async fit m 12.22, sd 6.44, v 35.2 ('spread', 'spreadc' centred on 730 kb).\n\nAlso writes a copy-number consistency check: the copy-number profile implied by each table (mean over threads of\n1 + [d < X_k], normalised) against the 30/45-min Hi-C column-sum ratio h_t/h_0 (the target maps' marginal) and\nthe gDNA g_t (direct, normalised).\nOutputs: tables/<run>.txt (fork_distributions format), manifest.json (C1 readout format), results/prepare.json\n",
+ "diagnostics": {
+  "gdna_30": {
+   "t": 30,
+   "n_replicating": 24,
+   "mean_fork_kb": 564.1666666666666,
+   "sd_fork_kb": 355.2806011528853,
+   "rms_vs_hic_colsum_ratio": 0.122003074006176,
+   "rms_vs_gdna": 0.08589142499639567
+  },
+  "gdnac_30": {
+   "t": 30,
+   "n_replicating": 24,
+   "mean_fork_kb": 734.1666666666666,
+   "sd_fork_kb": 355.2806011528853,
+   "rms_vs_hic_colsum_ratio": 0.13166996174489098,
+   "rms_vs_gdna": 0.08963065181105322
+  },
+  "gdnaw_30": {
+   "t": 30,
+   "n_replicating": 29,
+   "mean_fork_kb": 695.5172413793103,
+   "sd_fork_kb": 298.3007763164734,
+   "rms_vs_hic_colsum_ratio": 0.17593307599489333,
+   "rms_vs_gdna": 0.1185788231762165
+  },
+  "gdna_45": {
+   "t": 45,
+   "n_replicating": 30,
+   "mean_fork_kb": 1043.6666666666667,
+   "sd_fork_kb": 462.05687480607355,
+   "rms_vs_hic_colsum_ratio": 0.09840376282081585,
+   "rms_vs_gdna": 0.08380270211678002
+  },
+  "C1 spreadc_30": {
+   "t": 30,
+   "n_replicating": 30,
+   "mean_fork_kb": 730.0,
+   "sd_fork_kb": 221.2540018470476,
+   "rms_vs_hic_colsum_ratio": 0.20331741748299711,
+   "rms_vs_gdna": 0.14203629200257542
+  },
+  "C1 spread_30": {
+   "t": 30,
+   "n_replicating": 30,
+   "mean_fork_kb": 626.0,
+   "sd_fork_kb": 222.42002307945808,
+   "rms_vs_hic_colsum_ratio": 0.20174582128731003,
+   "rms_vs_gdna": 0.1381464870502885
+  },
+  "C1 spread_45": {
+   "t": 45,
+   "n_replicating": 30,
+   "mean_fork_kb": 1154.0,
+   "sd_fork_kb": 222.42002307945808,
+   "rms_vs_hic_colsum_ratio": 0.10873442325990203,
+   "rms_vs_gdna": 0.0949616817586387
+  },
+  "theirs_30": {
+   "t": 30,
+   "n_replicating": 30,
+   "mean_fork_kb": 730.0,
+   "sd_fork_kb": 0.0,
+   "rms_vs_hic_colsum_ratio": 0.2594993162738559,
+   "rms_vs_gdna": 0.19974650769698102
+  },
+  "theirs_45": {
+   "t": 45,
+   "n_replicating": 30,
+   "mean_fork_kb": 1140.0,
+   "sd_fork_kb": 0.0,
+   "rms_vs_hic_colsum_ratio": 0.1646546180142084,
+   "rms_vs_gdna": 0.15728108406745792
+  }
+ }
+}

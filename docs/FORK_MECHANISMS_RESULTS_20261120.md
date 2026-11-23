@@ -1,6 +1,22 @@
 # Fork-region mechanisms: results (Stage 1 and Stage 2)
 
-20 November 2026. Executes the approved [brief](FORK_MECHANISMS_BRIEF_20261120.md). Code: `analysis/fork_mechanisms_20261120/`, `analysis/physical_model_20261117/physics.py` (`lam_M1`, `lam_M2`).
+20 November 2026. Executes the approved [brief](FORK_MECHANISMS_BRIEF_20261120.md).
+
+> **Correction, 23 Nov 2026** ([round-4 review](CARBON_REVIEW_ROUND4_20261123.md)).
+>
+> **The gain *a* = 0.44 is not a non-replicating cell fraction.** Two independent pieces of evidence rule out that reading:
+> - Matched genomic-DNA sequencing in GSE45966: at 45 min the ori/ter ratio is 1.99, so at least about 93 % of cells have replicated oriC.
+> - The 45-min Hi-C column sums themselves: ori/ter is 1.60, above the 1 + *a* = 1.44 that a 56 % non-replicating fraction allows.
+>
+> **What *a* < 1 does do.** In the synthetic truths it is implemented as a cell mixture. That makes the truth's copy-number marginals match the Hi-C column sums.
+> - Read "T1 + gain" below as **no mechanics with Hi-C-matched coverage**, not as a population fraction.
+> - The Hi-C-vs-gDNA difference is a smooth ori-to-ter gradient of about 15 % between the t = 0 Hi-C sample and all later samples.
+>
+> **Stage 1 rests on the same column sums.** If every synthetic map is balanced to the real marginals, the T1 variants score alike (held out 0.164 / 0.162 / 0.161). So Stage 1 cannot separate coverage from mechanics by itself.
+>
+> **Unchanged:** the Stage 2 verdict, "not distinguishable from no mechanics".
+>
+> Wording below that calls *a* a non-replicating fraction is kept for the record and marked [superseded]. Code: `analysis/fork_mechanisms_20261120/`, `analysis/physical_model_20261117/physics.py` (`lam_M1`, `lam_M2`).
 
 ## Verdict
 
@@ -8,7 +24,7 @@
   - Every candidate fails at least one acceptance criterion.
   - Best mechanism: M2 (NAP/GapR eviction with slow reloading, κ = −0.4). At 45 min, the time not used for calibration, it scores the same as the no-mechanics baseline (held-out RMS 3.16 vs 3.17 pp).
   - Against plain fork spread (T1), M2 improves the held-out RMS by 1.7 pp. That is below the 2.2-pp noise between windows.
-- **No-mechanics baseline that fits best:** fork spread plus the coverage-measured gain *a* = 0.44. In the model, 44 % of cells replicate with the measured fork spread and 56 % do not. *a* comes from the Hi-C column sums (copy number), not from contacts. Results:
+- **No-mechanics baseline that fits best:** fork spread plus the coverage-measured gain *a* = 0.44. In the model, 44 % of cells replicate with the measured fork spread and 56 % do not [superseded: *a* acts as a Hi-C coverage match, not a cell fraction; see correction above]. *a* comes from the Hi-C column sums (copy number), not from contacts. Results:
   - Stage 1: best held-out score.
   - Stage 2: under the authors' inference, it reproduces the real 45-min extension behind the fork within about 3 pp.
 - **What is left unexplained:** at 30 min the real extension behind the fork exceeds every no-mechanics truth:
@@ -114,7 +130,7 @@
 **Shown (verified by the runs above)**
 - Under the authors' own inference, a no-mechanics truth with:
   - the measured fork spread, and
-  - the coverage-measured non-replicating fraction
+  - the coverage-measured non-replicating fraction [superseded: read as the Hi-C-matched coverage]
 
   produces an extension behind the fork of +6–8 pp at 30 min and +4–7 pp at 45 min (40 kb, single windows). It also produces compaction ahead.
 - The real 45-min values are reproduced within about 3 pp. The gain adds about 1–3.5 pp of extension behind compared with C2-B (*a* = 1).
@@ -125,7 +141,7 @@
 - That M2 is the cause of that residual. Its κ was chosen on 30-min data, and the 30-min 20/80-kb contrasts come from the same maps. They are not independent of the calibration.
 
 **Caveats**
-- **Interpretation of *a* < 1.** The truths model it as a non-replicating cell fraction (`population.py`). It could instead reflect a lower read gain from replicated DNA. These were not separated. Independent check, not done here: the fraction of cells with two ori foci at 30/45 min in the authors' imaging. Their SI shows 15–50 % at 10 min.
+- **Interpretation of *a* < 1.** [Resolved 23 Nov: not a non-replicating fraction; see correction above.] The truths model it as a non-replicating cell fraction (`population.py`). It could instead reflect a lower read gain from replicated DNA. These were not separated. Independent check, not done here: the fraction of cells with two ori foci at 30/45 min in the authors' imaging. Their SI shows 15–50 % at 10 min.
 - **Truth shape.** The Gaussian truths mostly fit the authors' model less well than the real maps do (0.14–0.18, one run 0.12, vs 0.12–0.14), so part of the residual may come from that construction.
 - **Not run in Stage 2:**
   - M2 + gain (Stage 1 flagged it as overfitting);
