@@ -1,0 +1,30 @@
+== gDNA direct (Gemini): m=20.75, sd=11.04, v=43.1, a=0.961
+  t=10: P(init)=0.165 P(active forks)=0.165 | E[fork|init, capped]=   252 kb E[fork|active]=   252 kb (sd  214) median(active)=   197 kb
+  t=30: P(init)=0.799 P(active forks)=0.799 | E[fork|init, capped]=   566 kb E[fork|active]=   566 kb (sd  362) median(active)=   520 kb | Harju 730 kb
+  t=45: P(init)=0.986 P(active forks)=0.966 | E[fork|init, capped]=  1059 kb E[fork|active]=  1039 kb (sd  430) median(active)=  1042 kb | Harju 1140 kb
+  t=60: P(init)=1.000 P(active forks)=0.758 | E[fork|init, capped]=  1624 kb E[fork|active]=  1496 kb (sd  349) median(active)=  1546 kb
+  t=75: P(init)=1.000 P(active forks)=0.255 | E[fork|init, capped]=  1952 kb E[fork|active]=  1739 kb (sd  235) median(active)=  1797 kb
+== gDNA clean ratio (Gemini): m=19.92, sd=10.35, v=42.3, a=0.917
+  t=10: P(init)=0.169 P(active forks)=0.169 | E[fork|init, capped]=   233 kb E[fork|active]=   233 kb (sd  198) median(active)=   182 kb
+  t=30: P(init)=0.835 P(active forks)=0.835 | E[fork|init, capped]=   556 kb E[fork|active]=   556 kb (sd  344) median(active)=   517 kb | Harju 730 kb
+  t=45: P(init)=0.992 P(active forks)=0.979 | E[fork|init, capped]=  1067 kb E[fork|active]=  1054 kb (sd  408) median(active)=  1057 kb | Harju 1140 kb
+  t=60: P(init)=1.000 P(active forks)=0.775 | E[fork|init, capped]=  1637 kb E[fork|active]=  1525 kb (sd  327) median(active)=  1569 kb
+  t=75: P(init)=1.000 P(active forks)=0.244 | E[fork|init, capped]=  1962 kb E[fork|active]=  1766 kb (sd  214) median(active)=  1819 kb
+== Hi-C async (ours): m=12.22, sd=6.44, v=35.2, a=0.438
+  t=10: P(init)=0.365 P(active forks)=0.365 | E[fork|init, capped]=   155 kb E[fork|active]=   155 kb (sd  123) median(active)=   127 kb
+  t=30: P(init)=0.997 P(active forks)=0.997 | E[fork|init, capped]=   628 kb E[fork|active]=   628 kb (sd  224) median(active)=   627 kb | Harju 730 kb
+  t=45: P(init)=1.000 P(active forks)=1.000 | E[fork|init, capped]=  1154 kb E[fork|active]=  1154 kb (sd  227) median(active)=  1154 kb | Harju 1140 kb
+  t=60: P(init)=1.000 P(active forks)=0.934 | E[fork|init, capped]=  1676 kb E[fork|active]=  1652 kb (sd  200) median(active)=  1664 kb
+  t=75: P(init)=1.000 P(active forks)=0.206 | E[fork|init, capped]=  1999 kb E[fork|active]=  1897 kb (sd  107) median(active)=  1924 kb
+== gDNA direct all-times 10-75: m=8.36, sd=10.53, v=31.0, a=0.753
+  t=10: P(init)=0.562 P(active forks)=0.562 | E[fork|init, capped]=   280 kb E[fork|active]=   280 kb (sd  206) median(active)=   240 kb
+  t=30: P(init)=0.980 P(active forks)=0.980 | E[fork|init, capped]=   686 kb E[fork|active]=   686 kb (sd  309) median(active)=   678 kb | Harju 730 kb
+  t=45: P(init)=1.000 P(active forks)=0.997 | E[fork|init, capped]=  1135 kb E[fork|active]=  1132 kb (sd  321) median(active)=  1134 kb | Harju 1140 kb
+  t=60: P(init)=1.000 P(active forks)=0.904 | E[fork|init, capped]=  1585 kb E[fork|active]=  1538 kb (sd  276) median(active)=  1560 kb
+  t=75: P(init)=1.000 P(active forks)=0.453 | E[fork|init, capped]=  1913 kb E[fork|active]=  1778 kb (sd  190) median(active)=  1819 kb
+== gDNA direct 30/45 only: m=16.81, sd=11.38, v=36.8, a=0.859
+  t=10: P(init)=0.275 P(active forks)=0.275 | E[fork|init, capped]=   258 kb E[fork|active]=   258 kb (sd  211) median(active)=   207 kb
+  t=30: P(init)=0.877 P(active forks)=0.877 | E[fork|init, capped]=   583 kb E[fork|active]=   583 kb (sd  344) median(active)=   550 kb | Harju 730 kb
+  t=45: P(init)=0.993 P(active forks)=0.984 | E[fork|init, capped]=  1044 kb E[fork|active]=  1035 kb (sd  396) median(active)=  1036 kb | Harju 1140 kb
+  t=60: P(init)=1.000 P(active forks)=0.851 | E[fork|init, capped]=  1557 kb E[fork|active]=  1475 kb (sd  335) median(active)=  1511 kb
+  t=75: P(init)=1.000 P(active forks)=0.391 | E[fork|init, capped]=  1910 kb E[fork|active]=  1730 kb (sd  232) median(active)=  1782 kb
