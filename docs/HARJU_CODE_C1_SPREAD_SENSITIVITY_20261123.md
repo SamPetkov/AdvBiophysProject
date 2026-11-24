@@ -238,3 +238,29 @@ All values in pp, 40 kb, averaged over both arms.
 - **Verified:** the authors' single-fork configuration keeps its extension behind without the ori separation.
 - **Believed (interpretation):** the residual +9 pp is the audit-7g mechanism: pulling the two sister oris apart stretches a short replicated region. It is not a fork-local signal the inference extracts from the Hi-C. Together with the settled centred runs (+2.8 and +3.4 pp), no gDNA-based fork placement tested here supports a large (≥ +8 pp) Hi-C-derived extension behind the fork at 30 min.
 - **Open:** where the single-fork extension behind comes from, since it does not depend on the separation. Fork-spread averaging (7b) accounts for part of it: 20–70 % of the extension behind in C2, about 0.93 of the behind − far contact anomaly in the contact-space test. Seed replicates have not been run.
+
+### Seed replicates (declared 24 Nov, before submission)
+
+The user asked for seed replicates of the three test runs ("Yes, run seeds").
+
+**How seeds work in the authors' code.** `main.cpp` seeds thread *i*'s generator with the start time in seconds plus *i*, across 30 threads. Runs that start less than 30 s apart therefore share generator streams, offset by thread. The three first-seed runs started 5–6 s apart (09:34:45, :51 and :56), so their streams overlap. They are different configurations, so this does not invalidate any single run, but their noise is not fully independent.
+
+**Runs.** Two new seeds for each test run, `_s2` and `_s3`:
+- `gdna_30__sep0`;
+- `gdna_30__seph`;
+- `theirs_30__sep0`.
+
+The configuration is identical to the first seed. Only the start time changes. Starts are staggered at least 45 s apart through a lock in the job script, and each start time is logged in `~/harju_c1s/seedlog.txt`. The code is not modified.
+
+**Rule.** P1, P2 and P3 are as above, with the same thresholds, applied to each new seed:
+
+| Verdict | Condition |
+|---|---|
+| **Reproduced** | P1 holds in both new `gdna_30__sep0` seeds, and P2 holds in both new `theirs_30__sep0` seeds |
+| **Not reproduced** | Any new `gdna_30__sep0` seed has short-arm threads ≥ +10 pp, or any new `theirs_30__sep0` seed falls below +8.0 pp |
+| **Mixed** | Otherwise |
+
+- For each run, the mean and SD over the three seeds is reported, along with ori separation, fit and settling.
+- The full-separation references (`gdna_30__sepcont`, `theirs_30`) stay single-seed. This round does not test their reproducibility.
+
+Script: `septest_seeds.py`, output `results/septest_seeds.json`.
