@@ -306,3 +306,39 @@ Values are in pp, 40 kb, mean of both arms. Thread groups use the last window on
   - The single-fork control keeps +11.4 to +12.1 pp in every seed.
 - **Not tested:** the full-separation references (+15.8 and +11.5) remain single-seed.
 - **Not resolved:** whether half separation gives a graded dose response. Seed noise is too large to separate it from zero separation.
+
+### Seed replicates of the full-separation references (declared 24 Nov, before submission)
+
+The user asked to run these too ("yes try them").
+
+**Runs.** Two new seeds (`_s2`, `_s3`) of each reference, each with its exact original protocol:
+
+| Replicate | Original | Protocol |
+|---|---|---|
+| `gdna_30__sep_sN`, then `gdna_30__sepcont_sN` | `gdna_30__sep` → `gdna_30__sepcont` | Stage 1 as `submit.sh`: separation learning 0.5, 160 rounds × 2e7, 1e9 burn-in. Stage 2 as `continue.sh`: 80 rounds from stage-1 iteration 159, 1e7 burn-in. Stage 2 starts automatically when stage 1 succeeds |
+| `theirs_30__ref_sN` | `theirs_30` (C1 round 1) | As `c1_submit.sh`: separation energy fixed at −1.042, 80 rounds × 4e6 moves, sqrt schedule, 1e9 burn-in |
+
+- Starts are staggered at least 45 s apart and logged, as for the test seeds.
+- Runs go to `~/harju_c1s/runs_ref`, with a separate readout (`results/c1s_ref_readout.json`).
+
+**Already known before these runs.** In the original chain, the 160-round stage gave +21.8 pp in the short-arm threads (n = 13), and the continuation gave +15.8. The 160-round stage is the one with the same length as the zero-separation test runs, so it is reported alongside.
+
+**Rule.** The test is recomputed with three-seed reference means, keeping the declared fractions:
+
+| Check | Condition |
+|---|---|
+| **P1′** | The three-seed mean of `gdna_30__sep0` short-arm threads (+1.8) ≤ 0.4 × the three-seed mean of `gdna_30__sepcont` short-arm threads |
+| **P2′** | The three-seed mean of `theirs_30__sep0` (+11.7) ≥ 0.7 × the three-seed mean of `theirs_30` |
+
+| Verdict | Condition |
+|---|---|
+| **H supported with three-seed references** | P1′ and P2′ |
+| **Effect not established** | P1′ fails |
+| **Non-specific** | P2′ fails and P1′ holds |
+
+Also reported:
+- whether each new continuation seed's short-arm value is ≥ +10 pp;
+- per-seed values, mean and SD for both gDNA stages and the single fork;
+- ori separation, fit and settling.
+
+Script: `septest_refs.py`, output `results/septest_refs.json`.
