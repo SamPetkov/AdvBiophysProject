@@ -1,0 +1,310 @@
+{
+ "design": "Apply the pre-declared decision rules of docs/HARJU_CODE_C1_SPREAD_SENSITIVITY_20261123.md.\n\nInputs: results/c1s_readout.json (new gDNA-spread runs) and analysis/harju_code_c1_20261118/results/c1_readout.json\n(C1 round-3 controls). For each run: 40-kb contrasts near-far and behind-far per arm and window (last 20 rounds and\nthe 20 before), fit (near-diagonal RMS log error) mean and slope over the last 40 rounds, ori separation, and the\nround-3 settled criterion (slope < 0.001 / round and windows agree within 2 pp on all 40-kb contrasts).\nDecision at 30 min: behind-far averaged over arms and windows; robust if every settled gDNA run <= +5 pp,\nspread-dependent if any settled gDNA run >= +8 pp, else partial; unsettled runs are inconclusive.\nOutput: results/compare.json\n",
+ "runs": {
+  "gdna_30__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     -0.6254450118816033,
+     -1.1973142544315827
+    ],
+    "near-far|left": [
+     -0.08846051430928803,
+     -0.797821172065778
+    ],
+    "behind-far|right": [
+     8.764746623583576,
+     6.733431946124269
+    ],
+    "behind-far|left": [
+     13.596391898837297,
+     7.857923645437937
+    ]
+   },
+   "fit_last40_mean": 0.2235154810520643,
+   "fit_last40_sd": 0.09997065776998998,
+   "fit_slope_per_round": -0.001684800221372852,
+   "max_window_diff_pp": 5.738468253399359,
+   "settled": false,
+   "ori_sep_last40": 0.7911,
+   "behind_far_mean": 9.23812352849577,
+   "near_far_mean": -0.6772602381720629,
+   "stage": 30,
+   "rounds": 160
+  },
+  "gdna_30__sepcont": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     -2.1049777339657805,
+     0.26356708697389486
+    ],
+    "near-far|left": [
+     -2.5496536808962538,
+     -1.4215954192511144
+    ],
+    "behind-far|right": [
+     6.749306326931168,
+     7.281533340162348
+    ],
+    "behind-far|left": [
+     9.929319278350258,
+     11.967229752277934
+    ]
+   },
+   "fit_last40_mean": 0.20912523828979485,
+   "fit_last40_sd": 0.08098995820946107,
+   "fit_slope_per_round": -0.0019598630997762273,
+   "max_window_diff_pp": 2.3685448209396753,
+   "settled": false,
+   "ori_sep_last40": 0.792225,
+   "behind_far_mean": 8.981847174430428,
+   "near_far_mean": -1.4531649367848136,
+   "stage": 30,
+   "rounds": 80
+  },
+  "gdnac_30__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     -2.385426847774109,
+     -0.3892044494624618
+    ],
+    "near-far|left": [
+     -1.2457854030210025,
+     -2.798314563813208
+    ],
+    "behind-far|right": [
+     2.577485942828757,
+     3.1714314791746068
+    ],
+    "behind-far|left": [
+     3.331029843859353,
+     2.1551601998635483
+    ]
+   },
+   "fit_last40_mean": 0.2194383928795709,
+   "fit_last40_sd": 0.053362394037632,
+   "fit_slope_per_round": -0.0004606777300373323,
+   "max_window_diff_pp": 1.9962223983116472,
+   "settled": true,
+   "ori_sep_last40": 0.7914749999999999,
+   "behind_far_mean": 2.8087768664315664,
+   "near_far_mean": -1.7046828160176954,
+   "stage": 30,
+   "rounds": 160
+  },
+  "gdnaw_30__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     -1.0778601715677412,
+     0.6070201674077227
+    ],
+    "near-far|left": [
+     0.014440588355896455,
+     -0.6330791884121494
+    ],
+    "behind-far|right": [
+     2.841308446374339,
+     2.332956269347304
+    ],
+    "behind-far|left": [
+     4.75148341444344,
+     3.863267276475408
+    ]
+   },
+   "fit_last40_mean": 0.1996402805139724,
+   "fit_last40_sd": 0.061889856899756415,
+   "fit_slope_per_round": 0.000672417609134597,
+   "max_window_diff_pp": 1.6848803389754639,
+   "settled": true,
+   "ori_sep_last40": 0.78865,
+   "behind_far_mean": 3.4472538516601228,
+   "near_far_mean": -0.27236965105406785,
+   "stage": 30,
+   "rounds": 160
+  },
+  "gdna_45__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     1.8274329060229832,
+     -0.7107785098097468
+    ],
+    "near-far|left": [
+     0.5110464065252365,
+     -0.6106003713355217
+    ],
+    "behind-far|right": [
+     -1.0270806818913523,
+     -1.704550887162945
+    ],
+    "behind-far|left": [
+     -1.2892820381400592,
+     -0.8652289640278665
+    ]
+   },
+   "fit_last40_mean": 0.22201345479418108,
+   "fit_last40_sd": 0.060314805277299,
+   "fit_slope_per_round": 0.0001725208135064075,
+   "max_window_diff_pp": 2.53821141583273,
+   "settled": false,
+   "ori_sep_last40": 0.8514250000000001,
+   "behind_far_mean": -1.2215356428055557,
+   "near_far_mean": 0.2542751078507378,
+   "stage": 45,
+   "rounds": 160
+  },
+  "theirs_30__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     -0.012673045992762422,
+     1.7827650082475182
+    ],
+    "near-far|left": [
+     -2.3398750139837983,
+     -3.318538429513885
+    ],
+    "behind-far|right": [
+     11.223999000946776,
+     13.274804715898803
+    ],
+    "behind-far|left": [
+     9.799321765156252,
+     9.077860622541806
+    ]
+   },
+   "fit_last40_mean": 0.08407623256794663,
+   "fit_last40_sd": 0.04815847802660843,
+   "fit_slope_per_round": -0.0004601540371273131,
+   "max_window_diff_pp": 2.050805714952027,
+   "settled": false,
+   "ori_sep_last40": 0.7899499999999999,
+   "behind_far_mean": 10.843996526135909,
+   "near_far_mean": -0.9720803703107319,
+   "stage": 30,
+   "rounds": 80
+  },
+  "spreadc_30__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     1.2848709689698035,
+     -0.15808757597375944
+    ],
+    "near-far|left": [
+     0.5202082535805652,
+     -2.3456151371830547
+    ],
+    "behind-far|right": [
+     2.752161700416355,
+     3.944897994610311
+    ],
+    "behind-far|left": [
+     2.508759449499414,
+     2.9295884060463404
+    ]
+   },
+   "fit_last40_mean": 0.16854459071670505,
+   "fit_last40_sd": 0.04734816653406583,
+   "fit_slope_per_round": 0.0010050462279962667,
+   "max_window_diff_pp": 2.86582339076362,
+   "settled": false,
+   "ori_sep_last40": 0.7900250000000001,
+   "behind_far_mean": 3.0338518876431055,
+   "near_far_mean": -0.17465587265161137,
+   "stage": 30,
+   "rounds": 80
+  },
+  "mixc_30__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     1.6205626375179696,
+     -1.3578622622470329
+    ],
+    "near-far|left": [
+     0.10540639176788291,
+     -1.743208728527067
+    ],
+    "behind-far|right": [
+     1.8857621586173345,
+     2.495271142494937
+    ],
+    "behind-far|left": [
+     2.077803185895664,
+     1.9600920400653123
+    ]
+   },
+   "fit_last40_mean": 0.16423115278966,
+   "fit_last40_sd": 0.08536654042882162,
+   "fit_slope_per_round": -0.001185656276294959,
+   "max_window_diff_pp": 2.9784248997650025,
+   "settled": false,
+   "ori_sep_last40": 0.7949499999999999,
+   "behind_far_mean": 2.104732131768312,
+   "near_far_mean": -0.34377549037206184,
+   "stage": 30,
+   "rounds": 120
+  },
+  "theirs_45__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     -2.952482844000712,
+     -6.632536778255524
+    ],
+    "near-far|left": [
+     -4.285553422317006,
+     -5.235284120383876
+    ],
+    "behind-far|right": [
+     5.670441222751331,
+     4.135326438318863
+    ],
+    "behind-far|left": [
+     6.110900260415511,
+     5.875425553478548
+    ]
+   },
+   "fit_last40_mean": 0.15486510401381626,
+   "fit_last40_sd": 0.062344017982341654,
+   "fit_slope_per_round": -0.0010930514264139565,
+   "max_window_diff_pp": 3.680053934254812,
+   "settled": false,
+   "ori_sep_last40": 0.846575,
+   "behind_far_mean": 5.4480233687410635,
+   "near_far_mean": -4.77646429123928,
+   "stage": 45,
+   "rounds": 80
+  },
+  "spread_45__sep": {
+   "contrasts_40kb": {
+    "near-far|right": [
+     -1.3193956947439323,
+     -1.5577904964867368
+    ],
+    "near-far|left": [
+     -0.49896304507281863,
+     -1.1134823571527432
+    ],
+    "behind-far|right": [
+     -2.481475153560091,
+     -2.794841145156112
+    ],
+    "behind-far|left": [
+     -2.6724430156360963,
+     -3.739036100489973
+    ]
+   },
+   "fit_last40_mean": 0.19810714786584127,
+   "fit_last40_sd": 0.06801842660186719,
+   "fit_slope_per_round": -0.0007132475066535159,
+   "max_window_diff_pp": 1.0665930848538765,
+   "settled": true,
+   "ori_sep_last40": 0.8488249999999999,
+   "behind_far_mean": -2.921948853710568,
+   "near_far_mean": -1.1224078983640577,
+   "stage": 45,
+   "rounds": 80
+  }
+ },
+ "settled_gdna_30": [
+  "gdnac_30__sep",
+  "gdnaw_30__sep"
+ ],
+ "decision": "robust"
+}

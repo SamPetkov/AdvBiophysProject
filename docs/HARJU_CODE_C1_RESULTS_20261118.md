@@ -130,6 +130,11 @@ Nothing else was changed (`c1_make.py` asserts each edit).
 
 So **a spread-fork model that fits as well as their single fork has still not been found**. The C1 conclusion therefore stays as stated: the published pattern **depends on** the single-fork assumption.
 
+**Update, 24 Nov: [spread sensitivity](HARJU_CODE_C1_SPREAD_SENSITIVITY_20261123.md).**
+- **Holds:** the 30-min collapse with gDNA-based spreads centred near the Hi-C copy-number step (+2.8 and +3.4 pp, both settled).
+- **Does not hold:** with the uncentred gDNA spread (mean fork 564 kb), +9 pp persists. That run did not settle after 240 rounds, and the extension comes only from threads with forks under 600 kb.
+- **So:** the 30-min result is conditional on fork position, where Hi-C and gDNA disagree.
+
 ## Not done
 
 - 60 and 75 min.
