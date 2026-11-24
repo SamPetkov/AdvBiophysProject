@@ -134,6 +134,7 @@ So **a spread-fork model that fits as well as their single fork has still not be
 - **Holds:** the 30-min collapse with gDNA-based spreads centred near the Hi-C copy-number step (+2.8 and +3.4 pp, both settled).
 - **Does not hold:** with the uncentred gDNA spread (mean fork 564 kb), +9 pp persists. That run did not settle after 240 rounds, and the extension comes only from threads with forks under 600 kb.
 - **So:** the 30-min result is conditional on fork position, where Hi-C and gDNA disagree.
+- **Follow-up, 24 Nov:** that +9 pp disappears when the ori-separation energy is removed (threads with forks under 600 kb: +15.8 → +2.1 pp). The single-fork control keeps +11.4 pp. Pre-declared verdict: the residual comes from the imposed ori separation (audit 7g).
 
 ## Not done
 

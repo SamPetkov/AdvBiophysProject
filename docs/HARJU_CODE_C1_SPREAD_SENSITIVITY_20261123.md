@@ -153,3 +153,88 @@ So the gDNA tables are no less consistent with the inference's input marginals t
 - a test of the ori-separation explanation for the short-arm threads (the same runs with separation learning off would be the next step);
 - 10 and 60 min;
 - deciding which fork position (Hi-C or gDNA) is right. That needs the t = 0 Hi-C sample issue resolved.
+
+## Follow-up: does the imposed ori separation cause the short-arm extension?
+
+**Declared 24 Nov, before the runs.** The user approved the test ("Yes, test it").
+
+**Hypothesis H.** In threads whose fork is under 600 kb, the inferred extension behind the fork comes from the imposed ori separation (about 0.79 of cell length) stretching a short replicated region. This is the 10-min mechanism of audit 7g.
+
+**Why not "learning off".** The fixed warm-start separation energy (−1.042) already gives ori separation 0.75–0.81 (C1 rounds 1–2), so switching learning off would barely change the constraint. The manipulation is therefore the separation energy itself.
+
+**Setup.** Learning off (`C1_SEP_LR` unset), so the separation energy stays at the value set below. Everything else is as above:
+- warm start from the authors' 30-min energies;
+- Hi-C learning 0.05, constant;
+- 1e9-move burn-in, 160 rounds × 2e7 moves.
+
+| Run | Forks | Separation energy | Role |
+|---|---|---|---|
+| `gdna_30__sep0` | uncentred gDNA spread | 0 | constraint removed |
+| `gdna_30__seph` | uncentred gDNA spread | −0.521 (half) | dose |
+| `theirs_30__sep0` | authors' single fork (730 kb) | 0 | specificity control |
+
+**References** (full separation):
+- `gdna_30__sepcont`: ori separation 0.79; behind − far +9.0 overall, +15.8 in threads with forks < 600 kb, −1.4 in the others.
+- `theirs_30` (C1, fixed −1.042): ori separation 0.81; +11.5.
+
+**Predictions under H** (40 kb behind − far; threads averaged over both arms and both windows):
+
+| | Prediction |
+|---|---|
+| **P1** | In `gdna_30__sep0`, the short-arm threads (fork < 600 kb) lose at least 60 % of their +15.8 pp, i.e. they fall to ≤ +6.3 pp |
+| **P2** (specificity) | `theirs_30__sep0` keeps at least 70 % of its +11.5 pp (≥ +8.0 pp). Its behind band (430–690 kb from ori) does not reach the ori region |
+| **P3** (descriptive) | `gdna_30__seph` falls between the two, in both ori separation and short-arm extension |
+
+**Verdicts:**
+
+| Verdict | Condition |
+|---|---|
+| **H supported** | P1 and P2 both hold |
+| **H rejected** | Short-arm threads in `gdna_30__sep0` stay ≥ +10 pp |
+| **Non-specific** | P1 holds but P2 fails: removing the separation changes everything, so the test cannot attribute the effect |
+| **Otherwise** | Partial |
+
+**Caveat.** C0 showed that with fixed Hi-C energies, removing the separation energy collapses the sisters. Here the Hi-C energies are learned and can adapt, but fit and settling are reported.
+
+### Results (24 Nov)
+
+All three runs completed 160 rounds on Procida (jobs 69299–69301). Script: `septest.py`, output `results/septest.json`.
+
+**Verdict by the pre-declared rules: H supported.** P1 and P2 both hold.
+
+| Run | Separation energy | Ori separation (last 40 rounds) | Behind − far, both windows | Last window: all threads | Fork < 600 kb | Fork ≥ 600 kb |
+|---|---|---|---|---|---|---|
+| `gdna_30__sepcont` (reference) | −1.042, learned | 0.79 | +9.0 | +8.3 (n = 23) | +15.8 (n = 13) | −1.4 (n = 10) |
+| `gdna_30__seph` | −0.521 | 0.33 | +1.0 | +2.2 | +4.4 | −0.5 |
+| `gdna_30__sep0` | 0 | 0.08 | −0.3 | −1.1 | **+2.1** | −5.2 |
+| `theirs_30` (C1 reference) | −1.042 | 0.81 | +11.5 | +11.7 (n = 30) | — | +11.7 |
+| `theirs_30__sep0` | 0 | 0.10 | **+11.4** | +11.4 (n = 30) | — | +11.4 |
+
+All values in pp, 40 kb, averaged over both arms.
+
+- **P1: holds.** Short-arm threads in `gdna_30__sep0` give +2.1 pp (threshold ≤ +6.3), down 87 % from +15.8.
+- **P2: holds.** `theirs_30__sep0` keeps +11.4 pp (threshold ≥ +8.0), 99 % of +11.5.
+- **P3: holds (descriptive).** Half the separation energy gives intermediate values for both ori separation (0.33) and short-arm extension (+4.4).
+- **Rejection condition** (short-arm ≥ +10): not met.
+
+**Deviation from the declaration.** Per-thread values exist only for the last 20-round window. P1 therefore uses the last window, not the two-window average. The +15.8 reference was computed the same way. The run-level behind − far (both windows) is also near zero: −0.8 / +0.7 (right arm, last / previous window) and −1.8 / +0.9 (left arm).
+
+**Fit and settling.**
+
+| Run | Near-diagonal fit, last 40 rounds | Slope per round | Max window difference (pp) | Settled (round-3 criterion) | Full-map fit, last 40 rounds |
+|---|---|---|---|---|---|
+| `gdna_30__sepcont` | 0.209 | −0.0020 | 2.4 | no | 0.224 |
+| `gdna_30__seph` | 0.190 | +0.0006 | 4.0 | no | 0.244 |
+| `gdna_30__sep0` | 0.184 | +0.0001 | 3.4 | no | 0.321 |
+| `theirs_30` | 0.067 | +0.0013 | 0.7 | no (slope) | 0.204 |
+| `theirs_30__sep0` | 0.056 | +0.0002 | 1.3 | yes | 0.342 |
+
+- In `gdna_30__sep0` the window differences that fail the criterion are in near − far (+0.9 vs +3.6 right, +0.1 vs +3.5 left), not in behind − far.
+- Removing the separation slightly improves the near-diagonal fit, but makes the full-map fit much worse: 0.30–0.34 against 0.20–0.22 with separation. It was still falling over the last 40 rounds (−0.0006 and −0.0009 per round).
+- An ori separation of 0.08–0.10 contradicts the imaging target (0.79). The zero-separation runs are a diagnostic manipulation, not a candidate model.
+
+**What this means.**
+- **Verified (one seed per run):** with forks placed where the matched gDNA puts them, the +9 pp extension behind the fork at 30 min comes from threads whose fork is under 600 kb. It disappears, in a dose-dependent way, when the imposed ori separation is removed.
+- **Verified:** the authors' single-fork configuration keeps its extension behind without the ori separation.
+- **Believed (interpretation):** the residual +9 pp is the audit-7g mechanism: pulling the two sister oris apart stretches a short replicated region. It is not a fork-local signal the inference extracts from the Hi-C. Together with the settled centred runs (+2.8 and +3.4 pp), no gDNA-based fork placement tested here supports a large (≥ +8 pp) Hi-C-derived extension behind the fork at 30 min.
+- **Open:** where the single-fork extension behind comes from, since it does not depend on the separation. Fork-spread averaging (7b) accounts for part of it: 20–70 % of the extension behind in C2, about 0.93 of the behind − far contact anomaly in the contact-space test. Seed replicates have not been run.

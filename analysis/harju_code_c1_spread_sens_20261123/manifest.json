@@ -294,6 +294,13 @@
     260.0,
     30.0
    ]
+  },
+  "theirs_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "warm_start": "as C1 warm30 (authors' energies), separation energy per run",
+   "fork_kb": 730.0
   }
  }
 }
