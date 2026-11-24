@@ -234,7 +234,75 @@ All values in pp, 40 kb, averaged over both arms.
 - An ori separation of 0.08–0.10 contradicts the imaging target (0.79). The zero-separation runs are a diagnostic manipulation, not a candidate model.
 
 **What this means.**
-- **Verified (one seed per run):** with forks placed where the matched gDNA puts them, the +9 pp extension behind the fork at 30 min comes from threads whose fork is under 600 kb. It disappears, in a dose-dependent way, when the imposed ori separation is removed.
+- **Verified (one seed per run):** with forks placed where the matched gDNA puts them, the +9 pp extension behind the fork at 30 min comes from threads whose fork is under 600 kb. It disappears when the imposed ori separation is removed. (A graded response to half the separation did not reproduce cleanly across seeds; see Seed results.)
 - **Verified:** the authors' single-fork configuration keeps its extension behind without the ori separation.
 - **Believed (interpretation):** the residual +9 pp is the audit-7g mechanism: pulling the two sister oris apart stretches a short replicated region. It is not a fork-local signal the inference extracts from the Hi-C. Together with the settled centred runs (+2.8 and +3.4 pp), no gDNA-based fork placement tested here supports a large (≥ +8 pp) Hi-C-derived extension behind the fork at 30 min.
 - **Open:** where the single-fork extension behind comes from, since it does not depend on the separation. Fork-spread averaging (7b) accounts for part of it: 20–70 % of the extension behind in C2, about 0.93 of the behind − far contact anomaly in the contact-space test. Seed replicates have not been run.
+
+### Seed replicates (declared 24 Nov, before submission)
+
+The user asked for seed replicates of the three test runs ("Yes, run seeds").
+
+**How seeds work in the authors' code.** `main.cpp` seeds thread *i*'s generator with the start time in seconds plus *i*, across 30 threads. Runs that start less than 30 s apart therefore share generator streams, offset by thread. The three first-seed runs started 5–6 s apart (09:34:45, :51 and :56), so their streams overlap. They are different configurations, so this does not invalidate any single run, but their noise is not fully independent.
+
+**Runs.** Two new seeds for each test run, `_s2` and `_s3`:
+- `gdna_30__sep0`;
+- `gdna_30__seph`;
+- `theirs_30__sep0`.
+
+The configuration is identical to the first seed. Only the start time changes. Starts are staggered at least 45 s apart through a lock in the job script, and each start time is logged in `~/harju_c1s/seedlog.txt`. The code is not modified.
+
+**Rule.** P1, P2 and P3 are as above, with the same thresholds, applied to each new seed:
+
+| Verdict | Condition |
+|---|---|
+| **Reproduced** | P1 holds in both new `gdna_30__sep0` seeds, and P2 holds in both new `theirs_30__sep0` seeds |
+| **Not reproduced** | Any new `gdna_30__sep0` seed has short-arm threads ≥ +10 pp, or any new `theirs_30__sep0` seed falls below +8.0 pp |
+| **Mixed** | Otherwise |
+
+- For each run, the mean and SD over the three seeds is reported, along with ori separation, fit and settling.
+- The full-separation references (`gdna_30__sepcont`, `theirs_30`) stay single-seed. This round does not test their reproducibility.
+
+Script: `septest_seeds.py`, output `results/septest_seeds.json`.
+
+#### Seed results (24 Nov)
+
+All six jobs (69316–69321) completed 160 rounds. Logged start times are 48–3565 s apart, so no generator streams overlap. Output: `results/septest_seeds.json`.
+
+**Verdict by the pre-declared rule: reproduced.** P1 and P2 hold in both new seeds.
+
+| Run | Seed | Ori separation | Short-arm threads (< 600 kb) | Long-arm threads (≥ 600 kb) | Behind − far, both windows | Max window difference (pp) | Settled |
+|---|---|---|---|---|---|---|---|
+| `gdna_30__sep0` | 1 | 0.077 | +2.1 | −5.2 | −0.3 | 3.4 | no |
+| | 2 | 0.076 | +2.2 | −1.3 | +0.1 | 1.8 | yes |
+| | 3 | 0.070 | +1.2 | −2.1 | −0.2 | 2.6 | no |
+| `gdna_30__seph` | 1 | 0.330 | +4.4 | −0.5 | +1.0 | 4.0 | no |
+| | 2 | 0.283 | +5.2 | −1.9 | +1.2 | 1.9 | yes |
+| | 3 | 0.350 | +0.7 | −2.7 | +0.0 | 4.7 | no |
+| `theirs_30__sep0` | 1 | 0.097 | — | +11.4 | +11.4 | 1.3 | yes |
+| | 2 | 0.116 | — | +11.8 | +12.1 | 3.5 | no |
+| | 3 | 0.092 | — | +11.8 | +11.7 | 2.8 | no |
+
+Values are in pp, 40 kb, mean of both arms. Thread groups use the last window only (13 short-arm threads).
+
+**Mean ± SD over the three seeds:**
+- `gdna_30__sep0` short-arm threads: +1.8 ± 0.6 pp (P1 threshold ≤ +6.3; reference with full separation +15.8).
+- `gdna_30__seph` short-arm threads: +3.4 ± 2.4 pp.
+- `theirs_30__sep0`: +11.7 ± 0.3 pp (P2 threshold ≥ +8.0; reference with full separation +11.5).
+
+**Checks:**
+- **P1:** holds in all three seeds.
+- **P2:** holds in all three seeds.
+- **Rejection condition** (short-arm ≥ +10): not met in any seed.
+- **P3** (descriptive): holds in seeds 1 and 2. In seed 3, half separation gives +0.7, below the zero-separation +1.2. Across seeds, half separation is on average between the two, but its seed spread (±2.4) is about as large as its gap from zero separation (+1.6).
+
+**Fit.**
+- Near-diagonal fit, last 40 rounds: 0.18–0.19 (gDNA) and 0.06 (single fork) in every seed.
+- Full-map fit without separation: 0.33–0.37 (gDNA) and 0.30–0.35 (single fork), against 0.20–0.22 with separation. The zero-separation runs remain a diagnostic, not a model.
+
+**What this adds.**
+- **Verified across three seeds:** the result is not a seed artefact.
+  - With the uncentred gDNA forks and no separation, the short-arm extension is +1.2 to +2.2 pp in every seed.
+  - The single-fork control keeps +11.4 to +12.1 pp in every seed.
+- **Not tested:** the full-separation references (+15.8 and +11.5) remain single-seed.
+- **Not resolved:** whether half separation gives a graded dose response. Seed noise is too large to separate it from zero separation.
