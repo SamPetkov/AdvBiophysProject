@@ -153,3 +153,45 @@ So the gDNA tables are no less consistent with the inference's input marginals t
 - a test of the ori-separation explanation for the short-arm threads (the same runs with separation learning off would be the next step);
 - 10 and 60 min;
 - deciding which fork position (Hi-C or gDNA) is right. That needs the t = 0 Hi-C sample issue resolved.
+
+## Follow-up: does the imposed ori separation cause the short-arm extension?
+
+**Declared 24 Nov, before the runs.** The user approved the test ("Yes, test it").
+
+**Hypothesis H.** In threads whose fork is under 600 kb, the inferred extension behind the fork comes from the imposed ori separation (about 0.79 of cell length) stretching a short replicated region. This is the 10-min mechanism of audit 7g.
+
+**Why not "learning off".** The fixed warm-start separation energy (−1.042) already gives ori separation 0.75–0.81 (C1 rounds 1–2), so switching learning off would barely change the constraint. The manipulation is therefore the separation energy itself.
+
+**Setup.** Learning off (`C1_SEP_LR` unset), so the separation energy stays at the value set below. Everything else is as above:
+- warm start from the authors' 30-min energies;
+- Hi-C learning 0.05, constant;
+- 1e9-move burn-in, 160 rounds × 2e7 moves.
+
+| Run | Forks | Separation energy | Role |
+|---|---|---|---|
+| `gdna_30__sep0` | uncentred gDNA spread | 0 | constraint removed |
+| `gdna_30__seph` | uncentred gDNA spread | −0.521 (half) | dose |
+| `theirs_30__sep0` | authors' single fork (730 kb) | 0 | specificity control |
+
+**References** (full separation):
+- `gdna_30__sepcont`: ori separation 0.79; behind − far +9.0 overall, +15.8 in threads with forks < 600 kb, −1.4 in the others.
+- `theirs_30` (C1, fixed −1.042): ori separation 0.81; +11.5.
+
+**Predictions under H** (40 kb behind − far; threads averaged over both arms and both windows):
+
+| | Prediction |
+|---|---|
+| **P1** | In `gdna_30__sep0`, the short-arm threads (fork < 600 kb) lose at least 60 % of their +15.8 pp, i.e. they fall to ≤ +6.3 pp |
+| **P2** (specificity) | `theirs_30__sep0` keeps at least 70 % of its +11.5 pp (≥ +8.0 pp). Its behind band (430–690 kb from ori) does not reach the ori region |
+| **P3** (descriptive) | `gdna_30__seph` falls between the two, in both ori separation and short-arm extension |
+
+**Verdicts:**
+
+| Verdict | Condition |
+|---|---|
+| **H supported** | P1 and P2 both hold |
+| **H rejected** | Short-arm threads in `gdna_30__sep0` stay ≥ +10 pp |
+| **Non-specific** | P1 holds but P2 fails: removing the separation changes everything, so the test cannot attribute the effect |
+| **Otherwise** | Partial |
+
+**Caveat.** C0 showed that with fixed Hi-C energies, removing the separation energy collapses the sisters. Here the Hi-C energies are learned and can adapt, but fit and settling are reported.
