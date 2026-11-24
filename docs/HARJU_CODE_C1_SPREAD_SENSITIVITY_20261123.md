@@ -87,6 +87,69 @@ So the gDNA tables are no less consistent with the inference's input marginals t
 
 **Cost:** 4 runs, about 3 h each, in parallel on idle Procida nodes.
 
-## Results
+## Results (24 Nov; jobs 69283–69286 and 69293, about 2.2 h each)
 
-Pending.
+**Data and code:** `results/c1s_readout.json`, `results/compare.json` (`compare.py` applies the rules above).
+
+**Settled column:** the round-3 rule, strict. Under the same rule, the round-3 controls mostly fail too (e.g. `theirs_30__sep` by 0.1 pp).
+
+**40-kb contrasts, pp: last window (previous window), right / left.** The "mean" column averages behind − far over both arms and both windows.
+
+| Run | Rounds | Fit (last 40) | Window diff | Settled | Near − far | Behind − far | Mean |
+|---|---|---|---|---|---|---|---|
+| `theirs_30__sep` (C1 control) | 160* | 0.084 | 2.1 | no | −0.0 (+1.8) / −2.3 (−3.3) | +11.2 (+13.3) / +9.8 (+9.1) | **+10.8** |
+| `spreadc_30__sep` (C1, Hi-C spread) | 160* | 0.169 | 2.9 | no | +1.3 (−0.2) / +0.5 (−2.3) | +2.8 (+3.9) / +2.5 (+2.9) | **+3.0** |
+| `gdnac_30__sep` | 160 | 0.219 | 2.0 | **yes** | −2.4 (−0.4) / −1.2 (−2.8) | +2.6 (+3.2) / +3.3 (+2.2) | **+2.8** |
+| `gdnaw_30__sep` | 160 | 0.200 | 1.7 | **yes** | −1.1 (+0.6) / +0.0 (−0.6) | +2.8 (+2.3) / +4.8 (+3.9) | **+3.4** |
+| `gdna_30__sep` | 160 | 0.224 (slope −0.0017) | 5.7 | no | −0.6 (−1.2) / −0.1 (−0.8) | +8.8 (+6.7) / +13.6 (+7.9) | **+9.2** |
+| `gdna_30__sepcont` (+80 rounds) | 240 | 0.209 (slope −0.0020) | 2.4 | no | −2.1 (+0.3) / −2.5 (−1.4) | +6.7 (+7.3) / +9.9 (+12.0) | **+9.0** |
+| `theirs_45__sep` (C1 control) | 160* | 0.155 | 3.7 | no | −3.0 (−6.6) / −4.3 (−5.2) | +5.7 (+4.1) / +6.1 (+5.9) | +5.4 |
+| `spread_45__sep` (C1) | 160* | 0.198 | 1.1 | yes | −1.3 (−1.6) / −0.5 (−1.1) | −2.5 (−2.8) / −2.7 (−3.7) | −2.9 |
+| `gdna_45__sep` | 160 | 0.222 | 2.5 | no | +1.8 (−0.7) / +0.5 (−0.6) | −1.0 (−1.7) / −1.3 (−0.9) | −1.2 |
+
+\* For the C1 round-3 runs: 80 rounds without separation learning, then 80 with it.
+
+**Ori separation** reached its target in every run: 0.79 at 30 min, 0.85 at 45 min.
+
+**The continuation** (`continue.sh`) was declared **after** the first readout. It is judged by the same rule and replaces `gdna_30__sep` in the decision.
+
+### Decision (pre-declared rule)
+
+- **"Robust."** Both settled 30-min gDNA runs are at ≤ +5 pp:
+  - `gdnac_30`: gDNA width, centred on the authors' fork: +2.8;
+  - `gdnaw_30`: 10–75-min gDNA fit, mean fork 696 kb: +3.4.
+- **The rule leaves one run out as inconclusive:** `gdna_30`, the uncentred gDNA spread (mean fork 564 kb, 6 of 30 threads unreplicated).
+  - After 240 rounds it still has not settled: the fit is still falling, and the windows differ by 2.4 pp.
+  - Its value is stable at **+9 pp**, close to the single-fork control.
+  - This reproduces Gemini's Track B number (+8.3 pp).
+
+### What this means
+
+1. **C1's 30-min collapse holds when the fork spread is centred near the Hi-C copy-number step.** This holds:
+   - for widths from 220 kb (Hi-C) to 355 kb (gDNA);
+   - with up to 20 % of threads unreplicated.
+2. **The collapse does not hold when the forks sit where the gDNA fit puts them**, about 170 kb nearer ori.
+   - There the extension behind stays at about +9 pp. That run has not settled.
+   - The two data sources disagree on the fork position by exactly this amount. The disagreement comes from the ori-to-ter gradient between the t = 0 Hi-C sample and the later samples ([round-4 review](CARBON_REVIEW_ROUND4_20261123.md)). So the 30-min result is **conditional on fork position**, which the data do not settle.
+3. **Where the +9 pp comes from** (descriptive, not pre-declared):
+
+   | Run | Threads with fork < 600 kb | Threads with fork ≥ 600 kb |
+   |---|---|---|
+   | `gdna_30__sepcont` | +15.8 pp (n = 14) | −1.4 pp (n = 10) |
+   | `gdnac_30` | +10.3 pp (n = 10) | −2.3 pp (n = 14) |
+   | `gdnaw_30` | +11.3 pp (n = 11) | −0.8 pp (n = 18) |
+
+   - In every variant the extension behind comes **only from threads with short replicated arms**, where the 40–300-kb "behind" band reaches the ori region.
+   - The uncentred spread has the most such threads, which is why its thread average stays high.
+   - We **believe, but did not test here**, that this is the imposed ori separation (0.79 of cell length) stretching a short replicated region. That is the mechanism of the 10-min extension (audit 7g).
+   - Gemini's no-separation ablation is consistent with this. It is not validated: ori separation collapsed to 0.05.
+   - Either way, the residual is not a fork-local signal: threads with long arms show none.
+4. **At 45 min** the gDNA spread also removes the extension behind (−1.2 pp, against +5.4 for the single fork), consistent with C1.
+5. **Fit cost:** every gDNA-spread run fits the Hi-C less well (0.20–0.22) than C1's Hi-C spread (0.17), and much less well than the single fork (0.08).
+
+### Not done
+
+- seed replicates;
+- a test of the ori-separation explanation for the short-arm threads (the same runs with separation learning off would be the next step);
+- 10 and 60 min;
+- deciding which fork position (Hi-C or gDNA) is right. That needs the t = 0 Hi-C sample issue resolved.
