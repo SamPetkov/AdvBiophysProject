@@ -1,0 +1,66 @@
+gdna_30__sep_s2: rounds 160 | fit near 0.233 all 0.237 | |dE| last 0.00033139302042024446 | |E-E_warm| 0.040
+gdna_30__sep_s3: rounds 160 | fit near 0.124 all 0.241 | |dE| last 0.00034359452295804933 | |E-E_warm| 0.040
+gdna_30__sepcont_s2: rounds 80 | fit near 0.118 all 0.198 | |dE| last 0.00029079775347723506 | |E-E_warm| 0.049
+gdna_30__sepcont_s3: rounds 80 | fit near 0.110 all 0.190 | |dE| last 0.00025616155984245454 | |E-E_warm| 0.048
+theirs_30__ref_s2: rounds 81 | fit near 0.064 all 0.179 | |dE| last 0.00021026013252539776 | |E-E_warm| 0.007
+theirs_30__ref_s3: rounds 81 | fit near 0.046 all 0.176 | |dE| last 0.00020705131857959213 | |E-E_warm| 0.007
+
+gdna_30__sep_s2 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   3.88 ± 0.91 (n=24)   published  -4.92
+   near        left   C1   1.93 ± 1.04 (n=24)   published  -4.99
+   far         right  C1   1.08 ± 0.97 (n=24)   published  -3.99
+   far         left   C1   3.71 ± 1.11 (n=24)   published  -1.92
+   behind      right  C1  10.33 ± 2.47 (n=23)   published   8.31
+   behind      left   C1  12.54 ± 2.87 (n=23)   published   8.46
+   behind_near right  C1   7.61 ± 2.81 (n=23)   published   8.00
+   behind_near left   C1  12.67 ± 2.73 (n=23)   published   8.13
+
+gdna_30__sep_s3 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   2.02 ± 1.06 (n=24)   published  -4.92
+   near        left   C1   1.46 ± 1.34 (n=24)   published  -4.99
+   far         right  C1   1.97 ± 0.85 (n=24)   published  -3.99
+   far         left   C1   1.49 ± 0.78 (n=24)   published  -1.92
+   behind      right  C1  11.62 ± 3.43 (n=23)   published   8.31
+   behind      left   C1  14.53 ± 3.96 (n=23)   published   8.46
+   behind_near right  C1   8.46 ± 3.80 (n=23)   published   8.00
+   behind_near left   C1  12.62 ± 4.16 (n=23)   published   8.13
+
+gdna_30__sepcont_s2 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   3.67 ± 1.21 (n=24)   published  -4.92
+   near        left   C1   2.34 ± 1.26 (n=24)   published  -4.99
+   far         right  C1   3.23 ± 1.09 (n=24)   published  -3.99
+   far         left   C1   2.80 ± 0.85 (n=24)   published  -1.92
+   behind      right  C1   9.93 ± 2.86 (n=23)   published   8.31
+   behind      left   C1  12.78 ± 4.15 (n=23)   published   8.46
+   behind_near right  C1   7.43 ± 3.05 (n=23)   published   8.00
+   behind_near left   C1  11.77 ± 4.17 (n=23)   published   8.13
+
+gdna_30__sepcont_s3 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   1.87 ± 1.04 (n=24)   published  -4.92
+   near        left   C1   0.82 ± 0.71 (n=24)   published  -4.99
+   far         right  C1   3.39 ± 1.19 (n=24)   published  -3.99
+   far         left   C1   2.95 ± 0.77 (n=24)   published  -1.92
+   behind      right  C1  10.86 ± 3.02 (n=23)   published   8.31
+   behind      left   C1  14.47 ± 3.54 (n=23)   published   8.46
+   behind_near right  C1   9.60 ± 3.09 (n=23)   published   8.00
+   behind_near left   C1  13.92 ± 3.63 (n=23)   published   8.13
+
+theirs_30__ref_s2 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -2.69 ± 0.94 (n=30)   published  -4.92
+   near        left   C1  -5.85 ± 1.06 (n=30)   published  -4.99
+   far         right  C1  -4.44 ± 0.94 (n=30)   published  -3.99
+   far         left   C1  -1.61 ± 0.92 (n=30)   published  -1.92
+   behind      right  C1   7.55 ± 0.45 (n=30)   published   8.31
+   behind      left   C1   8.45 ± 0.50 (n=30)   published   8.46
+   behind_near right  C1   7.74 ± 0.89 (n=30)   published   8.00
+   behind_near left   C1   8.18 ± 0.93 (n=30)   published   8.13
+
+theirs_30__ref_s3 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -5.53 ± 1.18 (n=30)   published  -4.92
+   near        left   C1  -3.54 ± 0.91 (n=30)   published  -4.99
+   far         right  C1  -5.37 ± 1.19 (n=30)   published  -3.99
+   far         left   C1  -0.52 ± 1.01 (n=30)   published  -1.92
+   behind      right  C1   9.06 ± 0.42 (n=30)   published   8.31
+   behind      left   C1   8.34 ± 0.35 (n=30)   published   8.46
+   behind_near right  C1   9.34 ± 0.82 (n=30)   published   8.00
+   behind_near left   C1   8.77 ± 0.72 (n=30)   published   8.13
