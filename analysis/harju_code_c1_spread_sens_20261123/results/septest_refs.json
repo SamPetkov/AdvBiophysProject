@@ -1,0 +1,389 @@
+{
+ "design": "Apply the pre-declared reference-seed rule (docs/HARJU_CODE_C1_SPREAD_SENSITIVITY_20261123.md,\n\"Seed replicates of the full-separation references\").\n\nSeeds 1-3 of: gdna_30__sep (160 rounds), gdna_30__sepcont (its 80-round continuation), theirs_30 (C1 round 1), and of\nthe zero-separation tests gdna_30__sep0 and theirs_30__sep0.\nP1': mean gdna_30__sep0 short-arm (fork < 600 kb, last window) <= 0.4 x mean gdna_30__sepcont short-arm.\nP2': mean theirs_30__sep0 behind-far (both windows) >= 0.7 x mean theirs_30 behind-far.\nVerdict: supported (P1' and P2'), effect not established (P1' fails), non-specific (P2' fails, P1' holds).\nAlso: each new continuation seed's short-arm >= +10 pp; per-seed values, mean and SD.\nOutput: results/septest_refs.json\n",
+ "per_seed": {
+  "gdna_30__sep": [
+   {
+    "rounds": 160,
+    "ori_sep": 0.7911,
+    "fit_near": 0.2235154810520643,
+    "fit_slope": -0.001684800221372852,
+    "max_window_diff_pp": 5.738468253399359,
+    "settled": false,
+    "behind_far_mean": 9.23812352849577,
+    "short": 21.792768747657274,
+    "short_n": 13,
+    "long": -2.814168192736768,
+    "fit_all_last40": 0.2544842912825834
+   },
+   {
+    "rounds": 160,
+    "ori_sep": 0.7886,
+    "fit_near": 0.22361512757101315,
+    "fit_slope": -0.0014137644205648187,
+    "max_window_diff_pp": 4.266255075656262,
+    "settled": false,
+    "behind_far_mean": 9.569459212717497,
+    "short": 15.577541587677278,
+    "short_n": 13,
+    "long": 0.2044505966513989,
+    "fit_all_last40": 0.24571459040628357
+   },
+   {
+    "rounds": 160,
+    "ori_sep": 0.79185,
+    "fit_near": 0.2300765616400861,
+    "fit_slope": 0.00044624940279280965,
+    "max_window_diff_pp": 1.9777515170042097,
+    "settled": true,
+    "behind_far_mean": 10.50418001581302,
+    "short": 21.10999189711754,
+    "short_n": 13,
+    "long": -0.6539634504453632,
+    "fit_all_last40": 0.25131861756939317
+   }
+  ],
+  "gdna_30__sepcont": [
+   {
+    "rounds": 80,
+    "ori_sep": 0.792225,
+    "fit_near": 0.20912523828979485,
+    "fit_slope": -0.0019598630997762273,
+    "max_window_diff_pp": 2.3685448209396753,
+    "settled": false,
+    "behind_far_mean": 8.981847174430428,
+    "short": 15.831651097318483,
+    "short_n": 13,
+    "long": -1.4250338780111191,
+    "fit_all_last40": 0.22358607316361553
+   },
+   {
+    "rounds": 80,
+    "ori_sep": 0.7877500000000001,
+    "fit_near": 0.20315643832734193,
+    "fit_slope": 0.000260163006194219,
+    "max_window_diff_pp": 1.2244143279935713,
+    "settled": true,
+    "behind_far_mean": 8.860376060638867,
+    "short": 17.22196671594585,
+    "short_n": 13,
+    "long": -2.7638098514844565,
+    "fit_all_last40": 0.2248770012987933
+   },
+   {
+    "rounds": 80,
+    "ori_sep": 0.793075,
+    "fit_near": 0.19162230421952156,
+    "fit_slope": -0.0024245099986433746,
+    "max_window_diff_pp": 2.4883945641218688,
+    "settled": false,
+    "behind_far_mean": 10.023872965325545,
+    "short": 18.973975570121056,
+    "short_n": 13,
+    "long": -2.7151709531061554,
+    "fit_all_last40": 0.23205021659669986
+   }
+  ],
+  "theirs_30": [
+   {
+    "rounds": 81,
+    "ori_sep": 0.8069,
+    "fit_near": 0.06660282603209915,
+    "fit_slope": 0.0013135497471271852,
+    "max_window_diff_pp": 0.7311490693241387,
+    "settled": false,
+    "behind_far_mean": 11.515743875020434,
+    "short": null,
+    "short_n": 0,
+    "long": 11.698076416585499,
+    "fit_all_last40": 0.20406761743469987
+   },
+   {
+    "rounds": 81,
+    "ori_sep": 0.7927000000000001,
+    "fit_near": 0.06634779501886315,
+    "fit_slope": 0.000570884866041228,
+    "max_window_diff_pp": 2.6688942241453866,
+    "settled": false,
+    "behind_far_mean": 12.239807728283491,
+    "short": null,
+    "short_n": 0,
+    "long": 11.024101795479709,
+    "fit_all_last40": 0.1989007370677755
+   },
+   {
+    "rounds": 81,
+    "ori_sep": 0.7967500000000001,
+    "fit_near": 0.06385328484521613,
+    "fit_slope": -0.0001792637458529992,
+    "max_window_diff_pp": 3.038814465896415,
+    "settled": false,
+    "behind_far_mean": 11.153633242689688,
+    "short": null,
+    "short_n": 0,
+    "long": 11.643826338260086,
+    "fit_all_last40": 0.1902612181135
+   }
+  ],
+  "gdna_30__sep0": [
+   {
+    "rounds": 160,
+    "ori_sep": 0.0770225,
+    "fit_near": 0.18401942704356664,
+    "fit_slope": 8.533166625760989e-05,
+    "max_window_diff_pp": 3.442960491293121,
+    "settled": false,
+    "behind_far_mean": -0.26441670371259796,
+    "short": 2.059697143351949,
+    "short_n": 13,
+    "long": -5.177144207743142,
+    "fit_all_last40": 0.32054816507537753
+   },
+   {
+    "rounds": 160,
+    "ori_sep": 0.07597000000000001,
+    "fit_near": 0.1881920075286636,
+    "fit_slope": -0.0007993092258432305,
+    "max_window_diff_pp": 1.7842926599021358,
+    "settled": true,
+    "behind_far_mean": 0.054489460577572646,
+    "short": 2.181157536150604,
+    "short_n": 13,
+    "long": -1.2718443119836884,
+    "fit_all_last40": 0.36528425513848034
+   },
+   {
+    "rounds": 160,
+    "ori_sep": 0.0700025,
+    "fit_near": 0.18742110426195188,
+    "fit_slope": -0.0004562000615000619,
+    "max_window_diff_pp": 2.563619857280346,
+    "settled": false,
+    "behind_far_mean": -0.15095202089131798,
+    "short": 1.1770884761411973,
+    "short_n": 13,
+    "long": -2.1281257640317994,
+    "fit_all_last40": 0.33450650202471943
+   }
+  ],
+  "theirs_30__sep0": [
+   {
+    "rounds": 160,
+    "ori_sep": 0.09734000000000001,
+    "fit_near": 0.056372326653869057,
+    "fit_slope": 0.00014527331660108648,
+    "max_window_diff_pp": 1.283687033407304,
+    "settled": true,
+    "behind_far_mean": 11.444168201010777,
+    "short": null,
+    "short_n": 0,
+    "long": 11.358086127499712,
+    "fit_all_last40": 0.34237401174414195
+   },
+   {
+    "rounds": 160,
+    "ori_sep": 0.115645,
+    "fit_near": 0.05587695379334482,
+    "fit_slope": 0.0003865337091838813,
+    "max_window_diff_pp": 3.5445084188130735,
+    "settled": false,
+    "behind_far_mean": 12.052556658292344,
+    "short": null,
+    "short_n": 0,
+    "long": 11.825357835256197,
+    "fit_all_last40": 0.2999789630635491
+   },
+   {
+    "rounds": 160,
+    "ori_sep": 0.09233499999999999,
+    "fit_near": 0.06211598767687386,
+    "fit_slope": 0.00015573795861314877,
+    "max_window_diff_pp": 2.7960648255422287,
+    "settled": false,
+    "behind_far_mean": 11.68230162836052,
+    "short": null,
+    "short_n": 0,
+    "long": 11.788567528455095,
+    "fit_all_last40": 0.34954314789006646
+   }
+  ]
+ },
+ "summary": {
+  "gdna_30__sep": {
+   "short": [
+    19.49343407748403,
+    3.4084023457775543,
+    3
+   ],
+   "long": [
+    -1.0878936821769107,
+    1.5553894796544583,
+    3
+   ],
+   "behind_far_mean": [
+    9.770587585675429,
+    0.6565548142204521,
+    3
+   ],
+   "ori_sep": [
+    0.7905166666666666,
+    0.001701714821388555,
+    3
+   ],
+   "fit_near": [
+    0.22573572342105452,
+    0.0037596063211510094,
+    3
+   ],
+   "fit_all_last40": [
+    0.2505058330860867,
+    0.004440988327745435,
+    3
+   ]
+  },
+  "gdna_30__sepcont": {
+   "short": [
+    17.34253112779513,
+    1.574627767488848,
+    3
+   ],
+   "long": [
+    -2.3013382275339103,
+    0.7592913935725106,
+    3
+   ],
+   "behind_far_mean": [
+    9.288698733464946,
+    0.639569911163202,
+    3
+   ],
+   "ori_sep": [
+    0.7910166666666667,
+    0.0028607618449170195,
+    3
+   ],
+   "fit_near": [
+    0.20130132694555278,
+    0.008897710601397197,
+    3
+   ],
+   "fit_all_last40": [
+    0.22683776368636957,
+    0.004560029919787422,
+    3
+   ]
+  },
+  "theirs_30": {
+   "short": [
+    NaN,
+    null,
+    0
+   ],
+   "long": [
+    11.45533485010843,
+    0.3744425567465487,
+    3
+   ],
+   "behind_far_mean": [
+    11.636394948664538,
+    0.5530472533765509,
+    3
+   ],
+   "ori_sep": [
+    0.7987833333333333,
+    0.007315109933099595,
+    3
+   ],
+   "fit_near": [
+    0.06560130196539281,
+    0.0015191883009525585,
+    3
+   ],
+   "fit_all_last40": [
+    0.19774319087199177,
+    0.006975607532726957,
+    3
+   ]
+  },
+  "gdna_30__sep0": {
+   "short": [
+    1.8059810518812498,
+    0.5480123726891752,
+    3
+   ],
+   "long": [
+    -2.8590380945862095,
+    2.0526851792644822,
+    3
+   ],
+   "behind_far_mean": [
+    -0.1202930880087811,
+    0.16164857880504005,
+    3
+   ],
+   "ori_sep": [
+    0.07433166666666667,
+    0.0037859215632832853,
+    3
+   ],
+   "fit_near": [
+    0.18654417961139405,
+    0.002220214991441147,
+    3
+   ],
+   "fit_all_last40": [
+    0.34011297407952573,
+    0.022888945698950506,
+    3
+   ]
+  },
+  "theirs_30__sep0": {
+   "short": [
+    NaN,
+    null,
+    0
+   ],
+   "long": [
+    11.657337163737003,
+    0.2598110249497668,
+    3
+   ],
+   "behind_far_mean": [
+    11.726342162554547,
+    0.30657593713048115,
+    3
+   ],
+   "ori_sep": [
+    0.10177333333333333,
+    0.012271098497417962,
+    3
+   ],
+   "fit_near": [
+    0.058121756041362584,
+    0.003467962418528398,
+    3
+   ],
+   "fit_all_last40": [
+    0.3306320408992525,
+    0.02678726402361706,
+    3
+   ]
+  }
+ },
+ "P1prime": {
+  "holds": true,
+  "sep0_short": 1.8059810518812498,
+  "ref_short": 17.34253112779513,
+  "threshold": 6.937012451118052
+ },
+ "P2prime": {
+  "holds": true,
+  "sep0": 11.726342162554547,
+  "ref": 11.636394948664538,
+  "threshold": 8.145476464065176
+ },
+ "new_cont_seeds_short_ge_10": [
+  true,
+  true
+ ],
+ "verdict": "H supported with three-seed references"
+}
