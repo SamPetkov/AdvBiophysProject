@@ -585,3 +585,91 @@ Scripts: `procida_scripts/sep_factor_patch.py`, `submit_fc.sh`, `validate_fc.sh`
 - stage 2: `..cont_s{1,2,3}`, each started on successful completion of its stage-1 run.
 
 Both variants' run logs print their factors as declared. A head-node watcher (`watch_fc.sh`) runs the readout and the arm-span geometry when all jobs end.
+
+### Fork-coupled separation results (25 Nov)
+
+All 12 jobs completed (stage 1 about 2h10, stage 2 about 1 h). Readout and arm span ran on Procida (`results/c1s_fc_readout.json`, `results/arm_span_fc.json`, `results/fc_done.txt`). `fc_verdict.py` then applied the rule, giving `results/fc_verdict.json`.
+
+**Verdict by the pre-declared rule: mixed.** V1 is "artefact", V2 is "intermediate".
+
+| Variant | Code-reported separation (target 0.791) | Full-map fit | Short-arm extension, stage 2 (pp) | Verdict |
+|---|---|---|---|---|
+| V1 gated | 0.792 ± 0.002 (gated threads) | 0.236 ± 0.001 | −0.3 ± 1.9 | **artefact** |
+| V2 graded | 0.790 ± 0.001 (all replicated) | 0.227 ± 0.006 | +9.1 ± 0.9 | **intermediate** (below the +10 threshold) |
+| full separation, `sepcont` | 0.791 ± 0.003 | 0.227 ± 0.005 | +17.3 ± 1.6 | reference |
+| no separation, `sep0` (stage 1) | 0.074 ± 0.004 | 0.340 ± 0.023 | +1.8 ± 0.5 | reference |
+
+Values are three-seed means ± SD. Short-arm means threads with forks < 600 kb, 40-kb behind − far, last window. The separation and fit are for the last 40 rounds.
+
+**Per seed, stage 2**, short-arm extension (pp):
+- V1: +1.8, −2.0, −0.7.
+- V2: +9.6, +9.7, +8.0.
+
+**Stage 1** gives the same picture:
+- V1 −0.4 ± 1.3 pp, fit 0.269.
+- V2 +9.3 ± 0.8 pp, fit 0.243.
+
+**Descriptive values**, three-seed means, stage 2:
+
+| | V1 gated | V2 graded | `sepcont` | `sep0` |
+|---|---|---|---|---|
+| Long-arm threads (fork ≥ 600 kb), pp | −3.2 ± 2.2 | −1.9 ± 0.7 | −2.3 ± 0.8 | −2.9 ± 2.1 |
+| Run-level behind − far, both windows, pp | −1.6 ± 0.4 | +4.4 ± 0.5 | +9.3 ± 0.6 | −0.1 ± 0.2 |
+| Near-diagonal fit | 0.180 ± 0.014 | 0.201 ± 0.006 | 0.201 ± 0.009 | 0.187 ± 0.002 |
+| Population mean ori separation, all replicated threads | 0.37 | 0.79 | 0.79 | 0.07 |
+| Learned separation energy (last value) | −0.79 | −3.63 | −1.56 | 0 (fixed) |
+| Settled (round-3 criterion), seeds | 2 of 3 | 1 of 3 | 1 of 3 | 1 of 3 (stage 1) |
+
+Population separation for V1 = code value × (mean sister-ori \|dz\| over all replicated threads ÷ mean over gated threads), from configurations.
+
+**Separation energies.** The fork-coupled values are from `fc_done.txt`. The `sepcont` values (−1.541, −1.591, −1.551) were read on Procida on 25 Nov in the same way and are recorded in `results/sep_energy_refs.txt`.
+
+**Per thread**, three-seed means:
+- Extension is 40-kb behind − far, in pp.
+- Span ratio is arm span ÷ the `sep0` span of the same thread.
+- Effective energy is the learned energy × *f_l*.
+
+| Fork (kb) | Eff. energy V1 / V2 / full | Span ratio V1 / V2 / full | Extension V1 / V2 / full / none |
+|---|---|---|---|
+| 1415 | −0.79 / −3.63 / −1.56 | 0.80 / 0.94 / 0.86 | −10.8 / −10.9 / −10.0 / −12.1 |
+| 975 | −0.79 / −3.63 / −1.56 | 1.03 / 1.20 / 1.09 | −7.4 / −6.5 / −2.9 / −4.9 |
+| 725 | −0.79 / −3.63 / −1.56 | 1.13 / 1.36 / 1.24 | +0.7 / −1.2 / −1.4 / +3.2 |
+| 585 | 0 / −3.51 / −1.56 | 0.90 / 1.49 / 1.36 | −2.7 / +7.2 / +8.7 / +5.0 |
+| 465 | 0 / −2.78 / −1.56 | 0.88 / 1.89 / 1.76 | −0.2 / +6.2 / +9.1 / +1.2 |
+| 345 | 0 / −2.06 / −1.56 | 1.00 / 2.60 / 2.49 | −0.3 / +14.7 / +12.8 / −0.0 |
+| 265 | 0 / −1.57 / −1.56 | 0.90 / 2.85 / 2.84 | +0.5 / +24.4 / +20.1 / +3.6 |
+| 225 | 0 / −1.33 / −1.56 | 0.89 / 2.34 / 2.94 | −0.4 / +20.0 / +27.8 / +2.9 |
+| 175 | 0 / −1.03 / −1.56 | 1.02 / 1.78 / 3.21 | −6.1 / +1.2 / +41.0 / −1.9 |
+| 135 | 0 / −0.79 / −1.56 | 1.01 / 1.27 / 2.55 | +0.9 / −4.3 / +20.8 / −4.2 |
+| 85 | 0 / −0.48 / −1.56 | 1.03 / 1.00 / 2.17 | +4.5 / +0.9 / +42.5 / +0.7 |
+
+All 23 forked threads are in `results/fc_posthoc.json`.
+
+**Why V2 left +9 pp (post hoc, not pre-declared; `fc_posthoc.py`).**
+- **The learned energy compensated for the factors.** The shortest arms cannot separate, so the code raised the single learned energy to −3.63, 2.3× the uniform value, to reach the population target.
+  - As a result, short-arm threads with forks from 265 to 585 kb felt a *stronger* separation pull than under uniform separation (−1.6 to −3.5 against −1.56).
+  - Only forks ≤ 225 kb felt a weaker one.
+  - I did not anticipate this when writing the brief. V2 therefore did not reduce the pull on most short arms.
+- **Extension follows the pull.**
+  - Where V2's pull is at or above the uniform one (forks 265–585 kb), the arms are stretched as much as with uniform separation (span ratio 1.5–2.9) and the extension matches it thread by thread.
+  - Where the pull is weaker (forks ≤ 175 kb), the span falls toward the no-separation value and so does the extension.
+- **Stretch tracks extension across conditions.** Over the 13 short-arm threads in V1, V2 and full separation (39 points, not independent), Spearman ρ between span ratio and extension above `sep0` is +0.91.
+  - Unstretched short arms (span ratio < 1.2) have no extension: all 13 threads in V1, mean −0.3 pp; one thread in V2, +0.9 pp.
+  - Stretched ones carry it: 12 threads in V2, mean +9.8 pp; 13 in full separation, +17.3 pp.
+
+**What this means:**
+- **Verified, within the model (pre-declared, three seeds):** when the separation acts only on threads with forks ≥ 600 kb (V1), the short-arm extension behind the fork disappears (−0.3 ± 1.9 pp, at or below the no-separation value).
+  - The code-reported target is met over the gated threads.
+  - The full-map fit stays within the pre-declared bound (0.236 against 0.227 with uniform separation).
+  - Within this model, the Hi-C does not require an extension behind short-arm forks at 30 min.
+- **Verified, within the model:** V1 does not satisfy the authors' constraint as they apply it. Its population mean ori separation over all replicated threads is 0.37, not 0.791.
+- **Not established (pre-declared verdict "intermediate"):** V2 keeps the authors' averaging and leaves +9.1 ± 0.9 pp.
+  - The post-hoc analysis above attributes this to the same stretch mechanism, because the learned energy rose to compensate.
+  - That attribution is descriptive and was not declared in advance.
+  - No run so far shows an extension behind short-arm forks without stretched arms.
+- **Believed (reasoning, not tested):** within this model, the 30-min extension behind the fork with gDNA forks is a consequence of how the separation constraint is imposed, not a feature the Hi-C demands.
+  - Testing this further requires a separation constraint whose strength cannot exceed the uniform one in any thread, for example a per-thread separation target as a function of replication progress.
+  - That is a further model change. It would need data on ori separation against fork position, which we have not checked for.
+- **Descriptive:**
+  - Applying the separation to every thread improves the full-map fit slightly over V1: 0.227 against 0.236, consistent across seeds (V1 0.235–0.237; `sepcont` 0.224–0.232).
+  - It worsens the near-diagonal fit: 0.201 against 0.180.
