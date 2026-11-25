@@ -400,3 +400,109 @@ The two new `theirs_30` seeds fit as the original. Two of the six new gDNA runs 
   - The test therefore holds with every reference value as a three-seed mean.
 - **Still believed, not verified:** that the short-arm extension is the audit-7g stretching mechanism. The test shows dependence on the separation energy, not the geometric mechanism itself.
 - **Unchanged:** the half-separation dose response is unresolved, and the single-fork extension behind remains unexplained by the separation.
+
+## Mechanism check: are the short replicated arms stretched? (declared 25 Nov, before analysis)
+
+The user asked to check further ("ok check try etc"). This check analyses existing runs only; no new simulations.
+
+**Mechanism M** (audit 7g). The imposed ori separation (0.79 of cell length) pulls the two sister oris apart. Each sister's replicated arms run from its ori to the forks. When the replicated length is short, these arms must span that distance, so they are stretched, and the inference reports this as extension behind the fork.
+
+The dependence on the separation energy is already established (three seeds per run). What is not yet shown is that the arms themselves are stretched, and that the stretch tracks the extension.
+
+**Data.**
+- Threads with forks in 80–580 kb: the 13 short-arm threads.
+- Runs, three seeds each:
+  - `gdna_30__sepcont` (full separation);
+  - `gdna_30__sep0` (no separation);
+  - `gdna_30__seph` and `gdna_30__sep` (descriptive);
+  - `theirs_30` and `theirs_30__sep0` (single fork at 730 kb).
+- Fork positions are identical across seeds, so per-thread values are averaged over the three seeds.
+
+**A. Gradient**, from the per-thread 40-kb behind − far values already in the readouts:
+
+| | Prediction under M |
+|---|---|
+| **A1** | In `gdna_30__sepcont`, the short-arm extension decreases with fork position: Spearman ρ(fork_kb, behind − far) ≤ −0.5 |
+| **A2** | The drop from full to zero separation (`sepcont` − `sep0`) also decreases with fork position: ρ ≤ −0.5 |
+
+**B. Geometry**, computed on Procida from the saved configurations of the last 20 rounds, reoriented as in the readout.
+
+The **arm span** is the 3D distance between the ori bin and the fork bin along each sister's own chain, averaged over both sisters, both arms and all configurations. Its long-axis (z) component is reported too. The *span ratio* compares the same thread, and so the same genomic segment, between two runs.
+
+| | Prediction under M |
+|---|---|
+| **B1** | Short-arm threads: mean span ratio `sepcont` / `sep0` ≥ 1.2, and larger than the mean ratio of the long-arm threads (fork ≥ 600 kb) |
+| **B2** | Across short-arm threads, the span ratio correlates with the extension drop from A2: Spearman ρ ≥ +0.5 |
+| **B3** (specificity) | The single fork's span ratio (`theirs_30` / `theirs_30__sep0`) is below the short-arm mean ratio |
+
+**Verdicts:**
+
+| Verdict | Condition |
+|---|---|
+| **M supported** | A1, A2, B1 and B2 all hold |
+| **M not supported** | B1 fails: the arms are not stretched beyond the no-separation runs, so the extension is not an arm stretch |
+| **Partial** | Otherwise |
+
+Also reported (descriptive): `seph` and the 160-round stage, all 23 forked threads, and spans in the deposited t = 0 ensemble for the same segments.
+
+**Caveat.** C0 showed that sisters collapse without separation when the Hi-C energies are fixed. Here they are learned, but a compacted `sep0` would inflate the span ratio. The t = 0 spans are reported so that this can be seen.
+
+Scripts: `mech_gradient.py` (A) and `procida_scripts/arm_span.py` (B); outputs `results/mech_check.json` and `results/arm_span.json`.
+
+### Mechanism check results (25 Nov)
+
+Sources:
+- Check A: `mech_gradient.py`, from the existing readouts.
+- Check B: `procida_scripts/arm_span.py`, run on Procida over the last 20 rounds of all 18 runs (3 min), giving `results/arm_span.json`. `mech_gradient.py` then applies B1–B3.
+- t = 0 spans: from the deposited ensemble (4000 configurations), in `results/arm_span_t0.json`.
+
+All outputs are summarised in `results/mech_check.json`.
+
+**Verdict by the pre-declared rules: M supported.** A1, A2, B1 and B2 hold; B3 holds as well.
+
+| Check | Value | Threshold | Holds |
+|---|---|---|---|
+| A1: ρ(fork, extension), `sepcont` short-arm threads | −0.92 | ≤ −0.5 | yes |
+| A2: ρ(fork, `sepcont` − `sep0`), short-arm threads | −0.95 | ≤ −0.5 | yes |
+| B1: span ratio `sepcont` / `sep0`, short-arm mean | 2.25 (long-arm threads 1.13) | ≥ 1.2 and > long-arm | yes |
+| B2: ρ(span ratio, extension drop), short-arm threads | +0.83 | ≥ +0.5 | yes |
+| B3: single-fork span ratio (`theirs_30` / `theirs_30__sep0`) | 1.12 | < 2.25 | yes |
+
+**Per thread** (mean of three seeds). Extension is 40-kb behind − far in pp. Arm span is ori-to-fork distance in lattice units.
+
+| Fork (kb) | Extension, full sep. | Extension, no sep. | Span, full sep. | Span, half sep. | Span, no sep. | Span, t = 0 | Sister-ori distance, full sep. |
+|---|---|---|---|---|---|---|---|
+| 1415 | −10.0 | −12.1 | 12.5 | 11.2 | 14.5 | 11.3 | 24.5 |
+| 975 | −2.9 | −4.9 | 12.4 | 11.7 | 11.4 | 8.3 | 24.5 |
+| 725 | −1.4 | +3.2 | 12.4 | 10.8 | 10.0 | 6.6 | 24.4 |
+| 585 | +8.7 | +5.0 | 12.3 | 8.9 | 9.0 | 5.8 | 24.2 |
+| 465 | +9.1 | +1.2 | 12.2 | 7.2 | 7.0 | 4.9 | 24.3 |
+| 345 | +12.8 | −0.0 | 12.0 | 5.4 | 4.8 | 4.3 | 23.8 |
+| 265 | +20.1 | +3.6 | 11.7 | 4.6 | 4.1 | 3.8 | 23.3 |
+| 225 | +27.8 | +2.9 | 11.9 | 4.7 | 4.0 | 3.6 | 23.7 |
+| 175 | +41.0 | −1.9 | 10.1 | 3.8 | 3.1 | 3.3 | 20.0 |
+| 135 | +20.8 | −4.2 | 7.7 | 3.9 | 3.0 | 3.2 | 15.2 |
+| 85 | +42.5 | +0.7 | 6.3 | 3.3 | 2.9 | 2.8 | 12.6 |
+
+All 23 forked threads are in `results/mech_check.json` and `results/arm_span.json`. Without separation, the sister-ori distance is 3–5 in every thread.
+
+**Observations** (verified, within the model):
+- **Fixed span with full separation.** Each sister's replicated arm spans 11.7–12.6 lattice units for every fork from 225 to 1415 kb.
+  - That span is about half the sister-ori distance (23–25), so the forks sit midway between the separated oris.
+  - The span is almost entirely along the long axis: for short-arm threads, the z ratio is 2.83.
+- **Natural span without separation.** The span grows with replicated length: 2.9 at 85 kb, 14.5 at 1415 kb.
+  - It is at or above the t = 0 span of the same segment, so the zero-separation runs are not compacted. The span ratio is not inflated by a sister collapse (the declared caveat).
+- **Stretch factor for short arms.** A 225–585 kb arm is stretched 1.4–3.0× relative to zero separation (3.3× relative to t = 0 at 225 kb). The extension behind rises with that stretch.
+- **Forks ≤ 175 kb.** The arms cannot reach mid-cell: span 6–10. The sister-ori separation target is not met in those threads (distance 13–20).
+- **Half separation (`seph`).** Spans are intermediate, but its per-thread extension shows no fork gradient (ρ = +0.10). The dose question remains open.
+- **Single fork (730 kb).** It is stretched only 1.12× by the separation, consistent with its extension behind not depending on it.
+
+**What this means:**
+- **Verified, within the model:** with gDNA-placed forks at 30 min, the extension behind short-arm forks is a stretch of the replicated arms between the separated sister oris and forks that sit midway between them.
+  - This is the audit-7g mechanism, now shown geometrically and per thread, not only through the dependence on the separation energy.
+- **Believed (reasoning, not tested):** the artefact arises because the authors' code applies one separation energy to every thread.
+  - That energy is learned to the population-mean imaging target, so threads whose replicated region is short are pulled apart as far as the others.
+  - In real cells, ori separation plausibly increases with replication progress. A single energy cannot represent that.
+- **Not tested:**
+  - whether a fork-coupled separation keeps the imaging target and removes the artefact;
+  - whether any Hi-C-derived extension behind the fork remains at 30 min after that.
