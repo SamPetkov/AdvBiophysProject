@@ -574,3 +574,14 @@ The user approved the brief ("Yes, run it").
 **Cost.** About 2.2 h for stage 1 and 1 h for stage 2, run in parallel on Procida; about 3.5 h of wall time.
 
 Scripts: `procida_scripts/sep_factor_patch.py`, `submit_fc.sh`, `validate_fc.sh`, `watch_fc.sh`, and `fc_verdict.py`; output `results/fc_verdict.json`.
+
+**Validation (25 Nov, before submission): passed.** `validate_fc.sh` was run in one Slurm allocation. Each run used a fixed seed, 2 rounds of 2e5 moves, and separation learning 0.5.
+- The unpatched build run twice is byte-identical, so a fixed seed is deterministic.
+- The patched build with all factors 1 is byte-identical to the unpatched build in Energies (14 files), Contacts (2), Positions (12) and Configurations (120).
+- The V2 build logs its factors (1 for forks ≥ 600 kb, then 0.967 down to 0.05) and gives different output.
+
+**Submitted.** Jobs 69474–69485 on Procida:
+- stage 1: `gdna_30__{gate,grad}_s{1,2,3}`;
+- stage 2: `..cont_s{1,2,3}`, each started on successful completion of its stage-1 run.
+
+Both variants' run logs print their factors as declared. A head-node watcher (`watch_fc.sh`) runs the readout and the arm-span geometry when all jobs end.
