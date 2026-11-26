@@ -23,6 +23,17 @@ RUNS = {
 }
 
 
+RUNS_FC = {  # fork-coupled separation (declared 25 Nov); ARM_SPAN_SET=fc
+    "gdna_30__gate": ["harju_c1s/runs_fc/gdna_30__gate_s%d" % i for i in (1, 2, 3)],
+    "gdna_30__gatecont": ["harju_c1s/runs_fc/gdna_30__gatecont_s%d" % i for i in (1, 2, 3)],
+    "gdna_30__grad": ["harju_c1s/runs_fc/gdna_30__grad_s%d" % i for i in (1, 2, 3)],
+    "gdna_30__gradcont": ["harju_c1s/runs_fc/gdna_30__gradcont_s%d" % i for i in (1, 2, 3)],
+}
+FC = os.environ.get("ARM_SPAN_SET") == "fc"
+if FC:
+    RUNS = RUNS_FC
+
+
 def reorient(r, l, ori, n):   # verbatim from Reproduction/recompute_ensembles.py
     ter = (int(np.floor((ori + 1) + 405 / 2)) - 1) % 405
     swap = np.abs(r[:, ori, 2] - r[:, ter, 2]) < np.abs(l[:, ori, 2] - r[:, ter, 2])
@@ -60,10 +71,11 @@ def main():
                 d3 = [np.linalg.norm(c[:, 0] - c[:, e], axis=1) for c in (r, l) for e in ends]
                 dz = [np.abs(c[:, 0, 2] - c[:, e, 2]) for c in (r, l) for e in ends]
                 seed[str(k)] = dict(span3d=float(np.mean(d3)), spanz=float(np.mean(dz)), n=int(n), n_conf=len(rs),
-                                    ori_dist=float(np.mean(np.linalg.norm(r[:, 0] - l[:, 0], axis=1))))
+                                    ori_dist=float(np.mean(np.linalg.norm(r[:, 0] - l[:, 0], axis=1))),
+                                    ori_dz=float(np.mean(np.abs(r[:, 0, 2] - l[:, 0, 2]))))
             out[run].append(seed)
             print(run, d, res, "steps", steps[0], steps[-1], "threads", len(seed), flush=True)
-    json.dump(out, open(H + "/harju_c1s/arm_span.json", "w"), indent=1)
+    json.dump(out, open(H + ("/harju_c1s/arm_span_fc.json" if FC else "/harju_c1s/arm_span.json"), "w"), indent=1)
 
 
 if __name__ == "__main__":

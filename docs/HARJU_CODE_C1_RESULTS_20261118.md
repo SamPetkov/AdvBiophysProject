@@ -103,7 +103,7 @@ Nothing else was changed (`c1_make.py` asserts each edit).
 
 | Run | Ori separation (target) | Fit, last-40 mean ± SD (slope per round) | Settled |
 |---|---|---|---|
-| `theirs_30__sep` | 0.770 (0.791) | 0.084 ± 0.048 (−0.0005) | yes (behind-band windows differ by 2.05 pp) |
+| `theirs_30__sep` | 0.770 (0.791) | 0.084 ± 0.048 (−0.0005) | no (behind-band windows differ by 2.05 pp > 2.0 pp) |
 | `spreadc_30__sep` | 0.784 | 0.169 ± 0.047 (+0.0010) | borderline (left near − far windows differ by 2.9 pp) |
 | `mixc_30__sep` | 0.822 | 0.164 ± 0.085 (−0.0012) | no (right near − far windows differ by 3.0 pp) |
 | `theirs_45__sep` | 0.836 (0.852) | 0.155 ± 0.062 (−0.0011) | no (right near − far windows differ by 3.7 pp) |
@@ -134,7 +134,7 @@ So **a spread-fork model that fits as well as their single fork has still not be
 - **Holds:** the 30-min collapse with gDNA-based spreads centred near the Hi-C copy-number step (+2.8 and +3.4 pp, both settled).
 - **Does not hold:** with the uncentred gDNA spread (mean fork 564 kb), +9 pp persists. That run did not settle after 240 rounds, and the extension comes only from threads with forks under 600 kb.
 - **So:** the 30-min result is conditional on fork position, where Hi-C and gDNA disagree.
-- **Follow-up, 24 Nov:** that +9 pp disappears when the ori-separation energy is removed (threads with forks under 600 kb: +15.8 → +2.1 pp). The single-fork control keeps +11.4 pp. Pre-declared verdict: the residual comes from the imposed ori separation (audit 7g). Reproduced with three seeds per run, references included: +17.3 ± 1.6 → +1.8 ± 0.6 pp; single fork +11.6 ± 0.6 → +11.7 ± 0.3 pp.
+- **Follow-up, 24 Nov:** that +9 pp disappears when the ori-separation energy is removed (threads with forks under 600 kb: +15.8 → +2.1 pp). The single-fork control keeps +11.4 pp. Pre-declared verdict: the residual comes from the imposed ori separation (audit 7g). Reproduced with three seeds per run, references included: +17.3 ± 1.6 → +1.8 ± 0.6 pp; single fork +11.6 ± 0.6 → +11.7 ± 0.3 pp. Fork-coupled separation (25 Nov): restricting the separation to threads with forks ≥ 600 kb removes it (−0.3 ± 1.9 pp); a graded coupling leaves +9.1 ± 0.9 pp, which post hoc tracks arm stretch (verdict mixed; see the spread-sensitivity doc).
 
 ## Not done
 
