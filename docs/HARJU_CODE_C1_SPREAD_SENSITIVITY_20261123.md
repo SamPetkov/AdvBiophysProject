@@ -609,7 +609,7 @@ Values are three-seed means ± SD. Short-arm means threads with forks < 600 kb, 
 - V1 −0.4 ± 1.3 pp, fit 0.269.
 - V2 +9.3 ± 0.8 pp, fit 0.243.
 
-**Descriptive values**, three-seed means, stage 2:
+**Descriptive values**, three-seed means, stage 2 (`sep0`: stage 1, its only stage):
 
 | | V1 gated | V2 graded | `sepcont` | `sep0` |
 |---|---|---|---|---|
@@ -647,12 +647,18 @@ All 23 forked threads are in `results/fc_posthoc.json`.
 
 **Why V2 left +9 pp (post hoc, not pre-declared; `fc_posthoc.py`).**
 - **The learned energy compensated for the factors.** The shortest arms cannot separate, so the code raised the single learned energy to −3.63, 2.3× the uniform value, to reach the population target.
-  - As a result, short-arm threads with forks from 265 to 585 kb felt a *stronger* separation pull than under uniform separation (−1.6 to −3.5 against −1.56).
-  - Only forks ≤ 225 kb felt a weaker one.
+  - As a result, 8 of the 13 short-arm threads (forks 305–585 kb) felt a *stronger* separation pull than under uniform separation: −1.82 to −3.51 against −1.56.
+  - The 265-kb thread felt the same pull (−1.57).
+  - The four with forks ≤ 225 kb felt a weaker one (−1.33 to −0.48).
   - I did not anticipate this when writing the brief. V2 therefore did not reduce the pull on most short arms.
+  - *(Corrected 26 Nov: this first said "265 to 585 kb … stronger".)*
 - **Extension follows the pull.**
-  - Where V2's pull is at or above the uniform one (forks 265–585 kb), the arms are stretched as much as with uniform separation (span ratio 1.5–2.9) and the extension matches it thread by thread.
-  - Where the pull is weaker (forks ≤ 175 kb), the span falls toward the no-separation value and so does the extension.
+  - **At least uniform pull** (forks 265–585 kb): the arms are stretched at least as much as with uniform separation (span ratio 1.49–2.85 against 1.36–2.84).
+    - The extension is similar on average: 11.2 against 10.4 pp over those 9 threads.
+    - Single threads differ by up to 5.3 pp.
+    - *(Corrected 26 Nov: this first said the extension "matches it thread by thread".)*
+  - **225 kb** (pull −1.33, weaker): still stretched (2.34) and extended (+20.0 pp).
+  - **Forks ≤ 175 kb** (pull −1.03 or less): the span falls toward the no-separation value, and so does the extension.
 - **Stretch tracks extension across conditions.** Over the 13 short-arm threads in V1, V2 and full separation (39 points, not independent), Spearman ρ between span ratio and extension above `sep0` is +0.91.
   - Unstretched short arms (span ratio < 1.2) have no extension: all 13 threads in V1, mean −0.3 pp; one thread in V2, +0.9 pp.
   - Stretched ones carry it: 12 threads in V2, mean +9.8 pp; 13 in full separation, +17.3 pp.
@@ -661,7 +667,8 @@ All 23 forked threads are in `results/fc_posthoc.json`.
 - **Verified, within the model (pre-declared, three seeds):** when the separation acts only on threads with forks ≥ 600 kb (V1), the short-arm extension behind the fork disappears (−0.3 ± 1.9 pp, at or below the no-separation value).
   - The code-reported target is met over the gated threads.
   - The full-map fit stays within the pre-declared bound (0.236 against 0.227 with uniform separation).
-  - Within this model, the Hi-C does not require an extension behind short-arm forks at 30 min.
+  - Within this model, a fit within the pre-declared bound is reached without an extension behind short-arm forks at 30 min.
+  - The full-map fit is still 0.009 worse than with uniform separation, in every seed. This run cannot tell whether that comes from the missing extension or from the missing separation in short-fork cells. *(Corrected 26 Nov: this first said "the Hi-C does not require an extension".)*
 - **Verified, within the model:** V1 does not satisfy the authors' constraint as they apply it. Its population mean ori separation over all replicated threads is 0.37, not 0.791.
 - **Not established (pre-declared verdict "intermediate"):** V2 keeps the authors' averaging and leaves +9.1 ± 0.9 pp.
   - The post-hoc analysis above attributes this to the same stretch mechanism, because the learned energy rose to compensate.
