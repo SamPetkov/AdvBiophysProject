@@ -103,7 +103,7 @@ Nothing else was changed (`c1_make.py` asserts each edit).
 
 | Run | Ori separation (target) | Fit, last-40 mean ± SD (slope per round) | Settled |
 |---|---|---|---|
-| `theirs_30__sep` | 0.770 (0.791) | 0.084 ± 0.048 (−0.0005) | yes (behind-band windows differ by 2.05 pp) |
+| `theirs_30__sep` | 0.770 (0.791) | 0.084 ± 0.048 (−0.0005) | no (behind-band windows differ by 2.05 pp > 2.0 pp) |
 | `spreadc_30__sep` | 0.784 | 0.169 ± 0.047 (+0.0010) | borderline (left near − far windows differ by 2.9 pp) |
 | `mixc_30__sep` | 0.822 | 0.164 ± 0.085 (−0.0012) | no (right near − far windows differ by 3.0 pp) |
 | `theirs_45__sep` | 0.836 (0.852) | 0.155 ± 0.062 (−0.0011) | no (right near − far windows differ by 3.7 pp) |

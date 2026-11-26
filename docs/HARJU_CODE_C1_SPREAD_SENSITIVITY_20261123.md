@@ -135,7 +135,7 @@ So the gDNA tables are no less consistent with the inference's input marginals t
 
    | Run | Threads with fork < 600 kb | Threads with fork ≥ 600 kb |
    |---|---|---|
-   | `gdna_30__sepcont` | +15.8 pp (n = 14) | −1.4 pp (n = 10) |
+   | `gdna_30__sepcont` | +15.8 pp (n = 13) | −1.4 pp (n = 10) |
    | `gdnac_30` | +10.3 pp (n = 10) | −2.3 pp (n = 14) |
    | `gdnaw_30` | +11.3 pp (n = 11) | −0.8 pp (n = 18) |
 
@@ -144,7 +144,7 @@ So the gDNA tables are no less consistent with the inference's input marginals t
    - We **believe, but did not test here**, that this is the imposed ori separation (0.79 of cell length) stretching a short replicated region. That is the mechanism of the 10-min extension (audit 7g).
    - Gemini's no-separation ablation is consistent with this. It is not validated: ori separation collapsed to 0.05.
    - Either way, the residual is not a fork-local signal: threads with long arms show none.
-4. **At 45 min** the gDNA spread also removes the extension behind (−1.2 pp, against +5.4 for the single fork), consistent with C1.
+4. **At 45 min** the gDNA spread also removes the extension behind (−1.2 pp two-window unpaired, against +5.4 for the single fork; on the last window, paired within-thread `behind − far` over the `n = 27` threads carrying both bands is `−0.12 pp` [`+0.30 / −0.53` R/L] vs `−1.16 pp` unpaired across `n_beh = 29` and `n_far = 28`, because `1` thread lacks `behind` and `2` lack `far`; on 30-min runs the unpaired-vs-paired difference is `≤ 0.22 pp`), consistent with C1.
 5. **Fit cost:** every gDNA-spread run fits the Hi-C less well (0.20–0.22) than C1's Hi-C spread (0.17), and much less well than the single fork (0.08).
 
 ### Not done
