@@ -1,0 +1,74 @@
+--- a/plot_phase12_figures.py
++++ b/plot_phase12_figures.py
+@@ -135,7 +135,7 @@
+     axA2.set_xticklabels(["10", "35", "65", "85", "110", "125", "155"], fontsize=6.9)
+     axA2.set_xlabel("Secondary-diagonal zone start (×10 kb)")
+     axA2.set_ylabel("Unseen 75m Δlog SEC")
+-    axA2.set_title("A2. Unseen 75m Profile: Pairwise Self-Limiting")
++    axA2.set_title("A2. Unseen 75m Profile (selected points)")
+     axA2.set_ylim(-0.54, 0.56)
+     axA2.legend(loc="lower left", frameon=True, framealpha=0.92, fontsize=5.9)
+ 
+@@ -161,7 +161,7 @@
+     axB1.set_xlabel(r"Stalled unloading $k_{\mathrm{stall}}$ (min$^{-1}$)")
+     axB1.set_ylabel("GSE74364 RMS (p_ot = 0)")
+     axB1.set_ylim(0.14, 0.84)
+-    axB1.set_title("B1. Static-Consistent k_stall Valley Frontier")
++    axB1.set_title("B1. k_stall Valley (κ_0 hand-set; no noise estimate)")
+     axB1.legend(loc="center right", frameon=True, framealpha=0.92, fontsize=5.9)
+ 
+     # B2: Matched-alpha_F 50-kb R=38-39 cliff (k_stall=0.020, fixed gamma=2.6 vs real):
+@@ -225,11 +225,11 @@
+     axC1_r.set_ylim(-1.2, 13.8)
+     axC1.set_ylabel("Distal pole p_R (%)")
+     axC1_r.set_ylabel("Mid-arm lead z_R − z_L (lu)", fontsize=7.2)
+-    axC1.set_title("C1. 3D Causal Ablations (L=46.8, n=16)")
++    axC1.set_title("C1. 3D Controls (L=46.8, n=16; phantom not matched)")
+     axC1.text(
+         0.03, 0.97,
+         f"Sym Z2: p_vs_50={p12c['z2_exact_symmetry_checks']['f12_L46p8_sym_z2_pR_vs_50']['p_vs_50']:.2f}\n"
+-        f"KO vs B_hk z_R−z_L: −23.2% (p={p12c['independent_replica_tests']['ko_bhk_vs_no38_zR_m_zL']['p_mwu']:.1e})\n"
++        f"KO vs B_hk z_R−z_L: −{100 * (1 - p12c['runs_3d_metrics']['f12_L46p8_no38']['mean_signed_zR_minus_zL_40_150'] / p11c['ks020_sensitivity_ladder']['runs_3d_metrics']['f11_ks020_L46p8']['mean_signed_zR_minus_zL_40_150']):.1f}% (p={p12c['independent_replica_tests']['ko_bhk_vs_no38_zR_m_zL']['p_mwu']:.1e})\n"
+         f"EV vs Phant: p={p12c['independent_replica_tests']['ks020_ev_vs_phantom_matched_pR']['p_mwu']:.1e}",
+         transform=axC1.transAxes, va="top", fontsize=5.6,
+         bbox=dict(boxstyle="round,pad=0.25", fc="white", ec=TOL["grey"], alpha=0.92),
+@@ -252,7 +252,7 @@
+     axC2.set_xticks(xc)
+     axC2.set_xticklabels(ckeys, fontsize=6.7, rotation=18)
+     axC2.set_ylabel("3D soft22 50-kb Δlog SEC")
+-    axC2.set_title("C2. 3D 50-kb Cliff: no38 Slashes Drop 58%")
++    axC2.set_title("C2. 3D 50-kb Cliff (soft22; kernel-dependent)")
+     axC2.set_ylim(-1.60, 0.90)
+     axC2.legend(loc="lower left", frameon=True, framealpha=0.92, fontsize=5.7)
+ 
+@@ -274,7 +274,7 @@
+     axD_r.spines["top"].set_visible(False)
+     axD_r.plot(w_x, [r["ctrA3h_pop_ori_ter_x1e4"] for r in bg], "x:", color=TOL["black"], lw=1.4, ms=5.5,
+                label="Sim ori–ter (×10⁻⁴)")
+-    axD_r.axhline(1.05, color=TOL["gold"], ls="--", lw=1.2, label="Empirical Hi-C floor (~1.05×10⁻⁴)")
++    axD_r.axhline(1.05, color=TOL["gold"], ls="--", lw=1.2, label="Scored CtrA 3h ori–ter (~1.05×10⁻⁴)")
+ 
+     for r in bg:
+         wx = r["w_bg"] * 100.0
+@@ -289,18 +289,18 @@
+                      fontsize=6.3, color=TOL["red"], fontweight="bold")
+     axD.set_xticks(w_x)
+     axD.set_xticklabels([f"{w:.0f}%" for w in w_x])
+-    axD.set_xlabel("Uniform random-ligation background fraction w_bg (%) — ZERO elongation fitting")
++    axD.set_xlabel("Uniform random-ligation background fraction w_bg (%) — floor matched to scored map ori–ter")
+     axD.set_ylabel("Forward 3D soft22 Hi-C RMS (lower = better)")
+     axD_r.set_ylabel(r"Simulated ori–ter contact ($\times 10^{-4}$)", fontsize=7.6)
+     axD.set_ylim(0.0, 1.72)
+     axD_r.set_ylim(0.0, 1.55)
+-    axD.set_title("D. Forward 3D soft22 Random-Ligation Floor Closes 81-blk Corners (2.25× Drop)")
++    axD.set_title("D. soft22 Background-Floor Sweep (floor matched to scored CtrA 3h ori–ter; κ=0 control also improves)")
+     h1, l1 = axD.get_legend_handles_labels()
+     h2, l2 = axD_r.get_legend_handles_labels()
+     axD.legend(h1 + h2, l1 + l2, loc="upper right", frameon=True, framealpha=0.93, fontsize=6.2)
+ 
+     fig.suptitle(
+-        "Phase 12: Microscopic S-Phase SMC Collision Kinetics, Fine 50-kb atpIBEF Cliff & k_stall Frontier, and Exact-Z2 Forward 3D Closure",
++        "Phase 12: Microscopic S-Phase SMC Collision Kinetics, Fine 50-kb atpIBEF Cliff & k_stall Frontier, and Forward 3D Tests (corrected after review, 26 Nov)",
+         fontsize=10.8,
+         fontweight="bold",
+         y=0.968,

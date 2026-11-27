@@ -1,0 +1,121 @@
+{
+ "design": "Review checks for Phase 11 (26 Nov 2026 review; docs/CARBON_REVIEW_PHASE11_12_20261126.md).\n\nRead-only on all Phase 11 inputs; writes only results/review_checks_20261126.json, which build_phase11_doc.py reads\nfor its \"Review corrections\" section. Computes, from stored maps and replica CSVs:\n  1. MC seed noise of the static dSMC7 metric: the same WT map scored against two Delta-smc runs that differ only in\n     seed and replica count (s11_dsmc: seed 201, 16 replicas; f11_dsmc: seed 302, 32 replicas), and the 7-zone\n     log ratio of the two Delta-smc runs against each other (pure seed noise), for soft22 and hard.\n     Scoring code is the Phase 11C one (P4S.sec_zones_logratio on hic.balance maps; hard kernel +0.5/N_cfg off the\n     first diagonals, as run_phase11c_fwd_3d_analysis.py).\n  2. Effective independent samples per replica from the between-replica variance of the per-configuration binary\n     right-arm indicator (p_right_pct): n_eff = p(1 - p) / Var_between(p_rep). Nominal = samples_per_replica.\n     This assumes the replicas share one p; it is an estimate of mixing, not an autocorrelation analysis.\n",
+ "dsmc7_seed_noise": {
+  "soft22": {
+   "dsmc7_rms_f11_wt_vs_s11_dsmc": 0.11328929034282322,
+   "dsmc7_rms_f11_wt_vs_f11_dsmc": 0.05915793781574469,
+   "dsmc_vs_dsmc_seed_noise_rms": 0.08835022004973482,
+   "wt_vs_wt_seed_noise_rms": 0.011627919834447113
+  },
+  "hard": {
+   "dsmc7_rms_f11_wt_vs_s11_dsmc": 0.19013123443651964,
+   "dsmc7_rms_f11_wt_vs_f11_dsmc": 0.22689270813672502,
+   "dsmc_vs_dsmc_seed_noise_rms": 0.1095355448137014,
+   "wt_vs_wt_seed_noise_rms": 0.019505306829074042
+  }
+ },
+ "n_eff_from_p_right": {
+  "f11_dsmc": {
+   "n_replicas": 32,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.569609375,
+   "n_eff_per_replica": 5.145592976935572
+  },
+  "f11_ks020_L27": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.7559374999999999,
+   "n_eff_per_replica": 20.765127645231257
+  },
+  "f11_ks020_L36": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.8609374999999999,
+   "n_eff_per_replica": 13.220815120492334
+  },
+  "f11_ks020_L46p8": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.9009375,
+   "n_eff_per_replica": 9.843766156550513
+  },
+  "f11_ks020_L57p6": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.9034375,
+   "n_eff_per_replica": 16.316686393126425
+  },
+  "f11_ks020_wt": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.5325,
+   "n_eff_per_replica": 196.40532544378692
+  },
+  "f11_L27": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.67921875,
+   "n_eff_per_replica": 53.24205699585728
+  },
+  "f11_L36_ot": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.5925,
+   "n_eff_per_replica": 3.8338604244958456
+  },
+  "f11_L36": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.76828125,
+   "n_eff_per_replica": 10.286152345248787
+  },
+  "f11_L46p8_ot": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.716875,
+   "n_eff_per_replica": 2.457714531859393
+  },
+  "f11_L46p8_phantom_free": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.5471874999999999,
+   "n_eff_per_replica": 113.31637666142632
+  },
+  "f11_L46p8_phantom_matched": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.54859375,
+   "n_eff_per_replica": 145.88656647438737
+  },
+  "f11_L46p8": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.85109375,
+   "n_eff_per_replica": 10.762926453968628
+  },
+  "f11_L46p8_sym": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.495,
+   "n_eff_per_replica": 27.969230769230773
+  },
+  "f11_L57p6": {
+   "n_replicas": 16,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.82234375,
+   "n_eff_per_replica": 12.026327149775227
+  },
+  "f11_rif": {
+   "n_replicas": 32,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.4890625,
+   "n_eff_per_replica": 110.56752224675498
+  },
+  "f11_wt": {
+   "n_replicas": 32,
+   "nominal_samples_per_replica": 200,
+   "p_mean": 0.524609375,
+   "n_eff_per_replica": 62.54967816656367
+  }
+ }
+}
