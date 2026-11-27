@@ -1,0 +1,41 @@
+--- a/plot_phase13_figures.py
++++ b/plot_phase13_figures.py
+@@ -190,7 +190,8 @@
+     axB2.set_xticks(powers)
+     axB2.set_xlabel("Cooperative exponent p")
+     axB2.set_ylabel("50-kb R=38-39 Cliff Drop (log)")
+-    axB2.set_title("B2. 1D/2D Cliff Saturates (~35% Real)")
++    pct_p3 = [100.0 * y_cliff[-1] / r for r in (real_d, real_c)]
++    axB2.set_title(f"B2. 1D/2D Cliff Drop (p=3: {min(pct_p3):.0f}-{max(pct_p3):.0f}% of Real)")
+     axB2.legend(loc="center right", bbox_to_anchor=(0.99, 0.62), frameon=True, framealpha=0.90, fontsize=5.7)
+ 
+     # =========================================================================
+@@ -228,7 +229,7 @@
+     axC1.set_xticklabels([s[0] for s in c1_specs], fontsize=6.6)
+     axC1.set_ylim(-0.9, 15.2)
+     axC1.set_ylabel("3D Axial Lead z_R - z_L (lu, n=16)")
+-    axC1.set_title("C1. Exact-Z2 3D Axial Lead (Matched Mass)")
++    axC1.set_title("C1. 3D Axial Lead (kappa 26 vs 32)")
+ 
+     # C2: 3D 50-kb Cliff Drop Across EVERY Regularizer (soft22 & hard)
+     reg_order = [
+@@ -261,7 +262,9 @@
+     axC2.set_xticklabels([r[0] for r in reg_order], fontsize=6.7)
+     axC2.set_ylim(-0.28, 1.42)
+     axC2.set_ylabel("3D 50-kb R=38-39 Cliff Drop (log)")
+-    axC2.set_title("C2. 3D Cliff Beats B_smooth 2.2-2.3x Everywhere")
++    rv = json.loads((OUT / "review_checks_20261127.json").read_text(encoding="utf-8"))
++    rs_cd = [abs(rv["reseed_L46p8"][rk]["reseed_delta_same_denominator"]["cliff_drop"]) for _, rk in reg_order]
++    axC2.set_title(f"C2. 3D Cliff Drop (one reseed: {min(rs_cd):.2f}-{max(rs_cd):.2f})")
+     axC2.legend(loc="center left", bbox_to_anchor=(0.01, 0.73), frameon=True, framealpha=0.90, fontsize=5.6)
+ 
+     # =========================================================================
+@@ -307,7 +310,7 @@
+     axD2.legend(loc="upper left", frameon=True, framealpha=0.90, fontsize=5.5)
+ 
+     fig.suptitle(
+-        "Phase 13: Microscopic S-Phase Collision Envelope (13A), Cooperative RNAP-Train Barriers B_hk^p (13B), & Audit-Proof Exact-Z2 Forward 3D Closure (13C)",
++        "Phase 13: Microscopic S-Phase Collision Envelope (13A), Cooperative RNAP-Train Barriers B_hk^p (13B), & Exact-Z2 Forward 3D Tests (13C); corrected after review",
+         fontsize=11.0, fontweight="bold", y=0.968,
+     )
+ 

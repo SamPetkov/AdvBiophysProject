@@ -42,3 +42,7 @@ These are our edits to Gemini's files, made on 26 Nov after the user approved th
 - `phase12_run_phase12c_fwd_3d_analysis_210m_fix.diff`: the code bug fix. The DnaA 210m rows were scored against the 270m cliff. It changed four stored 12C values.
 - `phase11_build_phase11_doc.diff` and `phase12_build_phase12_doc.diff`: generated "Review corrections" sections and reworded claims in the doc builders.
 - `phase11_plot_phase11_figures.diff` and `phase12_plot_phase12_figures.diff`: corrected figure titles.
+
+Made on 27 Nov after the user approved correcting the Phase 13 doc (backups `*.pre_review_fix_20261127`; see §6 of `docs/CARBON_REVIEW_PHASE13_20261127.md`):
+- `phase13_build_phase13_doc.diff`: a generated "Review corrections (27 Nov 2026)" section that reads `review_checks_20261127.json`, reworded claims, and Table 3.4 extended to all seven regularisers and `B_smooth κ26`.
+- `phase13_plot_phase13_figures.diff`: corrected figure titles; the C2 title reads the reseed scale from `review_checks_20261127.json`.

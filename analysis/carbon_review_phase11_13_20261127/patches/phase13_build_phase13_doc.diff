@@ -1,0 +1,283 @@
+--- a/build_phase13_doc.py
++++ b/build_phase13_doc.py
+@@ -14,6 +14,178 @@
+ OUT = HERE / "results"
+ P12_OUT = ROOT / "analysis" / "phase12_microscopic_sphase_and_cliff_3d_20261126" / "results"
+ DOC_OUT = ROOT / "docs" / "PHASE13_MICROSCOPIC_CLOSURE_AND_AUDIT_20261126.md"
++P11_OUT = ROOT / "analysis" / "phase11_quantitative_3d_and_unified_kinetics_20261124" / "results"
++
++
++def review_corrections(p13a, p13ae, p13b, p13c, rv, rv11) -> list[str]:
++    """Review corrections (27 Nov 2026), generated from the Phase 13 JSON files, results/review_checks_20261127.json
++    and the Phase 11 results/review_checks_20261126.json."""
++    bar75 = p13a["acceptance_criteria"]["unseen_75m_rms_le"]
++    env, ties = p13ae["envelopes"], rv["13A_calibration_ties"]
++    # 13A1
++    t1, e1 = ties["13A1_ActiveS_SMCCollision_Wide"], env["13A1_ActiveS_SMCCollision_Wide"]
++    top3 = t1["top4_pmin1e3"][:3]
++    u75 = [t["unseen_75m_1e4"] for t in top3]
++    # 13A2
++    t2, e2 = ties["13A2_FinitePool_SMCCollision"], env["13A2_FinitePool_SMCCollision"]
++    a2 = e2["pmin1e4_argmin"]
++    ridge2 = sorted((p for p in e2["all_evaluated"] if abs(p["c_col"] - a2["c_col"]) < 1e-12), key=lambda p: p["A_parS"])
++    c2v = [p["cal30_pmin1e4_unrounded"] for p in ridge2]
++    u75_2 = [p["unseen_75m_rms"] for p in e2["all_evaluated"]]
++    # 13B
++    coop, rcf = p13b["cooperative_barrier_scan"], p13b["real_cliff_50kb"]
++    def c81(k):
++        return coop[k]["heldout_ctrA_81_rms"]
++    def bdrop(k):
++        return coop[k]["cliff_50kb_fixed2p6"]["ctrA_3h_ncoi"]["cliff_drop_30_35_minus_40_45"]
++    def pct_real(k):
++        cf = coop[k]["cliff_50kb_fixed2p6"]
++        v = [100.0 * cf[s]["cliff_drop_30_35_minus_40_45"] / rcf[s]["cliff_drop_30_35_minus_40_45"] for s in ("dnaA_270m", "ctrA_3h_ncoi")]
++        return min(v), max(v)
++    d_p = c81("B_hk_p2p0_ks020") - c81("B_hk_p1p0_ks020")
++    d_ks = c81("B_hk_p2p0_ks025") - c81("B_hk_p2p0_ks020")
++    sh1, sh3 = coop["B_hk_p1p0_ks020"]["bin38_genome_share"], coop["B_hk_p3p0_ks020"]["bin38_genome_share"]
++    g25, g30 = coop["B_hk_p2p5_ks020"]["grid81_405_rms"], coop["B_hk_p3p0_ks020"]["grid81_405_rms"]
++    # 13C
++    comp = p13c["comparisons_by_regularizer"]
++    regs = list(comp)
++    soft = [rk for rk in regs if rk.startswith("soft22")]
++    hard = [rk for rk in regs if rk.startswith("hard")]
++    models = ("B_hk_p2_z2", "B_hk_p1_z2", "B_smooth_k32_z2", "B_smooth_k26_z2", "B_hk_no38_z2")
++    rs, dv, rkf, pb = rv["reseed_L46p8"], rv["p2_differences_vs_reseed"], rv["rank_best_first"], rv["p2_best_count"]
++    def sc(rk, m):
++        return comp[rk]["vs_ctrA_3h"][m]
++    def drop(rk, m):
++        return sc(rk, m)["cliff_50kb"]["cliff_drop_30_35_minus_40_45"]
++    def noise(rk, k):
++        return max(abs(rs[rk]["reseed_delta_same_denominator"][k]), abs(rs[rk]["reseed_delta_both_runs_reseeded"][k]))
++    rows = []
++    for rk in regs:
++        d = rs[rk]["reseed_delta_same_denominator"]
++        f11 = sc(rk, "B_hk_p1_z2")["grid81_rms"] + d["grid81_rms"]
++        best = min(models, key=lambda m: sc(rk, m)["grid81_rms"])
++        assert best == rkf[rk]["grid81_rms"][0]
++        rows.append((rk, d, f11, best))
++    def n_exceed(metric):
++        cells = [v for rk in regs for k, v in dv[rk].items() if k.endswith(":" + metric)]
++        return sum(v["exceeds"] for v in cells), len(cells)
++    ratios = [drop(rk, "B_hk_p2_z2") / drop(rk, "B_smooth_k32_z2") for rk in regs]
++    p1gain = [dv[rk]["p2_minus_B_hk_p1_z2:cliff_drop"]["diff"] for rk in regs]
++    hard_rs = [noise(rk, "cliff_drop") for rk in hard]
++    c6 = {rk: rkf[rk]["cliff_6zone_rms"][0] for rk in regs}
++    real_c3 = rcf["ctrA_3h_ncoi"]["cliff_drop_30_35_minus_40_45"]
++    fr3d = [100.0 * drop(rk, "B_hk_p2_z2") / real_c3 for rk in regs]
++    p2best = sum(v for r in pb.values() for v in r.values())
++    p2cells = sum(len(r) for r in pb.values())
++    p2best_hard = sum(v for rk in hard for v in pb[rk].values())
++    sec7 = [dv[rk]["p2_minus_B_smooth_k32_z2:sec7_rms"]["diff"] for rk in regs]
++    de = rv["p2_denominator_effect"]
++    dd = [de[rk]["p2_own_static"]["cliff_drop"] - de[rk]["p2_common_static"]["cliff_drop"] for rk in regs]
++    w4 = de["soft22_w04"]
++    r4 = w4["p2_common_static"]["cliff_drop"] / drop("soft22_w04", "B_smooth_k32_z2")
++    rt, ht = rv["replica_tests_unadjusted"], p13c["independent_replica_tests_exact_z2"]
++    l1, l2, l3 = rt["p1_vs_smooth_k26_zRmzL"], rt["p2_vs_smooth_k26_zRmzL"], rt["smooth_k26_vs_smooth_k32_zRmzL"]
++    rz, rp = rt["p1_f13_vs_p1_f11_zRmzL"], rt["p1_f13_vs_p1_f11_pR"]
++    d21 = ht["z2_bhk_p2_vs_p1_zR_m_zL"]["diff_a_minus_b"]
++    n12 = sum(1 for k in ht if any(t in k for t in ("no38", "phantom", "rif")))
++    ns = rv11["dsmc7_seed_noise"]["soft22"]
++    nlo, nhi = sorted((ns["dsmc7_rms_f11_wt_vs_f11_dsmc"], ns["dsmc7_rms_f11_wt_vs_s11_dsmc"]))
++    st_d7 = p13c["static_Bhk_p2_soft22"]["dsmc7_rms"]
++    # facts the sentences below rely on
++    assert rv["n_stored_values_reproduced"] == 210
++    assert t1["cal30_pmin1e3_selected"]["A_parS"] == max(t1["A_grid"]) and min(u75) < bar75 < max(u75)
++    assert t2["cal30_pmin1e3_selected"]["A_parS"] == max(t2["A_grid"]) and not t2["cal30_pmin1e3_selected"]["strictly_interior"]
++    assert min(t2["A_grid"]) < a2["A_parS"] < max(t2["A_grid"]) and not any(p["passes_bars"] for p in e2["all_evaluated"])
++    assert min(u75_2) > bar75
++    assert c81("B_hk_p2p0_no38") < c81("B_hk_p2p0_ks020") and abs(d_ks) > abs(d_p)
++    assert g25 >= 0.70 > g30
++    assert all(r[2] < sc(r[0], r[3])["grid81_rms"] for r in rows)
++    assert all(dv[rk]["p2_minus_B_smooth_k32_z2:cliff_drop"]["exceeds"] for rk in regs)
++    assert [rk for rk in regs if dv[rk]["p2_minus_B_hk_p1_z2:cliff_drop"]["exceeds"]] == soft
++    assert all(c6[rk] == "B_hk_p2_z2" for rk in soft) and all(c6[rk] == "B_smooth_k26_z2" for rk in hard)
++    assert all(dv[rk]["p2_minus_B_smooth_k32_z2:sec7_rms"]["exceeds"] and dv[rk]["p2_minus_B_smooth_k32_z2:sec7_rms"]["diff"] > 0 for rk in regs)
++    assert abs(w4["p2_own_static"]["cliff_drop"] - drop("soft22_w04", "B_hk_p2_z2")) < 1e-4
++    assert l1["p_welch"] < 0.05 and l2["p_welch"] < 0.05 and l3["p_welch"] > 0.05 and abs(d21) < abs(rz["diff_a_minus_b"])
++    assert n12 == 6 and len(ht) == 12
++    assert nlo <= st_d7 <= nhi
++    ex5 = {m: sc("hard_eps5", m)["cliff_6zone_rms"] for m in ("B_smooth_k26_z2", "B_hk_p2_z2")}
++    L = []
++    L.append("## Review corrections (27 Nov 2026)")
++    L.append("")
++    L.append("Added after an independent review ([CARBON_REVIEW_PHASE13_20261127.md](CARBON_REVIEW_PHASE13_20261127.md)). "
++             "Where the sections below disagree with this list, this list holds. Numbers are read from the Phase 13 JSON files and "
++             f"`results/review_checks_20261127.json` (`review_checks_20261127.py`, which first asserts that it reproduces {rv['n_stored_values_reproduced']} stored 13C values); "
++             "item 12 also reads the Phase 11 `results/review_checks_20261126.json`.")
++    L.append("")
++    L.append("1. **13A1: the calibration does not determine the `75m` prediction.**")
++    L.append("   - At the declared calibration `pmin = 1e-3`, the three best `cal30` points are "
++             + ", ".join(f"`(A = {t['A']:g}, c_col = {t['c_col']:.3f})` `{t['cal30_1e3']:.5f}`" for t in top3)
++             + f", a spread of `{top3[-1]['cal30_1e3'] - top3[0]['cal30_1e3']:.5f}`. At `pmin = 1e-4` they give `75m` = "
++             + ", ".join(f"`{u:.4f}`" for u in u75) + f", against the bar `{bar75:.3f}`.")
++    L.append(f"   - At `pmin = 1e-4`, the points inside the original near-equivalence band (`Δcal30 ≤ 0.002`) give `75m` `{e1['near_eq_75m_rms_range'][0]:.4f}–{e1['near_eq_75m_rms_range'][1]:.4f}`, "
++             f"and `{e1['near_eq_pass_fraction']}` of them pass the bars. Whether `13A1` passes is not determined.")
++    L.append(f"   - The selected `A = {t1['cal30_pmin1e3_selected']['A_parS']:g}` is the upper edge of the grid `{{{', '.join(f'{a:g}' for a in t1['A_grid'])}}}`. "
++             "The headline `75m = 0.0666` and \"`31.8%` below `BetaProf`\" are withdrawn. Choosing the point by its `75m` score would select on held-out data.")
++    L.append("2. **13A2: \"strictly interior\" is withdrawn.**")
++    L.append(f"   - The 13A script calibrates at `pmin = 1e-3`, which selects `A = {t2['cal30_pmin1e3_selected']['A_parS']:g}`, the upper edge of `{{{', '.join(f'{a:g}' for a in t2['A_grid'])}}}` (`cal30` `{t2['top4_pmin1e3'][0]['cal30_1e3']:.5f}`).")
++    L.append(f"   - The interior point `(A = {a2['A_parS']:g}, c_col = {a2['c_col']:.3f})` appears only after re-ranking at `pmin = 1e-4`. There, at `c_col = {a2['c_col']:.3f}`, "
++             + ", ".join(f"`A = {p['A_parS']:g}`" for p in ridge2) + " give `cal30` " + ", ".join(f"`{c:.5f}`" for c in c2v)
++             + f", a spread of `{max(c2v) - min(c2v):.5f}`. `A` is not identified.")
++    L.append(f"   - No evaluated `13A2` point passes the bars (`75m` `{min(u75_2):.4f}–{max(u75_2):.4f}`).")
++    L.append("3. **13B: the `p` gain on held-out `CtrA 81-blk` is not evidence that concentrating barrier at bin 38 helps.**")
++    L.append(f"   - `B_hk_p2p0_no38` (bin 38's barrier removed) scores `{c81('B_hk_p2p0_no38'):.4f}`, lower than `p = 2` (`{c81('B_hk_p2p0_ks020'):.4f}`). "
++             "Its `κ_0` and `κ_opt(2.6)` sit at the upper scan edges (Table 2.1 note (i)), so its score is not located either.")
++    L.append(f"   - At `p = 2`, changing `k_stall` from `0.020` to `0.025` moves the score by `{d_ks:+.4f}`, more than the whole `p = 1 → 2` change (`{d_p:+.4f}`).")
++    L.append(f"4. **13B: the larger 1D/2D cliff drop follows from moving barrier mass to bin 38.** From `p = 1` to `p = 3`, the bin-38 share of barrier mass rises from `{100 * sh1:.1f}%` to `{100 * sh3:.1f}%` "
++             f"and the fixed-`γ` drop from `{bdrop('B_hk_p1p0_ks020'):+.4f}` to `{bdrop('B_hk_p3p0_ks020'):+.4f}`. A larger drop at the bin 38/39 boundary is expected once mass is moved there, so it is not separate evidence for cooperativity. "
++             f"The `p = 2` drop is `{pct_real('B_hk_p2p0_ks020')[0]:.0f}–{pct_real('B_hk_p2p0_ks020')[1]:.0f}%` and the `p = 3` drop `{pct_real('B_hk_p3p0_ks020')[0]:.0f}–{pct_real('B_hk_p3p0_ks020')[1]:.0f}%` of the real drops (`DnaA 270m`, `CtrA 3h`).")
++    L.append(f"5. **13B: \"below `0.70`\" is a threshold chosen after the fact.** `0.70` is not a bar declared in the 13B scripts or in the Phase 11/12 docs. "
++             f"Only `p = 3.0` crosses it (`{g30:.4f}`; `p = 2.5`: `{g25:.4f}`).")
++    L.append("6. **13C: most 3D model differences are smaller than one reseed.**")
++    L.append("   - `f13_ks020_L46p8_z2` and `f11_ks020_L46p8` are the same model (`B_hk p=1`, `L = 46.8`) with different seeds. Both are scored against `CtrA 3h` with the same static denominator. "
++             "Table 3.3 gives map-against-map differences; the table below gives what one reseed does to the scores (reseeded minus original).")
++    L.append("")
++    L.append("| Regulariser | Reseed Δ `81-blk` | Reseed Δ `SEC7` | Reseed Δ cliff drop | Reseeded `B_hk p=1` `81-blk` | Best Phase 13 model on `81-blk` | `B_hk^2` `81-blk` |")
++    L.append("|---|---:|---:|---:|---:|---|---:|")
++    for rk, d, f11, best in rows:
++        L.append(f"| `{rk}` | `{d['grid81_rms']:+.4f}` | `{d['sec7_rms']:+.4f}` | `{d['cliff_drop']:+.4f}` | `{f11:.4f}` | `{best}` `{sc(rk, best)['grid81_rms']:.4f}` | `{sc(rk, 'B_hk_p2_z2')['grid81_rms']:.4f}` |")
++    L.append("")
++    L.append("   - In every regulariser the reseeded `B_hk p=1` run scores better on `81-blk` than every Phase 13 barrier model.")
++    L.append("   - Differences between `B_hk^2` and each of the other four barrier models that exceed one reseed (the larger of the two reseed deltas in `review_checks_20261127.json`): "
++             + ", ".join(f"`{lab}` `{n_exceed(m)[0]}/{n_exceed(m)[1]}`" for lab, m in (("81-blk", "grid81_rms"), ("2D10", "shift10_rms"), ("armRL7", "armRL7_rms")))
++             + " (seven regularisers × four models).")
++    L.append("   - Only one reseed pair exists, so this is a scale, not an interval. The `B_hk.txt` copy that `f11` used on Procida was not checked.")
++    L.append("7. **13C localisation: it holds at equal `κ`; one reseed shifts `z_R − z_L` by more than `B_hk^2` vs `p = 1`.**")
++    L.append("   - `κ` enters the 3D code as `k = v0 / (1 + κ·B)`, so equal `sum(B)` at `κ = 26` and `κ = 32` is not equal effective barrier. "
++             "The same-`κ` control `B_smooth κ = 26` (`f12_L46p8_smooth`) removes this objection: "
++             f"`B_hk p=1` − `B_smooth κ26` `{l1['diff_a_minus_b']:+.2f}` lu (Welch `p = {l1['p_welch']:.1e}`); "
++             f"`B_hk^2` − `B_smooth κ26` `{l2['diff_a_minus_b']:+.2f}` lu (`p = {l2['p_welch']:.1e}`); "
++             f"`B_smooth κ26` − `κ32` `{l3['diff_a_minus_b']:+.2f}` lu (`p = {l3['p_welch']:.2f}`). These p-values are unadjusted and outside the Holm family.")
++    L.append(f"   - The reseed pair differs by `{rz['diff_a_minus_b']:+.2f}` lu in `z_R − z_L` (Welch `p = {rz['p_welch']:.3f}`) and `{rp['diff_a_minus_b']:+.1f}` pp in `p_R` (`p = {rp['p_welch']:.3f}`). "
++             f"`B_hk^2` vs `B_hk p=1` (`{d21:+.2f}` lu) is smaller than that.")
++    L.append("8. **13C cliff: \"regularizer-invariant … across EVERY tested kernel and regularizer\" is narrowed.**")
++    L.append(f"   - Against `B_smooth κ32`, the ratio is `{min(ratios):.2f}×–{max(ratios):.2f}×` over all seven regularisers, and the difference exceeds one reseed in all seven.")
++    L.append(f"   - Against `B_hk p=1`, the `B_hk^2` gain (`{min(p1gain):+.2f}` to `{max(p1gain):+.2f}`) exceeds one reseed under `soft22` only; under the three hard pseudocounts one reseed moves the drop by `{min(hard_rs):.2f}–{max(hard_rs):.2f}`.")
++    L.append(f"   - The six-zone cliff profile fit (`cliff6` RMS) is best for `B_hk^2` under `soft22` but best for `B_smooth κ26` under all three hard settings "
++             f"(at `5/N`: `{ex5['B_smooth_k26_z2']:.4f}` against `{ex5['B_hk_p2_z2']:.4f}`).")
++    L.append(f"   - The `B_hk^2` drop is `{min(fr3d):.0f}–{max(fr3d):.0f}%` of the real `CtrA 3h` drop (`{real_c3:+.4f}`).")
++    L.append("9. **13C: omitted results and the `SEC7` loss.** The JSON also contains `soft22` `w_bg = 0.02` and `0.08` and `B_smooth κ26`; the original Table 3.4 and summary left them out. Table 3.4 now includes them.")
++    L.append("   - Best of the five barrier models on `81-blk`: " + "; ".join(f"`{rk}` `{rkf[rk]['grid81_rms'][0]}`" for rk in regs) + ".")
++    L.append(f"   - `B_hk^2` is the best of the five on `{p2best}` of `{p2cells}` (regulariser × metric) cells, `{p2best_hard}` of them under the hard pseudocounts.")
++    L.append(f"   - `B_hk^2` is worse than `B_smooth κ32` on `SEC7` in all seven regularisers, by `{min(sec7):+.2f}` to `{max(sec7):+.2f}`, more than one reseed each time.")
++    L.append(f"10. **13C static denominators.** `B_hk^2` is divided by its own static run; every other model by static `B_hk p=1` (`f12_wt_z2`). "
++             f"With the common denominator, the `B_hk^2` cliff drop is `{min(dd):.3f}–{max(dd):.3f}` lower (`{w4['p2_own_static']['cliff_drop']:.4f} → {w4['p2_common_static']['cliff_drop']:.4f}` at `w_bg = 0.04`), "
++             f"and the ratio to `B_smooth κ32` there falls to `{r4:.2f}×`. The effect is small.")
++    L.append(f"11. **Provenance.** \"Exact-`Z_2` binary compiled before all 4 Track 13C runs\" holds for the `f13` runs. The `f12` runs (13:45–14:33 on 26 Nov) predate the current "
++             f"`track12c_fwd_3d_lef.cpp` (14:55) and `.exe` (14:57). `{n12}` of the `{len(ht)}` Holm tests and every static denominator except `B_hk^2`'s use `f12` runs. "
++             "The 11C→12C source change affects only how `p_right` counts two of the 405 bins, not contact maps, `z_R − z_L` or `R_arm`.")
++    L.append(f"12. **\"Static WT `B_hk^2` preserves `dSMC7 = {st_d7:.4f}`\"** is within the `dSMC7` seed noise measured in the Phase 11 review (`{nlo:.3f}–{nhi:.3f}` for one model, `soft22`). "
++             "It is neither better nor worse than `p = 1`.")
++    L.append("13. **\"Audit-proof\" and \"zero unchecked typed numbers\" are withdrawn.** `build_phase13_doc.py` types numbers itself, for example `0.28198`, `0.28294`, `0.6014`, `3.75`, `~35%`, `0.70`, "
++             "`5, 4, 4, 3`, `10`, `240 min`, `13× J_0` and the scan edges. The ones checked are correct (`10` capped points, `0.28198`, `5/4/4/3`); for `~35%` see item 4. "
++             "Items 1, 2, 6 and 9 break the standards the original text says it meets. This section also types some values: the file times in item 11, the `κ` law in item 7 and the `0.70` search in item 5.")
++    L.append("")
++    return L
+ 
+ 
+ def build_markdown() -> str:
+@@ -24,6 +196,8 @@
+     p13c = json.loads((OUT / "phase13c_fwd_3d_closure.json").read_text(encoding="utf-8"))
+     p12b = json.loads((P12_OUT / "phase12b_cliff_and_valley.json").read_text(encoding="utf-8"))
+     p12c = json.loads((P12_OUT / "phase12c_fwd_3d_closure.json").read_text(encoding="utf-8"))
++    rv = json.loads((OUT / "review_checks_20261127.json").read_text(encoding="utf-8"))
++    rv11 = json.loads((P11_OUT / "review_checks_20261126.json").read_text(encoding="utf-8"))
+ 
+     env = p13ae["envelopes"]
+     bp = p13a["betaprof_reference"]
+@@ -62,6 +236,8 @@
+         assert cliff_ratios[rk] > 2.1
+ 
+     pct_75_vs_bp = 100.0 * (1.0 - a1_arg["unseen_75m_rms"] / bp["unseen_75m_rms"])
++    pct_p3 = [100.0 * coop["B_hk_p3p0_ks020"]["cliff_50kb_fixed2p6"][s]["cliff_drop_30_35_minus_40_45"] / real_cf[s]["cliff_drop_30_35_minus_40_45"]
++              for s in ("dnaA_270m", "ctrA_3h_ncoi")]
+     ratio_min = min(cliff_ratios.values())
+     ratio_max = max(cliff_ratios.values())
+     p2_s22_w0 = comp["soft22_w00"]["vs_ctrA_3h"]["B_hk_p2_z2"]
+@@ -73,31 +249,32 @@
+     sym_w4 = comp["soft22_w04"]["vs_ctrA_3h"]["sym_z2"]
+ 
+     lines: list[str] = []
+-    lines.append("# Phase 13: Microscopic S-Phase Envelope Audit (13A), Cooperative RNAP-Train Barriers `B_hk^p` (13B), and Audit-Proof Exact-`Z_2` Forward 3D Closure (13C) (`2026-11-26`)")
++    lines.append("# Phase 13: Microscopic S-Phase Envelope Audit (13A), Cooperative RNAP-Train Barriers `B_hk^p` (13B), and Exact-`Z_2` Forward 3D Tests (13C) (`2026-11-26`; corrected after review)")
+     lines.append("")
+-    lines.append("*Generated 100% programmatically by `build_phase13_doc.py` from the five Phase 13 JSON outputs (`phase13a_sphase_closure.json`, `phase13a_pmin1e4_envelope.json`, `phase13b_coop_cliff.json`, `phase13b_audit_supplement.json`, `phase13c_fwd_3d_closure.json`) plus Phase 12B/12C JSON references, with built-in assertions and zero unchecked typed numbers. Designed to meet every standard of [CARBON_REVIEW_PHASE11_12_20261126.md](CARBON_REVIEW_PHASE11_12_20261126.md).*")
++    lines.append("*Generated by `build_phase13_doc.py` from the five Phase 13 JSON outputs (`phase13a_sphase_closure.json`, `phase13a_pmin1e4_envelope.json`, `phase13b_coop_cliff.json`, `phase13b_audit_supplement.json`, `phase13c_fwd_3d_closure.json`) plus Phase 12B/12C JSON references, with built-in assertions. Most numbers are read from the JSON; some are typed in the builder (Review corrections, item 13).*")
+     lines.append("")
+-    lines.append("## 0. Executive Summary (Plain Facts & Upfront Caveats)")
++    lines.extend(review_corrections(p13a, p13ae, p13b, p13c, rv, rv11))
++    lines.append("## 0. Original Summary (Gemini, 26 Nov; superseded where the Review corrections above say so)")
+     lines.append("")
+     lines.append("1. **Track 13A (`GSE45966` Microscopic Zero-`exp(-r/350)`, Zero-Floor S-Phase Closure & Exact `pmin = 1e-4` Ridge Audit):**")
+     lines.append(
+-        f"   - Extending pairwise SMC–SMC collision unloading (`13A1_ActiveS_SMCCollision_Wide`) past Phase 12's `A = 32` edge reaches exact `pmin = 1e-4` argmin `(A = {a1_arg['A_parS']:.0f} [upper grid edge], c_col = {a1_arg['c_col']:.3f})` (`cal30 = {a1_arg['cal30_pmin1e4']:.4f}`): `10m = {a1_arg['unseen_10m_rms']:.4f}`, `45+60m = {a1_arg['heldout_45_60_rms']:.4f} (r = {a1_arg['heldout_45_60_r']:+.3f})`, **`75m = {a1_arg['unseen_75m_rms']:.4f} (r = {a1_arg['unseen_75m_r']:+.3f})`** (`{pct_75_vs_bp:.1f}%` below phenomenological `BetaProf = {bp['unseen_75m_rms']:.4f}`), and **`45–75m = {a1_arg['pooled_45_75_rms']:.4f} (r = {a1_arg['pooled_45_75_r']:+.3f})`** (`passes_bars = {a1_arg['passes_bars']}`).")
++        f"   - Extending pairwise SMC–SMC collision unloading (`13A1_ActiveS_SMCCollision_Wide`) past Phase 12's `A = 32` edge reaches exact `pmin = 1e-4` argmin `(A = {a1_arg['A_parS']:.0f} [upper grid edge], c_col = {a1_arg['c_col']:.3f})` (`cal30 = {a1_arg['cal30_pmin1e4']:.4f}`): `10m = {a1_arg['unseen_10m_rms']:.4f}`, `45+60m = {a1_arg['heldout_45_60_rms']:.4f} (r = {a1_arg['heldout_45_60_r']:+.3f})`, `75m = {a1_arg['unseen_75m_rms']:.4f} (r = {a1_arg['unseen_75m_r']:+.3f})` (`BetaProf = {bp['unseen_75m_rms']:.4f}`; the tied `cal30` points give `{env['13A1_ActiveS_SMCCollision_Wide']['near_eq_75m_rms_range'][0]:.4f}–{env['13A1_ActiveS_SMCCollision_Wide']['near_eq_75m_rms_range'][1]:.4f}`, Review corrections item 1), and `45–75m = {a1_arg['pooled_45_75_rms']:.4f} (r = {a1_arg['pooled_45_75_r']:+.3f})` (`passes_bars = {a1_arg['passes_bars']}` at this point; not determined, Review corrections item 1).")
+     lines.append(
+-        f"   - **Zero-clock mass-conserving finite SMC pool (`13A2_FinitePool_SMCCollision` — zero external `t_rep/tau` timer):** exact `pmin = 1e-4` argmin shifts to strictly interior `(A = {a2_arg['A_parS']:.0f}, c_col = {a2_arg['c_col']:.3f})` (`cal30 = {a2_arg['cal30_pmin1e4']:.4f}`), giving `45+60m = {a2_arg['heldout_45_60_rms']:.4f} ({a2_arg['heldout_45_60_r']:+.3f})`, `75m = {a2_arg['unseen_75m_rms']:.4f} ({a2_arg['unseen_75m_r']:+.3f})`, `45–75m = {a2_arg['pooled_45_75_rms']:.4f}`, and **exact swarmer mass homeostasis `M(85m)/M_wt = {a2_arg['mass_ratio_85m_to_wt']:.4f}`** (vs `{a1_arg['mass_ratio_85m_to_wt']:.4f}` for `13A1`). Quadratic traffic-jam unloading (`13A4`) fails at `75m` (`{env['13A4_ActiveS_TrafficJam_Quad']['pmin1e4_argmin']['unseen_75m_rms']:.4f}`).")
++        f"   - **Zero-clock mass-conserving finite SMC pool (`13A2_FinitePool_SMCCollision` — zero external `t_rep/tau` timer):** the `pmin = 1e-4` argmin is the grid-interior `(A = {a2_arg['A_parS']:.0f}, c_col = {a2_arg['c_col']:.3f})` (`cal30 = {a2_arg['cal30_pmin1e4']:.4f}`; at the declared `pmin = 1e-3` it is the `A = {rv['13A_calibration_ties']['13A2_FinitePool_SMCCollision']['cal30_pmin1e3_selected']['A_parS']:.0f}` edge, and `A` is not identified, Review corrections item 2), giving `45+60m = {a2_arg['heldout_45_60_rms']:.4f} ({a2_arg['heldout_45_60_r']:+.3f})`, `75m = {a2_arg['unseen_75m_rms']:.4f} ({a2_arg['unseen_75m_r']:+.3f})`, `45–75m = {a2_arg['pooled_45_75_rms']:.4f}`, and **exact swarmer mass homeostasis `M(85m)/M_wt = {a2_arg['mass_ratio_85m_to_wt']:.4f}`** (vs `{a1_arg['mass_ratio_85m_to_wt']:.4f}` for `13A1`). Quadratic traffic-jam unloading (`13A4`) fails at `75m` (`{env['13A4_ActiveS_TrafficJam_Quad']['pmin1e4_argmin']['unseen_75m_rms']:.4f}`).")
+     lines.append(
+         f"   - *Upfront caveats:* (i) `13A1` borrows `BetaProf`'s `(t_rep = {p13a['t_rep_mean_min']:.2f} min, tau = 20 min)` active-S clock form post-hoc after Phase 12A and sits on the upper `A = 80` grid edge (as does `13A3`); (ii) across the evaluated top-`5` `13A1` candidates (`Delta_cal30 <= 0.002` subset: `{env['13A1_ActiveS_SMCCollision_Wide']['near_eq_pass_fraction']}` pass; `10` additional `+0.0025` points across the 4 mechanisms were capped out of the `1e-4` rerun), `75m` spans `{env['13A1_ActiveS_SMCCollision_Wide']['near_eq_75m_rms_range'][0]:.4f}..{env['13A1_ActiveS_SMCCollision_Wide']['near_eq_75m_rms_range'][1]:.4f}` and `45–75m` spans `{env['13A1_ActiveS_SMCCollision_Wide']['near_eq_4575_rms_range'][0]:.4f}..{env['13A1_ActiveS_SMCCollision_Wide']['near_eq_4575_rms_range'][1]:.4f}`, confirming ridge sensitivity; (iii) `13A1` overshoots `85m` total SMC mass (`{a1_arg['mass_ratio_85m_to_wt']:.3f}× M_wt`).")
+     lines.append("2. **Track 13B (`GSE74364` Mass-Conserving Cooperative RNAP-Train Barriers `B_eff ∝ B_hk^p`, `p_ot = 0`):**")
+     lines.append(
+-        f"   - Extended static `kappa_0` bracketing (`0.15..2.0`) locates strictly interior static optima for every power (`p = 1.5 → {st_ext['B_hk_p1p5_ks020']['best_kappa_0']}, p = 2.0/2.5/3.0 → {st_ext['B_hk_p2p0_ks020']['best_kappa_0']}`). Sweeping `p = 1.0 → 3.0` (`sum(B_eff) == sum(B_hk)`, zero hardcoded loci) improves held-out `CtrA 81-blk` `{coop['B_hk_p1p0_ks020']['heldout_ctrA_81_rms']:.4f} → {coop['B_hk_p2p0_ks020']['heldout_ctrA_81_rms']:.4f} → {coop['B_hk_p3p0_ks020']['heldout_ctrA_81_rms']:.4f}` (vs `B_smooth = {bsm12['heldout_ctrA_81_rms']:.4f}`, zero-change null `{null545['heldout_ctrA_81_rms']:.4f}`), pushes pooled `81_405` (`p_ot = 0`) below `0.70` (`{coop['B_hk_p1p0_ks020']['grid81_405_rms']:.4f} → {coop['B_hk_p3p0_ks020']['grid81_405_rms']:.4f}`, null `{null545['grid81_405_rms']:.4f}`), and raises fixed-`γ = 2.6` `50-kb` `R = 38–39` cliff drop `{coop['B_hk_p1p0_ks020']['cliff_50kb_fixed2p6']['ctrA_3h_ncoi']['cliff_drop_30_35_minus_40_45']:+.4f} → {coop['B_hk_p3p0_ks020']['cliff_50kb_fixed2p6']['ctrA_3h_ncoi']['cliff_drop_30_35_minus_40_45']:+.4f}`.")
++        f"   - Extended static `kappa_0` bracketing (`0.15..2.0`) locates strictly interior static optima for every power (`p = 1.5 → {st_ext['B_hk_p1p5_ks020']['best_kappa_0']}, p = 2.0/2.5/3.0 → {st_ext['B_hk_p2p0_ks020']['best_kappa_0']}`). Sweeping `p = 1.0 → 3.0` (`sum(B_eff) == sum(B_hk)`, zero hardcoded loci) lowers held-out `CtrA 81-blk` `{coop['B_hk_p1p0_ks020']['heldout_ctrA_81_rms']:.4f} → {coop['B_hk_p2p0_ks020']['heldout_ctrA_81_rms']:.4f} → {coop['B_hk_p3p0_ks020']['heldout_ctrA_81_rms']:.4f}` (vs `B_smooth = {bsm12['heldout_ctrA_81_rms']:.4f}`, zero-change null `{null545['heldout_ctrA_81_rms']:.4f}`; the bin-38-removed control `B_hk_p2p0_no38` scores `{coop['B_hk_p2p0_no38']['heldout_ctrA_81_rms']:.4f}`, Review corrections item 3), lowers pooled `81_405` (`p_ot = 0`; `{coop['B_hk_p1p0_ks020']['grid81_405_rms']:.4f} → {coop['B_hk_p3p0_ks020']['grid81_405_rms']:.4f}`, null `{null545['grid81_405_rms']:.4f}`; only `p = 3` is below `0.70`, a mark chosen after the fact, Review corrections item 5), and raises fixed-`γ = 2.6` `50-kb` `R = 38–39` cliff drop `{coop['B_hk_p1p0_ks020']['cliff_50kb_fixed2p6']['ctrA_3h_ncoi']['cliff_drop_30_35_minus_40_45']:+.4f} → {coop['B_hk_p3p0_ks020']['cliff_50kb_fixed2p6']['ctrA_3h_ncoi']['cliff_drop_30_35_minus_40_45']:+.4f}` (as barrier mass moves to bin 38, Review corrections item 4).")
+     lines.append(
+-        f"   - *Upfront caveats:* (i) `k_stall = 0.020` was chosen on elongation metrics rather than the static `0.040` argmin; (ii) for `p >= 1.5`, free-`γ` hits the `3.75` ceiling on `CtrA 2h/3h` (`all_gammas_interior = False`), and free-`γ` `CtrA 3h` chirality (`asym = {fg_chi['B_hk_p3p0_ks020']['ctrA_3h_free_gamma']['asym']:+.3f}, peak_d = {fg_chi['B_hk_p3p0_ks020']['ctrA_3h_free_gamma']['peak_d']:+d}`) remains well below real `{p13bs['real_chirality']['ctrA_3h_ncoi']['asym']:+.2f} / {p13bs['real_chirality']['ctrA_3h_ncoi']['peak_d']:+d}`; (iii) at `k_stall = 0.020`, intra-arm `RL35` (`{coop['B_hk_p1p0_ks020']['armRL35_rms']:.4f}..{coop['B_hk_p2p5_ks020']['armRL35_rms']:.4f}`) is worse than the zero-change null (`{null545['armRL35_rms']:.4f}`); (iv) Gaussian Kirchhoff cliff still saturates at `~35%` of real (`{real_cf['dnaA_270m']['cliff_drop_30_35_minus_40_45']:+.4f} / {real_cf['ctrA_3h_ncoi']['cliff_drop_30_35_minus_40_45']:+.4f}`).")
+-    lines.append("3. **Track 13C (Exact-`Z_2` Forward 3D Closure — `4` New Local OpenMP Runs / `12,800` Configs, Audit-Proof Standard):**")
++        f"   - *Upfront caveats:* (i) `k_stall = 0.020` was chosen on elongation metrics rather than the static `0.040` argmin; (ii) for `p >= 1.5`, free-`γ` hits the `3.75` ceiling on `CtrA 2h/3h` (`all_gammas_interior = False`), and free-`γ` `CtrA 3h` chirality (`asym = {fg_chi['B_hk_p3p0_ks020']['ctrA_3h_free_gamma']['asym']:+.3f}, peak_d = {fg_chi['B_hk_p3p0_ks020']['ctrA_3h_free_gamma']['peak_d']:+d}`) remains well below real `{p13bs['real_chirality']['ctrA_3h_ncoi']['asym']:+.2f} / {p13bs['real_chirality']['ctrA_3h_ncoi']['peak_d']:+d}`; (iii) at `k_stall = 0.020`, intra-arm `RL35` (`{coop['B_hk_p1p0_ks020']['armRL35_rms']:.4f}..{coop['B_hk_p2p5_ks020']['armRL35_rms']:.4f}`) is worse than the zero-change null (`{null545['armRL35_rms']:.4f}`); (iv) Gaussian Kirchhoff cliff still saturates at `{min(pct_p3):.0f}–{max(pct_p3):.0f}%` of real at `p = 3` (`{real_cf['dnaA_270m']['cliff_drop_30_35_minus_40_45']:+.4f} / {real_cf['ctrA_3h_ncoi']['cliff_drop_30_35_minus_40_45']:+.4f}`).")
++    lines.append("3. **Track 13C (Exact-`Z_2` Forward 3D Tests — `4` New Local OpenMP Runs / `12,800` Configs):**")
+     lines.append(
+-        f"   - **Localization decoupled from total barrier mass (Holm-Bonferroni adjusted across `12` exact-`Z_2` replica tests):** At identical total barrier mass, `f13_L46p8_Bhk_p2_z2` (`B_hk^2, κ = 26`) increases 3D mid-arm axial lead `z_R − z_L` over re-calibrated `f13_L46p8_smooth_k32_z2` (`B_smooth, κ = 32`) from `{r3d['f13_L46p8_smooth_k32_z2']['mean_signed_zR_minus_zL_40_150']:+.3f} ± {r3d['f13_L46p8_smooth_k32_z2']['sem_signed_zR_minus_zL_40_150']:.3f}` to **`{r3d['f13_L46p8_Bhk_p2_z2']['mean_signed_zR_minus_zL_40_150']:+.3f} ± {r3d['f13_L46p8_Bhk_p2_z2']['sem_signed_zR_minus_zL_40_150']:.3f} lu`** (`p_welch_holm = {htests['z2_bhk_p2_vs_smooth_k32_zR_m_zL']['p_welch_holm']:.4f}`, `p_mwu_holm = {htests['z2_bhk_p2_vs_smooth_k32_zR_m_zL']['p_mwu_holm']:.4f}`).")
++        f"   - **Localization decoupled from total barrier mass (Holm-Bonferroni adjusted across `12` exact-`Z_2` replica tests):** At identical total barrier mass, `f13_L46p8_Bhk_p2_z2` (`B_hk^2, κ = 26`) increases 3D mid-arm axial lead `z_R − z_L` over re-calibrated `f13_L46p8_smooth_k32_z2` (`B_smooth, κ = 32`) from `{r3d['f13_L46p8_smooth_k32_z2']['mean_signed_zR_minus_zL_40_150']:+.3f} ± {r3d['f13_L46p8_smooth_k32_z2']['sem_signed_zR_minus_zL_40_150']:.3f}` to **`{r3d['f13_L46p8_Bhk_p2_z2']['mean_signed_zR_minus_zL_40_150']:+.3f} ± {r3d['f13_L46p8_Bhk_p2_z2']['sem_signed_zR_minus_zL_40_150']:.3f} lu`** (`p_welch_holm = {htests['z2_bhk_p2_vs_smooth_k32_zR_m_zL']['p_welch_holm']:.4f}`, `p_mwu_holm = {htests['z2_bhk_p2_vs_smooth_k32_zR_m_zL']['p_mwu_holm']:.4f}`). It also holds against `B_smooth` at `κ = 26` (Review corrections item 7).")
+     lines.append(
+-        f"   - **Regularizer-invariant `50-kb` `R = 38–39` 3D cliff:** `B_hk^2` achieves `{p2_s22_w0['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` (`soft22 w=0`, `cliff6 RMS = {p2_s22_w0['cliff_6zone_rms']:.4f}` vs null `{null3d['vs_ctrA_3h']['cliff_6zone_rms']:.4f}`), `{p2_s22_w4['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` (`soft22 w=0.04`), and `{comp['hard_eps5']['vs_ctrA_3h']['B_hk_p2_z2']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f} / {p2_h05['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f} / {comp['hard_eps0p05']['vs_ctrA_3h']['B_hk_p2_z2']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` (`hard 5/N, 0.5/N, 0.05/N`) — **`{ratio_min:.2f}×–{ratio_max:.2f}×` sharper than `B_smooth (κ = 32)` across EVERY tested kernel and regularizer**. Static `WT B_hk^2` preserves `dSMC7 = {st_p2['dsmc7_rms']:.4f}` (`r = {st_p2['dsmc7_r']:+.4f}`), `Rif7 = {st_p2['rif7_rms']:.4f}`, and static chirality vs `Rif` (`p_mwu_holm = {htests['z2_static_p2_wt_vs_rif_zR_m_zL']['p_mwu_holm']:.3e}`).")
++        f"   - **`50-kb` `R = 38–39` 3D cliff:** `B_hk^2` achieves `{p2_s22_w0['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` (`soft22 w=0`, `cliff6 RMS = {p2_s22_w0['cliff_6zone_rms']:.4f}` vs null `{null3d['vs_ctrA_3h']['cliff_6zone_rms']:.4f}`), `{p2_s22_w4['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` (`soft22 w=0.04`), and `{comp['hard_eps5']['vs_ctrA_3h']['B_hk_p2_z2']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f} / {p2_h05['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f} / {comp['hard_eps0p05']['vs_ctrA_3h']['B_hk_p2_z2']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` (`hard 5/N, 0.5/N, 0.05/N`) — `{ratio_min:.2f}×–{ratio_max:.2f}×` the `B_smooth (κ = 32)` drop (against `B_hk p=1` the gain exceeds one reseed under `soft22` only, and `cliff6` is best for `B_smooth κ26` under the hard settings; Review corrections item 8). Static `WT B_hk^2` gives `dSMC7 = {st_p2['dsmc7_rms']:.4f}` (`r = {st_p2['dsmc7_r']:+.4f}`; within seed noise, Review corrections item 12), `Rif7 = {st_p2['rif7_rms']:.4f}`, and static chirality vs `Rif` (`p_mwu_holm = {htests['z2_static_p2_wt_vs_rif_zR_m_zL']['p_mwu_holm']:.3e}`).")
+     lines.append(
+-        f"   - *Upfront caveats:* (i) Direct 16-replica seed noise at `L = 46.8` (`f13_ks020_L46p8_z2` vs `f11_ks020_L46p8`) is large (`soft22 81-blk = {noise['L46p8_f13_vs_f11_soft22']['grid81_rms']:.4f}, SEC7 = {noise['L46p8_f13_vs_f11_soft22']['sec7_rms']:.4f}, cliff6 = {noise['L46p8_f13_vs_f11_soft22']['cliff_6zone_rms']:.4f}`); (ii) at `w_bg = 0.00`, every single-length `L = 46.8` `soft22` run loses to the zero-change null on `81-blk` (`{p2_s22_w0['grid81_rms']:.4f}` vs `{null3d['vs_ctrA_3h']['grid81_rms']:.4f}`) and `armRL7` (`{p2_s22_w0['armRL7_rms']:.4f}` vs `{null3d['vs_ctrA_3h']['armRL7_rms']:.4f}`), while beating the null on `2D10`, `Q4`, `SEC7`, and `cliff6`; adding `w_bg = 0.04` brings `B_hk^2` `81-blk` to `{p2_s22_w4['grid81_rms']:.4f}` (`r = {p2_s22_w4['grid81_r']:+.4f}`), but also lowers `sym_z2` (`{sym_w0['grid81_rms']:.4f} → {sym_w4['grid81_rms']:.4f}`); (iii) `B_hk^2` vs `B_hk p=1` axial lead is not significant at `n = 16` (`p_mwu_holm = {htests['z2_bhk_p2_vs_p1_zR_m_zL']['p_mwu_holm']:.4f}`).")
++        f"   - *Upfront caveats:* (i) Direct 16-replica seed noise at `L = 46.8` (`f13_ks020_L46p8_z2` vs `f11_ks020_L46p8`) is large (`soft22 81-blk = {noise['L46p8_f13_vs_f11_soft22']['grid81_rms']:.4f}, SEC7 = {noise['L46p8_f13_vs_f11_soft22']['sec7_rms']:.4f}, cliff6 = {noise['L46p8_f13_vs_f11_soft22']['cliff_6zone_rms']:.4f}`; map-against-map differences: one reseed changes the model scores by about as much as most model-to-model differences, Review corrections item 6); (ii) at `w_bg = 0.00`, every single-length `L = 46.8` `soft22` run loses to the zero-change null on `81-blk` (`{p2_s22_w0['grid81_rms']:.4f}` vs `{null3d['vs_ctrA_3h']['grid81_rms']:.4f}`) and `armRL7` (`{p2_s22_w0['armRL7_rms']:.4f}` vs `{null3d['vs_ctrA_3h']['armRL7_rms']:.4f}`), while beating the null on `2D10`, `Q4`, `SEC7`, and `cliff6`; adding `w_bg = 0.04` brings `B_hk^2` `81-blk` to `{p2_s22_w4['grid81_rms']:.4f}` (`r = {p2_s22_w4['grid81_r']:+.4f}`), but also lowers `sym_z2` (`{sym_w0['grid81_rms']:.4f} → {sym_w4['grid81_rms']:.4f}`); (iii) `B_hk^2` vs `B_hk p=1` axial lead is not significant at `n = 16` (`p_mwu_holm = {htests['z2_bhk_p2_vs_p1_zR_m_zL']['p_mwu_holm']:.4f}`).")
+     lines.append("")
+     lines.append("---")
+     lines.append("")
+@@ -177,9 +354,9 @@
+     lines.append("")
+ 
+     # Section 3: Track 13C
+-    lines.append("## 3. Track 13C: Exact-`Z_2` Forward 3D Closure (Audit-Proof Standard)")
++    lines.append("## 3. Track 13C: Exact-`Z_2` Forward 3D Tests")
+     lines.append("")
+-    lines.append(f"*Execution provenance:* `{p13c['execution_provenance']}` (`16` independent replicas × `200` configs = `3,200` configs per run; exact-`Z_2` binary compiled before all 4 Track 13C runs; static parameters, capture kernel, `α_F`, and `k_stall` come from prior Hi-C calibrations).")
++    lines.append(f"*Execution provenance:* `{p13c['execution_provenance']}` (`16` independent replicas × `200` configs = `3,200` configs per run; exact-`Z_2` binary compiled before the 4 new `f13` runs, while the reused `f12` runs predate it, Review corrections item 11; static parameters, capture kernel, `α_F`, and `k_stall` come from prior Hi-C calibrations).")
+     lines.append("")
+     lines.append("### Table 3.1: Exact-`Z_2` 3D Replica Geometry (`16` Independent Replicas per Run)")
+     lines.append("")
+@@ -224,15 +401,15 @@
+             f"| `{nk}` | `{nv['grid81_rms']:.4f}` | `{nv['shift10_rms']:.4f}` | `{nv['sec7_rms']:.4f}` | `{nv['armRL7_rms']:.4f}` | `{nv['cliff_6zone_rms']:.4f}` |"
+         )
+     lines.append("")
+-    lines.append("### Table 3.4: Regularizer Sweep vs `CtrA 3h` (`soft22 w_bg ∈ {0, 0.04}` & `hard ε ∈ {5, 0.5, 0.05}/N`) + Zero-Change Null")
++    lines.append("### Table 3.4: Regularizer Sweep vs `CtrA 3h` (`soft22 w_bg ∈ {0, 0.02, 0.04, 0.08}` & `hard ε ∈ {5, 0.5, 0.05}/N`) + Zero-Change Null")
+     lines.append("")
+-    lines.append(f"Zero-change null (`CtrA 0h → 0h`): `81-blk = {null3d['vs_ctrA_3h']['grid81_rms']:.4f}`, `2D10 = {null3d['vs_ctrA_3h']['shift10_rms']:.4f}`, `Q4 = {null3d['vs_ctrA_3h']['quad4_rms']:.4f}`, `SEC7 = {null3d['vs_ctrA_3h']['sec7_rms']:.4f}`, `armRL7 = {null3d['vs_ctrA_3h']['armRL7_rms']:.4f}`, `cliff6 = {null3d['vs_ctrA_3h']['cliff_6zone_rms']:.4f}`; empirical `ori–ter ×10⁴`: `CtrA 0h = {null3d['real_ori_ter_x1e4']['ctrA_0h']:.3f}`, `CtrA 3h = {null3d['real_ori_ter_x1e4']['ctrA_3h']:.3f}`. *Static denominator note:* `B_hk_p2_z2` log-ratios divide by matched static `f13_wt_Bhk_p2_z2`, whereas `B_hk_p1_z2`, `B_smooth_k32_z2`, `B_hk_no38_z2`, and `sym_z2` divide by static `B_hk p=1` (`f12_wt_z2`).")
++    lines.append(f"Zero-change null (`CtrA 0h → 0h`): `81-blk = {null3d['vs_ctrA_3h']['grid81_rms']:.4f}`, `2D10 = {null3d['vs_ctrA_3h']['shift10_rms']:.4f}`, `Q4 = {null3d['vs_ctrA_3h']['quad4_rms']:.4f}`, `SEC7 = {null3d['vs_ctrA_3h']['sec7_rms']:.4f}`, `armRL7 = {null3d['vs_ctrA_3h']['armRL7_rms']:.4f}`, `cliff6 = {null3d['vs_ctrA_3h']['cliff_6zone_rms']:.4f}`; empirical `ori–ter ×10⁴`: `CtrA 0h = {null3d['real_ori_ter_x1e4']['ctrA_0h']:.3f}`, `CtrA 3h = {null3d['real_ori_ter_x1e4']['ctrA_3h']:.3f}`. *Static denominator note:* `B_hk_p2_z2` log-ratios divide by matched static `f13_wt_Bhk_p2_z2`, whereas `B_hk_p1_z2`, `B_smooth_k32_z2`, `B_smooth_k26_z2` (`f12_L46p8_smooth`), `B_hk_no38_z2`, and `sym_z2` divide by static `B_hk p=1` (`f12_wt_z2`); the effect is in Review corrections item 10. The `soft22 w_bg = 0.02, 0.08` rows and `B_smooth_k26_z2` were added by the review (Review corrections item 9).")
+     lines.append("")
+     lines.append("| Regularizer | Model | `81-blk (r)` | `2D10` | `Q4` | `SEC7` | `armRL7` | `peak_d` | `asym` | **`50-kb` Cliff `Δ`** | `cliff6` RMS | `ori–ter ×10⁴` |")
+     lines.append("|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
+-    for rk in ("soft22_w00", "soft22_w04", "hard_eps5", "hard_eps0p5", "hard_eps0p05"):
++    for rk in ("soft22_w00", "soft22_w02", "soft22_w04", "soft22_w08", "hard_eps5", "hard_eps0p5", "hard_eps0p05"):
+         blk = comp[rk]["vs_ctrA_3h"]
+-        for mkey in ("B_hk_p2_z2", "B_hk_p1_z2", "B_smooth_k32_z2", "B_hk_no38_z2", "sym_z2"):
++        for mkey in ("B_hk_p2_z2", "B_hk_p1_z2", "B_smooth_k32_z2", "B_smooth_k26_z2", "B_hk_no38_z2", "sym_z2"):
+             sc = blk[mkey]
+             cd = sc["cliff_50kb"]["cliff_drop_30_35_minus_40_45"]
+             lines.append(
+@@ -254,6 +431,7 @@
+     lines.append("- `plot_phase13_figures.py` → `results/phase13_microscopic_closure_and_audit.{png,pdf}`")
+     lines.append("- `build_phase13_doc.py` → `docs/PHASE13_MICROSCOPIC_CLOSURE_AND_AUDIT_20261126.md`")
+     lines.append("- `test_phase13_closure.py`: computation, invariant, CSV↔JSON parity, and byte-identical doc-rebuild tests (zero outcome assertions, zero silent skips).")
++    lines.append("- `review_checks_20261127.py` → `results/review_checks_20261127.json` (added by the 27 Nov review; read by the Review corrections section).")
+     lines.append("")
+     return "\n".join(lines)
+ 
