@@ -1,0 +1,291 @@
+{
+ "design": "Review checks for Phase 12 (26 Nov 2026 review; docs/CARBON_REVIEW_PHASE11_12_20261126.md).\n\nRead-only on all Phase 12 inputs; writes only results/review_checks_20261126.json, which build_phase12_doc.py reads for\nits \"Review corrections\" section. Scoring replicates eval_ic_vs of run_phase12c_fwd_3d_analysis.py (81-block, armRL7,\n50-kb cliff, ori-ter) and is asserted to reproduce the stored 12C values before anything new is computed.\n  1. Zero-change null on CtrA 3h: predict dlog = 0 everywhere (81-block RMS, armRL7 RMS).\n  2. Hard-kernel pseudocount sweep: eps = f / N_cfg, f in (5, 0.5, 0.05, 0.005); 12C uses f = 0.5.\n  3. Background floor w_bg extended beyond the stored 0.04 edge, for the k_stall = 0.020 population ensemble and for the\n     kappa = 0 symmetric control (f12_L46p8_sym_z2), soft22, vs CtrA 3h; model and CtrA 3h ori-ter contact.\n  4. EV run (f11_ks020_L46p8) vs phantom (f12_ks020_L46p8_phantom_matched): Welch t on per-replica span, zmax - ori,\n     ori z, ter z, R110.\n  5. 12A2 ForkAbsorb vs the pulse-only solution (two_state_off, dk_off = 0) at the same A_parS, tau: max relative\n     difference over 0..85 min, and the largest fraction of SMC mass beyond the fork front in the pulse solution.\n  6. 12A near-equivalent cal30 points re-evaluated with the 12A scoring code at pmin = 1e-4 (as the reported\n     evaluation): the selected 12A3 point (reproduction check) and three runner-up points.\n",
+ "zero_change_null_ctrA3h": {
+  "grid81_rms": 0.9419130140158659,
+  "armRL7_rms": 0.25558740281978387
+ },
+ "ctrA3h_real_ori_ter_x1e4": 1.0461943744963362,
+ "hard_pseudocount_sweep_vs_ctrA3h": [
+  {
+   "f": 5.0,
+   "B_hk_mono_L46p8": {
+    "grid81_rms": 0.5595226822763583,
+    "armRL7_rms": 0.2727195642728603,
+    "cliff_6zone_rms": 0.39590170725041274,
+    "cliff_drop": 0.38363341321696964,
+    "ori_ter_x1e4": 2.4951939454712972
+   },
+   "B_smooth_L46p8": {
+    "grid81_rms": 0.5666832122024451,
+    "armRL7_rms": 0.4113151605871044,
+    "cliff_6zone_rms": 0.38253208731438565,
+    "cliff_drop": 0.3943429791750208,
+    "ori_ter_x1e4": 2.46027855753886
+   },
+   "B_hk_no38_L46p8": {
+    "grid81_rms": 0.5784076636898791,
+    "armRL7_rms": 0.29939431612331424,
+    "cliff_6zone_rms": 0.47950047550945574,
+    "cliff_drop": 0.2230484754052891,
+    "ori_ter_x1e4": 2.4946087918981146
+   }
+  },
+  {
+   "f": 0.5,
+   "B_hk_mono_L46p8": {
+    "grid81_rms": 1.0080032727276664,
+    "armRL7_rms": 0.7989049449693324,
+    "cliff_6zone_rms": 0.41792173376986985,
+    "cliff_drop": 0.4197336029721572,
+    "ori_ter_x1e4": 0.27115883560423243
+   },
+   "B_smooth_L46p8": {
+    "grid81_rms": 1.0845481550202931,
+    "armRL7_rms": 1.0712471184976569,
+    "cliff_6zone_rms": 0.39036047520982553,
+    "cliff_drop": 0.4329934430998612,
+    "ori_ter_x1e4": 0.2672340579237765
+   },
+   "B_hk_no38_L46p8": {
+    "grid81_rms": 1.135739285560156,
+    "armRL7_rms": 0.6632119305805732,
+    "cliff_6zone_rms": 0.4689013850892325,
+    "cliff_drop": 0.23573729921831896,
+    "ori_ter_x1e4": 0.27113452116336606
+   }
+  },
+  {
+   "f": 0.05,
+   "B_hk_mono_L46p8": {
+    "grid81_rms": 1.7054036373452055,
+    "armRL7_rms": 1.2927475118293794,
+    "cliff_6zone_rms": 0.42121220574923757,
+    "cliff_drop": 0.4236763395942399,
+    "ori_ter_x1e4": 0.02735276931673758
+   },
+   "B_smooth_L46p8": {
+    "grid81_rms": 1.9394174989348536,
+    "armRL7_rms": 1.8979742651617781,
+    "cliff_6zone_rms": 0.39185812113447765,
+    "cliff_drop": 0.43722971529620436,
+    "ori_ter_x1e4": 0.02695551395661368
+   },
+   "B_hk_no38_L46p8": {
+    "grid81_rms": 2.034918627117562,
+    "armRL7_rms": 1.1071790440762814,
+    "cliff_6zone_rms": 0.4678834901231339,
+    "cliff_drop": 0.2370688854828232,
+    "ori_ter_x1e4": 0.02735075112273644
+   }
+  },
+  {
+   "f": 0.005,
+   "B_hk_mono_L46p8": {
+    "grid81_rms": 2.512966414370566,
+    "armRL7_rms": 1.4473675770107821,
+    "cliff_6zone_rms": 0.42155451096749086,
+    "cliff_drop": 0.4240742493039178,
+    "ori_ter_x1e4": 0.002737668235256912
+   },
+   "B_smooth_L46p8": {
+    "grid81_rms": 2.8603814953614886,
+    "armRL7_rms": 2.6153444219327437,
+    "cliff_6zone_rms": 0.39201663839622464,
+    "cliff_drop": 0.4376574140770918,
+    "ori_ter_x1e4": 0.0026978944358682605
+   },
+   "B_hk_no38_L46p8": {
+    "grid81_rms": 3.035250161039397,
+    "armRL7_rms": 1.3893364933689134,
+    "cliff_6zone_rms": 0.467782279421967,
+    "cliff_drop": 0.23720269595015847,
+    "ori_ter_x1e4": 0.0027374706273984926
+   }
+  }
+ ],
+ "wbg_extended_sweep_vs_ctrA3h": [
+  {
+   "w_bg": 0.0,
+   "pop_grid81_rms": 1.4433830009723139,
+   "pop_armRL7_rms": 0.2991612564283116,
+   "pop_ori_ter_x1e4": 0.02169591522635067,
+   "sym_grid81_rms": 2.54051385164517
+  },
+  {
+   "w_bg": 0.02,
+   "pop_grid81_rms": 0.7900742433138214,
+   "pop_armRL7_rms": 0.18136837634432945,
+   "pop_ori_ter_x1e4": 0.5663942400652239,
+   "sym_grid81_rms": 1.6142500189874325
+  },
+  {
+   "w_bg": 0.04,
+   "pop_grid81_rms": 0.6429444296799934,
+   "pop_armRL7_rms": 0.13698156431573338,
+   "pop_ori_ter_x1e4": 1.1110925649040972,
+   "sym_grid81_rms": 1.4120069440202565
+  },
+  {
+   "w_bg": 0.08,
+   "pop_grid81_rms": 0.5360701856592249,
+   "pop_armRL7_rms": 0.12177878867461492,
+   "pop_ori_ter_x1e4": 2.200489214581844,
+   "sym_grid81_rms": 1.2326756238231447
+  },
+  {
+   "w_bg": 0.16,
+   "pop_grid81_rms": 0.512302591476534,
+   "pop_armRL7_rms": 0.14983234889774039,
+   "pop_ori_ter_x1e4": 4.379282513937336,
+   "sym_grid81_rms": 1.0946383790392487
+  },
+  {
+   "w_bg": 0.32,
+   "pop_grid81_rms": 0.5938347653192866,
+   "pop_armRL7_rms": 0.19406783115712187,
+   "pop_ori_ter_x1e4": 8.736869112648325,
+   "sym_grid81_rms": 1.0101129895388428
+  },
+  {
+   "w_bg": 0.64,
+   "pop_grid81_rms": 0.7691677953396278,
+   "pop_armRL7_rms": 0.23385986732992428,
+   "pop_ori_ter_x1e4": 17.452042310070293,
+   "sym_grid81_rms": 0.9712437763688226
+  }
+ ],
+ "ev_vs_phantom_ks020_L46p8": {
+  "span": {
+   "ev_mean": 44.761765,
+   "phantom_mean": 43.72644,
+   "welch_t": 11.53743478909485,
+   "p_welch": 2.6778270898843896e-11,
+   "n": [
+    16,
+    16
+   ]
+  },
+  "zmax_minus_ori": {
+   "ev_mean": 44.104445000000005,
+   "phantom_mean": 43.528986875,
+   "welch_t": 6.470817882206515,
+   "p_welch": 1.3109096283524468e-06,
+   "n": [
+    16,
+    16
+   ]
+  },
+  "ori_z": {
+   "ev_mean": -22.228994375000003,
+   "phantom_mean": -20.318439375000004,
+   "welch_t": -43.43195798015038,
+   "p_welch": 2.453623068912773e-21,
+   "n": [
+    16,
+    16
+   ]
+  },
+  "ter_z": {
+   "ev_mean": 15.060943125,
+   "phantom_mean": 20.913253125,
+   "welch_t": -13.23078341895453,
+   "p_welch": 9.766459622967422e-10,
+   "n": [
+    16,
+    16
+   ]
+  },
+  "R110": {
+   "ev_mean": 12.066239375,
+   "phantom_mean": 4.13863875,
+   "welch_t": 15.435772511413417,
+   "p_welch": 5.6622299004702396e-11,
+   "n": [
+    16,
+    16
+   ]
+  }
+ },
+ "forkabsorb_vs_pulse_only": {
+  "A_parS": 6.0,
+  "tau": 20.0,
+  "max_rel_diff": 0.023484162093238923,
+  "max_mass_fraction_beyond_fork": 0.020204334024939617
+ },
+ "sphase_near_equivalent_points_pmin1e4": {
+  "12A3_selected": {
+   "A_parS": 12.0,
+   "c_col": 0.015,
+   "active_clock": false,
+   "cal30": [
+    0.09514991568149572,
+    0.8540239817193244
+   ],
+   "u75": [
+    0.13458037367269718,
+    0.735022721724859
+   ],
+   "p4575": [
+    0.10720732734266654,
+    0.8329409245551537
+   ]
+  },
+  "12A3_runner_up": {
+   "A_parS": 20.0,
+   "c_col": 0.015,
+   "active_clock": false,
+   "cal30": [
+    0.09701996621129044,
+    0.8629985491955244
+   ],
+   "u75": [
+    0.14992821199162057,
+    0.7595595742369937
+   ],
+   "p4575": [
+    0.11904303699613429,
+    0.8413975652748462
+   ]
+  },
+  "12A3_third_A48_edge": {
+   "A_parS": 48.0,
+   "c_col": 0.04,
+   "active_clock": false,
+   "cal30": [
+    0.0944298254440183,
+    0.8526964109727697
+   ],
+   "u75": [
+    0.07049268832874853,
+    0.9284930330633189
+   ],
+   "p4575": [
+    0.09383489588596915,
+    0.9079302835282084
+   ]
+  },
+  "12A5_runner_up": {
+   "A_parS": 20.0,
+   "c_col": 0.025,
+   "active_clock": true,
+   "cal30": [
+    0.0931750070122251,
+    0.8601813164502735
+   ],
+   "u75": [
+    0.10983172762027532,
+    0.9238987806532193
+   ],
+   "p4575": [
+    0.10241751487808048,
+    0.9042129747310911
+   ]
+  },
+  "acceptance_criteria": {
+   "unseen_75m_rms_le": 0.11,
+   "unseen_75m_r_ge": 0.88,
+   "pooled_45_75_rms_le": 0.105,
+   "pooled_45_75_r_ge": 0.9
+  }
+ }
+}

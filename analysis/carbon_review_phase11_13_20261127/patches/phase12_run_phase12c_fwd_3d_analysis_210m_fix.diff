@@ -1,0 +1,29 @@
+--- a/run_phase12c_fwd_3d_analysis.py
++++ b/run_phase12c_fwd_3d_analysis.py
+@@ -117,6 +117,7 @@
+     real_rif_sec = P4S.sec_zones_logratio(ic_rif_tr, ic_wt_tr, v_tr)
+     real_cliff_c3 = MSE.measure_fine_cliff_50kb(ic_ctr["3h"], ic_ctr["0h"], vc)
+     real_cliff_d2 = MSE.measure_fine_cliff_50kb(ic_dna["270m"], ic_dna["90m"], vd)
++    real_cliff_d210 = MSE.measure_fine_cliff_50kb(ic_dna["210m"], ic_dna["90m"], vd)  # review fix 26 Nov: 210m rows were scored against the 270m cliff
+ 
+     ii, jj = np.meshgrid(np.arange(G.N), np.arange(G.N), indexing="ij")
+     nonadj = (np.abs(ii - jj) > 1) & ~((ii == 0) & (jj == G.N - 1)) & ~((ii == G.N - 1) & (jj == 0))
+@@ -233,8 +234,8 @@
+                 "B_smooth_L46p8": eval_ic_vs(hic.balance(raw_maps[kern]["f12_L46p8_smooth"], np.ones(G.N), vd), fw_wt_d, vd, ic_dna["270m"], ic_dna["90m"], real_cliff_d2),
+             },
+             vs_dnaA_210m={
+-                "B_hk_pop_g2p0": eval_ic_vs(hic.balance(C_pop20, np.ones(G.N), vd), fw_wt_d, vd, ic_dna["210m"], ic_dna["90m"], real_cliff_d2),
+-                "B_hk_pop_g2p0_25pct_ot": eval_ic_vs(hic.balance(C_pop20_ot25, np.ones(G.N), vd), fw_wt_d, vd, ic_dna["210m"], ic_dna["90m"], real_cliff_d2),
++                "B_hk_pop_g2p0": eval_ic_vs(hic.balance(C_pop20, np.ones(G.N), vd), fw_wt_d, vd, ic_dna["210m"], ic_dna["90m"], real_cliff_d210),
++                "B_hk_pop_g2p0_25pct_ot": eval_ic_vs(hic.balance(C_pop20_ot25, np.ones(G.N), vd), fw_wt_d, vd, ic_dna["210m"], ic_dna["90m"], real_cliff_d210),
+             },
+         )
+ 
+@@ -287,6 +288,7 @@
+         real_cliff_50kb=dict(
+             ctrA_3h={k: round(v, 4) for k, v in real_cliff_c3.items()},
+             dnaA_270m={k: round(v, 4) for k, v in real_cliff_d2.items()},
++            dnaA_210m={k: round(v, 4) for k, v in real_cliff_d210.items()},
+         ),
+         comparisons_by_kernel=comp_3d,
+         soft22_random_ligation_floor_sensitivity=bg_sensitivity,

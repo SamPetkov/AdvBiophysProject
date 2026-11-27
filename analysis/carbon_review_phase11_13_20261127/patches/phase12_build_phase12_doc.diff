@@ -1,0 +1,290 @@
+--- a/build_phase12_doc.py
++++ b/build_phase12_doc.py
+@@ -25,6 +25,96 @@
+     return f"{p:.2e}" if p < 0.001 else f"{p:.4f}"
+ 
+ 
++def review_corrections(p12a, p12a2, p12b, p12c, p11a, rv) -> list[str]:
++    """Review corrections (26 Nov 2026), generated from the Phase 11/12 JSON files and results/review_checks_20261126.json."""
++    from scipy.stats import t as tdist
++    ac = p12a["acceptance_criteria"]
++    ne = rv["sphase_near_equivalent_points_pmin1e4"]
++    def passes(d):
++        return (d["u75"][0] <= ac["unseen_75m_rms_le"] and d["u75"][1] >= ac["unseen_75m_r_ge"]
++                and d["p4575"][0] <= ac["pooled_45_75_rms_le"] and d["p4575"][1] >= ac["pooled_45_75_r_ge"])
++    def gap(scan):
++        v = sorted(x["cal30_rms_unrounded"] for x in scan)
++        return v[1] - v[0]
++    g3 = gap(p12a["cal30_scans"]["12A3_SMCCollision"]); g5 = gap(p12a2["cal30_scans"]["12A5_ActiveS_SMCCollision"])
++    sel3, run3, third, run5 = ne["12A3_selected"], ne["12A3_runner_up"], ne["12A3_third_A48_edge"], ne["12A5_runner_up"]
++    u75s = [ne[k]["u75"][0] for k in ("12A3_selected", "12A3_runner_up", "12A3_third_A48_edge")]
++    nul = rv["zero_change_null_ctrA3h"]
++    c3s = p12c["comparisons_by_kernel"]["soft22"]["vs_ctrA_3h"]; c3h = p12c["comparisons_by_kernel"]["hard"]["vs_ctrA_3h"]
++    model_rows = ("B_hk_mono_L46p8", "B_hk_no38_L46p8", "B_smooth_L46p8", "phantom_matched_L46p8")
++    s81 = [c3s[k]["grid81_rms"] for k in c3s]; srl = [c3s[k]["armRL7_rms"] for k in model_rows]
++    hb = [k for k in c3h if c3h[k]["grid81_rms"] < nul["grid81_rms"]]
++    sw = {r["f"]: r for r in rv["hard_pseudocount_sweep_vs_ctrA3h"]}
++    bgx = rv["wbg_extended_sweep_vs_ctrA3h"]; bmin = min(bgx, key=lambda r: r["pop_grid81_rms"])
++    b0 = next(r for r in bgx if r["w_bg"] == 0.0); b4 = next(r for r in bgx if r["w_bg"] == 0.04)
++    gb = p11a["genome_barrier_summary"]["B_hk"]; top = gb["top5_bins"][0]
++    frac38 = top["B_kb"] / gb["right_total_kb"]
++    r12 = p12c["runs_3d_metrics"]; rt = p12c["independent_replica_tests"]
++    ev = rv["ev_vs_phantom_ks020_L46p8"]
++    fa = rv["forkabsorb_vs_pulse_only"]
++    vf = p12b["kstall_valley_frontier"]; mb = p12b["matched_alpha_barrier_comparison"]
++    v81 = sorted(r["grid81_405_rms"] for r in vf); b2d50 = min(vf, key=lambda r: r["shift50_rms"])
++    grid = p11a["static_extended_grid_audit"]["absorbing_grid_rows"]
++    g020 = {r["kappa_0"]: r["joint_loss_unrounded"] for r in grid if abs(r["k_stall"] - 0.02) < 1e-9}
++    k020 = min(g020, key=g020.get)
++    rif = r12["f12_rif_z2"]; tr = rif["mean_signed_zR_minus_zL_40_150"] / rif["sem_signed_zR_minus_zL_40_150"]
++    nrif = p12c["z2_exact_symmetry_checks"]["f12_rif_z2_pR_vs_50"]["n"]
++    prif = 2 * tdist.sf(abs(tr), nrif - 1)
++    # facts the fixed sentences rely on
++    assert top["bin"] == 38
++    assert min(s81) > nul["grid81_rms"] and min(srl) > nul["armRL7_rms"]
++    assert bmin["w_bg"] > 0.04 and b4["sym_grid81_rms"] < b0["sym_grid81_rms"]
++    assert sw[5.0]["B_hk_mono_L46p8"]["grid81_rms"] < sw[0.005]["B_hk_mono_L46p8"]["grid81_rms"]
++    assert all(sw[f]["B_smooth_L46p8"]["cliff_drop"] >= sw[f]["B_hk_mono_L46p8"]["cliff_drop"] for f in sw)
++    assert passes(third) and passes(run5) and not passes(sel3)
++    assert ev["span"]["ev_mean"] > ev["span"]["phantom_mean"]
++    assert g020[k020] < g020[1.5] and b2d50["k_stall"] != 0.02
++    L = []
++    L.append("## Review corrections (26 Nov 2026)")
++    L.append("")
++    L.append("Added after an independent review ([CARBON_REVIEW_PHASE11_12_20261126.md](CARBON_REVIEW_PHASE11_12_20261126.md)). "
++             "Where the sections below disagree with this list, this list holds. Numbers are read from the Phase 11/12 JSON files and "
++             "`results/review_checks_20261126.json` (`review_checks_20261126.py`, which first asserts that it reproduces the stored 12A and 12C values).")
++    L.append("")
++    L.append("0. **Code fix.** `run_phase12c_fwd_3d_analysis.py` scored the `DnaA 210m` rows against the `270m` cliff. They are now scored against the `210m` cliff "
++             f"(real drop `{p12c['real_cliff_50kb']['dnaA_210m']['cliff_drop_30_35_minus_40_45']:.4f}` vs `{p12c['real_cliff_50kb']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}`); only the four `vs DnaA 210m` cliff RMS values in Table 3.3 changed.")
++    L.append("1. **The 12A verdict and the mechanism ranking are not determined by the calibration.**")
++    L.append(f"   - Selection uses `pmin = 1e-3`, evaluation `pmin = 1e-4`. Runner-up gaps on `cal30` are `{g3:.5f}` (`12A3`) and `{g5:.5f}` (`12A5`).")
++    L.append(f"   - Re-evaluated at `pmin = 1e-4` with the 12A code: `12A3` at `A = {third['A_parS']:g}` (grid edge), `c_col = {third['c_col']}` gives `cal30` `{third['cal30'][0]:.4f}` (selected point: `{sel3['cal30'][0]:.4f}`), `75m` `{third['u75'][0]:.4f}` (`r = {third['u75'][1]:+.3f}`), `45–75m` `{third['p4575'][0]:.4f}` (`r = {third['p4575'][1]:+.3f}`): it passes every pre-registered bar. "
++             f"`12A5`'s runner-up (`A = {run5['A_parS']:g}, c_col = {run5['c_col']}`) gives `cal30` `{run5['cal30'][0]:.4f}`, `75m` `{run5['u75'][0]:.4f}` (`r = {run5['u75'][1]:+.3f}`), `45–75m` `{run5['p4575'][0]:.4f}` (`r = {run5['p4575'][1]:+.3f}`): it also passes.")
++    L.append(f"   - Across near-equivalent `cal30` points of `12A3` the `75m` RMS ranges `{min(u75s):.3f}–{max(u75s):.3f}`. \"`passes = False` for all 6\", \"strictly interior\" and \"strongest mechanism\" are therefore artefacts of the grid and of `pmin`. This does not show that a model passes: choosing a point by its `75m` score would select on held-out data.")
++    L.append("2. **The 3D Hi-C scores lose to a zero-change null and depend on the regulariser.**")
++    L.append(f"   - A null that predicts no change from `CtrA 0h` scores `81-blk` `{nul['grid81_rms']:.3f}` and `armRL7` `{nul['armRL7_rms']:.3f}` on `CtrA 3h`. "
++             f"All `soft22` rows vs `CtrA 3h` have `81-blk` `{min(s81):.2f}–{max(s81):.2f}`; the model rows have `armRL7` `{min(srl):.2f}–{max(srl):.2f}` (the symmetric control: `{c3s['sym_z2_L46p8']['armRL7_rms']:.3f}`). "
++             f"With the `hard` kernel only `{', '.join(hb)}` is below the null on `81-blk`.")
++    L.append(f"   - `hard` kernel: changing the pseudocount from `5/N` to `0.005/N` moves `B_hk` `81-blk` from `{sw[5.0]['B_hk_mono_L46p8']['grid81_rms']:.2f}` to `{sw[0.005]['B_hk_mono_L46p8']['grid81_rms']:.2f}` and `armRL7` from `{sw[5.0]['B_hk_mono_L46p8']['armRL7_rms']:.2f}` to `{sw[0.005]['B_hk_mono_L46p8']['armRL7_rms']:.2f}`.")
++    L.append(f"   - Background floor (`soft22`, `pop_ks020_g2p6`): `81-blk` keeps falling past the stored edge `0.04` (`{b4['pop_grid81_rms']:.3f}`) to `{bmin['pop_grid81_rms']:.3f}` at `w_bg = {bmin['w_bg']:g}`. "
++             f"At `w_bg = 0.04` the model `ori–ter` is `{b4['pop_ori_ter_x1e4']:.3f} × 10⁻⁴`, against `{rv['ctrA3h_real_ori_ter_x1e4']:.3f} × 10⁻⁴` in the scored `CtrA 3h` map, so the floor is matched to the map being scored. "
++             f"The `κ = 0` symmetric control improves by the same mechanism (`{b0['sym_grid81_rms']:.2f} → {b4['sym_grid81_rms']:.2f}`). \"ZERO elongation fitting\" and \"resolves the corner blow-up\" are withdrawn.")
++    L.append("3. **\"Single-operon KO proves ~90× per-bin leverage + multi-operon cooperativity\" is withdrawn.**")
++    L.append(f"   - Bin 38 holds `{top['B_kb']:.3f}` of `{gb['right_total_kb']:.2f}` kb of right-arm head-on barrier, i.e. `{100 * frac38:.1f}%`. The `z_R − z_L` drop is about proportional to that; the \"90×\" divides by the genome fraction, which is irrelevant. No cooperativity test was run, and barrier mass and localisation are confounded.")
++    L.append(f"   - With the `hard` kernel, `B_smooth` (same per-arm mass, no localisation) has a cliff drop at least as large as `B_hk` at every pseudocount (`{sw[0.5]['B_smooth_L46p8']['cliff_drop']:.3f}` vs `{sw[0.5]['B_hk_mono_L46p8']['cliff_drop']:.3f}` at `0.5/N`).")
++    L.append("4. **\"Unconfounded, length-matched\" phantom is not matched.**")
++    L.append("   - " + "; ".join(f"`{k}`: EV `{v['ev_mean']:.2f}` vs phantom `{v['phantom_mean']:.2f}` (Welch `t = {v['welch_t']:+.1f}`)" for k, v in ev.items() if k != "R110") + ".")
++    L.append("   - `f_stretch = 0.04` is carried over from Phase 11 without re-tuning. The comparison is a mechanism inside the simulator, not a confirmation of excluded-volume amplification in cells.")
++    L.append("5. **Held-out data were used for selection.**")
++    L.append("   - The active-clock add-on (`12A4`/`12A5`) was written after the 12A results, with the stated aim of closing the unseen `75m`; its clock is `BetaProf`'s own (`age − HALF/v̄`, `20 min`). Its match of `BetaProf`'s `75m` correlation is not a held-out result.")
++    L.append("   - The 12B `k_stall` ranking uses pooled `81_405`, which includes held-out `CtrA`. The working point `(1.5, 0.020)` was chosen on elongation data, and the strain law was chosen in Phase 11 on `CtrA` scores.")
++    L.append("6. **12B valley.**")
++    L.append(f"   - The `κ_0` values per `k_stall` are set by hand; no `κ_0` scan was run. On the Phase 11A grid at `k_stall = 0.020`, `κ_0 = {k020:g}` (`{g020[k020]:.5f}`) beats `1.5` (`{g020[1.5]:.5f}`).")
++    L.append(f"   - The pooled-`81` minimum has a gap of `{v81[1] - v81[0]:.4f}` to the next point, with no noise estimate. The static loss falls monotonically toward the `0.040` edge. The `2D50` minimum is at `k_stall = {b2d50['k_stall']:.3f}` (`{b2d50['shift50_rms']:.4f}`), not `0.020–0.025`.")
++    L.append(f"   - `B_hk_no38`'s `κ_opt(2.6)` is at the scan edge (`{mb['B_hk_no38_ks020']['kappa26_opt_DnaA']:g}`), so its comparisons use an unlocated `α_F`; `B_hk_full`'s `CtrA` `γ` is at the clip (`{mb['B_hk_full_ks020']['gammas']['ctrA_3h_ncoi']}`). \"Matched\" applies to `α_F` only: `κ_0` and `k_stall` are `B_hk`'s for every barrier.")
++    L.append(f"7. **`12A2_ForkAbsorb` is essentially Phase 11B's pulse-only model.** At the same `A = {fa['A_parS']:g}, τ = {fa['tau']:g}` the solutions with and without the absorbing wall differ by at most `{100 * fa['max_rel_diff']:.1f}%`, and at most `{100 * fa['max_mass_fraction_beyond_fork']:.1f}%` of the SMC mass is ever beyond the fork. \"FALSIFIED\" assigns the pulse model's failure to fork absorption, and the count of four distinct mechanisms includes this near-duplicate.")
++    L.append(f"8. **\"ZERO inverse Hi-C fitting\" and \"zero-added-parameter Bell law\" are false.** `α_F` is fitted (`κ = 26` from a `DnaA 270m` fit), `k_stall` was chosen on elongation data, and `k_smc`/`J_load` come from a static Hi-C fit. The `DnaA 270m` 3D rows are calibration-set scores.")
++    L.append(f"9. **`Z_2` claims.** The C++ fix is correct and the 12C runs used it. The replica test cannot detect a bias of the claimed size (`SEM` `1–2 pp` against `~0.44 pp`, a hand-typed value that cannot be derived from the stored outputs). "
++             f"The symmetric `Rif` control has `z_R − z_L = {rif['mean_signed_zR_minus_zL_40_150']:+.3f} ± {rif['sem_signed_zR_minus_zL_40_150']:.3f}` lu (`t = {tr:.2f}`, `p = {prif:.3f}` against zero). "
++             f"{len(rt)} replica tests are reported without multiplicity correction. Replicas have distinct seeds but start from the same configuration up to a rotation.")
++    L.append("10. **Provenance.** The 12C runs date from 13:45–14:33 on 26 Nov; `track12c_fwd_3d_lef.cpp` was modified at 14:55 and the `.exe` built at 14:57, so the binary in the folder did not produce the stored runs. `submit_track12c.sh` (SLURM) was not used, and no run logs are stored.")
++    L.append("11. **Builder.** The original text said \"zero hand-typed metrics\". Several values in the sections below were typed in `build_phase12_doc.py`; the bar margins, the hard-kernel cliff values and the §4 percentages are now read from the JSON. Others remain typed, for example the `~0.44 pp` note, the `~29%`, the `+0.2707 / −0.4364` zone values and the `~0.33–0.43` / `1.16–1.29` cliff ranges; they are not checked by the builder.")
++    L.append("")
++    return L
++
++
+ def main() -> None:
+     p12a = json.loads((OUT / "phase12a_microscopic_sphase.json").read_text())
+     p12a2 = json.loads((OUT / "phase12a_active_clock_addon.json").read_text())
+@@ -32,6 +122,8 @@
+     p12c = json.loads((OUT / "phase12c_fwd_3d_closure.json").read_text())
+     p11c = json.loads((P11_OUT / "phase11c_fwd_3d_quantitative.json").read_text())
+     p4c = json.loads((P4_OUT / "phase4_cellcycle_tournament.json").read_text())
++    p11a = json.loads((P11_OUT / "phase11a_bounded_bell_and_grid.json").read_text())
++    rv = json.loads((OUT / "review_checks_20261126.json").read_text())
+ 
+     fm1 = p12a["full_sphase_evaluation_pmin1e4"]
+     sel1 = p12a["selected_by_cal30"]
+@@ -67,36 +159,37 @@
+     best_vf = vf[best_vf_idx]
+ 
+     lines: list[str] = []
+-    lines.append("# Phase 12: Microscopic S-Phase SMC Collision Kinetics, Fine 50-kb `atpIBEF` Cliff & `k_stall` Valley Frontier, and Exact-`Z_2` Forward 3D Closure (`2026-11-26`)")
++    lines.append("# Phase 12: Microscopic S-Phase SMC Collision Kinetics, Fine 50-kb `atpIBEF` Cliff & `k_stall` Valley Frontier, and Forward 3D Tests (`2026-11-26`; corrected after review)")
+     lines.append("")
+-    lines.append("*Programmatically generated from verified Phase 12 JSON outputs via `build_phase12_doc.py` (zero hand-typed metrics).*")
++    lines.append("*Generated from the Phase 12 JSON outputs by `build_phase12_doc.py`. Most numbers are read from the JSON; some are typed in the builder (Review corrections, item 11).*")
+     lines.append("")
+-    lines.append("## 0. Upfront Plain-Fact Summary (What Passed, What Failed / Fell Narrowly Short, & Key Caveats)")
++    lines.extend(review_corrections(p12a, p12a2, p12b, p12c, p11a, rv))
++    lines.append("## 0. Original Summary (Gemini, 26 Nov; superseded where the Review corrections above say so)")
+     lines.append("")
+     lines.append(
+-        f"1. **Track 12A (`GSE45966` Microscopic Zero-`exp(-r/350)`, Zero-Floor S-Phase Tournament — `6` mechanisms tested, calibrated strictly on `cal30` ONLY):** "
+-        f"No zero-`exp(-r/350)` model cleared the strict pre-registered RMS thresholds (`75m <= {ac['unseen_75m_rms_le']:.3f}` and `45–75m <= {ac['pooled_45_75_rms_le']:.3f}`), so **`passes_phase12a_criteria = False` for all 6 candidates** — reported upfront without re-tuning on `75m`. "
+-        f"However, the tournament sharply separated all four physical hypotheses: "
+-        f"(a) **`12A2_ForkAbsorb` is FALSIFIED** (`75m = {fm1['12A2_ForkAbsorb']['unseen_75m_rms']:.4f}, r = {fm1['12A2_ForkAbsorb']['unseen_75m_r']:+.3f}`), confirming both analytically and numerically that SMCs at `v_smc = {fk['v_smc']:.1f} kb/min` never catch replication forks at `vR = {fk['vR']:.2f}, vL = {fk['vL']:.2f} kb/min`; "
++        f"1. **Track 12A (`GSE45966` Microscopic Zero-`exp(-r/350)`, Zero-Floor S-Phase Tournament — `6` mechanisms tested, calibrated on `cal30`; the active-clock pair was added after the first results):** "
++        f"No zero-`exp(-r/350)` model cleared the strict pre-registered RMS thresholds (`75m <= {ac['unseen_75m_rms_le']:.3f}` and `45–75m <= {ac['pooled_45_75_rms_le']:.3f}`), so **`passes_phase12a_criteria = False` for all 6 selected points** (near-equivalent `cal30` points pass; Review corrections item 1). "
++        f"The selected points rank as follows (the ranking is not determined, Review corrections item 1): "
++        f"(a) **`12A2_ForkAbsorb` scores like Phase 11B's pulse-only model (Review corrections item 7)** (`75m = {fm1['12A2_ForkAbsorb']['unseen_75m_rms']:.4f}, r = {fm1['12A2_ForkAbsorb']['unseen_75m_r']:+.3f}`), consistent with SMCs at `v_smc = {fk['v_smc']:.1f} kb/min` never catching replication forks at `vR = {fk['vR']:.2f}, vL = {fk['vL']:.2f} kb/min`; "
+         f"(b) **Global elevated off-rate during active replication (`12A4_ActiveS_TwoStateOff`) FAILS** (`75m = {fm2['12A4_ActiveS_TwoStateOff']['unseen_75m_rms']:.4f}`), because unconditional high `dk_off = {sel2['12A4_ActiveS_TwoStateOff']['dk_off']}` starves distal arms (`65–125`); "
+-        f"(c) **Pairwise density-dependent SMC–SMC collision unloading (`k_off_eff = k_off0 + c_col (P_R + P_L) / P_ref`, ZERO explicit spatial length scale and ZERO maturation clock)** emerges as the strongest microscopic mechanism: "
+-        f"under the initiation-anchored clock (`12A3_SMCCollision`, strictly interior `A = {sel1['12A3_SMCCollision']['A_parS']:g}, c_col = {sel1['12A3_SMCCollision']['c_col']}`), it beats `BetaProf` on `cal30` (`{fm1['12A3_SMCCollision']['cal30_sec_rms']:.4f}` vs `{bp['cal30_sec_rms']:.4f}`), unseen `10m` (`{fm1['12A3_SMCCollision']['unseen_10m_rms']:.4f}` vs `{bp['unseen_10m_rms']:.4f}`), AND **strictly held-out `45+60m` (`{fm1['12A3_SMCCollision']['heldout_45_60_rms']:.4f}` vs `{bp['heldout_45_60_rms']:.4f}`)**, scoring `45–75m = {fm1['12A3_SMCCollision']['pooled_45_75_rms']:.4f}` (`0.0022` above the `0.105` bar); "
+-        f"under the active-S-phase cell-cycle clock (`12A5_ActiveS_SMCCollision`, `t_rep = {p12a2['t_rep_mean_min']:.2f} min`, `A = {sel2['12A5_ActiveS_SMCCollision']['A_parS']:g}` [upper grid edge of `{{6, 12, 20, 32}}`], interior `c_col = {sel2['12A5_ActiveS_SMCCollision']['c_col']}`), it **matches `BetaProf`'s unseen `75m` Pearson correlation (`r = {fm2['12A5_ActiveS_SMCCollision']['unseen_75m_r']:+.4f}` vs `{bp['unseen_75m_r']:+.4f}`)**, clears BOTH correlation bars (`r_75 >= 0.88`, `r_4575 = {fm2['12A5_ActiveS_SMCCollision']['pooled_45_75_r']:+.4f} >= 0.90`), and cuts `75m` RMS by **`{a5_vs_fork_pct:.1f}%`** relative to `12A2_ForkAbsorb` (`{fm1['12A2_ForkAbsorb']['unseen_75m_rms']:.4f} → {fm2['12A5_ActiveS_SMCCollision']['unseen_75m_rms']:.4f}`, missing `0.110` by `0.0093`, with `45–75m = {fm2['12A5_ActiveS_SMCCollision']['pooled_45_75_rms']:.4f}` missing `0.105` by `0.0042`)."
++        f"(c) **Pairwise density-dependent SMC–SMC collision unloading (`k_off_eff = k_off0 + c_col (P_R + P_L) / P_ref`, ZERO explicit spatial length scale and ZERO maturation clock)** scores best among the selected points: "
++        f"under the initiation-anchored clock (`12A3_SMCCollision`, grid-interior `A = {sel1['12A3_SMCCollision']['A_parS']:g}, c_col = {sel1['12A3_SMCCollision']['c_col']}`), it beats `BetaProf` on `cal30` (`{fm1['12A3_SMCCollision']['cal30_sec_rms']:.4f}` vs `{bp['cal30_sec_rms']:.4f}`), unseen `10m` (`{fm1['12A3_SMCCollision']['unseen_10m_rms']:.4f}` vs `{bp['unseen_10m_rms']:.4f}`), and **held-out `45+60m` (`{fm1['12A3_SMCCollision']['heldout_45_60_rms']:.4f}` vs `{bp['heldout_45_60_rms']:.4f}`)**, scoring `45–75m = {fm1['12A3_SMCCollision']['pooled_45_75_rms']:.4f}` (`{fm1['12A3_SMCCollision']['pooled_45_75_rms'] - ac['pooled_45_75_rms_le']:.4f}` above the `{ac['pooled_45_75_rms_le']:.3f}` bar); "
++        f"under the active-S-phase cell-cycle clock (`12A5_ActiveS_SMCCollision`, `t_rep = {p12a2['t_rep_mean_min']:.2f} min`, `A = {sel2['12A5_ActiveS_SMCCollision']['A_parS']:g}` [upper grid edge of `{{6, 12, 20, 32}}`], interior `c_col = {sel2['12A5_ActiveS_SMCCollision']['c_col']}`), it **matches `BetaProf`'s unseen `75m` Pearson correlation (with `BetaProf`'s own clock; Review corrections item 5) (`r = {fm2['12A5_ActiveS_SMCCollision']['unseen_75m_r']:+.4f}` vs `{bp['unseen_75m_r']:+.4f}`)**, clears BOTH correlation bars (`r_75 >= 0.88`, `r_4575 = {fm2['12A5_ActiveS_SMCCollision']['pooled_45_75_r']:+.4f} >= 0.90`), and cuts `75m` RMS by **`{a5_vs_fork_pct:.1f}%`** relative to `12A2_ForkAbsorb` (`{fm1['12A2_ForkAbsorb']['unseen_75m_rms']:.4f} → {fm2['12A5_ActiveS_SMCCollision']['unseen_75m_rms']:.4f}`, missing `{ac['unseen_75m_rms_le']:.3f}` by `{fm2['12A5_ActiveS_SMCCollision']['unseen_75m_rms'] - ac['unseen_75m_rms_le']:.4f}`, with `45–75m = {fm2['12A5_ActiveS_SMCCollision']['pooled_45_75_rms']:.4f}` missing `{ac['pooled_45_75_rms_le']:.3f}` by `{fm2['12A5_ActiveS_SMCCollision']['pooled_45_75_rms'] - ac['pooled_45_75_rms_le']:.4f}`)."
+     )
+     lines.append(
+         f"2. **Track 12B (`GSE74364` Matched-`α_F` `B_hk` vs `B_hk_no38` vs `B_smooth`, `50-kb` `R = 38–39` Cliff, & `k_stall` Valley Frontier, `p_ot = 0`):** "
+-        f"(a) Along the static-consistent absorbing-`ter` valley (`k_stall ∈ [0.015..0.040]`), pooled `405`-pt `81-blk` attains a **strict interior minimum at `k_stall = {best_vf['k_stall']:.3f}` (`κ_0 = {best_vf['kappa_0']:.2f}`, `81_405 = {best_vf['grid81_405_rms']:.4f}`)**, while `Q20` minimizes at `k_stall = 0.020` (`{mb['B_hk_ks020']['quad20_rms']:.4f}`) and `RL35` decreases monotonically to `k_stall = 0.040` (`{mb['B_hk_ks040']['armRL35_rms']:.4f}`), mapping an exact Pareto frontier (`k_stall = 0.020–0.025` optimal for global `81-blk/Q20/2D50`). "
+-        f"(b) **Single-operon `atpIBEF` knockout (`B_hk_no38`, zeroing ONLY bin `38` = `0.25%` of genome)** at `k_stall = 0.020` pushes `DnaA 270m` `κ_opt(2.6)` from `{mb['B_hk_ks020']['kappa26_opt_DnaA']:g}` to the upper scan edge `{mb['B_hk_no38_ks020']['kappa26_opt_DnaA']:g}`, degrades pooled `81_405` (`{mb['B_hk_ks020']['grid81_405_rms']:.4f} → {mb['B_hk_no38_ks020']['grid81_405_rms']:.4f}`), `Q20` (`{mb['B_hk_ks020']['quad20_rms']:.4f} → {mb['B_hk_no38_ks020']['quad20_rms']:.4f}`), and `CtrA Q8` (`{mb['B_hk_ks020']['heldout_ctrA_Q8_rms']:.4f} → {mb['B_hk_no38_ks020']['heldout_ctrA_Q8_rms']:.4f}`), collapses fixed-`γ` `peak_d` (`+{mb['B_hk_ks020']['fixed_gamma_2p6']['dnaA_270m']['peak_d']} → +{mb['B_hk_no38_ks020']['fixed_gamma_2p6']['dnaA_270m']['peak_d']}`), and cuts the `50-kb` `38–39` cliff drop (`{mb['B_hk_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f} → {mb['B_hk_no38_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}`). "
+-        f"(c) **Honest matched-`α_F` `B_smooth` comparison:** With its own `DnaA 270m`-calibrated `α_F` (`κ_opt = {mb['B_smooth_ks020']['kappa26_opt_DnaA']:g}` on both strains), `B_smooth` slightly beats `B_hk` on held-out `CtrA 81-blk` (`{mb['B_smooth_ks020']['heldout_ctrA_81_rms']:.4f}` vs `{mb['B_hk_ks020']['heldout_ctrA_81_rms']:.4f}`), `CtrA 2D20` (`{mb['B_smooth_ks020']['heldout_ctrA_2D20_rms']:.4f}` vs `{mb['B_hk_ks020']['heldout_ctrA_2D20_rms']:.4f}`), `2D50`, `RL35`/`RL14` (`{mb['B_smooth_ks020']['armRL35_rms']:.4f}`/`{mb['B_smooth_ks020']['heldout_ctrA_RL14_rms']:.4f}` vs `{mb['B_hk_ks020']['armRL35_rms']:.4f}`/`{mb['B_hk_ks020']['heldout_ctrA_RL14_rms']:.4f}`), and fixed-`γ` `CtrA 3h 81-blk` (`{mb['B_smooth_ks020']['fixed_gamma_2p6']['ctrA_3h_ncoi']['grid81_rms']:.4f}` vs `{mb['B_hk_ks020']['fixed_gamma_2p6']['ctrA_3h_ncoi']['grid81_rms']:.4f}`), whereas `B_hk` wins on `CtrA Q8`, `CtrA SEC14` (`{mb['B_hk_ks020']['heldout_ctrA_SEC14_rms']:.4f}` vs `{mb['B_smooth_ks020']['heldout_ctrA_SEC14_rms']:.4f}`), pooled `405`-pt `81-blk` (`{mb['B_hk_ks020']['grid81_405_rms']:.4f}` vs `{mb['B_smooth_ks020']['grid81_405_rms']:.4f}`), `Q20`, `SEC35`, `DnaA 270m` (`α_F` cal. set) `81-blk`, **`parS 10–35` stem retention (`{mb['B_hk_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['10-35']:+.4f}` vs `{mb['B_smooth_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['10-35']:+.4f}`)**, and the **`50-kb` `38–39` cliff drop (`{mb['B_hk_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}` vs `{mb['B_smooth_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}`, `B_hk_full = {mb['B_hk_full_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}`)**; note that the analytical 1D/2D model still captures only `~29%` of the real empirical `50-kb` cliff amplitude (`{rc_d['cliff_drop_30_35_minus_40_45']:.4f}` DnaA / `{rc_c['cliff_drop_30_35_minus_40_45']:.4f}` CtrA)."
++        f"(a) Along the static-consistent absorbing-`ter` valley (`k_stall ∈ [0.015..0.040]`), pooled `405`-pt `81-blk` is lowest **at `k_stall = {best_vf['k_stall']:.3f}` (`κ_0 = {best_vf['kappa_0']:.2f}`, `81_405 = {best_vf['grid81_405_rms']:.4f}`; not determined, Review corrections item 6)**, while `Q20` minimizes at `k_stall = 0.020` (`{mb['B_hk_ks020']['quad20_rms']:.4f}`) and `RL35` decreases monotonically to `k_stall = 0.040` (`{mb['B_hk_ks040']['armRL35_rms']:.4f}`), and the ranking uses pooled scores that include held-out `CtrA`. "
++        f"(b) **Single-operon `atpIBEF` knockout (`B_hk_no38`, zeroing bin `38`, which holds about a quarter of the right-arm head-on barrier; Review corrections item 3)** at `k_stall = 0.020` pushes `DnaA 270m` `κ_opt(2.6)` from `{mb['B_hk_ks020']['kappa26_opt_DnaA']:g}` to the upper scan edge `{mb['B_hk_no38_ks020']['kappa26_opt_DnaA']:g}`, degrades pooled `81_405` (`{mb['B_hk_ks020']['grid81_405_rms']:.4f} → {mb['B_hk_no38_ks020']['grid81_405_rms']:.4f}`), `Q20` (`{mb['B_hk_ks020']['quad20_rms']:.4f} → {mb['B_hk_no38_ks020']['quad20_rms']:.4f}`), and `CtrA Q8` (`{mb['B_hk_ks020']['heldout_ctrA_Q8_rms']:.4f} → {mb['B_hk_no38_ks020']['heldout_ctrA_Q8_rms']:.4f}`), collapses fixed-`γ` `peak_d` (`+{mb['B_hk_ks020']['fixed_gamma_2p6']['dnaA_270m']['peak_d']} → +{mb['B_hk_no38_ks020']['fixed_gamma_2p6']['dnaA_270m']['peak_d']}`), and cuts the `50-kb` `38–39` cliff drop (`{mb['B_hk_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f} → {mb['B_hk_no38_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}`). "
++        f"(c) **Matched-`α_F` `B_smooth` comparison (`α_F` only; `κ_0` and `k_stall` are `B_hk`'s):** With its own `DnaA 270m`-calibrated `α_F` (`κ_opt = {mb['B_smooth_ks020']['kappa26_opt_DnaA']:g}` on both strains), `B_smooth` slightly beats `B_hk` on held-out `CtrA 81-blk` (`{mb['B_smooth_ks020']['heldout_ctrA_81_rms']:.4f}` vs `{mb['B_hk_ks020']['heldout_ctrA_81_rms']:.4f}`), `CtrA 2D20` (`{mb['B_smooth_ks020']['heldout_ctrA_2D20_rms']:.4f}` vs `{mb['B_hk_ks020']['heldout_ctrA_2D20_rms']:.4f}`), `2D50`, `RL35`/`RL14` (`{mb['B_smooth_ks020']['armRL35_rms']:.4f}`/`{mb['B_smooth_ks020']['heldout_ctrA_RL14_rms']:.4f}` vs `{mb['B_hk_ks020']['armRL35_rms']:.4f}`/`{mb['B_hk_ks020']['heldout_ctrA_RL14_rms']:.4f}`), and fixed-`γ` `CtrA 3h 81-blk` (`{mb['B_smooth_ks020']['fixed_gamma_2p6']['ctrA_3h_ncoi']['grid81_rms']:.4f}` vs `{mb['B_hk_ks020']['fixed_gamma_2p6']['ctrA_3h_ncoi']['grid81_rms']:.4f}`), whereas `B_hk` wins on `CtrA Q8`, `CtrA SEC14` (`{mb['B_hk_ks020']['heldout_ctrA_SEC14_rms']:.4f}` vs `{mb['B_smooth_ks020']['heldout_ctrA_SEC14_rms']:.4f}`), pooled `405`-pt `81-blk` (`{mb['B_hk_ks020']['grid81_405_rms']:.4f}` vs `{mb['B_smooth_ks020']['grid81_405_rms']:.4f}`), `Q20`, `SEC35`, `DnaA 270m` (`α_F` cal. set) `81-blk`, **`parS 10–35` stem retention (`{mb['B_hk_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['10-35']:+.4f}` vs `{mb['B_smooth_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['10-35']:+.4f}`)**, and the **`50-kb` `38–39` cliff drop (`{mb['B_hk_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}` vs `{mb['B_smooth_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}`, `B_hk_full = {mb['B_hk_full_ks020']['cliff_50kb_fixed2p6']['dnaA_270m']['cliff_drop_30_35_minus_40_45']:.4f}`)**; note that the analytical 1D/2D model still captures only `~29%` of the real empirical `50-kb` cliff amplitude (`{rc_d['cliff_drop_30_35_minus_40_45']:.4f}` DnaA / `{rc_c['cliff_drop_30_35_minus_40_45']:.4f}` CtrA)."
+     )
+     lines.append(
+-        f"3. **Track 12C (Exact-`Z_2` Forward 3D Closure — `8` new runs / `25,600` configs at `16` independent replicas each, ZERO inverse Hi-C fitting):** "
++        f"3. **Track 12C (Forward 3D Tests — `8` new runs / `25,600` configs at `16` replicas each; static parameters, kernel, `α_F` and `k_stall` were fitted to Hi-C):** "
+         f"*Execution provenance:* {p12c['execution_provenance']} "
+-        f"(a) **Exact `Z_2` odd-ring symmetry (`N = 405`) verified:** fixing `tb == 0 → 0.5` yields `f12_L46p8_sym_z2 p_R = {z2['f12_L46p8_sym_z2_pR_vs_50']['mean']:.2f} ± {z2['f12_L46p8_sym_z2_pR_vs_50']['sem']:.2f}%` (`p_vs_50 = {fmt_p(z2['f12_L46p8_sym_z2_pR_vs_50']['p_vs_50'])}`, `z_R − z_L = {r12['f12_L46p8_sym_z2']['mean_signed_zR_minus_zL_40_150']:+.3f} ± {r12['f12_L46p8_sym_z2']['sem_signed_zR_minus_zL_40_150']:.3f} lu`) and `f12_rif_z2 p_R = {z2['f12_rif_z2_pR_vs_50']['mean']:.2f} ± {z2['f12_rif_z2_pR_vs_50']['sem']:.2f}%` (`p_vs_50 = {fmt_p(z2['f12_rif_z2_pR_vs_50']['p_vs_50'])}`), while static `WT` vs `Rif` retains significant chirality (`z_R − z_L: {rt['z2_static_wt_vs_rif_zR_m_zL']['mean_a']:+.3f} vs {rt['z2_static_wt_vs_rif_zR_m_zL']['mean_b']:+.3f} lu, p_mwu = {fmt_p(rt['z2_static_wt_vs_rif_zR_m_zL']['p_mwu'])}`) and Rif distal tightening (`R110: {rt['z2_static_wt_vs_rif_R110']['mean_a']:.3f} → {rt['z2_static_wt_vs_rif_R110']['mean_b']:.3f} lu, p_mwu = {fmt_p(rt['z2_static_wt_vs_rif_R110']['p_mwu'])}`). "
+-        f"(b) **3D single-operon `atpIBEF` knockout (`f12_L46p8_no38`) proves `~90×` per-bin leverage + multi-operon cooperativity:** zeroing ONLY `bin 38` (`0.25%` of genome) cuts 3D mid-arm lead `z_R − z_L` by **`−{ko_z_drop_pct:.1f}%`** (`{bhk_3d['mean_signed_zR_minus_zL_40_150']:+.3f} → {r12['f12_L46p8_no38']['mean_signed_zR_minus_zL_40_150']:+.3f} lu, p_mwu = {fmt_p(rt['ko_bhk_vs_no38_zR_m_zL']['p_mwu'])}`), cuts distal unpairing `R110` by **`−{ko_r110_drop_pct:.1f}%`** (`{bhk_3d['mean_R_arm_3d_by_zone']['110-125']:.3f} → {r12['f12_L46p8_no38']['mean_R_arm_3d_by_zone']['110-125']:.3f} lu, p_mwu = {fmt_p(rt['ko_bhk_vs_no38_R110']['p_mwu'])}`), and slashes the 3D `soft22` `50-kb` `38–39` cliff drop by **`−{ko_cliff_s22_drop_pct:.1f}%`** (`{c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f} → {c3_s['vs_ctrA_3h']['B_hk_no38_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}`), while the remaining right-arm operons sustain `{100.0 - ko_z_drop_pct:.1f}%` of `z_R − z_L`. "
+-        f"(c) **3D `B_hk` vs `B_smooth` (at matched `κ = 26, k_stall = 0.020`, isolating spatial operon localization at fixed per-kb coupling; note `B_smooth`'s re-calibrated Track 12B optimum is `κ = 32`):** global 3D geometry differences are small and non-significant (`z_R − z_L: {rt['bhk_vs_smooth_zR_m_zL']['mean_a']:+.3f} vs {rt['bhk_vs_smooth_zR_m_zL']['mean_b']:+.3f}, p_mwu = {fmt_p(rt['bhk_vs_smooth_zR_m_zL']['p_mwu'])}`), while `B_hk` outperforms `B_smooth` on Hi-C `armRL7` (`{c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['armRL7_rms']:.4f} [r={c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['armRL7_r']:+.3f}]` vs `{c3_s['vs_ctrA_3h']['B_smooth_L46p8']['armRL7_rms']:.4f} [r={c3_s['vs_ctrA_3h']['B_smooth_L46p8']['armRL7_r']:+.3f}]`), `grid81`, `peak_d` (`+{c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['peak_d']}` vs `+{c3_s['vs_ctrA_3h']['B_smooth_L46p8']['peak_d']}`), and `soft22` `50-kb` cliff drop (`{c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` vs `{c3_s['vs_ctrA_3h']['B_smooth_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}`; on `hard`, `B_smooth` is `+0.4330` vs `B_hk +0.4197`). "
+-        f"(d) **Unconfounded `k_stall = 0.020` phantom control (`f12_ks020_L46p8_phantom_matched`)** confirms excluded-volume amplification at `span = {r12['f12_ks020_L46p8_phantom_matched']['mean_axial_span']:.2f}` vs `{bhk_3d['mean_axial_span']:.2f} lu` (`p_R: {bhk_3d['p_right_arm_pct']:.2f}% → {r12['f12_ks020_L46p8_phantom_matched']['p_right_arm_pct']:.2f}%, p_mwu = {fmt_p(rt['ks020_ev_vs_phantom_matched_pR']['p_mwu'])}`; `z_R − z_L: {bhk_3d['mean_signed_zR_minus_zL_40_150']:+.2f} → {r12['f12_ks020_L46p8_phantom_matched']['mean_signed_zR_minus_zL_40_150']:+.2f} lu, p_mwu = {fmt_p(rt['ks020_ev_vs_phantom_matched_zR_m_zL']['p_mwu'])}`). "
+-        f"(e) **Physical Hi-C random-ligation background floor resolves Phase 11C's `soft22` corner blow-up (ZERO elongation fitting):** adding `w_bg = 0.04` uniform background to ICE-balanced `soft22` maps lifts `ori–ter` to **`{bg[-1]['ctrA3h_pop_ori_ter_x1e4']:.3f} × 10⁻⁴`** (matching empirical `~1.05 × 10⁻⁴`), slashes `CtrA 3h pop 81-blk RMS` **`{bg_ratio:.2f}×`** (`{bg[0]['ctrA3h_pop_grid81_rms']:.4f} → {bg[-1]['ctrA3h_pop_grid81_rms']:.4f}`, `r: {bg[0]['ctrA3h_pop_grid81_r']:+.4f} → {bg[-1]['ctrA3h_pop_grid81_r']:+.4f}`), cuts `armRL7` (`{bg[0]['ctrA3h_pop_armRL7_rms']:.4f} → {bg[-1]['ctrA3h_pop_armRL7_rms']:.4f}`), and cuts `DnaA 270m + 10% OT 81-blk` (`{bg[0]['dnaA270m_pop_10ot_grid81_rms']:.4f} → {bg[-1]['dnaA270m_pop_10ot_grid81_rms']:.4f}`, `r: {bg[0]['dnaA270m_pop_10ot_grid81_r']:+.4f} → {bg[-1]['dnaA270m_pop_10ot_grid81_r']:+.4f}`), while keeping static `dSMC7` essentially invariant (`{bg[0]['static_dsmc7_rms']:.4f} → {bg[-1]['static_dsmc7_rms']:.4f}`)."
++        f"(a) **`Z_2` odd-ring tie-breaking fixed (`N = 405`; the replica test cannot detect a bias of the claimed size, Review corrections item 9):** fixing `tb == 0 → 0.5` yields `f12_L46p8_sym_z2 p_R = {z2['f12_L46p8_sym_z2_pR_vs_50']['mean']:.2f} ± {z2['f12_L46p8_sym_z2_pR_vs_50']['sem']:.2f}%` (`p_vs_50 = {fmt_p(z2['f12_L46p8_sym_z2_pR_vs_50']['p_vs_50'])}`, `z_R − z_L = {r12['f12_L46p8_sym_z2']['mean_signed_zR_minus_zL_40_150']:+.3f} ± {r12['f12_L46p8_sym_z2']['sem_signed_zR_minus_zL_40_150']:.3f} lu`) and `f12_rif_z2 p_R = {z2['f12_rif_z2_pR_vs_50']['mean']:.2f} ± {z2['f12_rif_z2_pR_vs_50']['sem']:.2f}%` (`p_vs_50 = {fmt_p(z2['f12_rif_z2_pR_vs_50']['p_vs_50'])}`), while static `WT` vs `Rif` retains significant chirality (`z_R − z_L: {rt['z2_static_wt_vs_rif_zR_m_zL']['mean_a']:+.3f} vs {rt['z2_static_wt_vs_rif_zR_m_zL']['mean_b']:+.3f} lu, p_mwu = {fmt_p(rt['z2_static_wt_vs_rif_zR_m_zL']['p_mwu'])}`) and Rif distal tightening (`R110: {rt['z2_static_wt_vs_rif_R110']['mean_a']:.3f} → {rt['z2_static_wt_vs_rif_R110']['mean_b']:.3f} lu, p_mwu = {fmt_p(rt['z2_static_wt_vs_rif_R110']['p_mwu'])}`). "
++        f"(b) **3D single-operon `atpIBEF` knockout (`f12_L46p8_no38`; no cooperativity test, Review corrections item 3):** zeroing only `bin 38` cuts 3D mid-arm lead `z_R − z_L` by **`−{ko_z_drop_pct:.1f}%`** (`{bhk_3d['mean_signed_zR_minus_zL_40_150']:+.3f} → {r12['f12_L46p8_no38']['mean_signed_zR_minus_zL_40_150']:+.3f} lu, p_mwu = {fmt_p(rt['ko_bhk_vs_no38_zR_m_zL']['p_mwu'])}`), cuts distal unpairing `R110` by **`−{ko_r110_drop_pct:.1f}%`** (`{bhk_3d['mean_R_arm_3d_by_zone']['110-125']:.3f} → {r12['f12_L46p8_no38']['mean_R_arm_3d_by_zone']['110-125']:.3f} lu, p_mwu = {fmt_p(rt['ko_bhk_vs_no38_R110']['p_mwu'])}`), and lowers the 3D `soft22` `50-kb` `38–39` cliff drop by **`−{ko_cliff_s22_drop_pct:.1f}%`** (`{c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f} → {c3_s['vs_ctrA_3h']['B_hk_no38_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}`), while the remaining right-arm operons sustain `{100.0 - ko_z_drop_pct:.1f}%` of `z_R − z_L`. "
++        f"(c) **3D `B_hk` vs `B_smooth` (at matched `κ = 26, k_stall = 0.020`, isolating spatial operon localization at fixed per-kb coupling; note `B_smooth`'s re-calibrated Track 12B optimum is `κ = 32`):** global 3D geometry differences are small and non-significant (`z_R − z_L: {rt['bhk_vs_smooth_zR_m_zL']['mean_a']:+.3f} vs {rt['bhk_vs_smooth_zR_m_zL']['mean_b']:+.3f}, p_mwu = {fmt_p(rt['bhk_vs_smooth_zR_m_zL']['p_mwu'])}`), while `B_hk` scores lower than `B_smooth` (both are worse than a zero-change null, Review corrections item 2) on Hi-C `armRL7` (`{c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['armRL7_rms']:.4f} [r={c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['armRL7_r']:+.3f}]` vs `{c3_s['vs_ctrA_3h']['B_smooth_L46p8']['armRL7_rms']:.4f} [r={c3_s['vs_ctrA_3h']['B_smooth_L46p8']['armRL7_r']:+.3f}]`), `grid81`, `peak_d` (`+{c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['peak_d']}` vs `+{c3_s['vs_ctrA_3h']['B_smooth_L46p8']['peak_d']}`), and `soft22` `50-kb` cliff drop (`{c3_s['vs_ctrA_3h']['B_hk_mono_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` vs `{c3_s['vs_ctrA_3h']['B_smooth_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}`; on `hard`, `B_smooth` is `{c3_h['vs_ctrA_3h']['B_smooth_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` vs `B_hk {c3_h['vs_ctrA_3h']['B_hk_mono_L46p8']['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}`). "
++        f"(d) **`k_stall = 0.020` phantom control (`f12_ks020_L46p8_phantom_matched`; span and ori/ter positions not matched, Review corrections item 4)** gives lower values at `span = {r12['f12_ks020_L46p8_phantom_matched']['mean_axial_span']:.2f}` vs `{bhk_3d['mean_axial_span']:.2f} lu` (`p_R: {bhk_3d['p_right_arm_pct']:.2f}% → {r12['f12_ks020_L46p8_phantom_matched']['p_right_arm_pct']:.2f}%, p_mwu = {fmt_p(rt['ks020_ev_vs_phantom_matched_pR']['p_mwu'])}`; `z_R − z_L: {bhk_3d['mean_signed_zR_minus_zL_40_150']:+.2f} → {r12['f12_ks020_L46p8_phantom_matched']['mean_signed_zR_minus_zL_40_150']:+.2f} lu, p_mwu = {fmt_p(rt['ks020_ev_vs_phantom_matched_zR_m_zL']['p_mwu'])}`). "
++        f"(e) **Background floor `w_bg` (matched to the scored map's `ori–ter`; Review corrections item 2):** adding `w_bg = 0.04` uniform background to ICE-balanced `soft22` maps lifts `ori–ter` to **`{bg[-1]['ctrA3h_pop_ori_ter_x1e4']:.3f} × 10⁻⁴`** (the scored `CtrA 3h` map: `{rv['ctrA3h_real_ori_ter_x1e4']:.3f} × 10⁻⁴`), lowers `CtrA 3h pop 81-blk RMS` **`{bg_ratio:.2f}×`** (`{bg[0]['ctrA3h_pop_grid81_rms']:.4f} → {bg[-1]['ctrA3h_pop_grid81_rms']:.4f}`, `r: {bg[0]['ctrA3h_pop_grid81_r']:+.4f} → {bg[-1]['ctrA3h_pop_grid81_r']:+.4f}`), cuts `armRL7` (`{bg[0]['ctrA3h_pop_armRL7_rms']:.4f} → {bg[-1]['ctrA3h_pop_armRL7_rms']:.4f}`), and cuts `DnaA 270m + 10% OT 81-blk` (`{bg[0]['dnaA270m_pop_10ot_grid81_rms']:.4f} → {bg[-1]['dnaA270m_pop_10ot_grid81_rms']:.4f}`, `r: {bg[0]['dnaA270m_pop_10ot_grid81_r']:+.4f} → {bg[-1]['dnaA270m_pop_10ot_grid81_r']:+.4f}`), while keeping static `dSMC7` essentially invariant (`{bg[0]['static_dsmc7_rms']:.4f} → {bg[-1]['static_dsmc7_rms']:.4f}`)."
+     )
+     lines.append("")
+     lines.append("---")
+@@ -111,19 +204,19 @@
+         f"Every microscopic candidate starts from `rho(t = 0) = 0` on newly replicated sister DNA inside the exact adaptive-CFL RK2 2D Kramers-Bell PDE "
+         f"(locked Track 11A static parameters `κ_0 = {p12a['track11a_lock_used']['kappa_0']}`, `k_stall = {p12a['track11a_lock_used']['k_stall']}`, absorbing `ter`, `J_0 = {p12a['track11a_lock_used']['J0']:.6f}`), "
+         f"with **zero spatial `exp(-r/350)` envelope** and **zero `0.20 * rho_wt` floor**. "
+-        f"All parameters are calibrated strictly on `t = 30 min` (`cal30` ONLY, `pmin = 1e-3`, zero peeking at `10/45/60/75m`) and evaluated prospectively at exact `pmin = 1e-4` (`gdna_direct`: `vR = {fk['vR']:.3f}`, `vL = {fk['vL']:.3f} kb/min`, `t_rep = {p12a2['t_rep_mean_min']:.2f} min`, `alpha_grow = 1.0`)."
++        f"All parameters are calibrated on `t = 30 min` (`cal30`, `pmin = 1e-3`) and evaluated at `pmin = 1e-4`; the active-clock pair (`12A4`, `12A5`) was added after the first results (Review corrections item 5) (`gdna_direct`: `vR = {fk['vR']:.3f}`, `vL = {fk['vL']:.3f} kb/min`, `t_rep = {p12a2['t_rep_mean_min']:.2f} min`, `alpha_grow = 1.0`)."
+     )
+     lines.append("")
+     lines.append("### Table 1.1: Prospective Zero-`exp(-r/350)` S-Phase Tournament (`pmin = 1e-4`)")
+     lines.append("")
+-    lines.append("| Mechanism | Clock | Selected on `cal30` ONLY (Interior?) | `cal30` | `10m` (unseen) | `45+60m` (held-out) | `75m` (unseen) | `45–75m` pooled | Pass `≤0.110/≤0.105`? |")
++    lines.append("| Mechanism | Clock | Selected on `cal30` (Interior?) | `cal30` | `10m` (unseen) | `45+60m` (held-out) | `75m` (unseen) | `45–75m` pooled | Pass `≤0.110/≤0.105`? |")
+     lines.append("|---|---|---|---:|---:|---:|---:|---:|:---:|")
+ 
+     rows_12a = [
+         ("`12A2_ForkAbsorb`", "`t = 0`", f"`A={sel1['12A2_ForkAbsorb']['A_parS']:g}` (interior)", fm1["12A2_ForkAbsorb"]),
+         ("`12A1a_TwoStateOff`", "`t = 0`", f"`A={sel1['12A1a_TwoStateOff']['A_parS']:g}, dk={sel1['12A1a_TwoStateOff']['dk_off']}` (edge `dk`, `A`)", fm1["12A1a_TwoStateOff"]),
+         ("`12A1b_LocalMaturation`", "Local fork age", f"`A={sel1['12A1b_LocalMaturation']['A_parS']:g}, dk={sel1['12A1b_LocalMaturation']['dk_off']}` (interior `dk`, edge `A`)", fm1["12A1b_LocalMaturation"]),
+-        ("`12A3_SMCCollision`", "`t = 0`", f"`A={sel1['12A3_SMCCollision']['A_parS']:g}, c_col={sel1['12A3_SMCCollision']['c_col']}` (**strictly interior**)", fm1["12A3_SMCCollision"]),
++        ("`12A3_SMCCollision`", "`t = 0`", f"`A={sel1['12A3_SMCCollision']['A_parS']:g}, c_col={sel1['12A3_SMCCollision']['c_col']}` (grid-interior; not determined)", fm1["12A3_SMCCollision"]),
+         ("`12A4_ActiveS_TwoStateOff`", "Active `t ≤ t_rep`", f"`A={sel2['12A4_ActiveS_TwoStateOff']['A_parS']:g}, dk={sel2['12A4_ActiveS_TwoStateOff']['dk_off']}` (interior `dk`, edge `A`)", fm2["12A4_ActiveS_TwoStateOff"]),
+         ("**`12A5_ActiveS_SMCCollision`**", "Active `t ≤ t_rep`", f"`A={sel2['12A5_ActiveS_SMCCollision']['A_parS']:g}, c_col={sel2['12A5_ActiveS_SMCCollision']['c_col']}` (interior `c_col`, edge `A`)", fm2["12A5_ActiveS_SMCCollision"]),
+         ("`BetaProf_Abs_Bench` *(ref, `exp/350`)*", "Active `t ≤ t_rep`", "`beta_0=10.0, L=350 kb` + `0.20` floor", bp),
+@@ -149,7 +242,7 @@
+         ("`12A3_SMCCollision` (0-exp, `t=0`)", fm1["12A3_SMCCollision"]),
+         ("`12A1b_LocalMaturation` (0-exp)", fm1["12A1b_LocalMaturation"]),
+         ("`12A4_ActiveS_TwoStateOff` (starves)", fm2["12A4_ActiveS_TwoStateOff"]),
+-        ("`12A2_ForkAbsorb` (falsified)", fm1["12A2_ForkAbsorb"]),
++        ("`12A2_ForkAbsorb` (≈ 11B pulse-only)", fm1["12A2_ForkAbsorb"]),
+     ]:
+         sp = d["sec_profile"]["75"]
+         lines.append(
+@@ -157,7 +250,7 @@
+         )
+     lines.append("")
+     lines.append(
+-        "**Physical mechanism interpretation:** Pairwise SMC–SMC collision unloading (`k_off_eff = k_off0 + c_col (P_R + P_L) / P_ref`) generates a self-limiting `~350 kb` proximal decay *without any explicit spatial length scale*: "
++        "**Interpretation (not tested against alternatives):** Pairwise SMC–SMC collision unloading (`k_off_eff = k_off0 + c_col (P_R + P_L) / P_ref`) generates a self-limiting `~350 kb` proximal decay *without any explicit spatial length scale*: "
+         "high density near `parS` drives rapid local unloading, whereas once SMCs thin out distally (`650–1550 kb`), collision rates vanish and surviving SMCs continue zipping at basal `k_off0 = 0.005 min⁻¹` — avoiding both the distal over-zipping wave of `12A2_ForkAbsorb` (`85–110 = +0.2707`) and the distal starvation of unconditional `12A4_ActiveS_TwoStateOff` (`85–110 = −0.4364, 110–125 = −0.4780`)."
+     )
+     lines.append("")
+@@ -169,7 +262,7 @@
+     # =========================================================================
+     lines.append("## 2. Track 12B: Matched-`α_F` Barrier Discrimination, Fine `50-kb` `R = 38–39` Cliff, & `k_stall` Valley Frontier (`GSE74364`, `p_ot = 0`)")
+     lines.append("")
+-    lines.append("Each barrier field receives its **own independent `DnaA 270m`-only `κ_opt(2.6)` calibration** (zero peeking at `CtrA 2h/3h` or `50-kb` cliff) under the zero-added-parameter bounded rod-strain Bell law `κ(γ) = κ_0 exp(α_F (1 − 1/γ))`.")
++    lines.append("Each barrier field receives its **own `DnaA 270m`-only `κ_opt(2.6)` calibration** (`κ_0` and `k_stall` are `B_hk`'s for every barrier) under the bounded rod-strain Bell law (`α_F` refitted) `κ(γ) = κ_0 exp(α_F (1 − 1/γ))`.")
+     lines.append("")
+     lines.append("### Table 2.1: Matched-`α_F` Barrier Comparison (`B_hk`, `B_hk_no38` Knockout, `B_hk_full`, `B_smooth`; `p_ot = 0`)")
+     lines.append("")
+@@ -201,12 +294,12 @@
+             f" | `{cd['cliff_drop_30_35_minus_40_45']:+.4f}` | `{cd['cliff_drop_10_35_minus_40_45']:+.4f}` | `{cd['rms_6zones']:.4f} / {cc['rms_6zones']:.4f}` |"
+         )
+     lines.append("")
+-    lines.append("### Table 2.3: Static-Consistent `k_stall` Valley Pareto Frontier (`B_hk`, Absorbing `ter`, `p_ot = 0`)")
++    lines.append("### Table 2.3: `k_stall` Valley (`B_hk`, Absorbing `ter`, `p_ot = 0`; `κ_0` set by hand per `k_stall`, no noise estimate)")
+     lines.append("")
+     lines.append("| `k_stall` | `κ_0` | Static Loss | `κ_opt(2.6)` DnaA / CtrA | All `γ` Int.? | Held-out `CtrA 81` | Pooled `81_405 (r)` | `2D50 (r)` | `Q20` | `SEC35` | `RL35` | Cliff `Δ` (fix2.6) |")
+     lines.append("|---:|---:|---:|---|:---:|---:|---:|---:|---:|---:|---:|---:|")
+     for r in vf:
+-        mark = " **← min**" if r["k_stall"] == best_vf["k_stall"] else ""
++        mark = " **← lowest**" if r["k_stall"] == best_vf["k_stall"] else ""
+         lines.append(
+             f"| `{r['k_stall']:.3f}` | `{r['kappa_0']:.2f}` | `{r['static_joint_loss']:.5f}` | `{r['kappa26_opt_DnaA']:g}` / `{r['kappa26_opt_CtrA']:g}` | "
+             f"{'YES' if r['all_gammas_interior'] else 'NO (3.75 edge)'} | `{r['heldout_ctrA_81_rms']:.4f}` | "
+@@ -220,11 +313,11 @@
+     # =========================================================================
+     # SECTION 3: TRACK 12C
+     # =========================================================================
+-    lines.append("## 3. Track 12C: Exact-`Z_2` Forward 3D Excluded-Volume + Gillespie LEF Closure (ZERO Inverse Hi-C Fitting)")
++    lines.append("## 3. Track 12C: Forward 3D Excluded-Volume + Gillespie LEF Tests")
+     lines.append("")
+     lines.append(f"*Provenance:* {p12c['execution_provenance']}")
+     lines.append("")
+-    lines.append("### Table 3.1: Exact `Z_2` Odd-Ring (`N = 405`) Symmetry Verification (`16` Independent Replicas / `3,200` Configs per Run)")
++    lines.append("### Table 3.1: `Z_2` Odd-Ring (`N = 405`) Symmetry Check (`16` Replicas / `3,200` Configs per Run)")
+     lines.append("")
+     lines.append("| Run | `L` | `κ` | `ev_eps` | `f_stretch` | `p_R (%)` Mean ± SEM | `t` vs `50%` | `p_vs_50` | `z_R − z_L (lu)` | `R_arm (110–125)` | `span (lu)` | Active SMCs |")
+     lines.append("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
+@@ -252,9 +345,9 @@
+         f"`{bhk_3d['mean_axial_span']:.2f}` | `{bhk_3d['mean_active_smcs']:.2f}` |"
+     )
+     lines.append("")
+-    lines.append("*†Note on `f11_ks020_L46p8` `p_R`:* `f11_ks020_L46p8` was produced by `track11c_fwd_3d_lef.cpp` (`tb == 202 → 0.5`), which is conservatively `~0.44 pp` lower on `p_R` than `track12c`'s exact `Z_2` indicator (`tb == 202 → 1.0, tb == 0 → 0.5`), so `B_hk − no38` and `B_hk − phantom` `p_R` differences in Table 3.2 are conservative lower bounds; `z_R − z_L`, `R_arm`, `span`, and all contact maps use identical formulas across `track11c` and `track12c`.")
++    lines.append("*†Note on `f11_ks020_L46p8` `p_R`:* `f11_ks020_L46p8` was produced by `track11c_fwd_3d_lef.cpp` (`tb == 202 → 0.5`), which is conservatively `~0.44 pp` lower on `p_R` than `track12c`'s `Z_2` indicator (`tb == 202 → 1.0, tb == 0 → 0.5`), so `B_hk − no38` and `B_hk − phantom` `p_R` differences in Table 3.2 would be lower bounds (the `0.44 pp` figure is not derived from stored outputs); `z_R − z_L`, `R_arm`, `span`, and all contact maps use identical formulas across `track11c` and `track12c`.")
+     lines.append("")
+-    lines.append("### Table 3.2: Independent-Replica Causal Hypothesis Tests (`n = 16 vs 16`, Exact `_replicas.csv`)")
++    lines.append("### Table 3.2: Independent-Replica Tests (`n = 16 vs 16`, `_replicas.csv`; asymptotic MWU; no multiplicity correction)")
+     lines.append("")
+     lines.append("| Comparison (`A` vs `B`) | Mean `A` ± SEM | Mean `B` ± SEM | `A − B` | Welch `t` (`p`) | MWU `p` |")
+     lines.append("|---|---:|---:|---:|---:|---:|")
+@@ -264,7 +357,7 @@
+             f"`{v['diff_a_minus_b']:+.3f}` | `{v['welch_t']:+.3f}` (`{fmt_p(v['p_welch'])}`) | `{fmt_p(v['p_mwu'])}` |"
+         )
+     lines.append("")
+-    lines.append("### Table 3.3: Forward 3D Hi-C & `50-kb` `R = 38–39` Cliff Comparison (`k_stall = 0.020`, `soft22` zero-pseudocount & `hard`)")
++    lines.append("### Table 3.3: Forward 3D Hi-C & `50-kb` `R = 38–39` Cliff Comparison (`k_stall = 0.020`, `soft22` & `hard`; `DnaA 270m` rows are calibration-set scores)")
+     lines.append("")
+     lines.append("| Target & Kernel | Model | `81-blk (r)` | `2D shift10 (r)` | `Q4` | `SEC7` | `Arm RL7 (r)` | `R−L cross` | `pk_d` | `50-kb` Cliff `Δ` (`6-zone RMS`) |")
+     lines.append("|---|---|---:|---:|---:|---:|---:|---:|---:|---:|")
+@@ -285,7 +378,8 @@
+                     f"`{d['cliff_50kb']['cliff_drop_30_35_minus_40_45']:+.4f}` (`{d['cliff_6zone_rms']:.4f}`) |"
+                 )
+     lines.append("")
+-    lines.append("### Table 3.4: Physical Hi-C Random-Ligation Floor Sensitivity on Zero-Pseudocount `soft22` (`pop_ks020_g2p6`, ZERO Elongation Fitting)")
++    lines.append(f"*Zero-change null vs `CtrA 3h`: `81-blk` `{rv['zero_change_null_ctrA3h']['grid81_rms']:.4f}`, `Arm RL7` `{rv['zero_change_null_ctrA3h']['armRL7_rms']:.4f}` (Review corrections item 2). The `vs DnaA 210m` cliff RMS values were corrected on 26 Nov (item 0).*")
++    lines.append("### Table 3.4: Background-Floor Sensitivity on `soft22` (`pop_ks020_g2p6`; the floor is matched to the scored map's `ori–ter`, Review corrections item 2)")
+     lines.append("")
+     lines.append("| Uniform `w_bg` | Static `dSMC7` | Static `Rif7` | `CtrA 3h` `81-blk (r)` | `CtrA 3h` `2D10 (r)` | `CtrA 3h` `SEC7` | `CtrA 3h` `Arm RL7 (r)` | `ori–ter (×10⁻⁴)` | `LL` corner | `DnaA 270m` `81-blk (r)` | `DnaA 270m + 10% OT` `81-blk (r)` |")
+     lines.append("|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
+@@ -304,12 +398,12 @@
+     lines.append("## 4. Open Frontiers After Phase 12")
+     lines.append("")
+     lines.append(
+-        "1. **Microscopic S-phase `75m` residual (`+0.0093` above `0.110` bar in `12A5_ActiveS_SMCCollision`):** "
++        f"1. **Microscopic S-phase `75m` residual (`+{fm2['12A5_ActiveS_SMCCollision']['unseen_75m_rms'] - ac['unseen_75m_rms_le']:.4f}` above the `{ac['unseen_75m_rms_le']:.3f}` bar in `12A5_ActiveS_SMCCollision` at the selected point; near-equivalent points pass, Review corrections item 1):** "
+         "Extending `A_parS` above `32` or testing an explicit two-pool SMC–SMC collision + nascent-DNA unloading kinetics (strictly `cal30`-only) could test whether the remaining `+0.08–0.11` proximal offset at `75m` closes completely without re-introducing an explicit `350 kb` kernel."
+     )
+     lines.append(
+         "2. **Sharp `50-kb` `atpIBEF` cliff amplitude (`~0.33–0.43` simulated vs `1.16–1.29` empirical):** "
+-        "Both 1D/2D Kramers-Bell and 3D excluded-volume LEF confirm `bin 38` (`atpIBEF`) causes `−23.2%` of 3D mid-arm lead and `−57.6%` of the 3D `soft22` `50-kb` cliff drop, yet real Hi-C shows an even sharper `~1.2` log-unit step across `38–39`, pointing toward cooperative RNAP-train stalling or supercoiling-mediated plectoneme trapping at `atpIBEF` beyond linear gene-length barriers."
++        f"In the models, removing `bin 38` (`atpIBEF`) lowers the 3D mid-arm lead by `{ko_z_drop_pct:.1f}%` and the 3D `soft22` `50-kb` cliff drop by `{ko_cliff_s22_drop_pct:.1f}%`, while real Hi-C shows a sharper `~1.2` log-unit step across `38–39`. Possible explanations (not tested): cooperative RNAP-train stalling or supercoiling-mediated trapping at `atpIBEF`."
+     )
+     lines.append("")
+ 
