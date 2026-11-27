@@ -4,7 +4,7 @@ Written 27 Nov 2026 by our review, not by Gemini. Scope:
 - [PHASE13_MICROSCOPIC_CLOSURE_AND_AUDIT_20261126.md](PHASE13_MICROSCOPIC_CLOSURE_AND_AUDIT_20261126.md);
 - `analysis/phase13_microscopic_closure_and_audit_20261126/`: scripts, JSON and the four new 3D runs.
 
-Gemini wrote Phase 13 after our [Phase 11/12 review](CARBON_REVIEW_PHASE11_12_20261126.md). It says the work meets that review's standards. We did not edit any Phase 13 file.
+Gemini wrote Phase 13 after our [Phase 11/12 review](CARBON_REVIEW_PHASE11_12_20261126.md). It says the work meets that review's standards. We did not edit any Phase 13 file during the review. After the user approved it, we corrected the Phase 13 doc on 27 Nov (§6).
 
 **Check script.**
 - Script: `analysis/phase13_microscopic_closure_and_audit_20261126/review_checks_20261127.py`. Output: `results/review_checks_20261127.json`.
@@ -36,7 +36,7 @@ Gemini wrote Phase 13 after our [Phase 11/12 review](CARBON_REVIEW_PHASE11_12_20
 - **Localisation in 3D.** A localised `B_hk` barrier gives a larger mid-arm axial lead than a smooth barrier with the same total mass. Gemini compared against `B_smooth` at κ = 32.
   - We added the same-κ control, `B_smooth` at κ = 26 (`f12_L46p8_smooth`).
   - `B_hk p=1` vs `B_smooth κ=26`: `z_R − z_L` +2.05 lu (Welch p = 1.6e-4).
-  - `B_hk^2` vs `B_smooth κ=26`: +2.72 lu (p = 7.0e-5).
+  - `B_hk^2` vs `B_smooth κ=26`: +2.71 lu (p = 7.0e-5).
   - `B_smooth` κ = 26 vs κ = 32: −0.38 lu (p = 0.59).
   - These three p-values are unadjusted and outside Gemini's test family. The result holds at equal κ, and for `p = 1` as well.
   - See finding 8 for the run-to-run caveat.
@@ -60,7 +60,7 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 | 11 | 13C: static denominators. | `B_hk^2` is divided by its own static run; every other model is divided by static `B_hk p=1`. With the common denominator, the `B_hk^2` cliff drop is about 0.03 lower (0.6137 → 0.5848 at `w_bg = 0.04`), and the ratio to `B_smooth κ32` there falls to 2.09×. The doc states the convention but not its effect. The effect is small. | Verified |
 | 12 | "Exact-Z2 binary compiled before all 4 Track 13C runs". | True for the `f13` runs. The `f12` runs (13:45–14:33) predate the current `.cpp` and `.exe` (14:55, 14:57; see Phase 11/12 review item 11). Six of the 12 Holm tests and every static denominator except `B_hk^2`'s use `f12` runs. The 11C→12C change affects only how `p_right` counts two of 405 bins, not contact maps, `z_R − z_L` or `R_arm`. | Source diff verified; the effect size (≈0.25 pp on `p_R`) is believed |
 | 13 | "Static WT `B_hk^2` preserves `dSMC7 = 0.0670`". | This is within the dSMC7 seed noise in our Phase 11 check (0.059–0.113 for one model). It is neither better nor worse than `p = 1`. | Verified |
-| 14 | "Zero unchecked typed numbers"; "Audit-Proof Standard". | The builder types numbers itself: 0.28198, 0.28294, 0.6014, 3.75, "~35%", 0.70, "5, 4, 4, 3", 10, "240 min", "13× J_0", and the scan edges. The ones we checked are correct (10 capped points, 0.28198, 5/4/4/3); "~35%" is 31–34%, depending on the reference. Findings 1, 2, 7 and 10 break the standards the doc says it meets. | Verified |
+| 14 | "Zero unchecked typed numbers"; "Audit-Proof Standard". | The builder types numbers itself: 0.28198, 0.28294, 0.6014, 3.75, "~35%", 0.70, "5, 4, 4, 3", 10, "240 min", "13× J_0", and the scan edges. The ones we checked are correct (10 capped points, 0.28198, 5/4/4/3); for "~35%", the `p = 2` drop is 31–34% and the `p = 3` drop 32–36% of the real drops, depending on the reference (DnaA 270m or CtrA 3h). Findings 1, 2, 7 and 10 break the standards the doc says it meets. | Verified |
 | 15 | Execution provenance. | It records "Procida port 22022 timed out during banner exchange". Gemini tried the Procida tunnel, then ran the four 3D runs locally. | Verified (string in the script) |
 
 ## 4. Not checked
@@ -71,12 +71,48 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 - The barrier file `f11` used on Procida.
 - No 3D simulation was rerun. The noise scale in findings 7–9 comes from the single existing reseed pair.
 
-## 5. Proposals (not done; each needs the user's yes)
+## 5. Proposals
 
-1. **Run reseeds.** Two or three reseeds each of `B_hk p=1`, `B_hk^2` and `B_smooth` at `L = 46.8` would give a score-level noise SD instead of one draw. Each run is 16 replicas × 200 configs, 5–9 minutes locally going by the 13C file times; Procida is also possible.
-2. **Correct the Phase 13 doc** as was done for Phase 11/12, with a generated corrections section and these items:
+1. **Run reseeds** (not done; needs the user's yes). Two or three reseeds each of `B_hk p=1`, `B_hk^2` and `B_smooth` at `L = 46.8` would give a score-level noise SD instead of one draw. Each run is 16 replicas × 200 configs, 5–9 minutes locally going by the 13C file times; Procida is also possible.
+2. **Correct the Phase 13 doc** (done 27 Nov after the user's yes; §6) as was done for Phase 11/12, with a generated corrections section and these items:
    - 13A1 75m: undetermined (0.065–0.121);
    - 13A2: report at the declared `pmin`;
    - add the omitted regularisers and `B_smooth κ=26`;
    - state the SEC7 loss and the reseed scale;
    - drop "audit-proof" and "zero typed numbers".
+
+## 6. Correction of the Phase 13 doc (27 Nov, after the user's yes)
+
+**What changed.**
+- `build_phase13_doc.py` now writes a generated "Review corrections (27 Nov 2026)" section (items 1–13) at the top of the doc. Its numbers are read from the Phase 13 JSON files, `results/review_checks_20261127.json` and the Phase 11 `review_checks_20261126.json`. The builder asserts the facts the sentences rely on.
+- The original summary is kept as "Original Summary (Gemini, 26 Nov; superseded where the Review corrections above say so)". Its overstated claims are reworded, with pointers to the corrections:
+  - "audit-proof" and "zero unchecked typed numbers";
+  - the 75m headline and "31.8% below BetaProf";
+  - 13A2 "strictly interior";
+  - "improves", "below 0.70" and the 1D/2D cliff;
+  - "regularizer-invariant … across EVERY";
+  - "preserves dSMC7";
+  - "~35%";
+  - the binary provenance.
+- Table 3.4 now lists all seven regularisers and `B_smooth κ26`.
+- `plot_phase13_figures.py`: corrected titles.
+  - Suptitle: "Audit-Proof" removed.
+  - B2: "~35%" replaced by the computed 32–36%.
+  - C1: "Matched Mass" replaced by "kappa 26 vs 32".
+  - C2: "Beats B_smooth 2.2-2.3x Everywhere" replaced by the reseed scale, read from the review JSON.
+- Unchanged: Gemini's JSON, run scripts and tests.
+
+**Backups.**
+- Builder and plot script: `*.py.pre_review_fix_20261127`.
+- Doc: `results/PHASE13_doc.pre_review_fix_20261127.md`.
+- Figure: `results/phase13_microscopic_closure_and_audit.{png,pdf}.pre_review_fix_20261127`.
+- Diffs are in `analysis/carbon_review_phase11_13_20261127/patches/`.
+
+**Checks.**
+- Phase 13 tests: 6/6 pass, including the byte-identical doc-rebuild test against the corrected doc.
+- Phase 11 tests: 6/6 pass. Phase 12 tests: 7/7 pass.
+
+**Side effect.**
+- `plot_phase13_figures.py` also copies its PNG into Gemini's session folder (`~/.gemini/antigravity/brain/…`). Our first rerun overwrote that copy.
+- We restored it from our backup of Gemini's 26 Nov figure, which is the file the script had copied there. We then reran the plot with that copy step disabled.
+- The Phase 11/12 plot scripts have the same copy step. The Phase 11/12 PNGs in that folder have been our corrected figures since the 26 Nov reruns; we left them as they are.
