@@ -1,0 +1,23 @@
+name	barrier_file	args
+r13_p1_s601_repro	inputs13/B_hk.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 601
+r13_p1_s701	inputs13/B_hk.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 701
+r13_p1_s702	inputs13/B_hk.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 702
+r13_p1_s703	inputs13/B_hk.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 703
+r13_p2_s711	inputs13/B_hk_p2p0.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 711
+r13_p2_s712	inputs13/B_hk_p2p0.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 712
+r13_p2_s713	inputs13/B_hk_p2p0.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 713
+r13_k32_s721	inputs13/B_smooth.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 32.00 --k_off0 0.005 --k_stall 0.020 --seed 721
+r13_k32_s722	inputs13/B_smooth.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 32.00 --k_off0 0.005 --k_stall 0.020 --seed 722
+r13_k32_s723	inputs13/B_smooth.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 32.00 --k_off0 0.005 --k_stall 0.020 --seed 723
+r13_k26_s731	inputs12/B_smooth.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 731
+r13_k26_s732	inputs12/B_smooth.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 732
+r13_k26_s733	inputs12/B_smooth.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 733
+r13_no38_s741	inputs12/B_hk_no38.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 741
+r13_no38_s742	inputs12/B_hk_no38.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 742
+r13_no38_s743	inputs12/B_hk_no38.txt	--L 46.8 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.0538 --kappa 26.00 --k_off0 0.005 --k_stall 0.020 --seed 743
+r13_wtp1_s751	inputs12/B_hk.txt	--L 18.0 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.1400 --kappa 1.50 --k_off0 0.005 --k_stall 0.020 --seed 751
+r13_wtp1_s752	inputs12/B_hk.txt	--L 18.0 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.1400 --kappa 1.50 --k_off0 0.005 --k_stall 0.020 --seed 752
+r13_wtp1_s753	inputs12/B_hk.txt	--L 18.0 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.1400 --kappa 1.50 --k_off0 0.005 --k_stall 0.020 --seed 753
+r13_wtp2_s761	inputs13/B_hk_p2p0.txt	--L 18.0 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.1400 --kappa 0.75 --k_off0 0.005 --k_stall 0.020 --seed 761
+r13_wtp2_s762	inputs13/B_hk_p2p0.txt	--L 18.0 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.1400 --kappa 0.75 --k_off0 0.005 --k_stall 0.020 --seed 762
+r13_wtp2_s763	inputs13/B_hk_p2p0.txt	--L 18.0 --R 3.2 --ev_eps 4.0 --k_smc 0.30 --J_load 0.1400 --kappa 0.75 --k_off0 0.005 --k_stall 0.020 --seed 763
