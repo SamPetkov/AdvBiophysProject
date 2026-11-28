@@ -73,7 +73,7 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 
 ## 5. Proposals
 
-1. **Run reseeds** (not done; needs the user's yes). Two or three reseeds each of `B_hk p=1`, `B_hk^2` and `B_smooth` at `L = 46.8` would give a score-level noise SD instead of one draw. Each run is 16 replicas × 200 configs, 5–9 minutes locally going by the 13C file times; Procida is also possible.
+1. **Run reseeds** (done 28 Nov after the user's yes; results in §7, which supersedes the one-reseed noise scale used in findings 7–9). Two or three reseeds each of `B_hk p=1`, `B_hk^2` and `B_smooth` at `L = 46.8` would give a score-level noise SD instead of one draw. Each run is 16 replicas × 200 configs, 5–9 minutes locally going by the 13C file times; Procida is also possible.
 2. **Correct the Phase 13 doc** (done 27 Nov after the user's yes; §6) as was done for Phase 11/12, with a generated corrections section and these items:
    - 13A1 75m: undetermined (0.065–0.121);
    - 13A2: report at the declared `pmin`;
@@ -116,3 +116,47 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 - `plot_phase13_figures.py` also copies its PNG into Gemini's session folder (`~/.gemini/antigravity/brain/…`). Our first rerun overwrote that copy.
 - We restored it from our backup of Gemini's 26 Nov figure, which is the file the script had copied there. We then reran the plot with that copy step disabled.
 - The Phase 11/12 plot scripts have the same copy step. The Phase 11/12 PNGs in that folder have been our corrected figures since the 26 Nov reruns; we left them as they are.
+
+## 7. Reseeds of the 13C 3D runs (27–28 Nov, after the user's yes)
+
+**What was run.** Three new seeds for each of the five `L = 46.8` models (`B_hk p=1`, `B_hk^2`, `B_smooth κ32`, `B_smooth κ26`, `B_hk_no38`) and for the two static `L = 18` denominators (`B_hk p=1` κ1.5, `B_hk^2` κ0.75): 21 runs. Gemini's exact settings; only `--seed` differs (701–763). With Gemini's original run, each model has four independent runs. Elongated seed *i* is paired with static seed *i*, keeping Gemini's denominator convention (finding 11). Scoring is CtrA 3h vs 0h, as in `review_checks_20261127.py`, in all seven regularisers. Scripts and JSON: `analysis/review_phase13_reseeds_20261127/`.
+
+**Build and reproduction check.**
+- **Procida build fails the check.** The 21 reseeds plus a rerun of Gemini's seed 601 first ran on Procida (job 69661; g++ 8.3, glibc 2.28, Gemini's flags). The seed-601 rerun did not reproduce Gemini's run: scores differ by up to 0.198 and `p_R` by 3.9 pp. That triggered the brief's stop rule.
+- **Cause: the math library.** A bit-level test (10⁶ inputs) shows the random-number stream is identical on both machines. `exp`, `log`, `sin` and `cos` return different bits under glibc than under the Windows UCRT that Gemini's binary uses, and the chaotic dynamics amplify these last-bit differences. Neither build is wrong. Procida has no other compiler and no Wine, so it cannot reproduce Gemini's runs without changing the simulator.
+- **Local build passes.** The primary reseeds were therefore rerun locally with Gemini's own binary, `track12c_fwd_3d_lef.exe`. Its seed-601 rerun reproduces Gemini's stored maps, replica table and metrics byte for byte (score difference 0.0). All 210 stored 13C values reproduce from Gemini's original runs.
+- **Cross-build check** (`crossbuild_check_20261128.py`):
+  - **Comparison:** for each regulariser × model × key (245 cells), the 3 Procida reseeds against the 3 local ones.
+  - **Rule:** a cell is flagged if |Δmean| > 2 SE, with SE = pooled SD · √(2/3).
+  - **Result:** 10/245 cells are flagged (4.1%), against about 5% expected by chance. The largest |z| is 2.3, and the mean signed z per key lies between −0.11 and +0.43. The two builds are consistent with sampling the same score distribution; this is a rough check, since the cells are correlated.
+
+**Noise.**
+- **Pooled SD** (four seeds per model, 15 dof), for example at `w_bg = 0.04`:
+  - 81-blk 0.038; 2D10 0.026; Quad4 0.022; SEC7 0.071; armRL7 0.043; cliff6 0.042; cliff drop 0.051.
+  - Under the hard pseudocounts the SDs are 1–4× larger.
+- **The SDs differ between models.** The max/min SD ratio is 1.8–8 under soft22, and up to 19 for cliff6 and Quad4 under the hard pseudocounts. So the pooled-SD rule below is rough, especially for the hard settings.
+- **Resolution rule:** "resolved" means |Δmean| > 2 SE, with SE = pooled SD · √(2/4). With four seeds this is a threshold, not an exact test.
+
+**Re-test of the review's claims.**
+
+| Claim (finding) | Result with four seeds per model | Status |
+|---|---|---|
+| Most `B_hk^2` 81-blk, 2D10 and armRL7 differences are smaller than one reseed (7) | Resolved by mean in 9/28 cells (81-blk), 11/28 (2D10) and 16/28 (armRL7); the one-reseed rule gave 1, 6 and 12. The single `f11` reseed overstated the noise on 81-blk: `f11` lies 2.0–3.4 pooled SD below the mean of the four exact-Z2 `p=1` seeds in all seven regularisers. The claim holds for 81-blk and 2D10 (a majority of cells unresolved), but not for armRL7. | Verified; corrects finding 7 |
+| Reseeded `B_hk p=1` beats every Phase 13 model on 81-blk (7) | Withdrawn. It came from the `f11` draw, which was low. By mean, no model is resolved best on 81-blk in any regulariser: best minus second has z between −0.02 and −0.86. The model best by mean changes with the regulariser (`B_smooth κ26` ×4, `κ32`, `B_hk^2` at `w_bg = 0.08`). | Verified; withdraws part of finding 7 |
+| `B_hk^2` has the larger cliff drop than `B_smooth κ32` (9) | Resolved in 7/7 regularisers (z 4.2–6.7). The ratio of means is 1.75–1.76× (soft22) and 1.88–1.94× (hard), not Gemini's 2.18–2.34×. | Verified |
+| `B_hk^2` cliff gain over `B_hk p=1` beyond noise under soft22 only (9a) | Resolved in 7/7 regularisers: +0.156 to +0.168 (z 4.5) under soft22, +0.235 to +0.261 (z 3.0) under hard. Our earlier statement that the hard gain is within one reseed is withdrawn. Each model keeps its own static denominator (finding 11), which lowers the `B_hk^2` drop by about 0.03 with a common denominator. | Verified; corrects finding 9a |
+| cliff6 best is `B_hk^2` (soft22) or `B_smooth κ26` (hard) (9b) | Same models best by mean. Neither is resolved from the second-best model (|z| 0.5–1.1). Best fraction over the 1024 seed combinations: `B_hk^2` 0.63–0.72 under soft22; `B_smooth κ26` 0.47–0.66 under hard. No model is resolved best on cliff6. | Verified |
+| `B_hk^2` worse than `B_smooth κ32` on SEC7 in all regularisers (10) | Resolved in 7/7 (+0.24 to +0.48, z 3.9–6.3), and also worse than `B_smooth κ26` in 7/7 (+0.14 to +0.59, z 3.5–4.9). | Verified |
+| `B_hk^2` vs `B_hk p=1` localization (0.67 lu) below the run-to-run spread (8b) | With 64 pooled replicas per model: `z_R − z_L` 11.41 vs 10.41 lu (Welch p = 0.0009, unadjusted); `p_R` 95.0% vs 93.6% (p = 0.14). The SD of the four run means (0.20–0.80 lu) is comparable to the within-run SEM (0.34–0.55 lu), so replicas behave roughly as independent. The localization difference is resolved; the `p_R` difference is not. | Verified; corrects finding 8b |
+| Localization decoupled from barrier mass (§2, 8) | Holds with reseeds. `B_hk^2` vs `B_smooth κ32`: `z_R − z_L` 11.41 vs 9.92 lu (p = 2e-5); vs `B_smooth κ26`: 11.41 vs 9.17 (p = 5e-11). `B_smooth κ26` vs `κ32`: 9.17 vs 9.92 (p = 0.02). | Verified (unadjusted) |
+
+**Effect on Gemini's Phase 13 claims.**
+- **The cliff drop holds.** `B_hk^2` gives a larger 50-kb cliff drop than `B_smooth κ32` and than `B_hk p=1` beyond seed noise in all seven regularisers. Gemini's ratio (2.18–2.34×) is high; the reseed means give 1.75–1.94×. The drop is still below the real CtrA 3h drop (+1.29).
+- **The overall ranking does not hold.** No model is resolved best on 81-blk or cliff6 in any regulariser. `B_hk^2` is resolved worse than both `B_smooth` models on SEC7 everywhere. Gemini's Table 3.4 ranking claims are not supported beyond the cliff drop.
+- **The generated corrections need updating.** The "Review corrections (27 Nov 2026)" section in Gemini's Phase 13 doc reads `review_checks_20261127.json`, which uses the one-reseed scale. Items there that rely on it (the 81-blk claim for reseeded `p=1`, the hard-regulariser cliff gain) are superseded by this section. The generated doc has **not** been regenerated with the four-seed results; that needs the user's yes.
+
+**Not done.**
+- No new models, parameters or regularisers.
+- No sym or DnaA reseeds.
+- No change to Gemini's files.
+- The contact maps (139 MB local, 62 MB Procida) stay in the project folder and are not committed.
