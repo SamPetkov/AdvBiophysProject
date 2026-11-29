@@ -46,3 +46,6 @@ These are our edits to Gemini's files, made on 26 Nov after the user approved th
 Made on 27 Nov after the user approved correcting the Phase 13 doc (backups `*.pre_review_fix_20261127`; see §6 of `docs/CARBON_REVIEW_PHASE13_20261127.md`):
 - `phase13_build_phase13_doc.diff`: a generated "Review corrections (27 Nov 2026)" section that reads `review_checks_20261127.json`, reworded claims, and Table 3.4 extended to all seven regularisers and `B_smooth κ26`.
 - `phase13_plot_phase13_figures.diff`: corrected figure titles; the C2 title reads the reseed scale from `review_checks_20261127.json`.
+
+Made on 29 Nov after the user approved regenerating the Phase 13 corrections with the four-seed reseeds (backup `*.pre_review_fix_20261129`; see §8 of `docs/CARBON_REVIEW_PHASE13_20261127.md`):
+- `phase13_build_phase13_doc_reseeds_20261129.diff`: items 6–9 of the generated corrections read `analysis/review_phase13_reseeds_20261127/results/`. `phase13_build_phase13_doc.diff` is now cumulative from Gemini's original.

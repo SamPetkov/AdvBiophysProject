@@ -145,18 +145,44 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 | Reseeded `B_hk p=1` beats every Phase 13 model on 81-blk (7) | Withdrawn. It came from the `f11` draw, which was low. By mean, no model is resolved best on 81-blk in any regulariser: best minus second has z between −0.02 and −0.86. The model best by mean changes with the regulariser (`B_smooth κ26` ×4, `κ32`, `B_hk^2` at `w_bg = 0.08`). | Verified; withdraws part of finding 7 |
 | `B_hk^2` has the larger cliff drop than `B_smooth κ32` (9) | Resolved in 7/7 regularisers (z 4.2–6.7). The ratio of means is 1.75–1.76× (soft22) and 1.88–1.94× (hard), not Gemini's 2.18–2.34×. | Verified |
 | `B_hk^2` cliff gain over `B_hk p=1` beyond noise under soft22 only (9a) | Resolved in 7/7 regularisers: +0.156 to +0.168 (z 4.5) under soft22, +0.235 to +0.261 (z 3.0) under hard. Our earlier statement that the hard gain is within one reseed is withdrawn. Each model keeps its own static denominator (finding 11), which lowers the `B_hk^2` drop by about 0.03 with a common denominator. | Verified; corrects finding 9a |
-| cliff6 best is `B_hk^2` (soft22) or `B_smooth κ26` (hard) (9b) | Same models best by mean. Neither is resolved from the second-best model (|z| 0.5–1.1). Best fraction over the 1024 seed combinations: `B_hk^2` 0.63–0.72 under soft22; `B_smooth κ26` 0.47–0.66 under hard. No model is resolved best on cliff6. | Verified |
+| cliff6 best is `B_hk^2` (soft22) or `B_smooth κ26` (hard) (9b) | Same models best by mean. Neither is resolved from the second-best model (|z| 0.5–1.1). Best fraction over the 1024 seed combinations: `B_hk^2` 0.62–0.72 under soft22; `B_smooth κ26` 0.47–0.66 under hard. No model is resolved best on cliff6. | Verified |
 | `B_hk^2` worse than `B_smooth κ32` on SEC7 in all regularisers (10) | Resolved in 7/7 (+0.24 to +0.48, z 3.9–6.3), and also worse than `B_smooth κ26` in 7/7 (+0.14 to +0.59, z 3.5–4.9). | Verified |
-| `B_hk^2` vs `B_hk p=1` localization (0.67 lu) below the run-to-run spread (8b) | With 64 pooled replicas per model: `z_R − z_L` 11.41 vs 10.41 lu (Welch p = 0.0009, unadjusted); `p_R` 95.0% vs 93.6% (p = 0.14). The SD of the four run means (0.20–0.80 lu) is comparable to the within-run SEM (0.34–0.55 lu), so replicas behave roughly as independent. The localization difference is resolved; the `p_R` difference is not. | Verified; corrects finding 8b |
+| `B_hk^2` vs `B_hk p=1` localization (0.67 lu) below the run-to-run spread (8b) | With 64 pooled replicas per model: `z_R − z_L` 11.41 vs 10.41 lu (Welch p = 0.0009, unadjusted); `p_R` 95.0% vs 93.6% (p = 0.14). The SD of the four run means (0.09–0.80 lu) is comparable to the within-run SEM (0.34–0.48 lu), so replicas behave roughly as independent. The localization difference is resolved; the `p_R` difference is not. | Verified; corrects finding 8b |
 | Localization decoupled from barrier mass (§2, 8) | Holds with reseeds. `B_hk^2` vs `B_smooth κ32`: `z_R − z_L` 11.41 vs 9.92 lu (p = 2e-5); vs `B_smooth κ26`: 11.41 vs 9.17 (p = 5e-11). `B_smooth κ26` vs `κ32`: 9.17 vs 9.92 (p = 0.02). | Verified (unadjusted) |
 
 **Effect on Gemini's Phase 13 claims.**
 - **The cliff drop holds.** `B_hk^2` gives a larger 50-kb cliff drop than `B_smooth κ32` and than `B_hk p=1` beyond seed noise in all seven regularisers. Gemini's ratio (2.18–2.34×) is high; the reseed means give 1.75–1.94×. The drop is still below the real CtrA 3h drop (+1.29).
 - **The overall ranking does not hold.** No model is resolved best on 81-blk or cliff6 in any regulariser. `B_hk^2` is resolved worse than both `B_smooth` models on SEC7 everywhere. Gemini's Table 3.4 ranking claims are not supported beyond the cliff drop.
-- **The generated corrections need updating.** The "Review corrections (27 Nov 2026)" section in Gemini's Phase 13 doc reads `review_checks_20261127.json`, which uses the one-reseed scale. Items there that rely on it (the 81-blk claim for reseeded `p=1`, the hard-regulariser cliff gain) are superseded by this section. The generated doc has **not** been regenerated with the four-seed results; that needs the user's yes.
+- **The generated corrections need updating.** The "Review corrections (27 Nov 2026)" section in Gemini's Phase 13 doc reads `review_checks_20261127.json`, which uses the one-reseed scale. Items there that rely on it (the 81-blk claim for reseeded `p=1`, the hard-regulariser cliff gain) are superseded by this section. Regenerated on 29 Nov after the user's yes; see §8.
 
 **Not done.**
 - No new models, parameters or regularisers.
 - No sym or DnaA reseeds.
 - No change to Gemini's files.
 - The contact maps (139 MB local, 62 MB Procida) stay in the project folder and are not committed.
+
+## 8. Regeneration of the Phase 13 corrections with four seeds (29 Nov, after the user's yes)
+
+**What changed.**
+- `build_phase13_doc.py` now also reads `analysis/review_phase13_reseeds_20261127/results/reseed_scores_local_20261128.json` and `crossbuild_check_20261128.json`.
+- Items 6–9 of the generated "Review corrections" section now use the four-seed results instead of the one-reseed scale:
+  - **Item 6:** pooled SDs; no model resolved best on 81-blk; resolved counts 9/28, 11/28 and 16/28; the `f11` reseed was a low draw, and the "reseeded `p=1` beats every model" statement is withdrawn; the cross-build check.
+  - **Item 7:** the `B_hk^2` vs `p=1` localization difference is resolved (+1.00 lu, p = 0.0009); `p_R` is not.
+  - **Item 8:** the cliff drop holds against both models in 7/7 regularisers (ratio of means 1.75–1.94×); no model is resolved best on cliff6.
+  - **Item 9:** the SEC7 loss is resolved against both `B_smooth` models.
+- Two parentheticals in the original summary that pointed at the one-reseed scale now point at the four-seed results.
+- New assertions check the facts these sentences rely on (for example the byte-identical seed-601 rerun, and that no model is resolved best on 81-blk or cliff6).
+
+**Unchanged.**
+- Items 1–5 and 10–13.
+- Gemini's JSON, run scripts and tests.
+- The C2 figure title, which still reads the one-reseed scale from `review_checks_20261127.json`.
+
+**Backups.**
+- Builder: `build_phase13_doc.py.pre_review_fix_20261129`.
+- Doc: `results/PHASE13_doc.pre_review_fix_20261129.md`.
+- Diffs:
+  - `patches/phase13_build_phase13_doc_reseeds_20261129.diff` (incremental);
+  - `patches/phase13_build_phase13_doc.diff` (cumulative from Gemini's original).
+
+**Checks.** Phase 13 tests: 6/6 pass, including the byte-identical doc rebuild.
