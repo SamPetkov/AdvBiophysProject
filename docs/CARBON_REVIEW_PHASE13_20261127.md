@@ -176,7 +176,7 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 **Unchanged.**
 - Items 1–5 and 10–13.
 - Gemini's JSON, run scripts and tests.
-- The C2 figure title, which still reads the one-reseed scale from `review_checks_20261127.json`.
+- The C2 figure title was updated the same day (below).
 
 **Backups.**
 - Builder: `build_phase13_doc.py.pre_review_fix_20261129`.
@@ -186,3 +186,13 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
   - `patches/phase13_build_phase13_doc.diff` (cumulative from Gemini's original).
 
 **Checks.** Phase 13 tests: 6/6 pass, including the byte-identical doc rebuild.
+
+**C2 figure title (29 Nov, follow-up).**
+- `plot_phase13_figures.py` C2 title now reads "seed SD, 4 seeds: 0.05–0.12": the pooled cliff-drop SD over the five plotted regularisers, read from `reseed_scores_local_20261128.json`. It replaces "one reseed: …".
+- The figure was regenerated with the copy into Gemini's session folder disabled.
+- Backups: `plot_phase13_figures.py.pre_review_fix_20261129` and `results/phase13_microscopic_closure_and_audit.{png,pdf}.pre_review_fix_20261129`.
+- Diffs: `patches/phase13_plot_phase13_figures_reseeds_20261129.diff`; `phase13_plot_phase13_figures.diff` is now cumulative.
+- Phase 13 tests: 6/6 pass.
+- Unchanged: the C2 "2.18x / 2.28x smooth" labels (single-run ratios; the four-seed ratio of means is 1.75–1.94×, item 8) and the D1/D2 "16-rep seed noise" bands (Gemini's map-against-map values).
+
+**CI.** Every GitHub Actions job since PR 20 fails before starting. GitHub's annotation: "The job was not started because recent account payments have failed or your spending limit needs to be increased." This is account billing, not code. The Python steps of `ci.yml`, `structural-benchmark.yml` and `fork-speed-feedback.yml` were run locally on `main` on 29 Nov and all pass (9, 26, 6, 8, 30 and 32 tests; both audit scripts exit 0). The `npm` deck build was not run.
