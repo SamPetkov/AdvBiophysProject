@@ -49,3 +49,4 @@ Made on 27 Nov after the user approved correcting the Phase 13 doc (backups `*.p
 
 Made on 29 Nov after the user approved regenerating the Phase 13 corrections with the four-seed reseeds (backup `*.pre_review_fix_20261129`; see §8 of `docs/CARBON_REVIEW_PHASE13_20261127.md`):
 - `phase13_build_phase13_doc_reseeds_20261129.diff`: items 6–9 of the generated corrections read `analysis/review_phase13_reseeds_20261127/results/`. `phase13_build_phase13_doc.diff` is now cumulative from Gemini's original.
+- `phase13_plot_phase13_figures_reseeds_20261129.diff`: C2 title reads the four-seed cliff-drop SD. `phase13_plot_phase13_figures.diff` is now cumulative.

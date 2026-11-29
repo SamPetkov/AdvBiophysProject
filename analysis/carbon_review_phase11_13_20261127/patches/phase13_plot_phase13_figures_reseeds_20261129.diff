@@ -1,0 +1,16 @@
+--- a/plot_phase13_figures.py	2026-11-29 18:29:54.156020500 +0100
++++ b/plot_phase13_figures.py	2026-11-29 18:29:54.080103200 +0100
+@@ -262,9 +262,10 @@
+     axC2.set_xticklabels([r[0] for r in reg_order], fontsize=6.7)
+     axC2.set_ylim(-0.28, 1.42)
+     axC2.set_ylabel("3D 50-kb R=38-39 Cliff Drop (log)")
+-    rv = json.loads((OUT / "review_checks_20261127.json").read_text(encoding="utf-8"))
+-    rs_cd = [abs(rv["reseed_L46p8"][rk]["reseed_delta_same_denominator"]["cliff_drop"]) for _, rk in reg_order]
+-    axC2.set_title(f"C2. 3D Cliff Drop (one reseed: {min(rs_cd):.2f}-{max(rs_cd):.2f})")
++    # review, 29 Nov 2026: seed SD from four seeds per model (analysis/review_phase13_reseeds_20261127)
++    rs4 = json.loads((OUT.parents[1] / "review_phase13_reseeds_20261127" / "results" / "reseed_scores_local_20261128.json").read_text(encoding="utf-8"))
++    rs_cd = [rs4["stats"][rk]["cliff_drop"]["pooled_sd"] for _, rk in reg_order]
++    axC2.set_title(f"C2. 3D Cliff Drop (seed SD, 4 seeds: {min(rs_cd):.2f}-{max(rs_cd):.2f})")
+     axC2.legend(loc="center left", bbox_to_anchor=(0.01, 0.73), frameon=True, framealpha=0.90, fontsize=5.6)
+ 
+     # =========================================================================
