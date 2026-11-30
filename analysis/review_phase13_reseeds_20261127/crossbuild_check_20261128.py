@@ -7,8 +7,8 @@ differ in the last bits between glibc and the Windows UCRT, so each build's rese
 Reads the two outputs of score_reseeds_20261127.py and, for every regulariser x model x key, compares the three
 reseed scores of each build (indices 1-3; index 0 is Gemini's original run, shared, and is excluded).
   diff = mean_procida - mean_local, SE = pooled SD (local, 15 dof) * sqrt(2/3); flagged if |diff| > 2 SE.
-Under "same distribution" about 5% of cells would be flagged by chance (cells are correlated, so this is a rough
-guide, not a test). Also reports the mean signed z per key (a systematic shift would show up there).
+Under "same distribution" about 6.4% of cells would be flagged by chance: P(|t| > 2) with 15 dof, since the SD is
+estimated (corrected 30 Nov 2026 from the normal-theory 4.6%). Cells are correlated, so this is a rough guide, not a test. Also reports the mean signed z per key (a systematic shift would show up there).
 Writes results/crossbuild_check_20261128.json.
 """
 from __future__ import annotations
@@ -17,6 +17,7 @@ import json
 import pathlib
 
 import numpy as np
+from scipy import stats
 
 HERE = pathlib.Path(__file__).resolve().parent
 L = json.loads((HERE / "results" / "reseed_scores_local_20261128.json").read_text())
@@ -40,7 +41,7 @@ out = dict(
     note=__doc__.strip().splitlines()[0],
     n_cells=len(cells), n_flagged=sum(c["flagged"] for c in cells),
     frac_flagged=round(sum(c["flagged"] for c in cells) / len(cells), 3),
-    expected_frac_if_same=0.046,
+    expected_frac_if_same=round(float(2 * stats.t.sf(2.0, 15)), 3),  # t with 15 dof (pooled SD); was 0.046 (normal)
     mean_z_by_key={k: round(float(np.mean(v)), 2) for k, v in by_key.items()},
     max_abs_z=round(max(abs(c["z"]) for c in cells), 2),
     procida_seed601_vs_gemini_score_diffs=P["reproduction_check_seed601"]["score_diffs"],

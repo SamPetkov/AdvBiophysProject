@@ -1,6 +1,8 @@
 """Score the Phase 13C reseeds (our review, 27 Nov 2026; not Gemini's). Brief approved by the user on 27 Nov 2026.
 
-Read-only on all Phase 11/12/13 inputs; writes only results/reseed_scores_20261127.json in this folder.
+Read-only on all Phase 11/12/13 inputs; writes only results/reseed_scores_local_20261128.json (default) or
+results/reseed_scores_procida_crosscheck_20261128.json (--procida-crosscheck) in this folder. results/reseed_scores_20261127.json
+is the first, stopped Procida scoring (kept as a record).
 
 Runs (Gemini's exact settings, only --seed differs; two builds of Gemini's unchanged .cpp: Gemini's own Windows
 binary, run locally into runs_local/ (primary), and a Procida g++ 8.3 build, job 69661, in runs/ (cross-build check
@@ -22,7 +24,9 @@ Steps (decision rules fixed in the brief before any reseed was scored):
   6. Re-test the review's claims (counts of B_hk^2 differences larger than one reseed; cliff ratio and gain; cliff6
      best model; SEC7 loss; reseeded p=1 best on 81-blk).
   7. Secondary: replica-level Welch / Mann-Whitney tests on the 64 pooled replicas per model, and the run-to-run SD
-     of the run means compared with the within-run SEM.
+     of the run means compared with the within-run SEM. Added 30 Nov 2026 (review of this script): a run-level Welch
+     test on the four run means per model, since the pooled test assumes run-to-run variation adds nothing beyond
+     the within-run replica spread; ties in the rank frequency are split equally between the tied models.
 """
 from __future__ import annotations
 
@@ -160,7 +164,7 @@ def main() -> None:
         for den, m0 in (("static_p1", "B_hk_p1_z2"), ("static_p2", "B_hk_p2_z2")):
             e0 = bal(RUNSETS[m0][0][0])
             D[mode][den] = [score(e0, st[den][i]) for i in range(N_SEED)]
-        # 2. reproduction check of the Procida build
+        # 2. reproduction check of this build (BUILD) against Gemini's seed-601 run
         a, b = score(bal("r13_p1_s601_repro"), st["static_p1"][0]), S[mode]["B_hk_p1_z2"][0]
         repro[mode] = {k: round(a[k] - b[k], 4) for k in ALLK}
     out["n_stored_values_reproduced"] = n_rep
@@ -208,15 +212,21 @@ def main() -> None:
                        denominator_only_sd={den: round(float(np.std([s[k] for s in D[mode][den]], ddof=1)), 4) for den in D[mode]},
                        pairs=pairs)
             if k in METRICS:
-                best_count = {m: 0 for m in MODELS}
+                best_count = {m: 0.0 for m in MODELS}
+                n_ties = 0
                 for combo in itertools.product(range(N_SEED), repeat=len(MODELS)):
                     vals = {m: S[mode][m][i][k] for m, i in zip(MODELS, combo)}
-                    best_count[min(MODELS, key=lambda m: vals[m])] += 1
+                    vmin = min(vals.values())
+                    tied = [m for m in MODELS if vals[m] == vmin]
+                    n_ties += len(tied) > 1
+                    for m in tied:  # ties split equally (30 Nov 2026)
+                        best_count[m] += 1.0 / len(tied)
                 ncomb = N_SEED ** len(MODELS)
                 stored_best = RV["rank_best_first"][mode][k][0]
                 ent.update(rank_by_mean=sorted(MODELS, key=lambda m: per[m]["mean"]),
                            best_fraction={m: round(c / ncomb, 3) for m, c in best_count.items()},
-                           stored_best=stored_best, stored_best_fraction=round(best_count[stored_best] / ncomb, 3))
+                           stored_best=stored_best, stored_best_fraction=round(best_count[stored_best] / ncomb, 3),
+                           n_tied_combinations=n_ties)
             stats[mode][k] = ent
     out["stats"] = stats
 
@@ -291,7 +301,20 @@ def main() -> None:
             within_sem = [float(np.std(reps[rn][c], ddof=1) / np.sqrt(len(reps[rn][c]))) for rn, _ in RUNSETS[m]]
             mix[m][c] = dict(run_means=[round(x, 4) for x in run_means], sd_of_run_means=round(float(np.std(run_means, ddof=1)), 4),
                              mean_within_run_sem=round(float(np.mean(within_sem)), 4))
+    # run-level Welch test on the four run means (30 Nov 2026): the unit is the run, not the replica
+    from scipy import stats as sps
+    run_tests = {}
+    for a, b, cols in (("B_hk_p2_z2", "B_hk_p1_z2", REP_COLS), ("B_hk_p2_z2", "B_smooth_k32_z2", REP_COLS),
+                       ("B_hk_p2_z2", "B_smooth_k26_z2", REP_COLS), ("B_smooth_k26_z2", "B_smooth_k32_z2", REP_COLS),
+                       ("B_hk_p1_z2", "B_smooth_k26_z2", REP_COLS), ("B_hk_p1_z2", "B_smooth_k32_z2", REP_COLS),
+                       ("B_hk_p1_z2", "B_hk_no38_z2", REP_COLS)):
+        for c in cols:
+            xa, xb = mix[a][c]["run_means"], mix[b][c]["run_means"]
+            t = sps.ttest_ind(xa, xb, equal_var=False)
+            run_tests[f"{a}_vs_{b}:{c}"] = dict(diff_a_minus_b=round(float(np.mean(xa) - np.mean(xb)), 4), t=round(float(t.statistic), 3),
+                                                 df=round(float(t.df), 2), p_welch=float(f"{t.pvalue:.4g}"), n_runs=[len(xa), len(xb)])
     out["replica_tests_pooled64_unadjusted"] = tests
+    out["run_level_welch_4runs_unadjusted"] = run_tests
     out["run_to_run_vs_within_run"] = mix
 
     OUT.parent.mkdir(exist_ok=True)
