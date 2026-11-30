@@ -1,6 +1,6 @@
---- a/build_phase13_doc.py	2026-11-29 14:22:14.401927300 +0100
-+++ b/build_phase13_doc.py	2026-11-29 14:22:14.135863900 +0100
-@@ -14,6 +14,209 @@
+--- a/build_phase13_doc.py
++++ b/build_phase13_doc.py
+@@ -14,6 +14,222 @@
  OUT = HERE / "results"
  P12_OUT = ROOT / "analysis" / "phase12_microscopic_sphase_and_cliff_3d_20261126" / "results"
  DOC_OUT = ROOT / "docs" / "PHASE13_MICROSCOPIC_CLOSURE_AND_AUDIT_20261126.md"
@@ -76,6 +76,12 @@
 +    z21, p21 = rt4["B_hk_p2_z2_vs_B_hk_p1_z2:mean_zR_minus_zL"], rt4["B_hk_p2_z2_vs_B_hk_p1_z2:p_right_pct"]
 +    sdm = [mix4[m]["mean_zR_minus_zL"]["sd_of_run_means"] for m in models]
 +    sem = [mix4[m]["mean_zR_minus_zL"]["mean_within_run_sem"] for m in models]
++    # run-level Welch on the four run means (review, 30 Nov 2026)
++    rl4 = rs4["run_level_welch_4runs_unadjusted"]
++    r21 = rl4["B_hk_p2_z2_vs_B_hk_p1_z2:mean_zR_minus_zL"]
++    rl1, rl2, rl3 = (rl4["B_hk_p1_z2_vs_B_smooth_k26_z2:mean_zR_minus_zL"], rl4["B_hk_p2_z2_vs_B_smooth_k26_z2:mean_zR_minus_zL"],
++                     rl4["B_smooth_k26_z2_vs_B_smooth_k32_z2:mean_zR_minus_zL"])
++    p2sd, p2sem = mix4["B_hk_p2_z2"]["mean_zR_minus_zL"]["sd_of_run_means"], mix4["B_hk_p2_z2"]["mean_zR_minus_zL"]["mean_within_run_sem"]
 +    real_c3 = rcf["ctrA_3h_ncoi"]["cliff_drop_30_35_minus_40_45"]
 +    fr3d = [100.0 * drop(rk, "B_hk_p2_z2") / real_c3 for rk in regs]
 +    p2best = sum(v for r in pb.values() for v in r.values())
@@ -113,6 +119,8 @@
 +    assert all(not c6[rk]["best_minus_second"]["resolved"] for rk in regs)
 +    assert all(sec4[rk][k]["resolved"] and sec4[rk][k]["mean_diff"] > 0 for rk in regs for k in ("k32", "k26"))
 +    assert z21["p_welch"] < 0.01 and p21["p_welch"] > 0.05
++    assert r21["p_welch"] > 0.05 and p2sd > 1.5 * p2sem and max(sdm) == p2sd
++    assert rl1["p_welch"] < 0.05 and rl2["p_welch"] < 0.05 and rl3["p_welch"] < 0.05
 +    assert xb["n_flagged"] / xb["n_cells"] < 0.1
 +    assert abs(w4["p2_own_static"]["cliff_drop"] - drop("soft22_w04", "B_hk_p2_z2")) < 1e-4
 +    assert l1["p_welch"] < 0.05 and l2["p_welch"] < 0.05 and l3["p_welch"] > 0.05
@@ -126,7 +134,7 @@
 +             "Where the sections below disagree with this list, this list holds. Numbers are read from the Phase 13 JSON files and "
 +             f"`results/review_checks_20261127.json` (`review_checks_20261127.py`, which first asserts that it reproduces {rv['n_stored_values_reproduced']} stored 13C values); "
 +             "item 12 also reads the Phase 11 `results/review_checks_20261126.json`. Items 6–9 were updated on 29 Nov with four seeds per model "
-+             "(`analysis/review_phase13_reseeds_20261127/`; review doc §7); they replace the earlier one-reseed scale.")
++             "(`analysis/review_phase13_reseeds_20261127/`; review doc §7); they replace the earlier one-reseed scale. Item 7 was corrected on 30 Nov to test localization with the run, not the replica, as the unit.")
 +    L.append("")
 +    L.append("1. **13A1: the calibration does not determine the `75m` prediction.**")
 +    L.append("   - At the declared calibration `pmin = 1e-3`, the three best `cal30` points are "
@@ -171,15 +179,20 @@
 +    L.append(f"   - The earlier one-reseed scale came from `f11_ks020_L46p8`, which lies `{-max(f11z):.1f}–{-min(f11z):.1f}` pooled SD below the mean of the four `B_hk p=1` seeds on `81-blk`. "
 +             "The earlier statement that the reseeded `B_hk p=1` run beats every Phase 13 model on `81-blk` is withdrawn.")
 +    L.append(f"   - The SDs differ between models (max/min up to `{sdratio:.0f}`, mostly under the hard pseudocounts), so the pooled rule is rough there.")
-+    L.append("7. **13C localisation: it holds at equal `κ` and with four seeds per model.**")
++    L.append("7. **13C localisation: it holds against `B_smooth` at equal `κ`; `B_hk^2` vs `B_hk p=1` is not resolved between runs.**")
 +    L.append("   - `κ` enters the 3D code as `k = v0 / (1 + κ·B)`, so equal `sum(B)` at `κ = 26` and `κ = 32` is not equal effective barrier. "
 +             "The same-`κ` control `B_smooth κ = 26` (`f12_L46p8_smooth`) removes this objection: "
 +             f"`B_hk p=1` − `B_smooth κ26` `{l1['diff_a_minus_b']:+.2f}` lu (Welch `p = {l1['p_welch']:.1e}`); "
 +             f"`B_hk^2` − `B_smooth κ26` `{l2['diff_a_minus_b']:+.2f}` lu (`p = {l2['p_welch']:.1e}`); "
 +             f"`B_smooth κ26` − `κ32` `{l3['diff_a_minus_b']:+.2f}` lu (`p = {l3['p_welch']:.2f}`). These p-values are unadjusted and outside the Holm family.")
-+    L.append(f"   - With the 64 pooled replicas of the four runs, `B_hk^2` − `B_hk p=1` is `{z21['diff_a_minus_b']:+.2f}` lu in `z_R − z_L` (Welch `p = {z21['p_welch']:.4f}`, unadjusted) "
-+             f"and `{p21['diff_a_minus_b']:+.1f}` pp in `p_R` (`p = {p21['p_welch']:.2f}`). The SD of the four run means of `z_R − z_L` (`{min(sdm):.2f}–{max(sdm):.2f}` lu) "
-+             f"is comparable to the within-run SEM (`{min(sem):.2f}–{max(sem):.2f}` lu). The single-pair spread used earlier (`{rz['diff_a_minus_b']:+.2f}` lu, `f13` vs `f11`) overstated it.")
++    L.append(f"   - With four runs per model, the run is the unit: the SD of the four run means of `z_R − z_L` is `{min(sdm):.2f}–{max(sdm):.2f}` lu against a within-run SEM of `{min(sem):.2f}–{max(sem):.2f}` lu, "
++             f"and for `B_hk^2` it is `{p2sd / p2sem:.1f}×` the SEM (`{p2sd:.2f}` vs `{p2sem:.2f}`), so tests on pooled replicas understate the noise there.")
++    L.append(f"   - `B_hk^2` − `B_hk p=1`: `{r21['diff_a_minus_b']:+.2f}` lu in `z_R − z_L`; Welch on the four run means `t = {r21['t']:.2f}`, `p = {r21['p_welch']:.3f}` (not resolved). "
++             f"The pooled-replica test gives `p = {z21['p_welch']:.4f}` but treats the 64 replicas as independent. `p_R`: `{p21['diff_a_minus_b']:+.1f}` pp, not resolved either way. "
++             f"The single-pair spread used earlier (`{rz['diff_a_minus_b']:+.2f}` lu, `f13` vs `f11`) is no longer used.")
++    L.append(f"   - Run-level Welch for the equal-`κ` contrasts above: `B_hk p=1` − `B_smooth κ26` `{rl1['diff_a_minus_b']:+.2f}` lu (`p = {rl1['p_welch']:.3f}`); "
++             f"`B_hk^2` − `B_smooth κ26` `{rl2['diff_a_minus_b']:+.2f}` lu (`p = {rl2['p_welch']:.3f}`); `B_smooth κ26` − `κ32` `{rl3['diff_a_minus_b']:+.2f}` lu (`p = {rl3['p_welch']:.3f}`; "
++             "with four runs this difference is resolved, unlike the single-run test above). All unadjusted.")
 +    L.append("8. **13C cliff: the drop holds; the ratio is smaller, and no model is resolved best on the `cliff6` profile.**")
 +    L.append(f"   - Against `B_smooth κ32`, the `B_hk^2` drop is larger in all seven regularisers (`z` `{min(k32z):.1f}–{max(k32z):.1f}`); the ratio of four-seed means is `{min(ratios):.2f}×–{max(ratios):.2f}×` "
 +             "(single runs: see Table 3.4).")
@@ -210,7 +223,7 @@
  
  
  def build_markdown() -> str:
-@@ -24,6 +227,10 @@
+@@ -24,6 +240,10 @@
      p13c = json.loads((OUT / "phase13c_fwd_3d_closure.json").read_text(encoding="utf-8"))
      p12b = json.loads((P12_OUT / "phase12b_cliff_and_valley.json").read_text(encoding="utf-8"))
      p12c = json.loads((P12_OUT / "phase12c_fwd_3d_closure.json").read_text(encoding="utf-8"))
@@ -221,7 +234,7 @@
  
      env = p13ae["envelopes"]
      bp = p13a["betaprof_reference"]
-@@ -62,6 +269,8 @@
+@@ -62,6 +282,8 @@
          assert cliff_ratios[rk] > 2.1
  
      pct_75_vs_bp = 100.0 * (1.0 - a1_arg["unseen_75m_rms"] / bp["unseen_75m_rms"])
@@ -230,7 +243,7 @@
      ratio_min = min(cliff_ratios.values())
      ratio_max = max(cliff_ratios.values())
      p2_s22_w0 = comp["soft22_w00"]["vs_ctrA_3h"]["B_hk_p2_z2"]
-@@ -73,31 +282,32 @@
+@@ -73,31 +295,32 @@
      sym_w4 = comp["soft22_w04"]["vs_ctrA_3h"]["sym_z2"]
  
      lines: list[str] = []
@@ -274,7 +287,7 @@
      lines.append("")
      lines.append("---")
      lines.append("")
-@@ -177,9 +387,9 @@
+@@ -177,9 +400,9 @@
      lines.append("")
  
      # Section 3: Track 13C
@@ -286,7 +299,7 @@
      lines.append("")
      lines.append("### Table 3.1: Exact-`Z_2` 3D Replica Geometry (`16` Independent Replicas per Run)")
      lines.append("")
-@@ -224,15 +434,15 @@
+@@ -224,15 +447,15 @@
              f"| `{nk}` | `{nv['grid81_rms']:.4f}` | `{nv['shift10_rms']:.4f}` | `{nv['sec7_rms']:.4f}` | `{nv['armRL7_rms']:.4f}` | `{nv['cliff_6zone_rms']:.4f}` |"
          )
      lines.append("")
@@ -306,7 +319,7 @@
              sc = blk[mkey]
              cd = sc["cliff_50kb"]["cliff_drop_30_35_minus_40_45"]
              lines.append(
-@@ -254,6 +464,7 @@
+@@ -254,6 +477,7 @@
      lines.append("- `plot_phase13_figures.py` → `results/phase13_microscopic_closure_and_audit.{png,pdf}`")
      lines.append("- `build_phase13_doc.py` → `docs/PHASE13_MICROSCOPIC_CLOSURE_AND_AUDIT_20261126.md`")
      lines.append("- `test_phase13_closure.py`: computation, invariant, CSV↔JSON parity, and byte-identical doc-rebuild tests (zero outcome assertions, zero silent skips).")

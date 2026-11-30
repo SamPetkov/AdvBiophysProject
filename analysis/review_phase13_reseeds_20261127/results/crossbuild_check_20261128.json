@@ -3,7 +3,7 @@
   "n_cells": 245,
   "n_flagged": 10,
   "frac_flagged": 0.041,
-  "expected_frac_if_same": 0.046,
+  "expected_frac_if_same": 0.064,
   "mean_z_by_key": {
     "grid81_rms": 0.02,
     "shift10_rms": 0.43,

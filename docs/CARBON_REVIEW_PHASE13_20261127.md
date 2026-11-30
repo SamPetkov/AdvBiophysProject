@@ -128,12 +128,12 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 - **Cross-build check** (`crossbuild_check_20261128.py`):
   - **Comparison:** for each regulariser × model × key (245 cells), the 3 Procida reseeds against the 3 local ones.
   - **Rule:** a cell is flagged if |Δmean| > 2 SE, with SE = pooled SD · √(2/3).
-  - **Result:** 10/245 cells are flagged (4.1%), against about 5% expected by chance. The largest |z| is 2.3, and the mean signed z per key lies between −0.11 and +0.43. The two builds are consistent with sampling the same score distribution; this is a rough check, since the cells are correlated.
+  - **Result:** 10/245 cells are flagged (4.1%), against about 6.4% expected by chance (|t| > 2 with 15 dof; first given as 5%, corrected 30 Nov). The largest |z| is 2.3, and the mean signed z per key lies between −0.11 and +0.43. The two builds are consistent with sampling the same score distribution; this is a rough check, since the cells are correlated.
 
 **Noise.**
 - **Pooled SD** (four seeds per model, 15 dof), for example at `w_bg = 0.04`:
   - 81-blk 0.038; 2D10 0.026; Quad4 0.022; SEC7 0.071; armRL7 0.043; cliff6 0.042; cliff drop 0.051.
-  - Under the hard pseudocounts the SDs are 1–4× larger.
+  - Under the hard pseudocounts the SDs are mostly larger: 1.0–3.7× on 81-blk, 1.5–6.8× on 2D10, 1.5–3.6× on Quad4, 1.6–2.4× on SEC7, 1.1–1.5× on cliff6 and 2.2–2.4× on the cliff drop. armRL7 is 0.6× at `hard_eps5` and 2.4–4.3× at the other two. (Corrected 30 Nov; first given as 1–4×.)
 - **The SDs differ between models.** The max/min SD ratio is 1.8–8 under soft22, and up to 19 for cliff6 and Quad4 under the hard pseudocounts. So the pooled-SD rule below is rough, especially for the hard settings.
 - **Resolution rule:** "resolved" means |Δmean| > 2 SE, with SE = pooled SD · √(2/4). With four seeds this is a threshold, not an exact test.
 
@@ -142,15 +142,16 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 | Claim (finding) | Result with four seeds per model | Status |
 |---|---|---|
 | Most `B_hk^2` 81-blk, 2D10 and armRL7 differences are smaller than one reseed (7) | Resolved by mean in 9/28 cells (81-blk), 11/28 (2D10) and 16/28 (armRL7); the one-reseed rule gave 1, 6 and 12. The single `f11` reseed overstated the noise on 81-blk: `f11` lies 2.0–3.4 pooled SD below the mean of the four exact-Z2 `p=1` seeds in all seven regularisers. The claim holds for 81-blk and 2D10 (a majority of cells unresolved), but not for armRL7. | Verified; corrects finding 7 |
-| Reseeded `B_hk p=1` beats every Phase 13 model on 81-blk (7) | Withdrawn. It came from the `f11` draw, which was low. By mean, no model is resolved best on 81-blk in any regulariser: best minus second has z between −0.02 and −0.86. The model best by mean changes with the regulariser (`B_smooth κ26` ×4, `κ32`, `B_hk^2` at `w_bg = 0.08`). | Verified; withdraws part of finding 7 |
+| Reseeded `B_hk p=1` beats every Phase 13 model on 81-blk (7) | Withdrawn. It came from the `f11` draw, which was low. By mean, no model is resolved best on 81-blk in any regulariser: best minus second has z between −0.02 and −0.86. The model best by mean changes with the regulariser (`B_smooth κ26` ×5, `κ32` at `w_bg = 0.04`, `B_hk^2` at `w_bg = 0.08`; corrected 30 Nov from ×4). | Verified; withdraws part of finding 7 |
 | `B_hk^2` has the larger cliff drop than `B_smooth κ32` (9) | Resolved in 7/7 regularisers (z 4.2–6.7). The ratio of means is 1.75–1.76× (soft22) and 1.88–1.94× (hard), not Gemini's 2.18–2.34×. | Verified |
 | `B_hk^2` cliff gain over `B_hk p=1` beyond noise under soft22 only (9a) | Resolved in 7/7 regularisers: +0.156 to +0.168 (z 4.5) under soft22, +0.235 to +0.261 (z 3.0) under hard. Our earlier statement that the hard gain is within one reseed is withdrawn. Each model keeps its own static denominator (finding 11), which lowers the `B_hk^2` drop by about 0.03 with a common denominator. | Verified; corrects finding 9a |
 | cliff6 best is `B_hk^2` (soft22) or `B_smooth κ26` (hard) (9b) | Same models best by mean. Neither is resolved from the second-best model (|z| 0.5–1.1). Best fraction over the 1024 seed combinations: `B_hk^2` 0.62–0.72 under soft22; `B_smooth κ26` 0.47–0.66 under hard. No model is resolved best on cliff6. | Verified |
 | `B_hk^2` worse than `B_smooth κ32` on SEC7 in all regularisers (10) | Resolved in 7/7 (+0.24 to +0.48, z 3.9–6.3), and also worse than `B_smooth κ26` in 7/7 (+0.14 to +0.59, z 3.5–4.9). | Verified |
-| `B_hk^2` vs `B_hk p=1` localization (0.67 lu) below the run-to-run spread (8b) | With 64 pooled replicas per model: `z_R − z_L` 11.41 vs 10.41 lu (Welch p = 0.0009, unadjusted); `p_R` 95.0% vs 93.6% (p = 0.14). The SD of the four run means (0.09–0.80 lu) is comparable to the within-run SEM (0.34–0.48 lu), so replicas behave roughly as independent. The localization difference is resolved; the `p_R` difference is not. | Verified; corrects finding 8b |
-| Localization decoupled from barrier mass (§2, 8) | Holds with reseeds. `B_hk^2` vs `B_smooth κ32`: `z_R − z_L` 11.41 vs 9.92 lu (p = 2e-5); vs `B_smooth κ26`: 11.41 vs 9.17 (p = 5e-11). `B_smooth κ26` vs `κ32`: 9.17 vs 9.92 (p = 0.02). | Verified (unadjusted) |
+| `B_hk^2` vs `B_hk p=1` localization (0.67 lu) below the run-to-run spread (8b) | With the run as the unit (Welch on the four run means): `z_R − z_L` 11.41 vs 10.41 lu, t = 2.16, p = 0.084; `p_R` 95.0% vs 93.6%, p = 0.29. The SD of the four run means (0.09–0.80 lu) exceeds the within-run SEM (0.34–0.48 lu) for `B_hk^2` (0.80 vs 0.43, 1.8×), so the pooled 64-replica Welch test (p = 0.0009) treats correlated replicas as independent and understates the noise. Neither difference is resolved. (Corrected 30 Nov; first stated as resolved from the pooled test.) | Verified; finding 8b stands |
+| Localization decoupled from barrier mass (§2, 8) | Holds with reseeds. Pooled replicas: `B_hk^2` vs `B_smooth κ32`: `z_R − z_L` 11.41 vs 9.92 lu (p = 2e-5); vs `B_smooth κ26`: 11.41 vs 9.17 (p = 5e-11). `B_smooth κ26` vs `κ32`: 9.17 vs 9.92 (p = 0.02). Run-level Welch on the four run means (added 30 Nov): p = 0.025, 0.009 and 0.027; `B_hk p=1` vs `B_smooth κ26` p = 0.008. | Verified (unadjusted) |
 
 **Effect on Gemini's Phase 13 claims.**
+- **Localization.** `B_hk^2` and `B_hk p=1` both localize more than `B_smooth` at equal κ (run-level p ≤ 0.009), but `B_hk^2` vs `B_hk p=1` is not resolved between runs (§9).
 - **The cliff drop holds.** `B_hk^2` gives a larger 50-kb cliff drop than `B_smooth κ32` and than `B_hk p=1` beyond seed noise in all seven regularisers. Gemini's ratio (2.18–2.34×) is high; the reseed means give 1.75–1.94×. The drop is still below the real CtrA 3h drop (+1.29).
 - **The overall ranking does not hold.** No model is resolved best on 81-blk or cliff6 in any regulariser. `B_hk^2` is resolved worse than both `B_smooth` models on SEC7 everywhere. Gemini's Table 3.4 ranking claims are not supported beyond the cliff drop.
 - **The generated corrections need updating.** The "Review corrections (27 Nov 2026)" section in Gemini's Phase 13 doc reads `review_checks_20261127.json`, which uses the one-reseed scale. Items there that rely on it (the 81-blk claim for reseeded `p=1`, the hard-regulariser cliff gain) are superseded by this section. Regenerated on 29 Nov after the user's yes; see §8.
@@ -167,7 +168,7 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 - `build_phase13_doc.py` now also reads `analysis/review_phase13_reseeds_20261127/results/reseed_scores_local_20261128.json` and `crossbuild_check_20261128.json`.
 - Items 6–9 of the generated "Review corrections" section now use the four-seed results instead of the one-reseed scale:
   - **Item 6:** pooled SDs; no model resolved best on 81-blk; resolved counts 9/28, 11/28 and 16/28; the `f11` reseed was a low draw, and the "reseeded `p=1` beats every model" statement is withdrawn; the cross-build check.
-  - **Item 7:** the `B_hk^2` vs `p=1` localization difference is resolved (+1.00 lu, p = 0.0009); `p_R` is not.
+  - **Item 7:** first stated that the `B_hk^2` vs `p=1` localization difference is resolved (+1.00 lu, pooled-replica p = 0.0009); corrected on 30 Nov (§9): not resolved with the run as the unit (p = 0.084). `p_R` is not resolved either.
   - **Item 8:** the cliff drop holds against both models in 7/7 regularisers (ratio of means 1.75–1.94×); no model is resolved best on cliff6.
   - **Item 9:** the SEC7 loss is resolved against both `B_smooth` models.
 - Two parentheticals in the original summary that pointed at the one-reseed scale now point at the four-seed results.
@@ -196,3 +197,18 @@ Status: **verified** = recomputed or read from stored outputs; **believed** = re
 - Unchanged: the C2 "2.18x / 2.28x smooth" labels (single-run ratios; the four-seed ratio of means is 1.75–1.94×, item 8) and the D1/D2 "16-rep seed noise" bands (Gemini's map-against-map values).
 
 **CI.** Every GitHub Actions job since PR 20 fails before starting. GitHub's annotation: "The job was not started because recent account payments have failed or your spending limit needs to be increased." This is account billing, not code. The Python steps of `ci.yml`, `structural-benchmark.yml` and `fork-speed-feedback.yml` were run locally on `main` on 29 Nov and all pass (9, 26, 6, 8, 30 and 32 tests; both audit scripts exit 0). The `npm` deck build was not run.
+
+## 9. Fixes from the code review of PRs 21–23 (30 Nov, after the user's yes)
+
+A Claude code review of PRs 21–23 checked every §7 number against the result JSON and found three wrong statements and three minor issues. All fixed; backups `*.pre_review_fix_20261130`.
+
+**Wrong statements (corrected in §7 and §8).**
+- **`B_hk^2` vs `B_hk p=1` localization.** §7 and generated item 7 called the +1.00 lu difference resolved, from a Welch test on the 64 pooled replicas. That test treats replicas from the same run as independent. For `B_hk^2` the SD of the four run means is 1.8× the within-run SEM (0.80 vs 0.43 lu), so the pooled test understates the noise. A Welch test on the four run means gives t = 2.16, p = 0.084: **not resolved**. Finding 8b stands. The equal-κ contrasts against `B_smooth` hold at run level (p = 0.008–0.027).
+- **Hard-pseudocount SDs.** "1–4× larger" was wrong: 2D10 is up to 6.8×, and armRL7 at `hard_eps5` is 0.6×. §7 now gives the range per metric.
+- **81-blk best by mean.** `B_smooth κ26` is best in 5 regularisers, not 4.
+
+**Minor.**
+- `crossbuild_check_20261128.py`: the chance flag rate is 6.4% (|t| > 2, 15 dof), not 4.6%. 10/245 = 4.1% is below either.
+- `score_reseeds_20261127.py`: docstring and a comment named the wrong output file and build; fixed. Ties in the best-model count are now split equally (27 tied combinations, all at `hard_eps5` 81-blk; `B_smooth κ26` fraction 0.517 → 0.503, `B_hk_no38` 0.108 → 0.122). New output field `run_level_welch_4runs_unadjusted`.
+
+**Regenerated.** Both scoring JSONs and the cross-build JSON (no other values changed); the Phase 13 doc from `build_phase13_doc.py` (item 7 rewritten with new assertions: run-level p > 0.05 for `B_hk^2` vs `p=1`, < 0.05 for the three equal-κ contrasts). Phase 13 tests: 6/6 pass.
