@@ -28,8 +28,8 @@ ARMS = ["30 min\nright arm", "30 min\nleft arm", "45 min\nright arm", "45 min\nl
 
 def lab(ax, xs, ys, color, dy=0.35):
     for x, y in zip(xs, ys):
-        ax.text(x, y + (dy if y >= 0 else -dy), f"{y:+.1f}", ha="center", va="bottom" if y >= 0 else "top",
-                fontsize=13, color=color, fontweight="bold")
+        ax.text(x, y + (dy if y >= 0 else -dy), f"{y:+.1f}".replace("-", "−"), ha="center", va="bottom" if y >= 0 else "top",
+                fontsize=13, color=color, fontweight="bold")  # noqa
 
 
 def fig_artefact():
@@ -71,7 +71,7 @@ def fig_real():
         col = GREY if band == "near" else TEAL
         ax.bar(X, d, 0.55, color=col, yerr=se, capsize=4, ecolor=INK)
         for x, y, s in zip(X, d, se):
-            ax.text(x, y + s + 0.25 if y >= 0 else y - s - 0.25, f"{y:+.1f}", ha="center",
+            ax.text(x, y + s + 0.25 if y >= 0 else y - s - 0.25, f"{y:+.1f}".replace("-", "−"), ha="center",
                     va="bottom" if y >= 0 else "top", fontsize=14, fontweight="bold", color=INK)
         ax.axhline(0, color=MUTED, lw=1)
         ax.set_title(title, loc="left", fontsize=17, fontweight="bold", color=INK)
@@ -147,7 +147,7 @@ def main():
     n = C["noise"]
     prs = Presentation()
     prs.slide_width, prs.slide_height = Inches(13.333), Inches(7.5)
-    slide(prs, "Assuming one fork creates compaction ahead of it, with no mechanics at all",
+    slide(prs, "Assuming one fork creates apparent compaction ahead of it in maps with no mechanics",
           "fig_s12_artefact.png", (0.6, 1.75, 7.4),
           ["Cells are not synchronised: fork positions differ between cells by about 220 kb (SD).",
            "We built Hi-C maps of such a population with no fork mechanics and ran the authors' unmodified inference.",
@@ -155,22 +155,22 @@ def main():
             f"{aware[0]:.1f} to {aware[2]:.1f} pp.").replace("-", "−")],
           (8.3, 1.9, 4.5, 4.6),
           "Synthetic Gaussian-polymer maps with measured fork spread and sister cohesion; 40-kb distance, band 25–105 kb ahead of the fork "
-          "minus band 195–305 kb. One-fork runs: 1 per bar. Spread-given runs: 3 per bar, ± SE.",
+          "minus band 195–305 kb. One-fork runs: 1 per bar (analysis windows differ by up to 1.6 pp). Spread-given runs: 3 per bar, ± SE.",
           "About 40 s. Cells are not synchronised; the inference assumes one fork. A map with no mechanics, analysed that way, shows "
           "5 to 8 points of apparent compaction ahead of the fork, the size the paper reports. Given the measured spread it goes away at 30 min "
-          "and shrinks at 45 min.")
+          "and shrinks to 1 to 2 points at 45 min. The same one-fork analysis of the real maps gives minus 1 to minus 3.5 at 30 min.")
     d, s = real["near"]
     db, sb = real["behind"]
-    slide(prs, "With the fork spread modelled, the real maps keep no compaction ahead, and +4 pp behind",
+    slide(prs, "With the fork spread modelled, real maps match the reference ahead and exceed it by 4 pp behind",
           "fig_s13_real.png", (0.6, 1.8, 8.3),
-          [f"Ahead of the fork the real maps equal the no-mechanics reference: {min(d):+.1f} to {max(d):+.1f} pp.".replace("-", "−"),
+          ["Ahead of the fork the real maps equal the no-mechanics reference: " + f"{min(d):+.1f} to {max(d):+.1f} pp.".replace("-", "−"),
            f"Behind the fork they stay {min(db):+.1f} to {max(db):+.1f} pp above it, at both times and on both arms.",
-           "None of our candidate mechanisms accounts for that behind-fork excess."],
+           "None of the three mechanisms we ran this way reproduces that excess, and the method could not have shown it."],
           (9.1, 1.9, 3.8, 4.6),
           "Authors' inference with one fork per thread (30 threads, measured spread), real processed Hi-C maps against no-mechanics synthetic maps; "
-          "3 runs each, ± SE of the difference. The spread-aware fit is somewhat worse near the diagonal than the one-fork fit (0.21–0.26 vs 0.17–0.18).",
+          "3 runs each, ± SE of the difference. Reference: Gaussian polymer. The spread-aware fit is worse near the diagonal than the one-fork fit (real maps 0.21–0.24 vs 0.12–0.14).",
           "About 40 s. Same analysis on the real maps. Ahead of the fork nothing is left beyond the reference. Behind the fork about 4 points "
-          "of extra extension survive. So the compaction ahead is not required by the data; a behind-fork signal is.")
+          "of extra extension survive. So the compaction ahead is not required by the data; behind the fork an excess over the Gaussian reference remains.")
     slide(prs, "The inference does not recover known mechanics, so mechanisms cannot be ranked",
           "fig_s14_power.png", (0.6, 1.75, 7.4),
           [f"Positive control: the authors' own springs in every cell ({tr[0]:+.1f} pp ahead, {tr[2]:+.1f} pp behind).".replace("-", "−"),
@@ -180,11 +180,11 @@ def main():
           (8.3, 1.8, 4.5, 4.8),
           "Springs minus no mechanics, arm average, 3 runs each, ± SE. Decision rule fixed before the runs (right sign, ≥ 2 SE, ≥ half the truth): 0 of 4. "
           "Ten candidates under the one-fork inference: none within 3 pp of the real maps on all 8 contrasts (best 5 of 8).",
-          "About 40 s. We put known mechanics in, the authors' own springs, and the inference returns about nothing. So it cannot confirm or "
+          "About 40 s. We put known mechanics in, the authors' own springs, and the inference returns under half a point behind the fork and the wrong sign ahead. So it cannot confirm or "
           "exclude the supercoiling model. Conclusion: fork-relative inference or single-cell readout needed.")
     s4 = slide(prs, "Supplementary: ten candidate mechanisms after the one-fork inference", None, None, None, None,
                "Grey lines: the same inference on the real maps (two arms); band: within 3 pp. [k/8]: contrasts within 3 pp. Single runs; "
-               "differences between analysis windows of one run reach 2.4 pp.")
+               "half-differences between analysis windows of one run reach 2.4 pp.")
     s4.shapes.add_picture(str(REV / "tm4/results/tm4_scorecard.png"), Inches(0.6), Inches(1.6), width=Inches(12.1))
     s5 = slide(prs, "Supplementary: what we checked, and what is not established", None, None, None, None, None)
     rows = [("Check", "Result", "Status"),
@@ -192,7 +192,7 @@ def main():
             ("Gyrase-to-fork ratio", "fitted (about 6 gyrases; literature 12 for another bacterium)", "to disclose"),
             ("Broad domain sizes", "reach −5.4 % only if few gyrases serve each long domain", "conditional"),
             ("Global compaction far ahead", "−2.8 %, −1.6 %, +0.5 % at 30, 45, 60 min", "measured in deposited profiles"),
-            ("Sister cohesion time ×0.25 / ×4", "behind-fork level shifts by +1 to +2 / −1 to 0 pp (real maps: about +7)", "single runs"),
+            ("Sister cohesion time ×0.25 / ×4", "behind-fork level shifts by +0.7 to +2.4 / −1.2 to +0.4 pp (real: +7 at 30 min, +3 to +4 at 45)", "single runs"),
             ("Precatenanes (toy Monte Carlo)", "compacts at zero tension; sign reverses under 0.1–0.5 pN", "not equilibrated"),
             ("Why no power", "one energy matrix shared by all forks in the code", "likely, not proven")]
     tbl = s5.shapes.add_table(len(rows), 3, Inches(0.6), Inches(1.7), Inches(12.1), Inches(4.6)).table
