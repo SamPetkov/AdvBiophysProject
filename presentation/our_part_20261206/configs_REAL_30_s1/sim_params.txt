@@ -1,0 +1,35 @@
+Thread number: 30
+Bin number: 405
+Polymer length: 1620
+MC moves: 20000000
+Bacteria: crescentus_separations_3
+Stages: 30 
+Experimental HiC data file: /home/petkov/harju_c2/runs/infS_REAL_30__s1/Input/processed_30min.txt
+
+Learning rates:
+interactions: 0.05
+near ori mean: 0
+far ori mean: 0
+near ori variance: 0
+far ori variance: 0
+other sites means: 0
+other sites separations: 0.5
+
+Confinement/cell shape:
+cell radius: 3.2
+cell lengths:  22 
+offset: 0.5 0.5
+oriC: 1220
+lin_lengths: 484 
+
+Constraints on the ori:
+    Near ori mean:     * 
+     Far ori mean:     * 
+Near ori variance:     * 
+ Far ori variance:     * 
+
+Constraints on the mean:
+site 1220:     * 
+
+Constraints on the separation:
+site 1220: 0.791 
