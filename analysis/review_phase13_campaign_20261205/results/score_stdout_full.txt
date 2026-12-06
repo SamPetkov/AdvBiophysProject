@@ -1,0 +1,17 @@
+loaded 145 runs (Tier A rounds 12, Tier B rounds 8)
+scored soft22_w00
+scored soft22_w02
+scored soft22_w04
+scored soft22_w08
+scored hard_eps5
+scored hard_eps0p5
+scored hard_eps0p05
+reproduced 210 stored values and 980 reseed scores; seed 601 identical; wrote C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\review_phase13_campaign_20261205\results\campaign_scores_20261205.json
+{
+ "H1": "supported",
+ "H2": "not falsified (no between-run excess at p_holm < 0.01)",
+ "H3": "falsified",
+ "H4": "not supported",
+ "H5": "supported (no model resolved best in >= 5/7)",
+ "H6": "holds"
+}

@@ -1,0 +1,4 @@
+sigma*=0.00206 E1 : window starting at the fork -2.10 %, near band 25-105 kb -0.10 %, far 195-305 kb -0.000 %, near-far -0.10 pp
+sigma*=0.00206 exp: window starting at the fork -4.20 %, near band 25-105 kb -0.35 %, far 195-305 kb -0.000 %, near-far -0.35 pp
+sigma*=0.01000 E1 : window starting at the fork -4.36 %, near band 25-105 kb -0.21 %, far 195-305 kb -0.000 %, near-far -0.21 pp
+sigma*=0.01000 exp: window starting at the fork -8.89 %, near band 25-105 kb -0.74 %, far 195-305 kb -0.000 %, near-far -0.74 pp

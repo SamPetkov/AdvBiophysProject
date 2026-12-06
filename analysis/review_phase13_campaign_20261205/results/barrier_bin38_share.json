@@ -1,0 +1,74 @@
+{
+  "B_hk (p=1)": {
+    "file": "analysis\\phase13_microscopic_closure_and_audit_20261126\\track13c_inputs\\B_hk.txt",
+    "bin38": 2.412,
+    "total": 10.277,
+    "bin38_share": 0.234699,
+    "argmax_bin": 38,
+    "max_share": 0.234699
+  },
+  "B_hk_p1p5": {
+    "file": "C:\\Users\\petko\\sim_runs\\phase13_campaign_20261205\\inputs\\B_hk_p1p5.txt",
+    "bin38": 4.093921,
+    "total": 10.277,
+    "bin38_share": 0.398358,
+    "argmax_bin": 38,
+    "max_share": 0.398358
+  },
+  "B_hk_p2p0": {
+    "file": "analysis\\phase13_microscopic_closure_and_audit_20261126\\track13c_inputs\\B_hk_p2p0.txt",
+    "bin38": 5.755805,
+    "total": 10.277,
+    "bin38_share": 0.560067,
+    "argmax_bin": 38,
+    "max_share": 0.560067
+  },
+  "B_hk_p2p5": {
+    "file": "C:\\Users\\petko\\sim_runs\\phase13_campaign_20261205\\inputs\\B_hk_p2p5.txt",
+    "bin38": 7.153215,
+    "total": 10.277,
+    "bin38_share": 0.696041,
+    "argmax_bin": 38,
+    "max_share": 0.696041
+  },
+  "B_hk_p3p0": {
+    "file": "C:\\Users\\petko\\sim_runs\\phase13_campaign_20261205\\inputs\\B_hk_p3p0.txt",
+    "bin38": 8.202799,
+    "total": 10.277,
+    "bin38_share": 0.798171,
+    "argmax_bin": 38,
+    "max_share": 0.798171
+  },
+  "B_hk_p2p0_no38": {
+    "file": "C:\\Users\\petko\\sim_runs\\phase13_campaign_20261205\\inputs\\B_hk_p2p0_no38.txt",
+    "bin38": 0.0,
+    "total": 4.521195,
+    "bin38_share": 0.0,
+    "argmax_bin": 73,
+    "max_share": 0.275476
+  },
+  "B_hk_no38": {
+    "file": "analysis\\phase12_microscopic_sphase_and_cliff_3d_20261126\\track12c_inputs\\B_hk_no38.txt",
+    "bin38": 0.0,
+    "total": 7.865,
+    "bin38_share": 0.0,
+    "argmax_bin": 73,
+    "max_share": 0.142657
+  },
+  "B_smooth (phase 12 file, k26)": {
+    "file": "analysis\\phase12_microscopic_sphase_and_cliff_3d_20261126\\track12c_inputs\\B_smooth.txt",
+    "bin38": 0.044478,
+    "total": 10.27713,
+    "bin38_share": 0.004328,
+    "argmax_bin": 1,
+    "max_share": 0.004328
+  },
+  "B_smooth (phase 13 file, k32)": {
+    "file": "analysis\\phase13_microscopic_closure_and_audit_20261126\\track13c_inputs\\B_smooth.txt",
+    "bin38": 0.044478,
+    "total": 10.276999,
+    "bin38_share": 0.004328,
+    "argmax_bin": 1,
+    "max_share": 0.004328
+  }
+}

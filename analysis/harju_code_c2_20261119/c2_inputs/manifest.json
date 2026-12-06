@@ -286,6 +286,146 @@
    "fork_table": null,
    "role": "fork-mechanism Stage 2: Gaussian truth + M2 {'kappa': -0.4}, cohesion x1.0, read gain a=1.0",
    "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
+  },
+  "infM_TM4N1_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + N1 {}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4N1_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + N1 {}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SC10_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SC10 {'parts': ['SC10']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SC10_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SC10 {'parts': ['SC10']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SC100_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SC100 {'parts': ['SC100']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SC100_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SC100 {'parts': ['SC100']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLN_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLN {'parts': ['SCLN']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLN_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLN {'parts': ['SCLN']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4NAP16_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + NAP16 {'parts': ['NAP16']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4NAP16_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + NAP16 {'parts': ['NAP16']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4PLAT_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + PLAT {'parts': ['PLAT']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4PLAT_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + PLAT {'parts': ['PLAT']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4PULL_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + PULL {'parts': ['PULL']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4PULL_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + PULL {'parts': ['PULL']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4GLOB_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + GLOB {'parts': ['GLOB']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4GLOB_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + GLOB {'parts': ['GLOB']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLNNAP16_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLNNAP16 {'parts': ['SCLN', 'NAP16']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLNNAP16_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLNNAP16 {'parts': ['SCLN', 'NAP16']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLNPLATGLOB_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLNPLATGLOB {'parts': ['SCLN', 'PLAT', 'GLOB']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLNPLATGLOB_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLNPLATGLOB {'parts': ['SCLN', 'PLAT', 'GLOB']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
   }
  }
 }

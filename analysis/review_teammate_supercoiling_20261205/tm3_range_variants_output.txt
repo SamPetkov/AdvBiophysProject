@@ -1,0 +1,17 @@
+variant                         mean remaining kb | window at fork | Fig.4D window (10-100 kb) | sigma* for -5.4 %
+exponential, L0 =  10 kb              10          |  -4.20 %      |  -1.00 %                  | None
+exponential, L0 =  25 kb              25          |  -8.78 %      |  -3.39 %                  | 0.004655424295202297
+exponential, L0 =  50 kb              50          | -12.27 %      |  -6.84 %                  | 0.0014852517473326892
+exponential, L0 = 100 kb             100          | -14.78 %      | -10.69 %                  | 0.0008971148981161982
+exponential, L0 = 200 kb             200          | -16.31 %      | -13.75 %                  | 0.0007150041667124327
+log-normal mean 10 kb, s = 0.5       6.4          |  -2.70 %      |  -0.52 %                  | None
+log-normal mean 10 kb, s = 1.0      13.6          |  -4.90 %      |  -1.58 %                  | 0.07183959375182136
+log-normal mean 10 kb, s = 1.5      47.4          |  -7.89 %      |  -4.16 %                  | 0.0031384405807552136
+log-normal mean 10 kb, s = 2.0     273.0          | -10.74 %      |  -7.46 %                  | 0.0013322012947533943
+log-normal mean 10 kb, s = 2.5    2590.1          | -13.10 %      | -10.61 %                  | 0.0009047176212546435
+
+(iii) diffusion + gyrase sink: ell = sqrt(D/k), D = 60 kb^2/min
+  ell =   2 kb needs k = 15 /min  (supercoil lifetime 0.0667 min)
+  ell =  10 kb needs k = 0.6 /min  (supercoil lifetime 1.67 min)
+  ell =  30 kb needs k = 0.06667 /min  (supercoil lifetime 15 min)
+  ell = 100 kb needs k = 0.006 /min  (supercoil lifetime 167 min)

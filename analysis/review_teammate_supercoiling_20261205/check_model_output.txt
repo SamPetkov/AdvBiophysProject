@@ -1,0 +1,28 @@
+a (Topo I amplitude from A(sigma0)=0) = 0.8883
+K/kBT = 2613 bp (lp 45 nm), 2903 bp (lp 50 nm)
+model plectoneme fraction at sigma0=-0.025: sbar = 0.850 -> uncoiled 0.150 (their alpha = 0.8)
+
+ rho  sig*_Eq4  sig*_exact  sbar(Eq4)  C_in(alpha)  Cw0_E1   Cw0_exp  | consistent-baseline C_in
+0.30  -0.0112   -0.0057   sigma*<=0: Eq.4 premise (positive sigma, Topo I off) fails
+0.40  -0.0001   +0.0025   sigma*<=0: Eq.4 premise (positive sigma, Topo I off) fails
+0.45  +0.0050   +0.0068      0.612     -0.303   -0.0335  -0.0678  | +0.611
+0.50  +0.0100   +0.0112      0.727     -0.416   -0.0436  -0.0889  | +0.351
+0.55  +0.0150   +0.0159      0.787     -0.484   -0.0491  -0.1006  | +0.194
+0.60  +0.0201   +0.0207      0.825     -0.533   -0.0526  -0.1083  | +0.081
+0.65  +0.0255   +0.0259      0.853     -0.571   -0.0552  -0.1139  | -0.007
+0.70  +0.0312   +0.0315      0.874     -0.602   -0.0572  -0.1184  | -0.080
+0.80  +0.0447   +0.0448      0.905     -0.656   -0.0602  -0.1253  | -0.204
+0.90  +0.0649   +0.0650      0.931     -0.706   -0.0628  -0.1312  | -0.321
+
+sigma* giving Cw(0) = -2.1% with their E1: 0.00206  (sbar 0.4627); same sigma* with exp: -0.0420
+
+profile vs window start x (kb), sigma*=0.01:
+  x=   0 kb  E1 -0.0436   exp -0.0889
+  x=   5 kb  E1 -0.0195   exp -0.0539
+  x=  10 kb  E1 -0.0097   exp -0.0327
+  x=  20 kb  E1 -0.0027   exp -0.0120
+  x=  40 kb  E1 -0.0002   exp -0.0016
+  x=  60 kb  E1 -0.0000   exp -0.0002
+  x= 100 kb  E1 -0.0000   exp -0.0000
+
+MC remaining length: mean 9976 bp (exp predicts 10000; E1 predicts 5000)

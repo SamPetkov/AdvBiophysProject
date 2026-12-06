@@ -1,0 +1,10 @@
+A age, global          k=3 RMS 2.43 pp  AIC  -7937.2  params [-3.60000e-02  9.63000e-02  6.59357e+01]
+B ori distance         k=5 RMS 2.09 pp  AIC  -8250.1  params [2.1700000e-01 7.5500000e-02 6.8500000e-02 5.3900000e-02 1.2031705e+03]
+C plateau              k=4 RMS 2.84 pp  AIC  -7601.2  params [0.0497 0.0236 0.0301 0.0254]
+D age, per-time amp    k=5 RMS 2.36 pp  AIC  -7996.8  params [ 0.083   0.0473  0.0637  0.0666 29.8462]
+
+copy asymmetry behind the fork (copy1 - copy2), pp:
+  t=30: mean -3.22, rms 3.80, copy1 mean +3.36, copy2 mean +6.58
+  t=45: mean -2.21, rms 3.16, copy1 mean +1.26, copy2 mean +3.46
+  t=60: mean -1.09, rms 1.83, copy1 mean +2.46, copy2 mean +3.55
+  t=75: mean -1.09, rms 1.84, copy1 mean +2.00, copy2 mean +3.09
