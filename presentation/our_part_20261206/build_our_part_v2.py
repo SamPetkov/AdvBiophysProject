@@ -79,7 +79,7 @@ def main():
             (9.0, 1.9, 3.9, 4.6),
             CITE + "Contrasts: 40-kb distance near the fork minus far ahead, ahead and behind, two arms, 30 and 45 min. "
             "Single runs; candidates differ from each other by 1.4 to 4.1 pp.",
-            "About 35 s. We took every mechanism on the previous slides, plus global compaction and the authors' own springs, put each one "
+            "About 35 s. We took supercoiling, NAP eviction, pulling on one sister, global compaction and the authors' own springs, put each one "
             "into synthetic maps and ran the authors' code. None matches the real maps on all eight contrasts; the best gets five, and a map "
             "with no mechanics gets two. So the method cannot tell them apart. Why?")
     B.slide(prs, "Assuming one fork creates apparent compaction ahead of it in maps with no mechanics",
@@ -140,7 +140,7 @@ def main():
             f.size, f.name, f.bold = Pt(14), "Arial", (i == 0 or j == 0)
             f.color.rgb = RGBColor.from_string(B.INK.lstrip("#"))
             c.fill.background()
-    s = B.slide(prs, "Supplementary: sources and methods for slides 12 to 14", None, None, None, None, None)
+    s = B.slide(prs, "Supplementary: sources and methods for our three slides", None, None, None, None, None)
     B.text(s, 0.6, 1.8, 12.1, 4.8,
            ["Data and code analysed: the processed Hi-C maps, deposited MaxEnt profiles and inference code released with ref. [3] "
             "(Harju, Messelink et al., bioRxiv 10.1101/2025.04.03.647011). The inference code was run unmodified.",
