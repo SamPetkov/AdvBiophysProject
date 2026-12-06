@@ -1,0 +1,59 @@
+--- a/build_phase13_doc.py
++++ b/build_phase13_doc.py
+@@ -16,6 +16,7 @@
+ DOC_OUT = ROOT / "docs" / "PHASE13_MICROSCOPIC_CLOSURE_AND_AUDIT_20261126.md"
+ P11_OUT = ROOT / "analysis" / "phase11_quantitative_3d_and_unified_kinetics_20261124" / "results"
+ RS4_OUT = ROOT / "analysis" / "review_phase13_reseeds_20261127" / "results"  # review reseeds (28 Nov 2026)
++CAMP = ROOT / "analysis" / "review_phase13_campaign_20261205" / "results" / "campaign_scores_20261205.json"  # 16-run campaign (review, 6 Dec 2026)
+ 
+ 
+ def review_corrections(p13a, p13ae, p13b, p13c, rv, rv11, rs4, xb) -> list[str]:
+@@ -92,6 +93,14 @@
+     rl1, rl2, rl3 = (rl4["B_hk_p1_z2_vs_B_smooth_k26_z2:mean_zR_minus_zL"], rl4["B_hk_p2_z2_vs_B_smooth_k26_z2:mean_zR_minus_zL"],
+                      rl4["B_smooth_k26_z2_vs_B_smooth_k32_z2:mean_zR_minus_zL"])
+     p2sd, p2sem = mix4["B_hk_p2_z2"]["mean_zR_minus_zL"]["sd_of_run_means"], mix4["B_hk_p2_z2"]["mean_zR_minus_zL"]["mean_within_run_sem"]
++    # 16 runs per model (review campaign, 6 Dec 2026): B_hk^2 vs B_hk p=1 localization, run as the unit
++    camp = json.loads(CAMP.read_text(encoding="utf-8"))
++    h1 = {e["column"]: e for e in camp["H1"]["all_runs"]}
++    h1n = {e["column"]: e for e in camp["H1"]["new_runs_only"]}
++    hz, hp, hzn = h1["mean_zR_minus_zL"], h1["p_right_pct"], h1n["mean_zR_minus_zL"]
++    assert not camp["partial"] and hz["n"] == [16, 16] and hzn["n"] == [12, 12]
++    assert hz["resolved"] and hp["resolved"] and hzn["resolved"] and hz["ci"][0] > 0 and hzn["ci"][0] > 0
++    assert hz["nested_anova"]["p_run"] > 0.05 and hz["nested_anova"]["var_run"] < 0.1 * hz["nested_anova"]["var_rep"]
+     real_c3 = rcf["ctrA_3h_ncoi"]["cliff_drop_30_35_minus_40_45"]
+     fr3d = [100.0 * drop(rk, "B_hk_p2_z2") / real_c3 for rk in regs]
+     p2best = sum(v for r in pb.values() for v in r.values())
+@@ -153,7 +162,7 @@
+              "Where the sections below disagree with this list, this list holds. Numbers are read from the Phase 13 JSON files and "
+              f"`results/review_checks_20261127.json` (`review_checks_20261127.py`, which first asserts that it reproduces {rv['n_stored_values_reproduced']} stored 13C values); "
+              "item 12 also reads the Phase 11 `results/review_checks_20261126.json`. Items 6–9 were updated on 29 Nov with four seeds per model "
+-             "(`analysis/review_phase13_reseeds_20261127/`; review doc §7); they replace the earlier one-reseed scale. Item 7 was corrected on 30 Nov to test localization with the run, not the replica, as the unit. "
++             "(`analysis/review_phase13_reseeds_20261127/`; review doc §7); they replace the earlier one-reseed scale. Item 7 was corrected on 30 Nov to test localization with the run, not the replica, as the unit, and again on 6 Dec with 16 runs per model (`analysis/review_phase13_campaign_20261205/`; review doc §10). "
+              "On 3 Dec 2026, after an independent audit, item 8 was corrected (run-level test of the cliff gain over `B_hk p=1`) and item 14 was added (13A2 pool wording).")
+     L.append("")
+     L.append("1. **13A1: the calibration does not determine the `75m` prediction.**")
+@@ -199,17 +208,21 @@
+     L.append(f"   - The earlier one-reseed scale came from `f11_ks020_L46p8`, which lies `{-max(f11z):.1f}–{-min(f11z):.1f}` pooled SD below the mean of the four `B_hk p=1` seeds on `81-blk`. "
+              "The earlier statement that the reseeded `B_hk p=1` run beats every Phase 13 model on `81-blk` is withdrawn.")
+     L.append(f"   - The SDs differ between models (max/min up to `{sdratio:.0f}`, mostly under the hard pseudocounts), so the pooled rule is rough there.")
+-    L.append("7. **13C localisation: it holds against `B_smooth` at equal `κ`; `B_hk^2` vs `B_hk p=1` is not resolved between runs.**")
++    L.append("7. **13C localisation: it holds against `B_smooth` at equal `κ`; `B_hk^2` vs `B_hk p=1` is resolved with 16 runs per model.**")
+     L.append("   - `κ` enters the 3D code as `k = v0 / (1 + κ·B)`, so equal `sum(B)` at `κ = 26` and `κ = 32` is not equal effective barrier. "
+              "The same-`κ` control `B_smooth κ = 26` (`f12_L46p8_smooth`) removes this objection: "
+              f"`B_hk p=1` − `B_smooth κ26` `{l1['diff_a_minus_b']:+.2f}` lu (Welch `p = {l1['p_welch']:.1e}`); "
+              f"`B_hk^2` − `B_smooth κ26` `{l2['diff_a_minus_b']:+.2f}` lu (`p = {l2['p_welch']:.1e}`); "
+              f"`B_smooth κ26` − `κ32` `{l3['diff_a_minus_b']:+.2f}` lu (`p = {l3['p_welch']:.2f}`). These p-values are unadjusted and outside the Holm family.")
+     L.append(f"   - With four runs per model, the run is the unit: the SD of the four run means of `z_R − z_L` is `{min(sdm):.2f}–{max(sdm):.2f}` lu against a within-run SEM of `{min(sem):.2f}–{max(sem):.2f}` lu, "
+-             f"and for `B_hk^2` it is `{p2sd / p2sem:.1f}×` the SEM (`{p2sd:.2f}` vs `{p2sem:.2f}`), so tests on pooled replicas understate the noise there.")
+-    L.append(f"   - `B_hk^2` − `B_hk p=1`: `{r21['diff_a_minus_b']:+.2f}` lu in `z_R − z_L`; Welch on the four run means `t = {r21['t']:.2f}`, `p = {r21['p_welch']:.3f}` (not resolved). "
++             f"and for `B_hk^2` it is `{p2sd / p2sem:.1f}×` the SEM (`{p2sd:.2f}` vs `{p2sem:.2f}`), so with four runs the pooled-replica test looked too optimistic there.")
++    L.append(f"   - `B_hk^2` − `B_hk p=1`: `{r21['diff_a_minus_b']:+.2f}` lu in `z_R − z_L`; Welch on the four run means `t = {r21['t']:.2f}`, `p = {r21['p_welch']:.3f}` (not resolved with four runs). "
+              f"The pooled-replica test gives `p = {z21['p_welch']:.4f}` but treats the 64 replicas as independent. `p_R`: `{p21['diff_a_minus_b']:+.1f}` pp, not resolved either way. "
+              f"The single-pair spread used earlier (`{rz['diff_a_minus_b']:+.2f}` lu, `f13` vs `f11`) is no longer used.")
++    L.append(f"   - **16 runs per model (6 Dec 2026):** `B_hk^2` − `B_hk p=1` is `{hz['diff']:+.2f}` lu in `z_R − z_L` (95 % CI `{hz['ci'][0]:.2f}–{hz['ci'][1]:.2f}`; Welch on the run means, Holm `p = {hz['p_holm']:.0e}`) "
++             f"and `{hp['diff']:+.1f}` pp in `p_R` (CI `{hp['ci'][0]:.1f}–{hp['ci'][1]:.1f}`, Holm `p = {hp['p_holm']:.0e}`): **resolved**. The 12 new runs alone give `{hzn['diff']:+.2f}` lu (CI `{hzn['ci'][0]:.2f}–{hzn['ci'][1]:.2f}`). "
++             f"Runs add no measurable variance beyond the replicas (nested ANOVA run effect `F({hz['nested_anova']['df_run'][0]}, {hz['nested_anova']['df_run'][1]}) = {hz['nested_anova']['F_run']:.2f}`, `p = {hz['nested_anova']['p_run']:.3f}`; "
++             f"variance between runs `{hz['nested_anova']['var_run']:.2f}` against `{hz['nested_anova']['var_rep']:.1f}` between replicas), so the four-run test above was underpowered. This replaces the 30 Nov \"not resolved\" verdict.")
+     L.append(f"   - Run-level Welch for the equal-`κ` contrasts above: `B_hk p=1` − `B_smooth κ26` `{rl1['diff_a_minus_b']:+.2f}` lu (`p = {rl1['p_welch']:.3f}`); "
+              f"`B_hk^2` − `B_smooth κ26` `{rl2['diff_a_minus_b']:+.2f}` lu (`p = {rl2['p_welch']:.3f}`); `B_smooth κ26` − `κ32` `{rl3['diff_a_minus_b']:+.2f}` lu (`p = {rl3['p_welch']:.3f}`; "
+              "with four runs this difference is resolved, unlike the single-run test above). All unadjusted.")
