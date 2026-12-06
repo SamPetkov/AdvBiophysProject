@@ -447,3 +447,24 @@ By the rule declared above, the pipeline has no power at this size and SCLN is r
 **Replicate independence.** Start times of two replicates (NOMECH 30 min, s2 and s3) differ by 11 s, less than the intended 45 s, so 19 of 30 thread seeds coincide in value but on different threads (different fork positions). Their per-thread 40-kb band values are uncorrelated at that thread shift (r = 0.03), against 0.15–0.50 at the same thread for all 18 replicate pairs (same fork position). The 45 s stagger therefore did not guarantee distinct seed values, because SLURM start times differed; the check is `tm4b/tm4b_replicate_independence.py` with `tm4b/start_epochs.txt`. The detection rule in `tm4b_compare.py` treats an own-fork truth below 0.5 pp as zero; this threshold was not declared in advance and does not bind (all truths are at least 1.95 pp).
 
 **Follow-up queued (not a result).** Band levels show that the real maps (single-fork protocol) sit about +7 pp above every Gaussian synthetic run behind the fork at 30 min, that no TM4 mechanism moved that level by more than about 1 pp, and that the no-mechanics truth built with the authors' polymer and no sister-sister energy (`infA_spread`) differs from the Gaussian one (`infB_spread`) by about +4 pp there (these two truths differ in more than sister contacts). Two no-mechanics Gaussian truths with sister cohesion times ×0.25 and ×4 (`infM_COH025`, `infM_COH4`, made with `stage2_prepare.py`) were queued under the single-fork protocol (`tm4b/procida_scripts/coh_submit.sh`, jobs 69879–69882).
+
+### 10.2 Final results, 6 Dec 2026, 21:35 (all 30 runs; 3 replicates per target and time)
+
+Status: verified numerically (`tm4b/tm4b_compare.py`, output `tm4b/tm4b_compare_output.txt`; all 30 runs completed 120 rounds). The N1 and SCLN numbers of 10.1 are unchanged.
+
+**Power rule: not met (0 of 4)**, as in 10.1. **Detection rule:** no verdicts (power rule not met); SCLNPLATGLOB − NOMECH = +0.16 ± 0.65, +0.23 ± 0.71 (30 min ahead, behind), +0.51 ± 0.87, +0.75 ± 0.46 (45 min) against own-fork truths −2.6 / +9.7 and −2.7 / +8.5.
+
+**Match rule: no target reproduces the real maps** (all 8 contrasts within 3 pp of the REAL replicate mean): NOMECH 4/8 (max 4.5 pp), N1 4/8 (4.9), SCLN 4/8 (5.3), SCLNPLATGLOB 5/8 (4.9). Every miss is a behind-fork contrast.
+
+**Real maps against the no-mechanics reference, spread-aware inference** (REAL − NOMECH, pp; right / left arm; SE of the difference 0.4–1.0):
+
+| | 30 min | 45 min |
+|---|---|---|
+| ahead (near − far) | −0.1 / +0.5 | 0.0 / +0.6 |
+| behind (behind − far) | +4.0 / +4.5 | +3.8 / +4.5 |
+
+Ahead of the fork the real maps are within 0.62 pp of the no-mechanics reference on all four contrasts (REAL near − far: −0.3 / +0.1 pp at 30 min, −2.1 / −0.3 pp at 45 min). Behind the fork the real maps exceed the reference by about 4 pp at both times and on both arms. Reading: once the fork spread is modelled, the real maps do not require compaction ahead of the fork; a behind-fork excess of about 4 pp remains, and no tested target accounts for it. Limits: the reference is a Gaussian synthetic truth; the spread-aware fit is worse near the diagonal than the single-fork fit (real maps 0.21–0.24 against 0.12–0.14; synthetic 0.23–0.26 against 0.17–0.18); the raw REAL contrasts are not zero (near − far −2.1 ± 0.4 pp at 45 min on the right arm; behind − far −4.0 / −1.8 pp at 45 min), the statement is relative to the reference; only three mechanism targets were run under this protocol; the single-fork inference of the real maps itself gives −1.0 / −3.5 pp ahead at 30 min, less than the synthetic −4.7 / −7.8; the method returned under 1 pp from a true +8.5 pp behind the fork, so the size of a real extension cannot be read from the 4 pp.
+
+**Run-to-run noise (15 groups of 3):** replicate SD of one contrast, median 0.76 pp, maximum 1.97 pp.
+
+**Sister-cohesion follow-up (single runs, single-fork protocol; readouts in `tm4b/results/coh_readout/`).** Behind-band level (40 kb, pp, right / left arm) for no-mechanics Gaussian truths with cohesion times ×0.25, ×1 (`infB_spread`), ×4: 30 min +2.0 / +0.8, +0.5 / +0.1, −0.3 / −1.2; 45 min −0.3 / +0.3, −2.4 / −2.1, −2.0 / −1.9. The real maps give +7.3 / +7.4 and +2.7 / +4.3. Shorter cohesion raises the behind-fork level by 0.7 to 2.4 pp, in the hypothesised direction; a 16-fold change in cohesion time moves it by about 2 pp at 30 min, so cohesion time alone does not account for the real level. One run per condition; the window half-difference of the behind level is up to 0.8 pp.
