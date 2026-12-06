@@ -1,0 +1,48 @@
+targets present: ['NOMECH', 'N1', 'SCLN'] | missing: ['SCLNPLATGLOB', 'REAL']
+replicates: {'NOMECH': {'30': 3, '45': 3}, 'N1': {'30': 3, '45': 3}, 'SCLN': {'30': 3, '45': 3}}
+
+contrasts (band minus far, own-fork registered, 40 kb), replicate mean, pp
+target         30neR  30neL  30beR  30beL  45neR  45neL  45beR  45beL
+NOMECH          -0.24   -0.43   -1.73   -1.28   -2.12   -0.94   -7.78   -6.27
+N1              +0.57   +1.27   -0.95   -1.71   -1.60   -0.61   -7.12   -6.10
+SCLN            +0.35   -0.18   -1.94   -2.13   -1.95   -0.89   -7.21   -6.28
+replicate SD (run-to-run noise), pp
+NOMECH           0.67    0.79    0.54    1.68    1.15    1.25    0.43    0.55
+N1               0.78    0.22    0.68    0.96    1.18    0.34    0.88    0.74
+SCLN             0.15    0.40    0.51    1.04    1.01    1.03    0.25    0.32
+run-to-run SD of one contrast: median 0.71 pp, max 1.68 pp
+
+band levels, replicate mean, pp: nearR farR behR | nearL farL behL
+30 NOMECH           +0.07   +0.31   -1.42   +0.08   +0.51   -0.76
+30 N1               +0.54   -0.03   -0.98   +1.39   +0.12   -1.58
+30 SCLN             +0.80   +0.45   -1.49   +0.62   +0.80   -1.33
+45 NOMECH           +1.35   +3.47   -4.31   +1.21   +2.16   -4.12
+45 N1               +0.94   +2.54   -4.58   +1.23   +1.84   -4.26
+45 SCLN             +1.13   +3.08   -4.13   +1.07   +1.97   -4.31
+
+effect = target - NOMECH (arm-averaged), pp: mean ± SE [truth, own-fork frame]
+N1             30 near   +1.26 ± 0.32 [-4.5] | 30 behind +0.18 ± 0.65 [+8.5] | 45 near   +0.43 ± 0.45 [-4.5] | 45 behind +0.42 ± 0.40 [+8.5]
+SCLN           30 near   +0.42 ± 0.25 [-2.7] | 30 behind -0.53 ± 0.62 [+2.0] | 45 near   +0.11 ± 0.19 [-2.7] | 45 behind +0.28 ± 0.10 [+2.0]
+
+POWER rule (N1, both times: right sign, >= 2 SE, >= half the truth): {'30|near': 'fail', '30|behind': 'fail', '45|near': 'fail', '45|behind': 'fail'} -> NOT recovered
+DETECTION rule (SCLN): {'30|near': 'fail', '30|behind': 'fail', '45|near': 'fail', '45|behind': 'pass'} -> not detected (no verdict: power rule not met)
+
+convergence: rounds, mean near-diagonal fit (RMS log) over the last 40 rounds
+infS_N1_30__s1               120 0.2207
+infS_N1_30__s2               120 0.2161
+infS_N1_30__s3               120 0.2150
+infS_N1_45__s1               120 0.2267
+infS_N1_45__s2               120 0.2481
+infS_N1_45__s3               120 0.2474
+infS_NOMECH_30__s1           120 0.2318
+infS_NOMECH_30__s2           120 0.2576
+infS_NOMECH_30__s3           120 0.2331
+infS_NOMECH_45__s1           120 0.2265
+infS_NOMECH_45__s2           120 0.2504
+infS_NOMECH_45__s3           120 0.2394
+infS_SCLN_30__s1             120 0.2301
+infS_SCLN_30__s2             120 0.2247
+infS_SCLN_30__s3             120 0.2349
+infS_SCLN_45__s1             120 0.2333
+infS_SCLN_45__s2             120 0.2435
+infS_SCLN_45__s3             120 0.2496

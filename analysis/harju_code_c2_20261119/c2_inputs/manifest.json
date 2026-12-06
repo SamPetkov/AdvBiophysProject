@@ -426,6 +426,34 @@
    "fork_table": null,
    "role": "TM4 (6 Dec): Gaussian truth + SCLNPLATGLOB {'parts': ['SCLN', 'PLAT', 'GLOB']}, cohesion x1, a=1",
    "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_COH025_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + T1 {}, cohesion x0.25, read gain a=1.0",
+   "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
+  },
+  "infM_COH025_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + T1 {}, cohesion x0.25, read gain a=1.0",
+   "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
+  },
+  "infM_COH4_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + T1 {}, cohesion x4.0, read gain a=1.0",
+   "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
+  },
+  "infM_COH4_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + T1 {}, cohesion x4.0, read gain a=1.0",
+   "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
   }
  }
 }

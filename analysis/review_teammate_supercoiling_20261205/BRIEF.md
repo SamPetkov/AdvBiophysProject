@@ -398,3 +398,52 @@ References from earlier runs: `infB_spread` (no mechanics), `infB_single` (singl
 
 **Limits.** One run per candidate and time, and one no-mechanics reference run (the brief's "2 seeds" was reduced to one before submission, section 9.3); the Gaussian population layer is not a real chromosome; the 3-pp tolerance is the C2 window noise, not a confidence interval; the truth contrasts use Gaussian scaling (distance ∝ mean λ over the 40-kb window).
 
+## 10. TM4b: the same targets through the fork-spread-aware inference (declared 6 Dec 2026, before the runs; approved "Yes, run it")
+
+**Question.** TM4 could not separate the mechanisms because spread forks were analysed as one fork. Does the authors' inference, given the measured fork spread (the C1 switch: one fork per thread, 30 threads), recover a fork-local mechanism that is really there, and do the best candidates then match the real maps?
+
+**Runs.** 5 targets × 2 times (30, 45 min) × 3 replicate runs = 30 jobs, one Procida node each, about 1 h 40 per job.
+
+| Target | Hi-C map | Why |
+|---|---|---|
+| NOMECH | `infB_spread` (Gaussian truth, fork spread, no mechanics) | reference |
+| N1 | TM4 N1 (authors' springs in every cell) | positive control: is there power? |
+| SCLN | TM4 SCLN (supercoiling, broad domain sizes) | best version of the teammates' model |
+| SCLNPLATGLOB | TM4 SCLN + plateau behind + global | the shape the deposited profiles show |
+| REAL | the real processed maps (`inf_real` input) | comparator, same protocol |
+
+**Protocol.** As TM4 / C2-B (cold start from the t = 0 energies, Hi-C learning rate 0.05, ori separation learned, 10⁹ burn-in + 120 × 2·10⁷ moves), with one change: the per-thread fork table of the C1/C2 spread runs (`fwd_spread_{30,45}`; 30 min centred on the authors' fork). The authors' code is not changed. Replicates differ only in the random seed, which the code takes from the start time; jobs are staggered by 45 s so no two share thread seeds. Script: `tm4b/procida_scripts/tm4b_submit.sh`.
+
+**Readout.** The existing readout, bands registered to each thread's own fork (near 25–105 kb ahead, far 195–305 kb, behind 40–300 kb), 40 kb, mean of the last two 20-round windows per run, then mean and standard error over the 3 replicates. Effect of a mechanism = target − NOMECH. Expected values in this frame are the "own fork" truths of §9.4 (N1: −4.5 pp ahead, +8.5 pp behind).
+
+**Decision rules (fixed now).**
+- **Power:** the positive control is "recovered" if, at both times, the arm-averaged N1 effect is negative ahead and positive behind, each at least 2 standard errors from zero and at least half of the truth (−2.2 pp, +4.2 pp). If not, the pipeline has no power at this size and the other targets are reported without verdicts.
+- **Detection:** SCLN and SCLNPLATGLOB are "detected" if their arm-averaged effect is at least 2 standard errors from zero with the sign of the truth, on each contrast where the truth is not zero.
+- **Match to the data:** a target "reproduces the real maps" if all 8 contrasts (2 bands × 2 arms × 2 times) of its replicate mean are within 3 pp of the REAL replicate mean.
+- The replicate standard deviation is reported as the run-to-run noise; it also tells how far the single-run TM4 numbers can be trusted.
+
+**Limits known in advance.** Three replicates give rough standard errors; the Gaussian truth is not a real chromosome; the spread-aware model fitted the real maps less well than the single-fork model in C1.
+
+
+### 10.1 Partial results, 6 Dec 2026, 14:30 (18 of 30 runs: NOMECH, N1, SCLN; 3 replicates each at 30 and 45 min)
+
+Status: verified numerically (`tm4b/tm4b_compare.py`, output `tm4b/tm4b_compare_partial_output.txt`, readouts in `tm4b/results/tm4b_readout/`). SCLNPLATGLOB and REAL were still running; the match rule is therefore not evaluated here. All 18 runs completed 120 rounds; near-diagonal fit over the last 40 rounds 0.21–0.26 (the single-fork runs on the same maps: 0.17–0.18).
+
+**Power rule: not met (0 of 4).** Arm-averaged N1 − NOMECH, mean ± SE over 3 replicates, pp [own-fork truth]:
+
+| | 30 min | 45 min |
+|---|---|---|
+| ahead (near − far) [−4.5] | +1.26 ± 0.32 | +0.43 ± 0.45 |
+| behind (behind − far) [+8.5] | +0.18 ± 0.65 | +0.42 ± 0.40 |
+
+By the rule declared above, the pipeline has no power at this size and SCLN is reported without a verdict: SCLN − NOMECH = +0.42 ± 0.25, −0.53 ± 0.62 (30 min ahead, behind), +0.11 ± 0.19, +0.28 ± 0.10 (45 min) against truths −2.7 and +2.0.
+
+**Run-to-run noise.** Replicate SD of one contrast: median 0.71 pp, maximum 1.68 pp. This is seed-to-seed noise only (the replicates share one input map; n = 3); the resulting standard errors (0.2–0.7 pp) are far below the expected 4.5 and 8.5 pp.
+
+**No-mechanics reference under the two protocols** (near − far, right / left arm): single-fork inference (TM4, `infB_spread`, one run) −4.71 / −7.81 pp at 30 min and −5.04 / −8.17 pp at 45 min; spread-aware inference (this section, 3 runs) −0.24 / −0.43 pp at 30 min and −2.12 / −0.94 pp at 45 min. The apparent compaction ahead of the fork that the single-fork inference returns from a map without mechanics is removed at 30 min and reduced at 45 min when the fork spread is given (one run against three; the spread-aware fit is worse, see above). The spread-aware reference is itself biased behind the fork: behind − far for NOMECH is −1.7 / −1.3 pp at 30 min and −7.8 / −6.3 pp at 45 min (single-fork: +6.0 / +3.4 and +3.2 / +1.4 pp).
+
+**Per-thread dependence (numerical observation).** In the NOMECH runs the behind-band level of a thread correlates with that thread's fork position: r = −0.82 (30 min) and −0.73 (45 min) over 90 thread values each. The authors' code holds one interaction-energy matrix in genomic coordinates for all threads (`Interaction_E`, declared once in `main.cpp`); a fork-relative effect is then averaged over forks hundreds of kb apart. This is a plausible reason for the missing power; it is not demonstrated here.
+
+**Replicate independence.** Start times of two replicates (NOMECH 30 min, s2 and s3) differ by 11 s, less than the intended 45 s, so 19 of 30 thread seeds coincide in value but on different threads (different fork positions). Their per-thread 40-kb band values are uncorrelated at that thread shift (r = 0.03), against 0.15–0.50 at the same thread for all 18 replicate pairs (same fork position). The 45 s stagger therefore did not guarantee distinct seed values, because SLURM start times differed; the check is `tm4b/tm4b_replicate_independence.py` with `tm4b/start_epochs.txt`. The detection rule in `tm4b_compare.py` treats an own-fork truth below 0.5 pp as zero; this threshold was not declared in advance and does not bind (all truths are at least 1.95 pp).
+
+**Follow-up queued (not a result).** Band levels show that the real maps (single-fork protocol) sit about +7 pp above every Gaussian synthetic run behind the fork at 30 min, that no TM4 mechanism moved that level by more than about 1 pp, and that the no-mechanics truth built with the authors' polymer and no sister-sister energy (`infA_spread`) differs from the Gaussian one (`infB_spread`) by about +4 pp there (these two truths differ in more than sister contacts). Two no-mechanics Gaussian truths with sister cohesion times ×0.25 and ×4 (`infM_COH025`, `infM_COH4`, made with `stage2_prepare.py`) were queued under the single-fork protocol (`tm4b/procida_scripts/coh_submit.sh`, jobs 69879–69882).
