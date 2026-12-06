@@ -58,6 +58,15 @@ This note checks the supercoiling model in *Biophysics.pdf*. It uses only the PD
   - Hi-C simulated **without** any fork mechanics, analysed with their single-fork inference, gives −4 to −7 pp compaction ahead.
   - These are single runs with 2–4 pp window noise. The 30-min result depends on where the forks are placed.
 
+## Update, 6 December: further checks
+
+- **"The rest is global compression" holds at 30 min only.** Unreplicated DNA far from the forks (> 200 kb) is at −2.8 % at 30 min, −1.6 % at 45 min and +0.5 % at 60 min. The Fig. 4D values are −4.1, −6.9 and −5.3 %. So the fork-local part is −1.3 % at 30 min but −5.4 and −5.8 % later.
+- **A broad distribution of domain sizes fixes the range.** With 10-kb exponential domains the Fig. 4D value is not reachable at any σ\*. With the same 10-kb mean but log-normal sizes (shape 2), σ\* = 0.0013 gives it, because the fork sits mostly in long domains. Exponential 100-kb domains need σ\* = 0.0009.
+- **Behind the fork the profile is a plateau, not a decay from the fork.** It is +6–9 % at 30 min and +2–5 % later, and falls to zero within about 250 kb of ori. A NAP-reloading fit gives 66 min, not the 16 min of Fig. 4C.
+- **We could not confirm any of this through the authors' inference** (figure below). We passed ten mechanisms through their single-fork pipeline, with forks spread across cells as measured, one run each. None lands within 3 pp of the real-map result on all eight contrasts (best: 5 of 8), and they are not separable from each other or from no mechanics (run-to-run noise is 2–4 pp). The authors' own springs, +8.5 pp behind the fork in every cell, add 0–2 pp to the output.
+
+![Ten mechanisms and two no-mechanics runs after the authors' inference. Grey: the real maps.](tm4/results/tm4_scorecard.png){width=100%}
+
 ## Suggested wording for the slide
 
 > A steady-state supercoiling model gives compaction of the right order **only** for a narrow range of the gyrase-to-fork ratio.
