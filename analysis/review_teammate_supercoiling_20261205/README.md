@@ -12,6 +12,12 @@
   - fits to the measured 40-kb profile (from `Reproduction/Figure4/results/20261109/profiles_40kb_raw.csv`);
   - a linear proxy for fork-spread dilution.
 - **`check_global_compression.py`** (6 Dec): tests the teammates' claim that the unexplained part of Fig. 4D is the global compression of Fig. 4A. Writes `results/global_compression_check.json`; see `BRIEF.md` §8.
+- **`tm2_behind_fork.py`, `tm2b_behind_global.py`** (6 Dec): the measured profile behind the fork and simple models of it (`BRIEF.md` §9.1).
+- **`tm3_range_variants.py`** (6 Dec): the supercoiling model with other domain-size distributions (§9.2).
+- **`tm4/`** (6 Dec): ten candidate mechanisms through the authors' single-fork inference on Procida (§9.3–9.4).
+  - `tm4_prepare.py`: builds the synthetic Hi-C inputs; `procida_scripts/`: submission and readout jobs.
+  - `tm4_compare.py`: comparison with the real-map inference; needs `results/tm4_readout/` and the C2 readout.
+  - `tm4_scorecard.py`: the scorecard figure `results/tm4_scorecard.png`.
 - **`TEAM_NOTE_supercoiling_model.md` / `.pdf`:** the note for the team.
 - **Outputs:** `*_output.txt` hold the printed results of the three scripts.
 

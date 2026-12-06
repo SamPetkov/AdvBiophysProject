@@ -22,6 +22,13 @@ fontsize: 10pt
    - **Material:** `analysis/review_teammate_supercoiling_20261205/TEAM_NOTE_supercoiling_model.pdf`.
 3. **No single molecular mechanism we tried reproduces the amplitude, sign and range together.** The table below gives each attempt and its verdict.
 
+## Update, 6 December (evening)
+
+- **Loop-extrusion retest finished** (16 runs per model). The right-arm bias of the barrier holds (+1.0 lattice units, p = 6·10⁻⁶). The ranking of the barrier models does not: best and second best are not separable.
+- **Ten fork mechanisms through the authors' inference** (one run each). Your supercoiling model (three domain-size versions), NAP eviction, a plateau behind the fork, one-sister tension, global compaction, two combinations and the authors' springs. None reproduces the real-map result within 3 pp on all eight contrasts, and in this test they cannot be told apart (noise 2–4 pp). The authors' own springs, +8.5 pp behind the fork in every cell, add only 0–2 pp to the output.
+- **What this means for the talk:** with forks spread across cells, this test could not show which mechanism acts at the fork, and a ±10 % effect in each cell does not come out as −5 % / +10 %. Caveat: synthetic maps from a Gaussian model, single runs.
+- **Material:** `analysis/review_teammate_supercoiling_20261205/tm4/results/tm4_scorecard.png`; details in `BRIEF.md` §9 of that folder.
+
 ## Your slides, mechanism by mechanism
 
 | Your slide | What we tested | What came out |
@@ -31,7 +38,7 @@ fontsize: 10pt
 | 6. Precatenanes (twist behind) | M1: relaxed behind the fork, restored by gyrase | Indistinguishable from fork spread alone |
 | 7. NAP eviction (GapR and others) | Recruitment kinetics; collective capture; explicit loops; 1D GapR/SMC model; M2 eviction with slow reloading | Occupancy changes 0.70–0.84 pp (occupancy, not geometry). Capture gives −1.5 pp, explicit loops −0.3 pp; observed −5.5 / −2.7 pp. 1D GapR model failed. M2 equals no mechanics on held-out data (3.16 vs 3.17 pp) |
 | 8. Topoisomerase | Gyrase set point inside the models above | No separate test that resolves it |
-| 3. Loop extrusion (MD) | Gemini's loop-extrusion barrier models (Phases 10–13), reviewed by us; a 116-run retest is running tonight | The ranking did not hold up. One effect holds: a sharper drop at the 50-kb barrier. Final numbers after tonight's runs |
+| 3. Loop extrusion (MD) | Gemini's loop-extrusion barrier models (Phases 10–13), reviewed by us; retested with 16 runs per model | The ranking did not hold up (best and second best not separable). The right-arm bias at the barrier holds |
 
 ## All model families (status as recorded)
 

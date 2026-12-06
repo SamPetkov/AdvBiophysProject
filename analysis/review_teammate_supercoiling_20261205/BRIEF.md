@@ -350,3 +350,51 @@ Each is a per-cell length-factor field on the no-mechanics population layer (mea
 References from earlier runs: `infB_spread` (no mechanics), `infB_single` (single-fork null), `inf_real` (real maps), `infM_M2k04` (NAP titration).
 
 **Approximations:** σ\* of SC100 and SCLN was tuned with TM3's estimator; the cell-averaged variance used in the truths gives about −5.2 % and −5.1 % in the Fig. 4D window instead of −5.4 % (code review, after submission); the Gaussian layer is not a real chromosome (C2-B caveat); supercoiling enters as the cell-averaged variance factor 1 + (r − 1)·P(domain reaches s), not as a random barrier per cell; literature values behind σ\*, domain sizes and NAP times were not checked.
+
+### 9.4 TM4 results and the mechanism scorecard (6 Dec 2026, evening)
+
+**Runs.** 20 of 20 inference jobs completed on Procida (120 rounds each, about 1 h 40 per run); readout with `c1_readout.py` as deployed on Procida on 20 Nov, the version that produced `c2_readout.json` (job 69846). Near-diagonal fit over the last 40 rounds is 0.148–0.182, inside the range of the reference runs (0.12–0.19). Scripts: `tm4/tm4_compare.py`, `tm4/tm4_scorecard.py`; numbers: `tm4/results/tm4_compare.json`; figure: `tm4/results/tm4_scorecard.png`.
+
+**Declared rule: no candidate reproduces the data.** Contrasts within 3 pp of `inf_real`, out of 8 (near − far and behind − far, two arms, 30 and 45 min):
+
+| Candidate | within 3 pp | largest difference | RMS difference |
+|---|---|---|---|
+| no mechanics, fork spread (`infB_spread`) | 2/8 | 6.2 pp | 4.6 pp |
+| N1, authors' springs (positive control) | 3/8 | 5.2 | 3.7 |
+| SC10 (teammates, corrected) | 3/8 | 6.3 | 4.2 |
+| SC100 | 2/8 | 6.9 | 4.9 |
+| SCLN | 3/8 | 7.4 | 4.7 |
+| NAP16 | 4/8 | 5.4 | 3.3 |
+| PLAT | 5/8 | 5.3 | 3.3 |
+| PULL | 2/8 | 5.2 | 4.1 |
+| GLOB | 2/8 | 7.3 | 4.8 |
+| SCLN + NAP16 | 3/8 | 5.8 | 3.9 |
+| SCLN + PLAT + GLOB | 4/8 | 5.7 | 3.6 |
+| earlier run: M2, NAP titration κ = −0.4 | 6/8 | 3.9 | 2.7 |
+
+**The positive control is strongly attenuated behind the fork and not detectable ahead.** N1 puts about −4.5 pp ahead and +8.5 pp behind in every cell (bands registered to the cell's own fork). After the inference, N1 differs from the no-mechanics run by −0.0 / +2.0 pp ahead and +0.4 / +0.8 pp behind at 30 min (right / left arm), and by −0.2 / +1.8 and +0.1 / +1.6 pp at 45 min. The positive left-arm values are shared by the candidates (mean over the ten: +1.3, +2.3 and +1.7 pp on three left-arm contrasts), so they most likely come from the single no-mechanics reference run, not from N1; relative to the other nine candidates N1 differs by at most 1.1 pp. Over all 10 candidates, the effect after inference regressed on the per-cell truth has slope 0.04 ± 0.15 ahead and 0.10 ± 0.05 behind (residual scatter 1.0–1.6 pp; the 40 points per fit share one reference run, so the errors are too small).
+
+**Why (computed from the truths, not from the inference).** Averaged over the measured fork spread and registered to the authors' single fork, N1's −4.5 pp ahead becomes +1.5 to +1.7 pp (cells whose fork is further along put replicated, extended DNA into the "ahead" band), and its +8.5 pp behind becomes +4.3 pp. Against this population-mean truth the slope is 0.52 ± 0.30 ahead and 0.19 ± 0.09 behind. So ahead of the fork the output is compatible with the population-mean expectation (which has the opposite sign to the per-cell effect); behind the fork about a fifth of the expected +4.3 pp appears. The earlier M2 run fits this: its truth is +36 pp per cell and +20 pp in the population mean, and its effect after inference is +3.0 to +4.4 pp.
+
+**Consequences.**
+- In this test the ten candidates are not separable: per contrast they span 1.4–4.1 pp, and two candidates with identical copy-averaged truth (PLAT and PULL) differ by up to 4.1 pp. The window half-difference (up to 2.4 pp) is a lower bound on the run-to-run noise.
+- O5 neither supports nor excludes any of the mechanisms. No ranking is claimed.
+- The ten candidates and the no-mechanics run all miss the 30-min pattern of the real maps: behind +11.5 / +9.3 pp (real) against +3.0 to +6.5 pp, and ahead −1.0 / −3.5 pp against −3.9 to −8.4 pp. At 45 min the right arm of every candidate is within 2.1 pp of the real maps. M2 (a much larger effect, +36 pp per cell) matches at 30 min and misses at 45 min.
+- PULL (one sister only): the readout averages the two copies, so whether the inference shows a sister asymmetry was not tested.
+- The second clause of the acceptance rule (truth against O1 and O3) was not evaluated, because no candidate passes the first.
+
+**Scorecard** (O1–O4 from the deposited profiles, TM2 and TM3; O5 from this section):
+
+| Mechanism | Amplitude ahead (O1, O2) | Range (O3) | Behind: shape and timing (O3, O4) | After the authors' inference (O5) |
+|---|---|---|---|---|
+| Supercoiling, 10-kb domains (teammates) | −1.0 % in the Fig. 4D window; −5.4 % not reachable at any σ\* | 10 kb against 85–165 kb | none | 3/8; not separable from no mechanics |
+| Supercoiling, 100-kb domains | −5.2 % at σ\* = 0.0009 (tuned) | 100 kb by construction | none | 2/8; not separable |
+| Supercoiling, broad domain sizes | −5.1 % at σ\* = 0.0013 (tuned) | long tail, mean length left 273 kb | none | 3/8; not separable |
+| NAP eviction, 16-min reload | none | — | exponential from the fork does not fit; age fit gives 66 min, not 16 | 4/8; not separable |
+| Plateau +5 % on replicated DNA | none | — | matches the measured plateau by construction; not a mechanism | 5/8; not separable |
+| One sister +10 % | none | — | same mean as the plateau; copy asymmetry in the deposited model is 1–3 pp | 2/8; asymmetry not tested |
+| Global compaction of unreplicated DNA | explains 30 min (−2.8 of −4.1 %), not 45 or 60 min (−1.6 of −6.9 %, +0.5 of −5.3 %) | no fork-local term | none | 2/8; not separable |
+| Authors' springs (their MD) | −10 % by construction | 100 kb by construction | +10 % over 600 kb by construction | 3/8; behind, about a fifth of the expected change appears; ahead, not detectable |
+
+**Limits.** One run per candidate and time, and one no-mechanics reference run (the brief's "2 seeds" was reduced to one before submission, section 9.3); the Gaussian population layer is not a real chromosome; the 3-pp tolerance is the C2 window noise, not a confidence interval; the truth contrasts use Gaussian scaling (distance ∝ mean λ over the 40-kb window).
+
