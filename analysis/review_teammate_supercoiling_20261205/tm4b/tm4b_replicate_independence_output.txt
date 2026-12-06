@@ -1,0 +1,19 @@
+pair, start difference (s), r same thread, r at seed-matching thread shift (if < 30)
+infS_N1_30__s1 infS_N1_30__s2  +6108 +0.31 
+infS_N1_30__s1 infS_N1_30__s3  +6200 +0.39 
+infS_N1_30__s2 infS_N1_30__s3    +92 +0.50 
+infS_N1_45__s1 infS_N1_45__s2   +147 +0.29 
+infS_N1_45__s1 infS_N1_45__s3    +98 +0.32 
+infS_N1_45__s2 infS_N1_45__s3    -49 +0.39 
+infS_NOMECH_30__s1 infS_NOMECH_30__s2   -115 +0.33 
+infS_NOMECH_30__s1 infS_NOMECH_30__s3   -104 +0.47 
+infS_NOMECH_30__s2 infS_NOMECH_30__s3    +11 +0.30 +0.03
+infS_NOMECH_45__s1 infS_NOMECH_45__s2   +114 +0.49 
+infS_NOMECH_45__s1 infS_NOMECH_45__s3   +183 +0.38 
+infS_NOMECH_45__s2 infS_NOMECH_45__s3    +69 +0.47 
+infS_SCLN_30__s1 infS_SCLN_30__s2   +207 +0.15 
+infS_SCLN_30__s1 infS_SCLN_30__s3  +6282 +0.27 
+infS_SCLN_30__s2 infS_SCLN_30__s3  +6075 +0.38 
+infS_SCLN_45__s1 infS_SCLN_45__s2   +156 +0.40 
+infS_SCLN_45__s1 infS_SCLN_45__s3   +536 +0.33 
+infS_SCLN_45__s2 infS_SCLN_45__s3   +380 +0.40 
