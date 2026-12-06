@@ -1,0 +1,34 @@
+{
+ "T1_band_as_written_E1": {
+  "near": -0.0011262866661834725,
+  "far": -5.787018068155783e-12,
+  "at_20kb": -0.02100772211008421
+ },
+ "T1_band_corrected_exp": {
+  "near": -0.0038100708817941707,
+  "far": -1.2190856639675207e-10,
+  "at_20kb": -0.0420270095733085
+ },
+ "T1_check_exp_profile_is_exponential_L0": 3.469446951953614e-18,
+ "T2_spread_proxy": {
+  "note": "linear average of the corrected single-cell profile over a Gaussian fork spread; not the authors' inference (that would be T3)",
+  "SD_220kb": {
+   "near_minus_far_single_fork": -0.0038100707651852104,
+   "near_minus_far_spread": -0.0009985496723141783,
+   "peak_single": -0.0420270095733085,
+   "peak_spread": -0.002488702755966101
+  },
+  "SD_355kb": {
+   "near_minus_far_single_fork": -0.0038100707651852104,
+   "near_minus_far_spread": -0.0002871193553118268,
+   "peak_single": -0.0420270095733085,
+   "peak_spread": -0.0015438379198440843
+  }
+ }
+}
+30 min right: c0 -4.01 %, A -3.04 %, lambda 28 +/- 17 kb, rms 1.07 %, near-far -1.03 pp, sigma* (L0=lambda) 0.000607982836996899, sigma* (L0=10) 0.0013079243047949783
+30 min left : c0 +11.82 %, A -17.04 %, lambda 997 +/- 4928 kb, rms 1.17 %, near-far -3.32 pp, sigma* (L0=lambda) 0.0019518003246539373, sigma* (L0=10) None
+45 min right: c0 +2.43 %, A -12.65 %, lambda 136 +/- 59 kb, rms 1.77 %, near-far -7.38 pp, sigma* (L0=lambda) 0.0015456566979770482, sigma* (L0=10) 0.04795877600354747
+45 min left : c0 -2.19 %, A -5.82 %, lambda 165 +/- 228 kb, rms 2.09 %, near-far -3.73 pp, sigma* (L0=lambda) 0.0006732976790097392, sigma* (L0=10) 0.0036367846291441718
+60 min right: c0 +1.89 %, A -12.05 %, lambda 85 +/- 26 kb, rms 1.75 %, near-far -6.60 pp, sigma* (L0=lambda) 0.0016192094641226042, sigma* (L0=10) 0.034534420295519876
+60 min left : c0 -0.32 %, A -6.72 %, lambda 163 +/- 137 kb, rms 1.48 %, near-far -3.19 pp, sigma* (L0=lambda) 0.0007589944977432776, sigma* (L0=10) 0.0048877964223241616
