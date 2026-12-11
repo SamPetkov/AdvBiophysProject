@@ -1,0 +1,278 @@
+{
+ "design": "Apply the pre-declared seed-replicate rule (docs/HARJU_CODE_C1_SPREAD_SENSITIVITY_20261123.md, \"Seed replicates\").\n\nSeeds: first seed (no suffix) plus _s2 and _s3 of gdna_30__sep0, gdna_30__seph and theirs_30__sep0.\nPer seed: P1 (gdna_30__sep0 threads with fork < 600 kb, last window, <= +6.3 pp), P2 (theirs_30__sep0 behind-far, both\nwindows, >= +8.0 pp), P3 (gdna_30__seph short-arm between gdna_30__sep0 and the +15.8 reference, and its ori separation\nbetween the two). Verdict over the new seeds: reproduced (P1 and P2 in both), not reproduced (any new sep0 short-arm\n>= +10, or any new theirs_30__sep0 < +8.0), else mixed. Mean and SD over the three seeds are reported per run.\nOutput: results/septest_seeds.json\n",
+ "per_seed": {
+  "gdna_30__sep0": {
+   "run": "gdna_30__sep0",
+   "seed": "s1",
+   "ori_sep": 0.0770225,
+   "fit_near": 0.18401942704356664,
+   "fit_slope": 8.533166625760989e-05,
+   "max_window_diff_pp": 3.442960491293121,
+   "settled": false,
+   "behind_far_mean": -0.26441670371259796,
+   "near_far_mean": 2.0257290129822856,
+   "short": 2.059697143351949,
+   "short_n": 13,
+   "long": -5.177144207743142,
+   "all_last": -1.086755617993743,
+   "fit_all_last40": 0.32054816507537753
+  },
+  "gdna_30__sep0_s2": {
+   "run": "gdna_30__sep0",
+   "seed": "s2",
+   "ori_sep": 0.07597000000000001,
+   "fit_near": 0.1881920075286636,
+   "fit_slope": -0.0007993092258432305,
+   "max_window_diff_pp": 1.7842926599021358,
+   "settled": true,
+   "behind_far_mean": 0.054489460577572646,
+   "near_far_mean": 1.159718931843937,
+   "short": 2.181157536150604,
+   "short_n": 13,
+   "long": -1.2718443119836884,
+   "all_last": 0.6798523847878681,
+   "fit_all_last40": 0.36528425513848034
+  },
+  "gdna_30__sep0_s3": {
+   "run": "gdna_30__sep0",
+   "seed": "s3",
+   "ori_sep": 0.0700025,
+   "fit_near": 0.18742110426195188,
+   "fit_slope": -0.0004562000615000619,
+   "max_window_diff_pp": 2.563619857280346,
+   "settled": false,
+   "behind_far_mean": -0.15095202089131798,
+   "near_far_mean": 1.3675068749647754,
+   "short": 1.1770884761411973,
+   "short_n": 13,
+   "long": -2.1281257640317994,
+   "all_last": -0.2599611934992363,
+   "fit_all_last40": 0.33450650202471943
+  },
+  "gdna_30__seph": {
+   "run": "gdna_30__seph",
+   "seed": "s1",
+   "ori_sep": 0.33035000000000003,
+   "fit_near": 0.18975782868728325,
+   "fit_slope": 0.0006108913637309457,
+   "max_window_diff_pp": 3.9999015599425563,
+   "settled": false,
+   "behind_far_mean": 1.0171426284650789,
+   "near_far_mean": 1.3691577996260493,
+   "short": 4.3545176391323634,
+   "short_n": 13,
+   "long": -0.5120291296697805,
+   "all_last": 2.23862773965317,
+   "fit_all_last40": 0.24444331423796223
+  },
+  "gdna_30__seph_s2": {
+   "run": "gdna_30__seph",
+   "seed": "s2",
+   "ori_sep": 0.283425,
+   "fit_near": 0.1763538904444794,
+   "fit_slope": -0.0006216943098684048,
+   "max_window_diff_pp": 1.9153401300739632,
+   "settled": true,
+   "behind_far_mean": 1.1533045105326591,
+   "near_far_mean": 0.8137702871689945,
+   "short": 5.194614581645291,
+   "short_n": 13,
+   "long": -1.9158129790778862,
+   "all_last": 2.1031243378526048,
+   "fit_all_last40": 0.26452379235401463
+  },
+  "gdna_30__seph_s3": {
+   "run": "gdna_30__seph",
+   "seed": "s3",
+   "ori_sep": 0.35009999999999997,
+   "fit_near": 0.1789836027190937,
+   "fit_slope": 0.0003574188002131086,
+   "max_window_diff_pp": 4.702882183629905,
+   "settled": false,
+   "behind_far_mean": 0.04456302958630909,
+   "near_far_mean": 0.5523057720946177,
+   "short": 0.7445870276879067,
+   "short_n": 13,
+   "long": -2.682697868649,
+   "all_last": -0.7455368402846617,
+   "fit_all_last40": 0.2485981961377918
+  },
+  "theirs_30__sep0": {
+   "run": "theirs_30__sep0",
+   "seed": "s1",
+   "ori_sep": 0.09734000000000001,
+   "fit_near": 0.056372326653869057,
+   "fit_slope": 0.00014527331660108648,
+   "max_window_diff_pp": 1.283687033407304,
+   "settled": true,
+   "behind_far_mean": 11.444168201010777,
+   "near_far_mean": -2.1346698445869263,
+   "short": null,
+   "short_n": 0,
+   "long": 11.358086127499712,
+   "all_last": 11.358086127499712,
+   "fit_all_last40": 0.34237401174414195
+  },
+  "theirs_30__sep0_s2": {
+   "run": "theirs_30__sep0",
+   "seed": "s2",
+   "ori_sep": 0.115645,
+   "fit_near": 0.05587695379334482,
+   "fit_slope": 0.0003865337091838813,
+   "max_window_diff_pp": 3.5445084188130735,
+   "settled": false,
+   "behind_far_mean": 12.052556658292344,
+   "near_far_mean": -1.1987272615425972,
+   "short": null,
+   "short_n": 0,
+   "long": 11.825357835256197,
+   "all_last": 11.825357835256197,
+   "fit_all_last40": 0.2999789630635491
+  },
+  "theirs_30__sep0_s3": {
+   "run": "theirs_30__sep0",
+   "seed": "s3",
+   "ori_sep": 0.09233499999999999,
+   "fit_near": 0.06211598767687386,
+   "fit_slope": 0.00015573795861314877,
+   "max_window_diff_pp": 2.7960648255422287,
+   "settled": false,
+   "behind_far_mean": 11.68230162836052,
+   "near_far_mean": -1.5011801072229962,
+   "short": null,
+   "short_n": 0,
+   "long": 11.788567528455095,
+   "all_last": 11.788567528455095,
+   "fit_all_last40": 0.34954314789006646
+  }
+ },
+ "checks": {
+  "s1": {
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "reject": false
+  },
+  "s2": {
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "reject": false
+  },
+  "s3": {
+   "P1": true,
+   "P2": true,
+   "P3": false,
+   "reject": false
+  }
+ },
+ "summary": {
+  "gdna_30__sep0": {
+   "short": [
+    1.8059810518812498,
+    0.5480123726891752,
+    3
+   ],
+   "long": [
+    -2.8590380945862095,
+    2.0526851792644822,
+    3
+   ],
+   "all_last": [
+    -0.22228814223503704,
+    0.8839063315570685,
+    3
+   ],
+   "behind_far_mean": [
+    -0.1202930880087811,
+    0.16164857880504005,
+    3
+   ],
+   "ori_sep": [
+    0.07433166666666667,
+    0.0037859215632832853,
+    3
+   ],
+   "fit_near": [
+    0.18654417961139405,
+    0.002220214991441147,
+    3
+   ],
+   "fit_all_last40": [
+    0.34011297407952573,
+    0.022888945698950506,
+    3
+   ]
+  },
+  "gdna_30__seph": {
+   "short": [
+    3.4312397494885203,
+    2.3643218591963904,
+    3
+   ],
+   "long": [
+    -1.703513325798889,
+    1.1007970070281785,
+    3
+   ],
+   "all_last": [
+    1.1987384124070377,
+    1.685154291644213,
+    3
+   ],
+   "behind_far_mean": [
+    0.738336722861349,
+    0.604670544712088,
+    3
+   ],
+   "ori_sep": [
+    0.32129166666666664,
+    0.0342480504311316,
+    3
+   ],
+   "fit_near": [
+    0.1816984406169521,
+    0.007102404431807658,
+    3
+   ],
+   "fit_all_last40": [
+    0.25252176757658956,
+    0.01059963253933017,
+    3
+   ]
+  },
+  "theirs_30__sep0": {
+   "long": [
+    11.657337163737003,
+    0.2598110249497668,
+    3
+   ],
+   "all_last": [
+    11.657337163737003,
+    0.2598110249497668,
+    3
+   ],
+   "behind_far_mean": [
+    11.726342162554547,
+    0.30657593713048115,
+    3
+   ],
+   "ori_sep": [
+    0.10177333333333333,
+    0.012271098497417962,
+    3
+   ],
+   "fit_near": [
+    0.058121756041362584,
+    0.003467962418528398,
+    3
+   ],
+   "fit_all_last40": [
+    0.3306320408992525,
+    0.02678726402361706,
+    3
+   ]
+  }
+ },
+ "verdict": "reproduced"
+}

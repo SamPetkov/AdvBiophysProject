@@ -1,0 +1,112 @@
+{
+  "label": "zenodo",
+  "filename": "zenodo_first_1d.h5",
+  "sha256": "e96a5797c03cef89f1fe623198d06c6b99beb524e13501efa73c8d25d77b5555",
+  "schema": {
+    "l_sites": {
+      "shape": [
+        4800,
+        80
+      ],
+      "dtype": "int64",
+      "attrs": {}
+    },
+    "r_sites": {
+      "shape": [
+        4800,
+        80
+      ],
+      "dtype": "int64",
+      "attrs": {}
+    },
+    "forks": {
+      "shape": [
+        4800,
+        2
+      ],
+      "dtype": "int64",
+      "attrs": {}
+    },
+    "ts": {
+      "shape": [
+        4800
+      ],
+      "dtype": "float64",
+      "attrs": {}
+    }
+  },
+  "root_attrs": {},
+  "n_parent_beads": 1620,
+  "genome_kb": 4050.0,
+  "kb_per_bead": 2.5,
+  "time": {
+    "units": "minutes",
+    "first": 0.017486211391687823,
+    "last": 89.07299233268942,
+    "min_delta": 0.01666679060049603,
+    "max_delta": 0.03582991626124343,
+    "mean_delta": 0.018557096503708632,
+    "sampling": "event-triggered; ts are not an exact uniform grid"
+  },
+  "forks": {
+    "native_order": "decreasing-left-moving fork first, increasing-right-moving fork second",
+    "first": [
+      1619,
+      0
+    ],
+    "last": [
+      771,
+      771
+    ],
+    "first_complete_frame": 4487,
+    "first_complete_time_min": 83.40932870479129,
+    "adapter_interval": "sort(forks); strictly between sorted boundaries is unreplicated parent"
+  },
+  "inconsistent_bound_pairs": 0,
+  "invalid_daughter_sites": {
+    "left": 0,
+    "right": 0
+  },
+  "observed_jump_audit": {
+    "left": {
+      "bound_to_bound_same_copy_circular_steps_over_10_beads": 100,
+      "largest_bound_to_bound_same_copy_circular_jump_beads": 809,
+      "warning": "Circular shortest distance excludes origin-wrap jumps. Jump screen only; small jumps cannot prove no hidden detach/rebind."
+    },
+    "right": {
+      "bound_to_bound_same_copy_circular_steps_over_10_beads": 102,
+      "largest_bound_to_bound_same_copy_circular_jump_beads": 796,
+      "warning": "Circular shortest distance excludes origin-wrap jumps. Jump screen only; small jumps cannot prove no hidden detach/rebind."
+    }
+  },
+  "identity": "Slots are reused after detach/rebind. Binding episodes cannot be established from snapshots alone.",
+  "default_t0_adapter_result": "Author time series does not span requested interval",
+  "tested_adapter_slice": {
+    "start_index": 0,
+    "stop_index_exclusive": 60,
+    "original_smc_slot": 2,
+    "adapter_options_full_h5": {
+      "smc_index": 2,
+      "leg": "right",
+      "fork_side": "left",
+      "n_parent_beads": 1620,
+      "genome_kb": 4050.0,
+      "time_zero_min": 0.017486211391687823,
+      "duration_min": 1.1704435738785046,
+      "max_step_speed_kb_min": 1000.0
+    },
+    "head_distance_kb_range": [
+      45.0,
+      65.0
+    ],
+    "head_time_min_range": [
+      0.0,
+      1.1704435738785046
+    ]
+  },
+  "fixture": {
+    "filename": "zenodo_adapter_fixture.json",
+    "sha256": "6fb9a856ef7952c8c216411969a1acbd786e5a3c58c4ae7146cd8e9212120aaa",
+    "size_bytes": 10992
+  }
+}

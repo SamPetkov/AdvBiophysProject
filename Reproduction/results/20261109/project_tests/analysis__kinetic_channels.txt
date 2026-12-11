@@ -1,0 +1,57 @@
+======================================================================
+ERROR: test_fast_cycle_matches_reference (test_channels.FastTests.test_fast_cycle_matches_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\test_channels.py", line 126, in test_fast_cycle_matches_reference
+    a=cycle(p);b=cycle(replace(p,fast=True))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\channels.py", line 148, in cycle
+    from fast_step import advance
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\fast_step.py", line 7, in <module>
+    from numba import njit
+ModuleNotFoundError: No module named 'numba'
+
+======================================================================
+ERROR: test_fast_fullsize_cycle_matches_reference (test_channels.FastTests.test_fast_fullsize_cycle_matches_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\test_channels.py", line 132, in test_fast_fullsize_cycle_matches_reference
+    a=cycle(p);b=cycle(replace(p,fast=True))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\channels.py", line 148, in cycle
+    from fast_step import advance
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\fast_step.py", line 7, in <module>
+    from numba import njit
+ModuleNotFoundError: No module named 'numba'
+
+======================================================================
+ERROR: test_fast_step_matches_reference_random_states (test_channels.FastTests.test_fast_step_matches_reference_random_states)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\test_channels.py", line 108, in test_fast_step_matches_reference_random_states
+    from fast_step import advance
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\fast_step.py", line 7, in <module>
+    from numba import njit
+ModuleNotFoundError: No module named 'numba'
+
+======================================================================
+ERROR: test_reliability (unittest.loader._FailedTest.test_reliability)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_reliability
+Traceback (most recent call last):
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\unittest\loader.py", line 419, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\petko\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\unittest\loader.py", line 362, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\test_reliability.py", line 8, in <module>
+    from fast_step import advance
+  File "C:\Users\petko\OneDrive - Université Paris Sciences et Lettres\Documents\AdvBioPhys\AdvBiophysProject\analysis\kinetic_channels\fast_step.py", line 7, in <module>
+    from numba import njit
+ModuleNotFoundError: No module named 'numba'
+
+
+----------------------------------------------------------------------
+Ran 50 tests in 1.014s
+
+FAILED (errors=4)

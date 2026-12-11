@@ -1,0 +1,10 @@
+{
+  "pdf_sha256": "3681be785a0d61b82d7dc84026e45a80d0a304ac6abb7439d3a8532d38e5f685",
+  "pdf_page_one_based": 32,
+  "entries": 58,
+  "max_pdf_vs_retained_error": 0.0,
+  "max_raw_ensemble_vs_pdf_error_min": 4.459437263903965e-10,
+  "parameter_convention": "PDF column n is matched to the source code halfwidth parameter; full averaging span and endpoint conventions remain defined by the pinned code",
+  "scope": "Independent PDF text extraction versus retained table and fresh deposited-ensemble postprocessing; no new biological uncertainty",
+  "all_passed": true
+}

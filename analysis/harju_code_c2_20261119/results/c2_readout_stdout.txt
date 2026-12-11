@@ -1,0 +1,264 @@
+fwdA_single_30: rounds 60 | fit near 0.378 all 1.047 | |dE| last 0.0 | |E-E_warm| 0.006
+fwdA_single_45: rounds 60 | fit near 0.399 all 1.633 | |dE| last 0.0 | |E-E_warm| 0.002
+fwdA_spread_30: rounds 60 | fit near 0.309 all 1.022 | |dE| last 0.0 | |E-E_warm| 0.006
+fwdA_spread_45: rounds 60 | fit near 0.340 all 1.601 | |dE| last 0.0 | |E-E_warm| 0.002
+fwd_single_30: rounds 60 | fit near 2.416 all 4.774 | |dE| last 0.0 | |E-E_warm| 0.006
+fwd_spread_30: rounds 60 | fit near 2.195 all 4.162 | |dE| last 0.0 | |E-E_warm| 0.006
+fwd_spread_45: rounds 60 | fit near 1.915 all 5.138 | |dE| last 0.0 | |E-E_warm| 0.002
+infA_single_30: rounds 120 | fit near 0.064 all 0.578 | |dE| last 0.00022761925968638292 | |E-E_warm| 0.016
+infA_single_45: rounds 120 | fit near 0.040 all 0.323 | |dE| last 0.00023065461431086545 | |E-E_warm| 0.032
+infA_spread_30: rounds 120 | fit near 0.066 all 0.302 | |dE| last 0.00022677701239751859 | |E-E_warm| 0.027
+infA_spread_45: rounds 120 | fit near 0.047 all 0.277 | |dE| last 0.00024020965325807994 | |E-E_warm| 0.042
+infB_single_30: rounds 120 | fit near 0.264 all 0.312 | |dE| last 0.000355052025162705 | |E-E_warm| 0.050
+infB_single_45: rounds 120 | fit near 0.151 all 0.248 | |dE| last 0.00035899597584656965 | |E-E_warm| 0.043
+infB_spread_30: rounds 120 | fit near 0.149 all 0.276 | |dE| last 0.0004128266860566304 | |E-E_warm| 0.054
+infB_spread_45: rounds 120 | fit near 0.166 all 0.274 | |dE| last 0.0003638685465278546 | |E-E_warm| 0.045
+infM_M2k04_30: rounds 120 | fit near 0.094 all 0.236 | |dE| last 0.00035813356121018364 | |E-E_warm| 0.068
+infM_M2k04_45: rounds 120 | fit near 0.125 all 0.281 | |dE| last 0.0004124206541405318 | |E-E_warm| 0.067
+infM_T1gain_30: rounds 120 | fit near 0.104 all 0.240 | |dE| last 0.00033684348836422815 | |E-E_warm| 0.059
+infM_T1gain_45: rounds 120 | fit near 0.177 all 0.242 | |dE| last 0.00032605380748651795 | |E-E_warm| 0.050
+inf_real_30: rounds 120 | fit near 0.108 all 0.364 | |dE| last 0.0004213948022987532 | |E-E_warm| 0.057
+inf_real_45: rounds 120 | fit near 0.102 all 0.388 | |dE| last 0.00043792330342521963 | |E-E_warm| 0.054
+inf_single_30: rounds 120 | fit near 1.168 all 3.139 | |dE| last 0.0046629540116602175 | |E-E_warm| 1.017
+inf_spread_30: rounds 120 | fit near 0.928 all 2.510 | |dE| last 0.0029325828644198755 | |E-E_warm| 0.878
+inf_spread_45: rounds 120 | fit near 0.883 all 3.223 | |dE| last 0.0036535677276199256 | |E-E_warm| 0.897
+
+fwdA_single_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   0.81 ± 0.96 (n=30)   published  -4.92
+   near        left   C1   1.31 ± 0.64 (n=30)   published  -4.99
+   far         right  C1  -0.39 ± 0.74 (n=30)   published  -3.99
+   far         left   C1  -1.34 ± 0.72 (n=30)   published  -1.92
+   behind      right  C1  -0.79 ± 0.50 (n=30)   published   8.31
+   behind      left   C1   0.22 ± 0.31 (n=30)   published   8.46
+   behind_near right  C1  -1.62 ± 0.76 (n=30)   published   8.00
+   behind_near left   C1  -1.71 ± 0.76 (n=30)   published   8.13
+
+fwdA_single_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   5.79 ± 1.12 (n=30)   published  -7.25
+   near        left   C1   5.32 ± 1.15 (n=30)   published  -7.67
+   far         right  C1   3.18 ± 0.72 (n=30)   published  -0.30
+   far         left   C1   2.62 ± 0.77 (n=30)   published  -3.79
+   behind      right  C1   1.21 ± 0.47 (n=30)   published   2.97
+   behind      left   C1   0.80 ± 0.40 (n=30)   published   4.45
+   behind_near right  C1   1.18 ± 0.78 (n=30)   published   4.24
+   behind_near left   C1   1.30 ± 0.92 (n=30)   published   2.99
+
+fwdA_spread_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   0.14 ± 1.17 (n=30)   published  -4.92
+   near        left   C1   2.29 ± 1.01 (n=30)   published  -4.99
+   far         right  C1  -0.58 ± 0.78 (n=30)   published  -3.99
+   far         left   C1   0.58 ± 0.84 (n=30)   published  -1.92
+   behind      right  C1   2.28 ± 1.03 (n=30)   published   8.31
+   behind      left   C1   2.25 ± 1.17 (n=30)   published   8.46
+   behind_near right  C1   0.69 ± 1.39 (n=30)   published   8.00
+   behind_near left   C1   1.29 ± 1.15 (n=30)   published   8.13
+
+fwdA_spread_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   3.36 ± 1.02 (n=30)   published  -7.25
+   near        left   C1   2.56 ± 0.92 (n=30)   published  -7.67
+   far         right  C1   0.38 ± 0.88 (n=30)   published  -0.30
+   far         left   C1   0.64 ± 0.87 (n=30)   published  -3.79
+   behind      right  C1   0.98 ± 0.44 (n=30)   published   2.97
+   behind      left   C1   1.86 ± 0.39 (n=30)   published   4.45
+   behind_near right  C1   1.63 ± 0.64 (n=30)   published   4.24
+   behind_near left   C1   3.38 ± 0.80 (n=30)   published   2.99
+
+fwd_single_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1 -55.23 ± 1.15 (n=30)   published  -4.92
+   near        left   C1 -46.12 ± 1.27 (n=30)   published  -4.99
+   far         right  C1  -0.90 ± 0.80 (n=30)   published  -3.99
+   far         left   C1  -1.39 ± 0.85 (n=30)   published  -1.92
+   behind      right  C1 -79.48 ± 1.26 (n=30)   published   8.31
+   behind      left   C1 -85.53 ± 0.57 (n=30)   published   8.46
+   behind_near right  C1 -99.36 ± 0.07 (n=30)   published   8.00
+   behind_near left   C1 -91.11 ± 1.32 (n=30)   published   8.13
+
+fwd_spread_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1 -26.81 ± 6.79 (n=30)   published  -4.92
+   near        left   C1 -12.73 ± 3.84 (n=30)   published  -4.99
+   far         right  C1  -0.25 ± 1.02 (n=30)   published  -3.99
+   far         left   C1  -0.86 ± 0.80 (n=30)   published  -1.92
+   behind      right  C1 -82.40 ± 2.83 (n=30)   published   8.31
+   behind      left   C1 -79.55 ± 2.32 (n=30)   published   8.46
+   behind_near right  C1 -82.35 ± 4.06 (n=30)   published   8.00
+   behind_near left   C1 -81.22 ± 4.88 (n=30)   published   8.13
+
+fwd_spread_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1 -29.94 ± 6.92 (n=30)   published  -7.25
+   near        left   C1 -23.87 ± 6.18 (n=30)   published  -7.67
+   far         right  C1   3.83 ± 1.11 (n=30)   published  -0.30
+   far         left   C1   1.15 ± 1.04 (n=30)   published  -3.79
+   behind      right  C1 -81.56 ± 1.89 (n=30)   published   2.97
+   behind      left   C1 -86.60 ± 1.40 (n=30)   published   4.45
+   behind_near right  C1 -82.08 ± 5.55 (n=30)   published   4.24
+   behind_near left   C1 -83.33 ± 4.13 (n=30)   published   2.99
+
+infA_single_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   1.27 ± 0.95 (n=30)   published  -4.92
+   near        left   C1  -0.36 ± 0.96 (n=30)   published  -4.99
+   far         right  C1   1.38 ± 0.90 (n=30)   published  -3.99
+   far         left   C1  -0.96 ± 0.84 (n=30)   published  -1.92
+   behind      right  C1   1.74 ± 0.45 (n=30)   published   8.31
+   behind      left   C1   0.90 ± 0.48 (n=30)   published   8.46
+   behind_near right  C1   0.05 ± 0.72 (n=30)   published   8.00
+   behind_near left   C1   0.29 ± 0.81 (n=30)   published   8.13
+
+infA_single_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1   6.56 ± 1.09 (n=30)   published  -7.25
+   near        left   C1   4.78 ± 0.86 (n=30)   published  -7.67
+   far         right  C1   1.90 ± 0.73 (n=30)   published  -0.30
+   far         left   C1   0.78 ± 0.83 (n=30)   published  -3.79
+   behind      right  C1   3.33 ± 0.43 (n=30)   published   2.97
+   behind      left   C1   2.51 ± 0.40 (n=30)   published   4.45
+   behind_near right  C1   2.86 ± 0.84 (n=30)   published   4.24
+   behind_near left   C1   0.59 ± 0.70 (n=30)   published   2.99
+
+infA_spread_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -4.83 ± 0.92 (n=30)   published  -4.92
+   near        left   C1  -5.59 ± 0.87 (n=30)   published  -4.99
+   far         right  C1   0.40 ± 0.85 (n=30)   published  -3.99
+   far         left   C1  -0.03 ± 0.89 (n=30)   published  -1.92
+   behind      right  C1   4.54 ± 0.33 (n=30)   published   8.31
+   behind      left   C1   4.57 ± 0.35 (n=30)   published   8.46
+   behind_near right  C1   3.91 ± 0.71 (n=30)   published   8.00
+   behind_near left   C1   4.82 ± 0.66 (n=30)   published   8.13
+
+infA_spread_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -1.17 ± 0.93 (n=30)   published  -7.25
+   near        left   C1  -1.11 ± 1.25 (n=30)   published  -7.67
+   far         right  C1   0.72 ± 0.87 (n=30)   published  -0.30
+   far         left   C1   1.27 ± 0.93 (n=30)   published  -3.79
+   behind      right  C1   4.69 ± 0.45 (n=30)   published   2.97
+   behind      left   C1   5.07 ± 0.39 (n=30)   published   4.45
+   behind_near right  C1   5.34 ± 0.85 (n=30)   published   4.24
+   behind_near left   C1   7.07 ± 0.62 (n=30)   published   2.99
+
+infB_single_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -5.22 ± 0.81 (n=30)   published  -4.92
+   near        left   C1  -6.10 ± 0.89 (n=30)   published  -4.99
+   far         right  C1  -2.99 ± 0.93 (n=30)   published  -3.99
+   far         left   C1  -2.58 ± 1.02 (n=30)   published  -1.92
+   behind      right  C1  -1.00 ± 0.51 (n=30)   published   8.31
+   behind      left   C1  -1.34 ± 0.63 (n=30)   published   8.46
+   behind_near right  C1  -2.97 ± 0.80 (n=30)   published   8.00
+   behind_near left   C1  -4.63 ± 1.00 (n=30)   published   8.13
+
+infB_single_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -3.34 ± 1.10 (n=30)   published  -7.25
+   near        left   C1  -5.29 ± 0.86 (n=30)   published  -7.67
+   far         right  C1  -3.08 ± 0.85 (n=30)   published  -0.30
+   far         left   C1  -2.07 ± 0.87 (n=30)   published  -3.79
+   behind      right  C1  -4.57 ± 0.53 (n=30)   published   2.97
+   behind      left   C1  -3.39 ± 0.52 (n=30)   published   4.45
+   behind_near right  C1  -6.03 ± 0.98 (n=30)   published   4.24
+   behind_near left   C1  -7.92 ± 0.99 (n=30)   published   2.99
+
+infB_spread_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1 -10.63 ± 1.27 (n=30)   published  -4.92
+   near        left   C1 -12.05 ± 1.16 (n=30)   published  -4.99
+   far         right  C1  -4.35 ± 1.10 (n=30)   published  -3.99
+   far         left   C1  -4.18 ± 0.90 (n=30)   published  -1.92
+   behind      right  C1  -0.20 ± 0.53 (n=30)   published   8.31
+   behind      left   C1   0.33 ± 0.57 (n=30)   published   8.46
+   behind_near right  C1   1.05 ± 0.89 (n=30)   published   8.00
+   behind_near left   C1   0.66 ± 0.74 (n=30)   published   8.13
+
+infB_spread_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1 -11.04 ± 1.02 (n=30)   published  -7.25
+   near        left   C1 -12.00 ± 1.41 (n=30)   published  -7.67
+   far         right  C1  -5.87 ± 1.25 (n=30)   published  -0.30
+   far         left   C1  -2.32 ± 1.09 (n=30)   published  -3.79
+   behind      right  C1  -2.22 ± 0.58 (n=30)   published   2.97
+   behind      left   C1  -2.05 ± 0.49 (n=30)   published   4.45
+   behind_near right  C1  -2.32 ± 0.95 (n=30)   published   4.24
+   behind_near left   C1  -3.45 ± 0.76 (n=30)   published   2.99
+
+infM_M2k04_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1 -10.44 ± 1.24 (n=30)   published  -4.92
+   near        left   C1  -9.57 ± 1.28 (n=30)   published  -4.99
+   far         right  C1  -7.07 ± 0.90 (n=30)   published  -3.99
+   far         left   C1  -5.74 ± 1.25 (n=30)   published  -1.92
+   behind      right  C1   1.42 ± 0.56 (n=30)   published   8.31
+   behind      left   C1   1.60 ± 0.38 (n=30)   published   8.46
+   behind_near right  C1   1.58 ± 0.84 (n=30)   published   8.00
+   behind_near left   C1   2.31 ± 0.77 (n=30)   published   8.13
+
+infM_M2k04_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -9.49 ± 1.08 (n=30)   published  -7.25
+   near        left   C1 -13.31 ± 1.06 (n=30)   published  -7.67
+   far         right  C1  -7.77 ± 0.84 (n=30)   published  -0.30
+   far         left   C1  -6.79 ± 0.91 (n=30)   published  -3.79
+   behind      right  C1  -2.23 ± 0.54 (n=30)   published   2.97
+   behind      left   C1  -0.85 ± 0.45 (n=30)   published   4.45
+   behind_near right  C1  -0.55 ± 0.76 (n=30)   published   4.24
+   behind_near left   C1  -2.51 ± 0.81 (n=30)   published   2.99
+
+infM_T1gain_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -9.59 ± 1.24 (n=30)   published  -4.92
+   near        left   C1 -10.34 ± 1.00 (n=30)   published  -4.99
+   far         right  C1  -4.36 ± 0.85 (n=30)   published  -3.99
+   far         left   C1  -4.91 ± 1.30 (n=30)   published  -1.92
+   behind      right  C1   2.21 ± 0.60 (n=30)   published   8.31
+   behind      left   C1   1.37 ± 0.44 (n=30)   published   8.46
+   behind_near right  C1   3.42 ± 0.98 (n=30)   published   8.00
+   behind_near left   C1   1.76 ± 0.81 (n=30)   published   8.13
+
+infM_T1gain_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -8.46 ± 1.43 (n=30)   published  -7.25
+   near        left   C1 -11.59 ± 1.49 (n=30)   published  -7.67
+   far         right  C1  -7.36 ± 0.89 (n=30)   published  -0.30
+   far         left   C1  -7.15 ± 1.07 (n=30)   published  -3.79
+   behind      right  C1  -0.42 ± 0.48 (n=30)   published   2.97
+   behind      left   C1  -1.13 ± 0.44 (n=30)   published   4.45
+   behind_near right  C1  -0.62 ± 0.80 (n=30)   published   4.24
+   behind_near left   C1  -1.75 ± 0.67 (n=30)   published   2.99
+
+inf_real_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -4.79 ± 0.95 (n=30)   published  -4.92
+   near        left   C1  -6.70 ± 1.15 (n=30)   published  -4.99
+   far         right  C1  -4.60 ± 1.02 (n=30)   published  -3.99
+   far         left   C1  -1.50 ± 1.12 (n=30)   published  -1.92
+   behind      right  C1   6.51 ± 0.43 (n=30)   published   8.31
+   behind      left   C1   7.31 ± 0.40 (n=30)   published   8.46
+   behind_near right  C1   6.35 ± 0.80 (n=30)   published   8.00
+   behind_near left   C1   7.32 ± 0.72 (n=30)   published   8.13
+
+inf_real_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -7.01 ± 0.85 (n=30)   published  -7.25
+   near        left   C1  -5.57 ± 0.98 (n=30)   published  -7.67
+   far         right  C1  -2.24 ± 0.97 (n=30)   published  -0.30
+   far         left   C1  -3.21 ± 1.24 (n=30)   published  -3.79
+   behind      right  C1   3.05 ± 0.49 (n=30)   published   2.97
+   behind      left   C1   4.56 ± 0.45 (n=30)   published   4.45
+   behind_near right  C1   4.02 ± 0.70 (n=30)   published   4.24
+   behind_near left   C1   2.55 ± 0.91 (n=30)   published   2.99
+
+inf_single_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -3.82 ± 1.06 (n=30)   published  -4.92
+   near        left   C1  -1.35 ± 0.89 (n=30)   published  -4.99
+   far         right  C1  12.89 ± 1.22 (n=30)   published  -3.99
+   far         left   C1  12.44 ± 1.05 (n=30)   published  -1.92
+   behind      right  C1 -13.30 ± 0.38 (n=30)   published   8.31
+   behind      left   C1 -14.34 ± 0.28 (n=30)   published   8.46
+   behind_near right  C1 -22.67 ± 0.61 (n=30)   published   8.00
+   behind_near left   C1 -18.75 ± 0.60 (n=30)   published   8.13
+
+inf_spread_30 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1 -18.96 ± 0.91 (n=30)   published  -4.92
+   near        left   C1 -18.11 ± 1.03 (n=30)   published  -4.99
+   far         right  C1  -6.71 ± 0.98 (n=30)   published  -3.99
+   far         left   C1  -1.28 ± 0.88 (n=30)   published  -1.92
+   behind      right  C1  -9.65 ± 0.35 (n=30)   published   8.31
+   behind      left   C1  -9.55 ± 0.43 (n=30)   published   8.46
+   behind_near right  C1 -15.89 ± 0.54 (n=30)   published   8.00
+   behind_near left   C1 -11.90 ± 0.65 (n=30)   published   8.13
+
+inf_spread_45 (40 kb, fork-registered, mean ± sem over threads) vs published:
+   near        right  C1  -4.72 ± 1.22 (n=30)   published  -7.25
+   near        left   C1   0.07 ± 1.19 (n=30)   published  -7.67
+   far         right  C1  -1.09 ± 1.29 (n=30)   published  -0.30
+   far         left   C1  -8.86 ± 0.90 (n=30)   published  -3.79
+   behind      right  C1 -11.59 ± 0.36 (n=30)   published   2.97
+   behind      left   C1 -11.21 ± 0.36 (n=30)   published   4.45
+   behind_near right  C1 -12.95 ± 0.60 (n=30)   published   4.24
+   behind_near left   C1 -13.71 ± 0.60 (n=30)   published   2.99

@@ -1,0 +1,61 @@
+{
+  "generated_utc": "2026-11-12T18:11:54.558197+00:00",
+  "status": "proposed_not_executed",
+  "summarizer_sha256": "fc24a211444047bb404ef131500d4f3fecace2e0a5d1d26e469518c24b62b7f3",
+  "stage_receipt_sha256": "a56d7b39a98b7f28c121e730ff1b07987f9d5c596f21d46a3be977cc39cb48a2",
+  "pilot_receipt_sha256": "11da4f63012e74f2b1613198f1b111f9862e6163d63aae2528a10a23b92bd4ac",
+  "meshes": [
+    {
+      "vertices": 48,
+      "maximum_measured_post_jit_seconds_per_proposal": 0.001097625499824062,
+      "maximum_planning_block_multiple_of_1000": 178000,
+      "proposed_warmup_per_chain": 50000,
+      "proposed_retained_per_chain": 400000,
+      "proposed_total_per_chain": 450000,
+      "independent_chains_per_condition": 4,
+      "conditions": 4,
+      "proposed_blocks_per_condition": 3,
+      "proposed_proposals_per_chain_per_block": 150000,
+      "conservative_projected_wall_seconds_per_block": 441.60956243402325,
+      "hard_cap_seconds_per_block": 600,
+      "total_blocks_at_mesh": 12,
+      "nominal_post_jit_sampling_and_checkpoint_seconds": 1975.7258996833116,
+      "conservative_total_projected_seconds": 5299.314749208279
+    },
+    {
+      "vertices": 96,
+      "maximum_measured_post_jit_seconds_per_proposal": 0.0021911014999204783,
+      "maximum_planning_block_multiple_of_1000": 89000,
+      "proposed_warmup_per_chain": 50000,
+      "proposed_retained_per_chain": 400000,
+      "proposed_total_per_chain": 450000,
+      "independent_chains_per_condition": 4,
+      "conditions": 4,
+      "proposed_blocks_per_condition": 6,
+      "proposed_proposals_per_chain_per_block": 75000,
+      "conservative_projected_wall_seconds_per_block": 440.83153123508964,
+      "hard_cap_seconds_per_block": 600,
+      "total_blocks_at_mesh": 24,
+      "nominal_post_jit_sampling_and_checkpoint_seconds": 3943.982699856861,
+      "conservative_total_projected_seconds": 10579.956749642151
+    }
+  ],
+  "cost_rule": "30 s block startup allowance + 2.5 * worst mesh-specific (target wall minus zero-proposal/JIT timer)/200 * per-chain block proposals; <=520 s planning gate, 600 s execution cap.",
+  "proposed_independent_chains": 32,
+  "proposed_total_local_proposals": 14400000,
+  "proposed_total_warmup_proposals": 1600000,
+  "proposed_total_retained_proposals": 12800000,
+  "proposed_total_blocks": 36,
+  "maximum_total_wall_seconds": 21600,
+  "nominal_projected_seconds_including_startup": 6999.708599540172,
+  "conservative_total_projected_seconds": 15879.27149885043,
+  "limitations": [
+    "Pilot has only 200 proposals/case and test-warmed Numba caches; extrapolation is uncertain.",
+    "Post-JIT timers include tiny-case reference/checkpoint costs but exclude worker imports and final process exit.",
+    "Production storage must be buffered/append-only, not quadratic rewriting every 50 proposals.",
+    "New recording/storage code needs source-frozen replay and bounded storage/timing checks before production.",
+    "Long-run geometry may increase sweep cost; a failed cap yields incomplete data, not a shortened equilibrium estimate.",
+    "No statistical adequacy, convergence or material effect is predicted from this timing estimate.",
+    "This proposed larger campaign requires user confirmation; Stage 1 approval does not launch it."
+  ]
+}

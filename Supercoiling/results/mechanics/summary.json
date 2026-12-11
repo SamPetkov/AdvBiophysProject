@@ -1,0 +1,486 @@
+{
+  "status": "literature_constrained_model_controls_not_independent_experimental_fit",
+  "model": "convex two-phase thermodynamic limit; no explicit 3D writhe",
+  "force_pn": 0.25,
+  "source_hashes": {
+    "two_phase.py": "2aa2e90c1c430f9ff7624eda3aeb1f36cba773718e165c4b58633a2e33010e05",
+    "loop_gate.py": "23bac52d7c8870bc7ac3a16f8bef7ad9e88467654ecce41c788be41c2754cfc7",
+    "run_mechanics.py": "13f483f8e4b2689a8398876dcc5177e7a895ff9f90e4003a7bb673c7b5f67714"
+  },
+  "materials": {
+    "bare": {
+      "bp": 11100.0,
+      "rise_nm_per_bp": 0.34,
+      "bending_nm": 40.0,
+      "twist_nm": 90.0,
+      "plectoneme_nm": 12.0,
+      "relaxed_shift_turns": 0.0,
+      "contour_ratio": 1.0,
+      "kbt_pnnm": 4.114
+    },
+    "preferred_twist_only": {
+      "bp": 11100.0,
+      "rise_nm_per_bp": 0.34,
+      "bending_nm": 40.0,
+      "twist_nm": 90.0,
+      "plectoneme_nm": 12.0,
+      "relaxed_shift_turns": 15.398149246505762,
+      "contour_ratio": 1.0,
+      "kbt_pnnm": 4.114
+    },
+    "A_C_stiffening_only": {
+      "bp": 11100.0,
+      "rise_nm_per_bp": 0.34,
+      "bending_nm": 69.1316337096055,
+      "twist_nm": 119.1316337096055,
+      "plectoneme_nm": 12.0,
+      "relaxed_shift_turns": 0.0,
+      "contour_ratio": 1.0,
+      "kbt_pnnm": 4.114
+    },
+    "combined_fixed_P": {
+      "bp": 11100.0,
+      "rise_nm_per_bp": 0.34,
+      "bending_nm": 69.1316337096055,
+      "twist_nm": 119.1316337096055,
+      "plectoneme_nm": 12.0,
+      "relaxed_shift_turns": 15.398149246505762,
+      "contour_ratio": 1.0,
+      "kbt_pnnm": 4.114
+    },
+    "combined_width_calibration": {
+      "bp": 11100.0,
+      "rise_nm_per_bp": 0.34,
+      "bending_nm": 69.1316337096055,
+      "twist_nm": 119.1316337096055,
+      "plectoneme_nm": 19.897017317672965,
+      "relaxed_shift_turns": 15.398149246505762,
+      "contour_ratio": 1.0,
+      "kbt_pnnm": 4.114
+    }
+  },
+  "calibration": "width_constrained infers P to enforce8turn width at0.25pN; not validation",
+  "exclusions": [
+    "negative stress at>=0.5pN without melting phase",
+    "cellular occupancy or binding times inferred from concentration Hill fit",
+    "Harju mean Euclidean distances equated to force-clamp axial extension",
+    "passive gate mistaken for motor-driven pushing or proven SMC torsional insulation"
+  ],
+  "point_controls": {
+    "bare": {
+      "0": {
+        "delta_lk_bare": 0.0,
+        "relaxed_shift_turns": 0.0,
+        "excess_turns": 0.0,
+        "free_energy_pnnm": -338.33465759348053,
+        "torque_pnnm": 0.0,
+        "extension_nm": 2563.6693151869613,
+        "stretched_fraction": 1.0,
+        "stretched_excess_turns": 0.0,
+        "plectonemic_excess_turns": 0.0,
+        "phase": "stretched",
+        "buckling_turns": 8.487529578047644,
+        "full_plectoneme_turns": 40.68984390930309,
+        "expansion_parameter": 0.641404708432983
+      },
+      "25": {
+        "delta_lk_bare": 25.0,
+        "relaxed_shift_turns": 0.0,
+        "excess_turns": 25.0,
+        "free_energy_pnnm": 97.81745624507687,
+        "torque_pnnm": 3.344333119749842,
+        "extension_nm": 1200.0423462688755,
+        "stretched_fraction": 0.4872272144140457,
+        "stretched_excess_turns": 4.135355393568974,
+        "plectonemic_excess_turns": 20.86464460643103,
+        "phase": "coexistence",
+        "buckling_turns": 8.487529578047644,
+        "full_plectoneme_turns": 40.68984390930309,
+        "expansion_parameter": 0.641404708432983
+      }
+    },
+    "preferred_twist_only": {
+      "0": {
+        "delta_lk_bare": 0.0,
+        "relaxed_shift_turns": 15.398149246505762,
+        "excess_turns": -15.398149246505762,
+        "free_energy_pnnm": -103.9468550730111,
+        "torque_pnnm": -3.344333119749842,
+        "extension_nm": 1934.4427375891867,
+        "stretched_fraction": 0.7853999064362063,
+        "stretched_excess_turns": -6.666104936473153,
+        "plectonemic_excess_turns": -8.732044310032608,
+        "phase": "coexistence",
+        "buckling_turns": 8.487529578047644,
+        "full_plectoneme_turns": 40.68984390930309,
+        "expansion_parameter": 0.641404708432983
+      },
+      "25": {
+        "delta_lk_bare": 25.0,
+        "relaxed_shift_turns": 15.398149246505762,
+        "excess_turns": 9.601850753494238,
+        "free_energy_pnnm": -225.74485044499187,
+        "torque_pnnm": 3.344333119749842,
+        "extension_nm": 2377.7743400854956,
+        "stretched_fraction": 0.9653962394136052,
+        "stretched_excess_turns": 8.19382913655894,
+        "plectonemic_excess_turns": 1.4080216169352995,
+        "phase": "coexistence",
+        "buckling_turns": 8.487529578047644,
+        "full_plectoneme_turns": 40.68984390930309,
+        "expansion_parameter": 0.641404708432983
+      }
+    },
+    "A_C_stiffening_only": {
+      "0": {
+        "delta_lk_bare": 0.0,
+        "relaxed_shift_turns": 0.0,
+        "excess_turns": 0.0,
+        "free_energy_pnnm": -483.17386383423275,
+        "torque_pnnm": 0.0,
+        "extension_nm": 2853.3477276684657,
+        "stretched_fraction": 1.0,
+        "stretched_excess_turns": 0.0,
+        "plectonemic_excess_turns": 0.0,
+        "phase": "stretched",
+        "buckling_turns": 5.906405480454194,
+        "full_plectoneme_turns": 46.31175244191379,
+        "expansion_parameter": 0.48789203621173005
+      },
+      "25": {
+        "delta_lk_bare": 25.0,
+        "relaxed_shift_turns": 0.0,
+        "excess_turns": 25.0,
+        "free_energy_pnnm": 44.10467815354979,
+        "torque_pnnm": 3.8064025969324633,
+        "extension_nm": 1485.166372528929,
+        "stretched_fraction": 0.5274488166687908,
+        "stretched_excess_turns": 3.1153265814316256,
+        "plectonemic_excess_turns": 21.884673418568376,
+        "phase": "coexistence",
+        "buckling_turns": 5.906405480454194,
+        "full_plectoneme_turns": 46.31175244191379,
+        "expansion_parameter": 0.48789203621173005
+      }
+    },
+    "combined_fixed_P": {
+      "0": {
+        "delta_lk_bare": 0.0,
+        "relaxed_shift_turns": 15.398149246505762,
+        "excess_turns": -15.398149246505762,
+        "free_energy_pnnm": -185.53638063753934,
+        "torque_pnnm": -3.8064025969324633,
+        "extension_nm": 2154.2969797841733,
+        "stretched_fraction": 0.7650869382434653,
+        "stretched_excess_turns": -4.518913685065122,
+        "plectonemic_excess_turns": -10.87923556144064,
+        "phase": "coexistence",
+        "buckling_turns": 5.906405480454194,
+        "full_plectoneme_turns": 46.31175244191379,
+        "expansion_parameter": 0.48789203621173005
+      },
+      "25": {
+        "delta_lk_bare": 25.0,
+        "relaxed_shift_turns": 15.398149246505762,
+        "excess_turns": 9.601850753494238,
+        "free_energy_pnnm": -324.1625848117678,
+        "torque_pnnm": 3.8064025969324633,
+        "extension_nm": 2558.227516722588,
+        "stretched_fraction": 0.9085406870391454,
+        "stretched_excess_turns": 5.3662096931436265,
+        "plectonemic_excess_turns": 4.235641060350616,
+        "phase": "coexistence",
+        "buckling_turns": 5.906405480454194,
+        "full_plectoneme_turns": 46.31175244191379,
+        "expansion_parameter": 0.48789203621173005
+      }
+    },
+    "combined_width_calibration": {
+      "0": {
+        "delta_lk_bare": 0.0,
+        "relaxed_shift_turns": 15.398149246505762,
+        "excess_turns": -15.398149246505762,
+        "free_energy_pnnm": -113.94498865943883,
+        "torque_pnnm": -5.1556265272051816,
+        "extension_nm": 2093.8552025830345,
+        "stretched_fraction": 0.752000402202166,
+        "stretched_excess_turns": -6.016003217617328,
+        "plectonemic_excess_turns": -9.382146028888432,
+        "phase": "coexistence",
+        "buckling_turns": 8.0,
+        "full_plectoneme_turns": 37.831295341602264,
+        "expansion_parameter": 0.48789203621173005
+      },
+      "25": {
+        "delta_lk_bare": 25.0,
+        "relaxed_shift_turns": 15.398149246505762,
+        "excess_turns": 9.601850753494238,
+        "free_energy_pnnm": -301.70887264333123,
+        "torque_pnnm": 5.1556265272051816,
+        "extension_nm": 2634.867582383353,
+        "stretched_fraction": 0.9463030104743617,
+        "stretched_excess_turns": 7.570424083794894,
+        "plectonemic_excess_turns": 2.0314266696993455,
+        "phase": "coexistence",
+        "buckling_turns": 8.0,
+        "full_plectoneme_turns": 37.831295341602264,
+        "expansion_parameter": 0.48789203621173005
+      }
+    }
+  },
+  "sensitivity_rows": 24,
+  "sensitivity_signs": {
+    "compacts_at_fixed_bare_0": 24,
+    "extends_at_fixed_bare_25": 24
+  },
+  "gate_controls": {
+    "bare_open_no_topo": {
+      "last": {
+        "control": "bare_open_no_topo",
+        "time_min_illustrative": 30.0,
+        "left_bare_turns": 18.824478349836124,
+        "right_bare_turns": 6.175521650163876,
+        "topo_removed_turns": 0.0,
+        "ledger_error_turns": 0.0,
+        "left_torque_pnnm": 3.1522323088213624,
+        "right_torque_pnnm": 2.4333348586840486,
+        "left_extension_nm": 1690.3196991331636,
+        "right_extension_nm": 2510.3767524216046,
+        "free_energy_pnnm": -335.84574657554185
+      },
+      "max_ledger_error_turns": 0.0,
+      "max_energy_increase_pnnm": 0.0,
+      "max_implicit_residual_turns": 1.7832957333041577e-15,
+      "gate_mobility": 0.02,
+      "left_topo_mobility": 0.0,
+      "right_topo_mobility": 0.0,
+      "left_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 40.0,
+        "twist_nm": 90.0,
+        "plectoneme_nm": 10.91506443097605,
+        "relaxed_shift_turns": 0.0,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      },
+      "right_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 40.0,
+        "twist_nm": 90.0,
+        "plectoneme_nm": 10.91506443097605,
+        "relaxed_shift_turns": 0.0,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      }
+    },
+    "GapR_closed_no_topo": {
+      "last": {
+        "control": "GapR_closed_no_topo",
+        "time_min_illustrative": 30.0,
+        "left_bare_turns": 25.0,
+        "right_bare_turns": 0.0,
+        "topo_removed_turns": 0.0,
+        "ledger_error_turns": 0.0,
+        "left_torque_pnnm": 3.9719723725247933,
+        "right_torque_pnnm": 0.0,
+        "left_extension_nm": 1720.1388411276848,
+        "right_extension_nm": 2563.6693151869613,
+        "free_energy_pnnm": -365.3706152272969
+      },
+      "max_ledger_error_turns": 0.0,
+      "max_energy_increase_pnnm": 0.0,
+      "max_implicit_residual_turns": 0.0,
+      "gate_mobility": 0.0,
+      "left_topo_mobility": 0.0,
+      "right_topo_mobility": 0.0,
+      "left_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 50.916745451255466,
+        "twist_nm": 100.91674545125547,
+        "plectoneme_nm": 14.274440424810093,
+        "relaxed_shift_turns": 5.770279738520744,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      },
+      "right_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 40.0,
+        "twist_nm": 90.0,
+        "plectoneme_nm": 10.91506443097605,
+        "relaxed_shift_turns": 0.0,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      }
+    },
+    "GapR_open_no_topo": {
+      "last": {
+        "control": "GapR_open_no_topo",
+        "time_min_illustrative": 30.0,
+        "left_bare_turns": 17.21852992505136,
+        "right_bare_turns": 7.78147007494864,
+        "topo_removed_turns": 0.0,
+        "ledger_error_turns": 0.0,
+        "left_torque_pnnm": 3.9719723725247933,
+        "right_torque_pnnm": 3.0661251725474616,
+        "left_extension_nm": 2345.722452506941,
+        "right_extension_nm": 2479.0552401266896,
+        "free_energy_pnnm": -484.61481304183815
+      },
+      "max_ledger_error_turns": 0.0,
+      "max_energy_increase_pnnm": 0.0,
+      "max_implicit_residual_turns": 1.7763568394002505e-15,
+      "gate_mobility": 0.02,
+      "left_topo_mobility": 0.0,
+      "right_topo_mobility": 0.0,
+      "left_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 50.916745451255466,
+        "twist_nm": 100.91674545125547,
+        "plectoneme_nm": 14.274440424810093,
+        "relaxed_shift_turns": 5.770279738520744,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      },
+      "right_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 40.0,
+        "twist_nm": 90.0,
+        "plectoneme_nm": 10.91506443097605,
+        "relaxed_shift_turns": 0.0,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      }
+    },
+    "GapR_open_basal_topo": {
+      "last": {
+        "control": "GapR_open_basal_topo",
+        "time_min_illustrative": 30.0,
+        "left_bare_turns": 15.45486002340045,
+        "right_bare_turns": 7.35580275853157,
+        "topo_removed_turns": 2.189337218067999,
+        "ledger_error_turns": 1.7763568394002505e-14,
+        "left_torque_pnnm": 3.9719723725247933,
+        "right_torque_pnnm": 2.898399889095065,
+        "left_extension_nm": 2487.5109546445597,
+        "right_extension_nm": 2488.0592767399785,
+        "free_energy_pnnm": -536.6062853216469
+      },
+      "max_ledger_error_turns": 1.7763568394002505e-14,
+      "max_energy_increase_pnnm": 0.0,
+      "max_implicit_residual_turns": 2.766016582445019e-13,
+      "gate_mobility": 0.02,
+      "left_topo_mobility": 0.002,
+      "right_topo_mobility": 0.002,
+      "left_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 50.916745451255466,
+        "twist_nm": 100.91674545125547,
+        "plectoneme_nm": 14.274440424810093,
+        "relaxed_shift_turns": 5.770279738520744,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      },
+      "right_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 40.0,
+        "twist_nm": 90.0,
+        "plectoneme_nm": 10.91506443097605,
+        "relaxed_shift_turns": 0.0,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      }
+    },
+    "GapR_open_4x_left_topo": {
+      "last": {
+        "control": "GapR_open_4x_left_topo",
+        "time_min_illustrative": 30.0,
+        "left_bare_turns": 11.696256792259101,
+        "right_bare_turns": 6.864805454453505,
+        "topo_removed_turns": 6.438937753287397,
+        "ledger_error_turns": 3.552713678800501e-15,
+        "left_torque_pnnm": 2.942227142208078,
+        "right_torque_pnnm": 2.704932693412682,
+        "left_extension_nm": 2658.275631255906,
+        "right_extension_nm": 2497.8162830798888,
+        "free_energy_pnnm": -632.3420562318224
+      },
+      "max_ledger_error_turns": 1.4210854715202004e-14,
+      "max_energy_increase_pnnm": 0.0,
+      "max_implicit_residual_turns": 2.944311461305915e-13,
+      "gate_mobility": 0.02,
+      "left_topo_mobility": 0.008,
+      "right_topo_mobility": 0.002,
+      "left_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 50.916745451255466,
+        "twist_nm": 100.91674545125547,
+        "plectoneme_nm": 14.274440424810093,
+        "relaxed_shift_turns": 5.770279738520744,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      },
+      "right_material": {
+        "bp": 11100.0,
+        "rise_nm_per_bp": 0.34,
+        "bending_nm": 40.0,
+        "twist_nm": 90.0,
+        "plectoneme_nm": 10.91506443097605,
+        "relaxed_shift_turns": 0.0,
+        "contour_ratio": 1.0,
+        "kbt_pnnm": 4.114
+      }
+    }
+  },
+  "gate_refinement": [
+    {
+      "control": "bare_open_no_topo",
+      "dt_0.2_left_turns": 18.824478349836124,
+      "dt_0.1_left_turns": 18.81784656073231,
+      "dt_0.05_left_turns": 18.814523402851073,
+      "coarse_difference": 0.006631789103813901,
+      "fine_difference": 0.0033231578812369378
+    },
+    {
+      "control": "GapR_closed_no_topo",
+      "dt_0.2_left_turns": 25.0,
+      "dt_0.1_left_turns": 25.0,
+      "dt_0.05_left_turns": 25.0,
+      "coarse_difference": 0.0,
+      "fine_difference": 0.0
+    },
+    {
+      "control": "GapR_open_no_topo",
+      "dt_0.2_left_turns": 17.21852992505136,
+      "dt_0.1_left_turns": 17.210173534874453,
+      "dt_0.05_left_turns": 17.20598618762314,
+      "coarse_difference": 0.008356390176906814,
+      "fine_difference": 0.0041873472513138665
+    },
+    {
+      "control": "GapR_open_basal_topo",
+      "dt_0.2_left_turns": 15.45486002340045,
+      "dt_0.1_left_turns": 15.445529052324897,
+      "dt_0.05_left_turns": 15.440854353225498,
+      "coarse_difference": 0.009330971075552696,
+      "fine_difference": 0.004674699099398438
+    },
+    {
+      "control": "GapR_open_4x_left_topo",
+      "dt_0.2_left_turns": 11.696256792259101,
+      "dt_0.1_left_turns": 11.69145044115278,
+      "dt_0.05_left_turns": 11.689046346220406,
+      "coarse_difference": 0.004806351106321216,
+      "fine_difference": 0.0024040949323733685
+    }
+  ],
+  "note": "All parameter choices/curves are deterministic controls; no biological likelihood or confidence interval is claimed."
+}

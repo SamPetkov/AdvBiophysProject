@@ -1,0 +1,707 @@
+{
+  "generated_utc": "2026-11-09T12:19:38.218377+00:00",
+  "source_commit": "dc4a0d00986ea15470a25f90b1d5ffd99da72902",
+  "source_files": [
+    {
+      "path": "forces.py",
+      "sha256": "169fdeb853c38608ec7cf22178b8a03c38e2d96c2371ad3fcbccc7ca5ce5d34b"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/bacterial_bypassing.pyx",
+      "sha256": "c640c36c8c7be803c70817688703ac3a858aedf4dedacde3224816a31e2ba05f"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/bacterial_no_bypassing.pyx",
+      "sha256": "88c02b60b78d7e6c2b2f0b762aca18fd01bd415e3380f1b81129dee6ed7ad686"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.pyx",
+      "sha256": "71baf688d8565e3bcf49ca1ee5c59dc7e26dc4e7966d383c760315397e0b20ce"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing_fork_bypassing.pyx",
+      "sha256": "8f6ba3b5c2de1c456c357d844d25da87ac5694490403b95ff2e3f3ac758c3449"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_no_bypassing.pyx",
+      "sha256": "04dc969a424e343125cfa4bcb97aba40cc677f5f22eae9183b02753f84df4b78"
+    },
+    {
+      "path": "looplib_bacterial/setup.py",
+      "sha256": "3ab06ce1a0c9cc2f9d66c1f3225f9740b1b8b19dbce0860234fd6f9aff590747"
+    },
+    {
+      "path": "replicating_no_smcs.py",
+      "sha256": "ebf0ee37c0a2f3ce1bcd2a310014c014ea6e10c2231ec8f467066d5aeb5f1633"
+    },
+    {
+      "path": "replicating_no_smcs_edit_springs.py",
+      "sha256": "c1b22255f7980023699a5f387e18725de9ba5e45bce32ff3637e98152cc6a7f5"
+    },
+    {
+      "path": "replicating_smcs.py",
+      "sha256": "b83d1b7f234e8d950443fda3119105c3509eb963ea7e769a7b2db29d71427137"
+    },
+    {
+      "path": "replicating_smcs_edit_springs.py",
+      "sha256": "145ea47b5d73b9fc2e8e504a65f0fcbc0063b26a932217fe083659c81ab04271"
+    },
+    {
+      "path": "src/bacterial_species.py",
+      "sha256": "faf289945260150407d9718cc630da022166a64efd3301205813bda4a87c16cb"
+    },
+    {
+      "path": "src/simulations_1D/one_dimension_bacterial_bypass.py",
+      "sha256": "05ec2bb3458a8a517e85191f5cf40f339e7e668c817509dc5b57f249bb9c9c2b"
+    },
+    {
+      "path": "src/simulations_1D/one_dimension_bacterial_no_bypass.py",
+      "sha256": "7fe0e46315ecb2067b7071531d81060e992f10deb606245bb8ac4b07d779081e"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_bypass.py",
+      "sha256": "57f91bd7994b02e8d21ef822d6d8f7e814f1c608de4264f9c8275b6f788b74e6"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_fork_bypass.py",
+      "sha256": "70e0348acd381250fa3e6c3953125faa79d31021c8a5d6be615e49a709262cd2"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_no_bypass.py",
+      "sha256": "265ba37ddbc400e658a68b4369f85767a25389326368f57fc447610790fc4998"
+    },
+    {
+      "path": "src/simulations_3D/replicating_no_smcs.py",
+      "sha256": "670170d3a972dee285eb13cbdabf052f9bd395a9eb04d033983df8ad0d91fbb1"
+    },
+    {
+      "path": "src/simulations_3D/replicating_no_smcs_edit_springs.py",
+      "sha256": "fd5bc1cdb862d00c75fd3fa5997b5a6f605ea0ffae766842da9103a3a63940df"
+    },
+    {
+      "path": "src/simulations_3D/replicating_smcs.py",
+      "sha256": "700204a22d0a11d450b0928899a8b18a0d23dd1d68c92e0da92e3c050f15e46d"
+    },
+    {
+      "path": "src/simulations_3D/replicating_smcs_edit_springs.py",
+      "sha256": "6e6128fd11a919c3ba56eff44e68ee9698b1ffa553ad7bf53d9ac8f13f7281a2"
+    },
+    {
+      "path": "src/simulations_3D/steady_state_fixed_smcs.py",
+      "sha256": "0f47e7ab3a84b296882a3645c37a3e5a99f6332cbeb966573e07bb685a26ec11"
+    },
+    {
+      "path": "src/simulations_3D/steady_state_no_smcs.py",
+      "sha256": "fbbe165dc69fe4f10c894146a0044b127754da21dda3b9f41bb2ab00e78c58c5"
+    },
+    {
+      "path": "src/simulations_3D/steady_state_smcs.py",
+      "sha256": "deba42eef2d81cd53895f91d1961ae80d5170074844ae14414e90e7f41138718"
+    },
+    {
+      "path": "steady_state_no_smcs.py",
+      "sha256": "1eb6a591095b4c69119932c595e89df57cb856f0176555b508a7b1d656707a92"
+    },
+    {
+      "path": "steady_state_smcs.py",
+      "sha256": "938186f3df9c981b4163f6c6ee82614988e40ca216c44e4a757199e8ddd7bc5c"
+    }
+  ],
+  "status": "completed_short_original_3D_execution_control_not_full_Figure5",
+  "input_sha256": "1ff970f5e720f34d23aad8eb52412084bf46031c7f2436d2e831ac252a5216d2",
+  "frames": 4800,
+  "input_time_min_range": [
+    0.018667360131189525,
+    89.53205072342149
+  ],
+  "source_time_convention": "Original nominal 1/60-min schedule and preceding-sample lookup, including first-sample fallback; not re-timed to irregular HDF5 timestamps",
+  "steps_per_sample": 3500,
+  "save_every": 60,
+  "source_burnin_steps": 1750000,
+  "monomers_per_copy": 1620,
+  "copies": 2,
+  "kb_per_monomer": 2.5,
+  "monomer_size_nm": 50,
+  "platform": "cuda",
+  "wall_seconds": 3143.815977342,
+  "seed": null,
+  "limitations": [
+    "Single short realization; no production statistics or convergence claim",
+    "Original source may allow chain crossings; no explicit twist/writhe",
+    "Nominal early-time source clock retained; full-cycle timing audit remains required",
+    "No zero-time saved polymer ensemble for relative-distance validation"
+  ],
+  "packages": {
+    "openmm": "8.6.1",
+    "polychrom": "0.1.1",
+    "numpy": "1.26.4",
+    "h5py": "3.12.1"
+  },
+  "snapshots": [
+    {
+      "index": 0,
+      "nominal_source_time_min": 0.03333333333333333,
+      "mean_40kb_distance_nm": 326.8532353927791,
+      "min_40kb_distance_nm": 52.52380467057437,
+      "max_40kb_distance_nm": 689.4884085811594
+    },
+    {
+      "index": 1,
+      "nominal_source_time_min": 1.0333333333333334,
+      "mean_40kb_distance_nm": 315.3903597681015,
+      "min_40kb_distance_nm": 53.258785208146556,
+      "max_40kb_distance_nm": 758.4017958458585
+    },
+    {
+      "index": 2,
+      "nominal_source_time_min": 2.033333333333333,
+      "mean_40kb_distance_nm": 302.6708522224797,
+      "min_40kb_distance_nm": 58.72396522496578,
+      "max_40kb_distance_nm": 688.1876292164492
+    },
+    {
+      "index": 3,
+      "nominal_source_time_min": 3.033333333333333,
+      "mean_40kb_distance_nm": 313.71829747556006,
+      "min_40kb_distance_nm": 54.12254247966922,
+      "max_40kb_distance_nm": 640.4207557169395
+    },
+    {
+      "index": 4,
+      "nominal_source_time_min": 4.033333333333333,
+      "mean_40kb_distance_nm": 310.3484935838411,
+      "min_40kb_distance_nm": 55.4211098126448,
+      "max_40kb_distance_nm": 712.6207024724562
+    },
+    {
+      "index": 5,
+      "nominal_source_time_min": 5.033333333333333,
+      "mean_40kb_distance_nm": 313.3367829317597,
+      "min_40kb_distance_nm": 51.36145439615878,
+      "max_40kb_distance_nm": 751.7689037915519
+    },
+    {
+      "index": 6,
+      "nominal_source_time_min": 6.033333333333333,
+      "mean_40kb_distance_nm": 315.966904450517,
+      "min_40kb_distance_nm": 51.34930840494643,
+      "max_40kb_distance_nm": 704.7790332895154
+    },
+    {
+      "index": 7,
+      "nominal_source_time_min": 7.033333333333333,
+      "mean_40kb_distance_nm": 306.4671164269838,
+      "min_40kb_distance_nm": 53.200118343196344,
+      "max_40kb_distance_nm": 637.8467712383122
+    },
+    {
+      "index": 8,
+      "nominal_source_time_min": 8.033333333333333,
+      "mean_40kb_distance_nm": 317.30669555426186,
+      "min_40kb_distance_nm": 57.768923189887445,
+      "max_40kb_distance_nm": 736.9662458723982
+    },
+    {
+      "index": 9,
+      "nominal_source_time_min": 9.033333333333333,
+      "mean_40kb_distance_nm": 324.0621014039538,
+      "min_40kb_distance_nm": 54.669450283931,
+      "max_40kb_distance_nm": 738.0628367031647
+    },
+    {
+      "index": 10,
+      "nominal_source_time_min": 10.033333333333333,
+      "mean_40kb_distance_nm": 317.40061372362993,
+      "min_40kb_distance_nm": 66.63707314581667,
+      "max_40kb_distance_nm": 652.7323397538711
+    },
+    {
+      "index": 11,
+      "nominal_source_time_min": 11.033333333333333,
+      "mean_40kb_distance_nm": 315.6724417120752,
+      "min_40kb_distance_nm": 69.37398453175476,
+      "max_40kb_distance_nm": 685.6835861963627
+    },
+    {
+      "index": 12,
+      "nominal_source_time_min": 12.033333333333333,
+      "mean_40kb_distance_nm": 323.5222708532059,
+      "min_40kb_distance_nm": 52.53571013352249,
+      "max_40kb_distance_nm": 738.5128588724023
+    },
+    {
+      "index": 13,
+      "nominal_source_time_min": 13.033333333333333,
+      "mean_40kb_distance_nm": 312.2915405359842,
+      "min_40kb_distance_nm": 50.49009073405401,
+      "max_40kb_distance_nm": 853.0952570434595
+    },
+    {
+      "index": 14,
+      "nominal_source_time_min": 14.033333333333333,
+      "mean_40kb_distance_nm": 315.82597727826834,
+      "min_40kb_distance_nm": 53.6842645551742,
+      "max_40kb_distance_nm": 688.6052980514569
+    },
+    {
+      "index": 15,
+      "nominal_source_time_min": 15.033333333333333,
+      "mean_40kb_distance_nm": 312.83345310840053,
+      "min_40kb_distance_nm": 47.843483862476276,
+      "max_40kb_distance_nm": 675.0870477907616
+    },
+    {
+      "index": 16,
+      "nominal_source_time_min": 16.033333333333335,
+      "mean_40kb_distance_nm": 304.34070443106305,
+      "min_40kb_distance_nm": 53.15309064941939,
+      "max_40kb_distance_nm": 696.427481736983
+    },
+    {
+      "index": 17,
+      "nominal_source_time_min": 17.033333333333335,
+      "mean_40kb_distance_nm": 304.07792165869296,
+      "min_40kb_distance_nm": 56.269443934279295,
+      "max_40kb_distance_nm": 665.2875171063189
+    },
+    {
+      "index": 18,
+      "nominal_source_time_min": 18.033333333333335,
+      "mean_40kb_distance_nm": 305.773542053725,
+      "min_40kb_distance_nm": 58.621672762619816,
+      "max_40kb_distance_nm": 628.3880265391779
+    },
+    {
+      "index": 19,
+      "nominal_source_time_min": 19.033333333333335,
+      "mean_40kb_distance_nm": 300.7804259584548,
+      "min_40kb_distance_nm": 60.29511825442334,
+      "max_40kb_distance_nm": 741.333109308099
+    },
+    {
+      "index": 20,
+      "nominal_source_time_min": 20.033333333333335,
+      "mean_40kb_distance_nm": 307.6358232152687,
+      "min_40kb_distance_nm": 51.28835389233794,
+      "max_40kb_distance_nm": 668.4515611561567
+    },
+    {
+      "index": 21,
+      "nominal_source_time_min": 21.033333333333335,
+      "mean_40kb_distance_nm": 306.4541722335902,
+      "min_40kb_distance_nm": 53.74709081539364,
+      "max_40kb_distance_nm": 706.3926055859512
+    },
+    {
+      "index": 22,
+      "nominal_source_time_min": 22.033333333333335,
+      "mean_40kb_distance_nm": 304.07598163436757,
+      "min_40kb_distance_nm": 57.99137557791316,
+      "max_40kb_distance_nm": 706.1637431624698
+    },
+    {
+      "index": 23,
+      "nominal_source_time_min": 23.033333333333335,
+      "mean_40kb_distance_nm": 308.45428990647025,
+      "min_40kb_distance_nm": 55.294638880363934,
+      "max_40kb_distance_nm": 650.6462113751254
+    },
+    {
+      "index": 24,
+      "nominal_source_time_min": 24.033333333333335,
+      "mean_40kb_distance_nm": 312.71602627935425,
+      "min_40kb_distance_nm": 56.8616788941963,
+      "max_40kb_distance_nm": 728.9475654254483
+    },
+    {
+      "index": 25,
+      "nominal_source_time_min": 25.033333333333335,
+      "mean_40kb_distance_nm": 302.17796987518796,
+      "min_40kb_distance_nm": 62.21334274923388,
+      "max_40kb_distance_nm": 604.3130369678164
+    },
+    {
+      "index": 26,
+      "nominal_source_time_min": 26.033333333333335,
+      "mean_40kb_distance_nm": 299.57093718999823,
+      "min_40kb_distance_nm": 56.502207198116395,
+      "max_40kb_distance_nm": 719.5773512120222
+    },
+    {
+      "index": 27,
+      "nominal_source_time_min": 27.033333333333335,
+      "mean_40kb_distance_nm": 302.9809890068515,
+      "min_40kb_distance_nm": 51.68410639711504,
+      "max_40kb_distance_nm": 676.0639705319285
+    },
+    {
+      "index": 28,
+      "nominal_source_time_min": 28.033333333333335,
+      "mean_40kb_distance_nm": 282.10736185012945,
+      "min_40kb_distance_nm": 58.628072174199296,
+      "max_40kb_distance_nm": 625.6095162867902
+    },
+    {
+      "index": 29,
+      "nominal_source_time_min": 29.033333333333335,
+      "mean_40kb_distance_nm": 291.0897198769771,
+      "min_40kb_distance_nm": 53.36666880141164,
+      "max_40kb_distance_nm": 619.9199324140784
+    },
+    {
+      "index": 30,
+      "nominal_source_time_min": 30.033333333333335,
+      "mean_40kb_distance_nm": 300.32493897301197,
+      "min_40kb_distance_nm": 54.82928147703895,
+      "max_40kb_distance_nm": 674.8795666544573
+    },
+    {
+      "index": 31,
+      "nominal_source_time_min": 31.033333333333335,
+      "mean_40kb_distance_nm": 294.7426773246461,
+      "min_40kb_distance_nm": 53.51166137386173,
+      "max_40kb_distance_nm": 705.6865534405694
+    },
+    {
+      "index": 32,
+      "nominal_source_time_min": 32.03333333333333,
+      "mean_40kb_distance_nm": 316.3855772901411,
+      "min_40kb_distance_nm": 50.820778340137885,
+      "max_40kb_distance_nm": 857.4995287065359
+    },
+    {
+      "index": 33,
+      "nominal_source_time_min": 33.03333333333333,
+      "mean_40kb_distance_nm": 315.6012065322663,
+      "min_40kb_distance_nm": 54.17103454096919,
+      "max_40kb_distance_nm": 634.2322633713851
+    },
+    {
+      "index": 34,
+      "nominal_source_time_min": 34.03333333333333,
+      "mean_40kb_distance_nm": 293.7662153021932,
+      "min_40kb_distance_nm": 57.55434173941012,
+      "max_40kb_distance_nm": 613.210005805853
+    },
+    {
+      "index": 35,
+      "nominal_source_time_min": 35.03333333333333,
+      "mean_40kb_distance_nm": 308.4477295822998,
+      "min_40kb_distance_nm": 58.047393133180194,
+      "max_40kb_distance_nm": 637.8191349822674
+    },
+    {
+      "index": 36,
+      "nominal_source_time_min": 36.03333333333333,
+      "mean_40kb_distance_nm": 295.8929534607881,
+      "min_40kb_distance_nm": 55.80768822479021,
+      "max_40kb_distance_nm": 707.9844814914284
+    },
+    {
+      "index": 37,
+      "nominal_source_time_min": 37.03333333333333,
+      "mean_40kb_distance_nm": 311.10133608717143,
+      "min_40kb_distance_nm": 51.28596126713047,
+      "max_40kb_distance_nm": 690.243807864367
+    },
+    {
+      "index": 38,
+      "nominal_source_time_min": 38.03333333333333,
+      "mean_40kb_distance_nm": 302.04244908711064,
+      "min_40kb_distance_nm": 53.881814679866416,
+      "max_40kb_distance_nm": 688.8167584540901
+    },
+    {
+      "index": 39,
+      "nominal_source_time_min": 39.03333333333333,
+      "mean_40kb_distance_nm": 312.62167331878663,
+      "min_40kb_distance_nm": 53.772671257478244,
+      "max_40kb_distance_nm": 659.5854726534888
+    },
+    {
+      "index": 40,
+      "nominal_source_time_min": 40.03333333333333,
+      "mean_40kb_distance_nm": 294.7143055394549,
+      "min_40kb_distance_nm": 62.95037674899551,
+      "max_40kb_distance_nm": 654.836431134629
+    },
+    {
+      "index": 41,
+      "nominal_source_time_min": 41.03333333333333,
+      "mean_40kb_distance_nm": 291.29848159911796,
+      "min_40kb_distance_nm": 59.1290903672618,
+      "max_40kb_distance_nm": 721.9882340126335
+    },
+    {
+      "index": 42,
+      "nominal_source_time_min": 42.03333333333333,
+      "mean_40kb_distance_nm": 291.9033727273686,
+      "min_40kb_distance_nm": 49.0560873525705,
+      "max_40kb_distance_nm": 619.772155748228
+    },
+    {
+      "index": 43,
+      "nominal_source_time_min": 43.03333333333333,
+      "mean_40kb_distance_nm": 287.41757153949163,
+      "min_40kb_distance_nm": 50.5420598373599,
+      "max_40kb_distance_nm": 668.7546151063113
+    },
+    {
+      "index": 44,
+      "nominal_source_time_min": 44.03333333333333,
+      "mean_40kb_distance_nm": 290.99787165505904,
+      "min_40kb_distance_nm": 52.16799026197586,
+      "max_40kb_distance_nm": 655.519058852858
+    },
+    {
+      "index": 45,
+      "nominal_source_time_min": 45.03333333333333,
+      "mean_40kb_distance_nm": 304.1343851936267,
+      "min_40kb_distance_nm": 56.24500521842381,
+      "max_40kb_distance_nm": 662.6275152168762
+    },
+    {
+      "index": 46,
+      "nominal_source_time_min": 46.03333333333333,
+      "mean_40kb_distance_nm": 298.8414504678168,
+      "min_40kb_distance_nm": 54.21024754943116,
+      "max_40kb_distance_nm": 640.0746019137707
+    },
+    {
+      "index": 47,
+      "nominal_source_time_min": 47.03333333333333,
+      "mean_40kb_distance_nm": 298.66631862478033,
+      "min_40kb_distance_nm": 51.16154434015966,
+      "max_40kb_distance_nm": 639.3222771658776
+    },
+    {
+      "index": 48,
+      "nominal_source_time_min": 48.03333333333333,
+      "mean_40kb_distance_nm": 295.4999270236612,
+      "min_40kb_distance_nm": 52.806259204620766,
+      "max_40kb_distance_nm": 627.7033707020458
+    },
+    {
+      "index": 49,
+      "nominal_source_time_min": 49.03333333333333,
+      "mean_40kb_distance_nm": 288.11792261802134,
+      "min_40kb_distance_nm": 52.75888452778115,
+      "max_40kb_distance_nm": 676.0225637147045
+    },
+    {
+      "index": 50,
+      "nominal_source_time_min": 50.03333333333333,
+      "mean_40kb_distance_nm": 282.94469812723804,
+      "min_40kb_distance_nm": 60.493806801799785,
+      "max_40kb_distance_nm": 604.3496347356164
+    },
+    {
+      "index": 51,
+      "nominal_source_time_min": 51.03333333333333,
+      "mean_40kb_distance_nm": 293.02650575951594,
+      "min_40kb_distance_nm": 56.78688769782061,
+      "max_40kb_distance_nm": 652.2327228782289
+    },
+    {
+      "index": 52,
+      "nominal_source_time_min": 52.03333333333333,
+      "mean_40kb_distance_nm": 297.95175325560933,
+      "min_40kb_distance_nm": 56.48229548001854,
+      "max_40kb_distance_nm": 622.2027201072245
+    },
+    {
+      "index": 53,
+      "nominal_source_time_min": 53.03333333333333,
+      "mean_40kb_distance_nm": 296.4832358568022,
+      "min_40kb_distance_nm": 54.7037443939338,
+      "max_40kb_distance_nm": 691.6245501187751
+    },
+    {
+      "index": 54,
+      "nominal_source_time_min": 54.03333333333333,
+      "mean_40kb_distance_nm": 301.4250703795117,
+      "min_40kb_distance_nm": 65.32418508083474,
+      "max_40kb_distance_nm": 706.6776002119817
+    },
+    {
+      "index": 55,
+      "nominal_source_time_min": 55.03333333333333,
+      "mean_40kb_distance_nm": 282.83559598596946,
+      "min_40kb_distance_nm": 51.317632792501975,
+      "max_40kb_distance_nm": 626.4961992851681
+    },
+    {
+      "index": 56,
+      "nominal_source_time_min": 56.03333333333333,
+      "mean_40kb_distance_nm": 299.6039916061534,
+      "min_40kb_distance_nm": 56.49778623854128,
+      "max_40kb_distance_nm": 629.4102578924541
+    },
+    {
+      "index": 57,
+      "nominal_source_time_min": 57.03333333333333,
+      "mean_40kb_distance_nm": 293.9625321871164,
+      "min_40kb_distance_nm": 56.422506279744034,
+      "max_40kb_distance_nm": 739.330933940792
+    },
+    {
+      "index": 58,
+      "nominal_source_time_min": 58.03333333333333,
+      "mean_40kb_distance_nm": 289.8252466163292,
+      "min_40kb_distance_nm": 56.26056458340255,
+      "max_40kb_distance_nm": 611.2794193402082
+    },
+    {
+      "index": 59,
+      "nominal_source_time_min": 59.03333333333333,
+      "mean_40kb_distance_nm": 291.1914183277788,
+      "min_40kb_distance_nm": 51.44414279451023,
+      "max_40kb_distance_nm": 594.4783484839038
+    },
+    {
+      "index": 60,
+      "nominal_source_time_min": 60.03333333333333,
+      "mean_40kb_distance_nm": 282.6005420260703,
+      "min_40kb_distance_nm": 53.976848658130216,
+      "max_40kb_distance_nm": 618.9050655890086
+    },
+    {
+      "index": 61,
+      "nominal_source_time_min": 61.03333333333333,
+      "mean_40kb_distance_nm": 285.92633309288124,
+      "min_40kb_distance_nm": 55.47296680030486,
+      "max_40kb_distance_nm": 633.192903744133
+    },
+    {
+      "index": 62,
+      "nominal_source_time_min": 62.03333333333333,
+      "mean_40kb_distance_nm": 292.8753707205584,
+      "min_40kb_distance_nm": 58.09690970641097,
+      "max_40kb_distance_nm": 659.5416927064916
+    },
+    {
+      "index": 63,
+      "nominal_source_time_min": 63.03333333333333,
+      "mean_40kb_distance_nm": 296.0748180472631,
+      "min_40kb_distance_nm": 59.306416013592724,
+      "max_40kb_distance_nm": 672.9043238992091
+    },
+    {
+      "index": 64,
+      "nominal_source_time_min": 64.03333333333333,
+      "mean_40kb_distance_nm": 292.0520771736155,
+      "min_40kb_distance_nm": 56.87264851435781,
+      "max_40kb_distance_nm": 664.9394716657044
+    },
+    {
+      "index": 65,
+      "nominal_source_time_min": 65.03333333333333,
+      "mean_40kb_distance_nm": 299.3185998465288,
+      "min_40kb_distance_nm": 65.71529620609918,
+      "max_40kb_distance_nm": 602.7375104069821
+    },
+    {
+      "index": 66,
+      "nominal_source_time_min": 66.03333333333333,
+      "mean_40kb_distance_nm": 292.7272584215048,
+      "min_40kb_distance_nm": 52.728069474366194,
+      "max_40kb_distance_nm": 600.7632615845747
+    },
+    {
+      "index": 67,
+      "nominal_source_time_min": 67.03333333333333,
+      "mean_40kb_distance_nm": 304.013972078973,
+      "min_40kb_distance_nm": 56.15603044113576,
+      "max_40kb_distance_nm": 601.854632110039
+    },
+    {
+      "index": 68,
+      "nominal_source_time_min": 68.03333333333333,
+      "mean_40kb_distance_nm": 285.896832993773,
+      "min_40kb_distance_nm": 51.555791749096436,
+      "max_40kb_distance_nm": 628.3492447099698
+    },
+    {
+      "index": 69,
+      "nominal_source_time_min": 69.03333333333333,
+      "mean_40kb_distance_nm": 297.71544599182107,
+      "min_40kb_distance_nm": 55.46397770515067,
+      "max_40kb_distance_nm": 618.458578233108
+    },
+    {
+      "index": 70,
+      "nominal_source_time_min": 70.03333333333333,
+      "mean_40kb_distance_nm": 296.77503821851036,
+      "min_40kb_distance_nm": 59.356969820293514,
+      "max_40kb_distance_nm": 588.7497257163186
+    },
+    {
+      "index": 71,
+      "nominal_source_time_min": 71.03333333333333,
+      "mean_40kb_distance_nm": 284.78209371496945,
+      "min_40kb_distance_nm": 52.93865263634223,
+      "max_40kb_distance_nm": 606.4631258783667
+    },
+    {
+      "index": 72,
+      "nominal_source_time_min": 72.03333333333333,
+      "mean_40kb_distance_nm": 298.8844612647395,
+      "min_40kb_distance_nm": 49.563095551021746,
+      "max_40kb_distance_nm": 635.5653030925649
+    },
+    {
+      "index": 73,
+      "nominal_source_time_min": 73.03333333333333,
+      "mean_40kb_distance_nm": 279.3311188731247,
+      "min_40kb_distance_nm": 52.06245702625044,
+      "max_40kb_distance_nm": 638.0887946088665
+    },
+    {
+      "index": 74,
+      "nominal_source_time_min": 74.03333333333333,
+      "mean_40kb_distance_nm": 303.54129424766415,
+      "min_40kb_distance_nm": 55.002263146406705,
+      "max_40kb_distance_nm": 611.24401031048
+    },
+    {
+      "index": 75,
+      "nominal_source_time_min": 75.03333333333333,
+      "mean_40kb_distance_nm": 310.2104643321257,
+      "min_40kb_distance_nm": 51.212790423524055,
+      "max_40kb_distance_nm": 746.6098169910221
+    },
+    {
+      "index": 76,
+      "nominal_source_time_min": 76.03333333333333,
+      "mean_40kb_distance_nm": 294.9534236679381,
+      "min_40kb_distance_nm": 58.43586244379666,
+      "max_40kb_distance_nm": 637.5352814476187
+    },
+    {
+      "index": 77,
+      "nominal_source_time_min": 77.03333333333333,
+      "mean_40kb_distance_nm": 293.79222016853566,
+      "min_40kb_distance_nm": 50.99510147608045,
+      "max_40kb_distance_nm": 718.1876275475176
+    },
+    {
+      "index": 78,
+      "nominal_source_time_min": 78.03333333333333,
+      "mean_40kb_distance_nm": 295.05678175616004,
+      "min_40kb_distance_nm": 54.17333143117789,
+      "max_40kb_distance_nm": 656.6144462654504
+    },
+    {
+      "index": 79,
+      "nominal_source_time_min": 79.03333333333333,
+      "mean_40kb_distance_nm": 294.5818217636639,
+      "min_40kb_distance_nm": 57.360697773382384,
+      "max_40kb_distance_nm": 690.8492854655783
+    }
+  ],
+  "persistence_instrumentation": "One-frame HDF5 flush and OpenMM checkpoint after each saved frame; no force or integrator change"
+}

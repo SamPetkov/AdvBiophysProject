@@ -1,0 +1,6 @@
+gdna_30__sepcont sep -1.541
+gdna_30__sepcont_s2 sep -1.591
+gdna_30__sepcont_s3 sep -1.551
+gdna_30__sep sep -1.565
+gdna_30__sep_s2 sep -1.585
+gdna_30__sep_s3 sep -1.583

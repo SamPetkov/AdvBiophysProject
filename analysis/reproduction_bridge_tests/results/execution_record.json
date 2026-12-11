@@ -1,0 +1,20 @@
+{
+  "new_tests": 35,
+  "retained_source_archive_tests": 14,
+  "retained_adversarial_archive_tests": 13,
+  "old_suites_basis": "user-uploaded release archives; not a fresh whole-repository checkout",
+  "hosted_CI_run": false,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.41",
+  "new_source_hashes": {
+    "bridge_model.py": "575c58527c48f2556d51f68b1dd967c7c95a29d4a07c0f0641b6bcf40a0a4c2d",
+    "plot_results.py": "32d8c42d8da37b9a99d9bbd76d0d2b6139dd045ed84021217b8360c4149ed449",
+    "reproduce.py": "1b59f7ef1495e82f53484b307be1ee74f7cf6bea7d0b7edd0e0fc66f99198e66",
+    "run_bridge.py": "43404a9da48107758f229afd86503f1f8b9357dac2a250cee2a1843d4b937534",
+    "test_results.py": "d58b857e2ee39c75c21efbfec7bba7e92536d6cc60c97eea316a28d28890ab45"
+  },
+  "total_tests_in_this_round": 62
+}

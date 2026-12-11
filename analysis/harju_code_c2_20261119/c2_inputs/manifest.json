@@ -1,0 +1,431 @@
+{
+ "threads": 30,
+ "design": "C2 (proper): the authors' own inference applied to Hi-C simulated by their own model with NO mechanics.\n\nDesign (declared before running):\n  Forward (\"truth\") runs, ChromMaxEnt4D with Hi-C learning OFF:\n    - Hi-C energies = the authors' t = 0 converged energies (deposited 0-min run input): the chromosome's\n      t = 0 organisation, no fork-local mechanics;\n    - forks: the measured spread (30 threads, quantiles of the fitted initiation distribution; 30 min centred\n      on the authors' fork = data's copy-number step, 45 min fit median = their fork), or a single sharp fork\n      (null control);\n    - sister-ori separation energy learned to the microscopy target (0.791 / 0.852 of cell length), started\n      from the published separation energy; averaged over replicated threads (c1_make, C1_SEP_LR).\n    The averaged contacts of the second half of the rounds are the synthetic Hi-C target.\n  Inference runs (the authors' procedure, single sharp fork at their published position):\n    - cold start from the same t = 0 energies (no knowledge of the real 30/45-min pattern), Hi-C learning\n      rate 0.05 with their update cap, 120 rounds of 2e7 moves after a 1e9-move burn-in, ori separation\n      learned to the same microscopy target;\n    - targets: synthetic dispersed (C2 test), synthetic single-fork (null), and the REAL processed map\n      (protocol validation: must reproduce the published bands before the synthetic results are used).\nOutput: c2_inputs/ (copy to Procida ~/harju_c2/) and c2_inputs/manifest.json (for the readout).\n",
+ "runs": {
+  "fwd_spread_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": [
+    484,
+    440,
+    416,
+    400,
+    388,
+    372,
+    364,
+    352,
+    344,
+    336,
+    328,
+    320,
+    312,
+    304,
+    296,
+    288,
+    280,
+    272,
+    264,
+    256,
+    248,
+    240,
+    232,
+    220,
+    212,
+    196,
+    184,
+    168,
+    144,
+    100
+   ],
+   "role": "truth: dispersed, no mechanics"
+  },
+  "fwd_single_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "truth: single fork, no mechanics (null)"
+  },
+  "inf_spread_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2 test",
+   "target": "fwd_spread_30 contacts, rounds 30-59"
+  },
+  "inf_single_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "null control",
+   "target": "fwd_single_30 contacts, rounds 30-59"
+  },
+  "inf_real_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "protocol validation",
+   "target": "real processed map"
+  },
+  "fwdA_spread_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": [
+    484,
+    440,
+    416,
+    400,
+    388,
+    372,
+    364,
+    352,
+    344,
+    336,
+    328,
+    320,
+    312,
+    304,
+    296,
+    288,
+    280,
+    272,
+    264,
+    256,
+    248,
+    240,
+    232,
+    220,
+    212,
+    196,
+    184,
+    168,
+    144,
+    100
+   ],
+   "role": "truth A (spread): t=0 energies, no sister-sister energy"
+  },
+  "infA_spread_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2-A inference on truth A (spread)",
+   "target": "fwdA_spread_30 contacts, rounds 30-59"
+  },
+  "fwdA_single_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "truth A (single): t=0 energies, no sister-sister energy"
+  },
+  "infA_single_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2-A inference on truth A (single)",
+   "target": "fwdA_single_30 contacts, rounds 30-59"
+  },
+  "infB_spread_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2-B inference on Gaussian truth (spread)",
+   "target": "analysis/physical_model_20261117 population layer, all cells replicate"
+  },
+  "infB_single_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "C2-B inference on Gaussian truth (single)",
+   "target": "analysis/physical_model_20261117 population layer, all cells replicate"
+  },
+  "fwd_spread_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": [
+    656,
+    612,
+    588,
+    568,
+    556,
+    544,
+    532,
+    524,
+    512,
+    504,
+    496,
+    488,
+    480,
+    472,
+    464,
+    456,
+    452,
+    444,
+    436,
+    428,
+    420,
+    408,
+    400,
+    392,
+    380,
+    368,
+    352,
+    336,
+    312,
+    268
+   ],
+   "role": "truth: dispersed, no mechanics"
+  },
+  "inf_spread_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2 test",
+   "target": "fwd_spread_45 contacts, rounds 30-59"
+  },
+  "inf_real_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "protocol validation",
+   "target": "real processed map"
+  },
+  "fwdA_spread_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": [
+    656,
+    612,
+    588,
+    568,
+    556,
+    544,
+    532,
+    524,
+    512,
+    504,
+    496,
+    488,
+    480,
+    472,
+    464,
+    456,
+    452,
+    444,
+    436,
+    428,
+    420,
+    408,
+    400,
+    392,
+    380,
+    368,
+    352,
+    336,
+    312,
+    268
+   ],
+   "role": "truth A (spread): t=0 energies, no sister-sister energy"
+  },
+  "infA_spread_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2-A inference on truth A (spread)",
+   "target": "fwdA_spread_45 contacts, rounds 30-59"
+  },
+  "fwdA_single_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "truth A (single): t=0 energies, no sister-sister energy"
+  },
+  "infA_single_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2-A inference on truth A (single)",
+   "target": "fwdA_single_45 contacts, rounds 30-59"
+  },
+  "infB_spread_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2-B inference on Gaussian truth (spread)",
+   "target": "analysis/physical_model_20261117 population layer, all cells replicate"
+  },
+  "infB_single_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "C2-B inference on Gaussian truth (single)",
+   "target": "analysis/physical_model_20261117 population layer, all cells replicate"
+  },
+  "infM_T1gain_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + T1 {}, cohesion x1.0, read gain a=0.43829356752190063",
+   "target": "Gaussian population layer, spread as C2-B, gain a=0.43829356752190063"
+  },
+  "infM_T1gain_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + T1 {}, cohesion x1.0, read gain a=0.43829356752190063",
+   "target": "Gaussian population layer, spread as C2-B, gain a=0.43829356752190063"
+  },
+  "infM_M2k04_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + M2 {'kappa': -0.4}, cohesion x1.0, read gain a=1.0",
+   "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
+  },
+  "infM_M2k04_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "fork-mechanism Stage 2: Gaussian truth + M2 {'kappa': -0.4}, cohesion x1.0, read gain a=1.0",
+   "target": "Gaussian population layer, spread as C2-B, gain a=1.0"
+  },
+  "infM_TM4N1_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + N1 {}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4N1_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + N1 {}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SC10_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SC10 {'parts': ['SC10']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SC10_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SC10 {'parts': ['SC10']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SC100_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SC100 {'parts': ['SC100']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SC100_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SC100 {'parts': ['SC100']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLN_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLN {'parts': ['SCLN']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLN_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLN {'parts': ['SCLN']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4NAP16_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + NAP16 {'parts': ['NAP16']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4NAP16_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + NAP16 {'parts': ['NAP16']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4PLAT_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + PLAT {'parts': ['PLAT']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4PLAT_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + PLAT {'parts': ['PLAT']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4PULL_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + PULL {'parts': ['PULL']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4PULL_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + PULL {'parts': ['PULL']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4GLOB_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + GLOB {'parts': ['GLOB']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4GLOB_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + GLOB {'parts': ['GLOB']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLNNAP16_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLNNAP16 {'parts': ['SCLN', 'NAP16']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLNNAP16_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLNNAP16 {'parts': ['SCLN', 'NAP16']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLNPLATGLOB_30": {
+   "stage": 30,
+   "stage_lin_length": 292,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLNPLATGLOB {'parts': ['SCLN', 'PLAT', 'GLOB']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  },
+  "infM_TM4SCLNPLATGLOB_45": {
+   "stage": 45,
+   "stage_lin_length": 456,
+   "fork_table": null,
+   "role": "TM4 (6 Dec): Gaussian truth + SCLNPLATGLOB {'parts': ['SCLN', 'PLAT', 'GLOB']}, cohesion x1, a=1",
+   "target": "Gaussian population layer, spread as C2-B, a=1"
+  }
+ }
+}

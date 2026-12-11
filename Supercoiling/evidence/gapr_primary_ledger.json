@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "audited_utc": "2026-11-08",
+  "purpose": "Literature constraints, not a fitted parameter file or digitized dataset.",
+  "sources": {
+    "wei2026": {
+      "doi": "10.1093/nar/gkag729",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13408042/",
+      "publisher_url": "https://academic.oup.com/nar/article/54/14/gkag729/8743814",
+      "supplement_url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/13408042/bin/gkag729_supplemental_files.zip",
+      "access": "Main-text and captions inspected; supplement NOT acquired."
+    },
+    "guo2018": {
+      "doi": "10.1016/j.cell.2018.08.029",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6173638/",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30220456/",
+      "access": "Indexed primary full-text, methods, Figure7 and FigureS7 captions inspected."
+    }
+  },
+  "wei2026": {
+    "buffer": {"Tris_mM": 20, "NaCl_mM": 100, "pH_methods": 7.5, "pH_analysis": 7.4},
+    "tether_bp": {"methods_approx": 11100, "core": 9492, "each_handle_approx": 800, "results_approx": 11400},
+    "mechanical_titration_Fig2b": {
+      "observable": "extension-maximum linking-number shift",
+      "force_pN": 0.25,
+      "Kd_apparent_nM": 475,
+      "Kd_reported_error_nM": 30,
+      "Hill_concentration": 3.25,
+      "Hill_reported_error": 0.35,
+      "saturated_preferred_sigma_shift_approx": 0.015,
+      "status": "fit; not torque-affinity or directly measured occupancy"
+    },
+    "bending_Fig3c": {
+      "method": "nicked-DNA force-extension WLC fit",
+      "force_scan_pN": [0.1, 5.5],
+      "low_concentration_nM_max": 250,
+      "A_low_nm_approx": 40,
+      "saturation_concentration_nM_range": [1250, 1500],
+      "A_saturated_nm_approx": 70
+    },
+    "contour_Fig3d": {"L_values_nm": null, "trend": "decrease", "status": "numeric values unavailable"},
+    "torsion_Fig4b": {
+      "method": "curvature plus fitted A,L; model-derived",
+      "C_bare_nm_approx": 90,
+      "C_saturated_nm_approx": 120,
+      "saturation_concentration_nM_min_approx": 1000,
+      "valid_force_pN": 0.25,
+      "exclude_at_force_pN": 0.5,
+      "exclude_concentration_nM_above": 300,
+      "exclusion_reason": "strand separation"
+    },
+    "plectoneme_Fig4c": {"P_values_nm": null, "trend": "slight increase; force-dependent", "method": "postbuckling-slope inference"},
+    "buckling_Fig4de": {
+      "observable": "positive buckling minus shifted extension-maximum linking number",
+      "approximate_pairs_force_pN_width_turns": [[0.25, 8], [0.5, 15]],
+      "concentration_trend": "approximately constant; captions describe slight decrease"
+    },
+    "washout_Fig6": {
+      "GapR_nM": 600,
+      "force_pN": 0.25,
+      "observation_min": 60,
+      "result": "little/no detectable dissociation",
+      "koff_per_second": null,
+      "competitor_DNA_ng_per_uL": 10,
+      "competition_result": "enhanced dissociation; no calibrated kinetic law"
+    },
+    "pretwist_Fig7": {"GapR_nM": 400, "binding_force_pN": 1, "binding_time_min": 10, "binding_turns": [0, 15], "N": 4, "P_value": 0.13},
+    "BLI_Fig5": {
+      "substrate_bp": 50,
+      "columns": ["GC_percent", "Kd_nM", "Kd_error_nM", "Hill", "Hill_error"],
+      "rows": [[20, 313, 46, 1.8, 0.2], [50, 344, 34, 2.2, 0.13], [68, 413, 33, 2.2, 0.3], [80, 529, 52, 4.2, 0.2]]
+    }
+  },
+  "guo2018": {
+    "assay": {"DNA": "pUC19", "DNA_ng": 40, "volume_uL": 16, "temperature_C": 30, "ATP_mM": 2},
+    "GapR_reported_nM": 400,
+    "rates": {
+      "readout": "slope of substrate-band fraction versus time; deliberately low enzyme activity",
+      "Caulo_topoIV_positive_relaxation_fold_approx": 4,
+      "Caulo_topoIV_negative_relaxation_fold_approx": 1.3,
+      "Caulo_gyrase_positive_relaxation_fold_approx": 2,
+      "Caulo_gyrase_negative_generation_fold_approx": 2,
+      "elementary_turn_removal_per_second": null
+    },
+    "enzyme_concentrations_nM": {
+      "topoIV_positive_relaxation": 2.34,
+      "topoIV_negative_relaxation": 17.55,
+      "gyrase_positive_relaxation_methods": 2.81,
+      "gyrase_negative_generation": 12.5,
+      "gyrase_FigS7E": 6.25
+    },
+    "buffer_topoIV": {"Tris_mM": 50, "pH": 8, "potassium_glutamate_mM": 30, "MgCl2_mM": 6, "glycerol_percent": 0.5, "BSA_ug_per_mL": 12.5, "DTT_mM": 12.5},
+    "buffer_gyrase": {"Tris_mM": 30, "pH": 8, "potassium_glutamate_mM": 120, "MgCl2_mM": 5.5, "glycerol_percent": 10, "BSA_mg_per_mL": 0.1, "DTT_mM": 1},
+    "concentration_ambiguity": {
+      "methods_quote": "1.5 μL of 400 nM GapR",
+      "final_reaction_uL": 16,
+      "literal_final_nM_computed": 37.5,
+      "caption_and_results_nM": 400,
+      "resolution": null
+    },
+    "species_control": "Caulobacter GapR did not stimulate E.coli topoIV positive relaxation at reported 400nM.",
+    "mechanism": "direct recruitment versus substrate stabilization unresolved"
+  },
+  "retrieval_failures": [
+    {"target": "Wei TableS1", "path": "PMC supplement", "result": "preparing-download/browser challenge; no data"},
+    {"target": "Wei TableS1", "path": "EuropePMC supplementaryFiles API", "result": "XML error: upstream Connection refused; not ZIP"},
+    {"target": "Wei XML", "path": "EuropePMC fullTextXML API", "result": "HTTP500"}
+  ],
+  "not_identified": [
+    "Concentration-specific A,C,P,L means and uncertainties from TableS1",
+    "A calibrated torque-dependent GapR binding law",
+    "A cellular GapR dissociation or exchange rate",
+    "A cellular basal topoisomerase rate or universal catalytic multiplier",
+    "An experimentally validated GapR-mediated crosslink spring",
+    "A Harju chromosome-distance fitting target"
+  ]
+}

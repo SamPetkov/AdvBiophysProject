@@ -1,0 +1,48 @@
+{
+  "retrieved_utc": "2026-11-08T22:18:09.320266+00:00",
+  "record_url": "https://zenodo.org/api/records/15099820",
+  "record_doi": "10.5281/zenodo.15099820",
+  "record_revision": 4,
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "archive": {
+    "id": "82e8bde4-b81a-4983-a1dc-b43bed6bec9c",
+    "key": "Results_MD_1D.tar.gz",
+    "size": 2383570875,
+    "checksum": "md5:f798eea41ae29d0a2a06b04ab2aee1e5",
+    "links": {
+      "self": "https://zenodo.org/api/records/15099820/files/Results_MD_1D.tar.gz/content"
+    }
+  },
+  "retrieved_prefix_size_bytes": 10485760,
+  "retrieved_prefix_sha256": "67448de34298ad11fc515037bff09719dc209a3a16166a710da6c1140cbb83c1",
+  "http_headers": {
+    "Content-Range": "bytes 0-10485759/2383570875",
+    "Content-Length": "10485760",
+    "ETag": null,
+    "Last-Modified": null
+  },
+  "published_archive_md5_verified": false,
+  "limitation": "Only a bounded initial gzip stream was fetched. The full archive MD5 and gzip end-of-stream CRC were NOT verified. The complete extracted tar member has a local SHA-256.",
+  "members_seen": [
+    {
+      "name": "Results_MD_1D",
+      "size": 0
+    },
+    {
+      "name": "Results_MD_1D/Replicating_fork_bypass_caulobacter_N_1620_M_40_loopsize_480.00000000000006_ter_size_40_ter_strength_100_ori_aff_14580.000000000004_t_stall_0.11666666666666667",
+      "size": 0
+    },
+    {
+      "name": "Results_MD_1D/Replicating_fork_bypass_caulobacter_N_1620_M_40_loopsize_480.00000000000006_ter_size_40_ter_strength_100_ori_aff_14580.000000000004_t_stall_0.11666666666666667/simulation_346.h5",
+      "size": 6263296
+    }
+  ],
+  "extracted_member": {
+    "local_filename": "zenodo_first_1d.h5",
+    "member_name": "Results_MD_1D/Replicating_fork_bypass_caulobacter_N_1620_M_40_loopsize_480.00000000000006_ter_size_40_ter_strength_100_ori_aff_14580.000000000004_t_stall_0.11666666666666667/simulation_346.h5",
+    "size_bytes": 6263296,
+    "sha256": "e96a5797c03cef89f1fe623198d06c6b99beb524e13501efa73c8d25d77b5555"
+  }
+}

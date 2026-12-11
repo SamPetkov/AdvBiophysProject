@@ -1,0 +1,187 @@
+{
+  "generated_utc": "2026-11-09T10:27:42.105284+00:00",
+  "source_commit": "dc4a0d00986ea15470a25f90b1d5ffd99da72902",
+  "source_files": [
+    {
+      "path": "forces.py",
+      "sha256": "169fdeb853c38608ec7cf22178b8a03c38e2d96c2371ad3fcbccc7ca5ce5d34b"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/bacterial_bypassing.pyx",
+      "sha256": "c640c36c8c7be803c70817688703ac3a858aedf4dedacde3224816a31e2ba05f"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/bacterial_no_bypassing.pyx",
+      "sha256": "88c02b60b78d7e6c2b2f0b762aca18fd01bd415e3380f1b81129dee6ed7ad686"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing.pyx",
+      "sha256": "71baf688d8565e3bcf49ca1ee5c59dc7e26dc4e7966d383c760315397e0b20ce"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing_fork_bypassing.pyx",
+      "sha256": "8f6ba3b5c2de1c456c357d844d25da87ac5694490403b95ff2e3f3ac758c3449"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_no_bypassing.pyx",
+      "sha256": "04dc969a424e343125cfa4bcb97aba40cc677f5f22eae9183b02753f84df4b78"
+    },
+    {
+      "path": "looplib_bacterial/setup.py",
+      "sha256": "3ab06ce1a0c9cc2f9d66c1f3225f9740b1b8b19dbce0860234fd6f9aff590747"
+    },
+    {
+      "path": "replicating_no_smcs.py",
+      "sha256": "ebf0ee37c0a2f3ce1bcd2a310014c014ea6e10c2231ec8f467066d5aeb5f1633"
+    },
+    {
+      "path": "replicating_no_smcs_edit_springs.py",
+      "sha256": "c1b22255f7980023699a5f387e18725de9ba5e45bce32ff3637e98152cc6a7f5"
+    },
+    {
+      "path": "replicating_smcs.py",
+      "sha256": "b83d1b7f234e8d950443fda3119105c3509eb963ea7e769a7b2db29d71427137"
+    },
+    {
+      "path": "replicating_smcs_edit_springs.py",
+      "sha256": "145ea47b5d73b9fc2e8e504a65f0fcbc0063b26a932217fe083659c81ab04271"
+    },
+    {
+      "path": "src/bacterial_species.py",
+      "sha256": "faf289945260150407d9718cc630da022166a64efd3301205813bda4a87c16cb"
+    },
+    {
+      "path": "src/simulations_1D/one_dimension_bacterial_bypass.py",
+      "sha256": "05ec2bb3458a8a517e85191f5cf40f339e7e668c817509dc5b57f249bb9c9c2b"
+    },
+    {
+      "path": "src/simulations_1D/one_dimension_bacterial_no_bypass.py",
+      "sha256": "7fe0e46315ecb2067b7071531d81060e992f10deb606245bb8ac4b07d779081e"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_bypass.py",
+      "sha256": "57f91bd7994b02e8d21ef822d6d8f7e814f1c608de4264f9c8275b6f788b74e6"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_fork_bypass.py",
+      "sha256": "70e0348acd381250fa3e6c3953125faa79d31021c8a5d6be615e49a709262cd2"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_no_bypass.py",
+      "sha256": "265ba37ddbc400e658a68b4369f85767a25389326368f57fc447610790fc4998"
+    },
+    {
+      "path": "src/simulations_3D/replicating_no_smcs.py",
+      "sha256": "670170d3a972dee285eb13cbdabf052f9bd395a9eb04d033983df8ad0d91fbb1"
+    },
+    {
+      "path": "src/simulations_3D/replicating_no_smcs_edit_springs.py",
+      "sha256": "fd5bc1cdb862d00c75fd3fa5997b5a6f605ea0ffae766842da9103a3a63940df"
+    },
+    {
+      "path": "src/simulations_3D/replicating_smcs.py",
+      "sha256": "700204a22d0a11d450b0928899a8b18a0d23dd1d68c92e0da92e3c050f15e46d"
+    },
+    {
+      "path": "src/simulations_3D/replicating_smcs_edit_springs.py",
+      "sha256": "6e6128fd11a919c3ba56eff44e68ee9698b1ffa553ad7bf53d9ac8f13f7281a2"
+    },
+    {
+      "path": "src/simulations_3D/steady_state_fixed_smcs.py",
+      "sha256": "0f47e7ab3a84b296882a3645c37a3e5a99f6332cbeb966573e07bb685a26ec11"
+    },
+    {
+      "path": "src/simulations_3D/steady_state_no_smcs.py",
+      "sha256": "fbbe165dc69fe4f10c894146a0044b127754da21dda3b9f41bb2ab00e78c58c5"
+    },
+    {
+      "path": "src/simulations_3D/steady_state_smcs.py",
+      "sha256": "deba42eef2d81cd53895f91d1961ae80d5170074844ae14414e90e7f41138718"
+    },
+    {
+      "path": "steady_state_no_smcs.py",
+      "sha256": "1eb6a591095b4c69119932c595e89df57cb856f0176555b508a7b1d656707a92"
+    },
+    {
+      "path": "steady_state_smcs.py",
+      "sha256": "938186f3df9c981b4163f6c6ee82614988e40ca216c44e4a757199e8ddd7bc5c"
+    }
+  ],
+  "status": "completed_short_original_3D_execution_control_not_full_Figure5",
+  "input_sha256": "1ff970f5e720f34d23aad8eb52412084bf46031c7f2436d2e831ac252a5216d2",
+  "frames": 62,
+  "input_time_min_range": [
+    0.018667360131189525,
+    1.1986634362016844
+  ],
+  "source_time_convention": "Original nominal 1/60-min schedule and preceding-sample lookup, including first-sample fallback; not re-timed to irregular HDF5 timestamps",
+  "steps_per_sample": 3500,
+  "source_burnin_steps": 1750000,
+  "monomers_per_copy": 1620,
+  "copies": 2,
+  "kb_per_monomer": 2.5,
+  "monomer_size_nm": 50,
+  "platform": "cuda",
+  "wall_seconds": 320.627612161,
+  "seed": null,
+  "limitations": [
+    "Single short realization; no production statistics or convergence claim",
+    "Original source may allow chain crossings; no explicit twist/writhe",
+    "Nominal early-time source clock retained; full-cycle timing audit remains required",
+    "No zero-time saved polymer ensemble for relative-distance validation"
+  ],
+  "packages": {
+    "openmm": "8.6.1",
+    "polychrom": "0.1.1",
+    "numpy": "1.26.4",
+    "h5py": "3.12.1"
+  },
+  "snapshots": [
+    {
+      "index": 0,
+      "nominal_source_time_min": 0.03333333333333333,
+      "mean_40kb_distance_nm": 316.6269236939462,
+      "min_40kb_distance_nm": 57.521743167135895,
+      "max_40kb_distance_nm": 729.3932201561363
+    },
+    {
+      "index": 1,
+      "nominal_source_time_min": 0.2,
+      "mean_40kb_distance_nm": 314.50015126521896,
+      "min_40kb_distance_nm": 62.99804063051522,
+      "max_40kb_distance_nm": 713.9599060664253
+    },
+    {
+      "index": 2,
+      "nominal_source_time_min": 0.36666666666666664,
+      "mean_40kb_distance_nm": 327.4692359296368,
+      "min_40kb_distance_nm": 59.81011392304474,
+      "max_40kb_distance_nm": 744.6037793789847
+    },
+    {
+      "index": 3,
+      "nominal_source_time_min": 0.5333333333333333,
+      "mean_40kb_distance_nm": 324.0646254333938,
+      "min_40kb_distance_nm": 54.60082431288975,
+      "max_40kb_distance_nm": 755.8614273783102
+    },
+    {
+      "index": 4,
+      "nominal_source_time_min": 0.7,
+      "mean_40kb_distance_nm": 319.4819309475692,
+      "min_40kb_distance_nm": 54.797352148897915,
+      "max_40kb_distance_nm": 717.6297796705181
+    },
+    {
+      "index": 5,
+      "nominal_source_time_min": 0.8666666666666667,
+      "mean_40kb_distance_nm": 320.92333440319555,
+      "min_40kb_distance_nm": 53.002356697264474,
+      "max_40kb_distance_nm": 657.7577403590701
+    }
+  ]
+}

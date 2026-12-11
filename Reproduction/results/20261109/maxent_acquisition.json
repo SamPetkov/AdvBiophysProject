@@ -1,0 +1,24 @@
+{
+  "retrieved_utc": "2026-11-09T10:18:32.121455+00:00",
+  "record_url": "https://zenodo.org/api/records/15099820",
+  "doi": "10.5281/zenodo.15099820",
+  "revision": 4,
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "file": {
+    "id": "8e87d54d-778b-48f3-97a3-b3647f369bb6",
+    "key": "4D-MaxEnt_results.tar.gz",
+    "size": 337515746,
+    "checksum": "md5:afd2b34eed76dcbe7b84ddb027070ee6",
+    "links": {
+      "self": "https://zenodo.org/api/records/15099820/files/4D-MaxEnt_results.tar.gz/content"
+    }
+  },
+  "hashes": {
+    "md5": "afd2b34eed76dcbe7b84ddb027070ee6",
+    "sha256": "c7586094596764f995b9e1bc4d30e3fd8bd40266e252c2fbe6fd2ae62507b96e"
+  },
+  "published_md5_verified": true,
+  "raw_data_path": ".cache/data/4D-MaxEnt_results.tar.gz"
+}

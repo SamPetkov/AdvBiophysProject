@@ -1,0 +1,16 @@
+{
+  "basis": "Recovered earlier user-project notebook exports, not newly downloaded HDF5; Table S2 numbers independently compared to uploaded SI PDF page32.",
+  "notebook_sha256": "c08c2c35035d9f5427d041d3c07ea01bf37dadfe4c6d6fa2a18dd0fe8bf5083c",
+  "original_hdf5_sha256_recorded_not_reverified": "ee83c727630ce8267c50318c4e395c0e5a42d309450b468cc7cd4b816a626532",
+  "upstream_commit": "65451b795a580943b25b64ca4b839de5ad0ebd6e",
+  "source_pdf_sha256": "3681be785a0d61b82d7dc84026e45a80d0a304ac6abb7439d3a8532d38e5f685",
+  "local_distance_halfspan_kb": 20,
+  "window_labels_are_halfwidths": true,
+  "biological_replicates": false,
+  "files": {
+    "fork_positions.csv": "d9a47542ca90d95747153c92fe2a00fc4207563fb692fa3a1f5ccc1f4eadf595",
+    "window_series.csv": "ef3a443368aa7ad6d6e6fb3c3252da9fe170b1949ac3d3f8a7e2c97a761ad9ad",
+    "ahead_window_exports.csv": "7d409e7a6f930778284fec2f2e9dcc4e18b7385cc6f64c15d69d724cd2806a6f"
+  },
+  "ahead_export": "Independent averaging in this round of recovered 405-locus ns=2 profile: inclusive fork:fork+w or fork-w:fork windows, matching upstream Plots.jl. Full 405-locus CSV retained in downloadable package, not a newly acquired HDF5."
+}

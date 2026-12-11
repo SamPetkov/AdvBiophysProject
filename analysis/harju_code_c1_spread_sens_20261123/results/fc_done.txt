@@ -1,0 +1,28 @@
+exit 0 0 Wed 25 Nov 2026 05:07:09 PM CET
+       JobID                      JobName      State               Start                 End 
+69472                        c1f_validate  COMPLETED 2026-11-25T13:31:57 2026-11-25T13:31:57 
+69473                        c1f_validate  COMPLETED 2026-11-25T13:32:13 2026-11-25T13:32:45 
+69474                c1f_gdna_30__gate_s1  COMPLETED 2026-11-25T13:34:20 2026-11-25T15:43:56 
+69475            c1f_gdna_30__gatecont_s1  COMPLETED 2026-11-25T15:43:56 2026-11-25T16:43:16 
+69476                c1f_gdna_30__gate_s2  COMPLETED 2026-11-25T13:35:35 2026-11-25T15:46:48 
+69477            c1f_gdna_30__gatecont_s2  COMPLETED 2026-11-25T15:46:48 2026-11-25T16:48:03 
+69478                c1f_gdna_30__gate_s3  COMPLETED 2026-11-25T13:36:50 2026-11-25T15:46:15 
+69479            c1f_gdna_30__gatecont_s3  COMPLETED 2026-11-25T15:46:15 2026-11-25T16:47:17 
+69480                c1f_gdna_30__grad_s1  COMPLETED 2026-11-25T13:37:50 2026-11-25T15:52:39 
+69481            c1f_gdna_30__gradcont_s1  COMPLETED 2026-11-25T15:52:39 2026-11-25T16:56:22 
+69482                c1f_gdna_30__grad_s2  COMPLETED 2026-11-25T13:39:18 2026-11-25T15:52:38 
+69483            c1f_gdna_30__gradcont_s2  COMPLETED 2026-11-25T15:52:38 2026-11-25T16:52:35 
+69484                c1f_gdna_30__grad_s3  COMPLETED 2026-11-25T13:40:18 2026-11-25T15:52:25 
+69485            c1f_gdna_30__gradcont_s3  COMPLETED 2026-11-25T15:52:25 2026-11-25T16:54:40 
+gdna_30__gatecont_s1 sep -0.8314
+gdna_30__gatecont_s2 sep -0.73
+gdna_30__gatecont_s3 sep -0.804
+gdna_30__gate_s1 sep -0.7664
+gdna_30__gate_s2 sep -0.8432
+gdna_30__gate_s3 sep -0.8891
+gdna_30__gradcont_s1 sep -3.613
+gdna_30__gradcont_s2 sep -3.621
+gdna_30__gradcont_s3 sep -3.66
+gdna_30__grad_s1 sep -3.543
+gdna_30__grad_s2 sep -3.524
+gdna_30__grad_s3 sep -3.589

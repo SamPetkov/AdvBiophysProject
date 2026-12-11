@@ -1,0 +1,18 @@
+{
+  "drive_file_id": "1OJFY-Pi0QiWKb0IgPD27_EdPMpMsKWcN",
+  "drive_file_name": "media-1.pdf",
+  "source_url": "https://drive.google.com/file/d/1OJFY-Pi0QiWKb0IgPD27_EdPMpMsKWcN/view",
+  "bytes": 13344494,
+  "sha256": "3681be785a0d61b82d7dc84026e45a80d0a304ac6abb7439d3a8532d38e5f685",
+  "pages": 34,
+  "version": "Supplied supplement; version unverified. Contains Maria Billini while supplied main PDF does not.",
+  "read_sections": [
+    "Input Hi-C and replication/cell-size processing, pp3-4",
+    "Microscopy-resolution correction, p8",
+    "Mechanistic model and length/time calibration, pp8-11",
+    "Local-extension and density/loop-size controls, pp11-14",
+    "Figure S14-S16 captions, pp28-29",
+    "Table S2, p32"
+  ],
+  "pending": "Full manuscript/supplement version reconciliation and panel-specific calibration conditions"
+}

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.build/
+
+# Large binaries and local caches
+.cache/
+*.sqlite
+*.h5
+*.hdf5
+*.pyd
+*.so
+*.exe
+
+# Generated scratch outputs
+scratch/
+tmp/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,429 @@
+{
+  "generated_utc": "2026-11-08T22:17:52.440445+00:00",
+  "status": "completed_short_source_baseline_not_Figure5_reproduction",
+  "source_commit": "dc4a0d00986ea15470a25f90b1d5ffd99da72902",
+  "core": "replicating_bacterial_bypassing_fork_bypassing",
+  "core_modified": false,
+  "source_files": [
+    {
+      "path": "README.md",
+      "size": 2468,
+      "git_blob_sha1": "98a9bff04e614e7326d440f9e8e04c4b5f55865e",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/README.md",
+      "sha256": "79a6cf3dbac6235693ba56b656c0f6a9f4706436ef84396b91237e66ea7acda3"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1097,
+      "git_blob_sha1": "2e050701465364baea266027159bbde1c155c6ed",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/LICENSE",
+      "sha256": "9f8b708d318150ca2d34abb732fca256dde2c18aeacfcb69ad0a38b87eb6bc19"
+    },
+    {
+      "path": "src/simulations_1D/replicating_bacterial_fork_bypass.py",
+      "size": 5307,
+      "git_blob_sha1": "8d4d568a59bcae7a6e647dd9e5ceb221e0926809",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/src/simulations_1D/replicating_bacterial_fork_bypass.py",
+      "sha256": "70e0348acd381250fa3e6c3953125faa79d31021c8a5d6be615e49a709262cd2"
+    },
+    {
+      "path": "src/bacterial_species.py",
+      "size": 6678,
+      "git_blob_sha1": "c9d7d4e664912af6ce7ea5728830377440e851ad",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/src/bacterial_species.py",
+      "sha256": "faf289945260150407d9718cc630da022166a64efd3301205813bda4a87c16cb"
+    },
+    {
+      "path": "looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing_fork_bypassing.pyx",
+      "size": 34271,
+      "git_blob_sha1": "3877f3890a151f5c0914c3a390c6a1dd06344a59",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/looplib_bacterial/looplib_bacterial/replicating_bacterial_bypassing_fork_bypassing.pyx",
+      "sha256": "8f6ba3b5c2de1c456c357d844d25da87ac5694490403b95ff2e3f3ac758c3449"
+    },
+    {
+      "path": "replicating_smcs_edit_springs.py",
+      "size": 6069,
+      "git_blob_sha1": "47fecfde22efd68308bf02e4f39e79f28860562b",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/replicating_smcs_edit_springs.py",
+      "sha256": "145ea47b5d73b9fc2e8e504a65f0fcbc0063b26a932217fe083659c81ab04271"
+    },
+    {
+      "path": "src/simulations_3D/replicating_smcs_edit_springs.py",
+      "size": 22097,
+      "git_blob_sha1": "226aa4ccfdbcdca66d25d85e11333c2e83a297cd",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/src/simulations_3D/replicating_smcs_edit_springs.py",
+      "sha256": "6e6128fd11a919c3ba56eff44e68ee9698b1ffa553ad7bf53d9ac8f13f7281a2"
+    },
+    {
+      "path": "looplib_bacterial/setup.py",
+      "size": 797,
+      "git_blob_sha1": "c6f09d8ef8f696814a8d4d600283fa191a354767",
+      "url": "https://raw.githubusercontent.com/PLSysGitHub/loop-extrusion_with_replication/dc4a0d00986ea15470a25f90b1d5ffd99da72902/looplib_bacterial/setup.py",
+      "sha256": "3ab06ce1a0c9cc2f9d66c1f3225f9740b1b8b19dbce0860234fd6f9aff590747"
+    }
+  ],
+  "parameters": {
+    "L": 1620,
+    "N": 40,
+    "R_OFF": {
+      "encoding": "run_length",
+      "shape": [
+        3240
+      ],
+      "dtype": "<f8",
+      "sha256_c_order_bytes": "fef8e72c8d019006f6f8b9fbe706d5b7131ea60f816818c5fcf05297d8e89524",
+      "segments": [
+        [
+          0,
+          780,
+          0.03
+        ],
+        [
+          780,
+          820,
+          3.0
+        ],
+        [
+          820,
+          2400,
+          0.03
+        ],
+        [
+          2400,
+          2440,
+          3.0
+        ],
+        [
+          2440,
+          3240,
+          0.03
+        ]
+      ]
+    },
+    "R_ON": {
+      "encoding": "run_length",
+      "shape": [
+        3240
+      ],
+      "dtype": "<f8",
+      "sha256_c_order_bytes": "6cc70aaed32716cac109ef9f29c374832d2c68edccb45ed95e6609c11b5e2b25",
+      "segments": [
+        [
+          0,
+          1,
+          1620.0
+        ],
+        [
+          1,
+          780,
+          1.0
+        ],
+        [
+          780,
+          820,
+          0.0
+        ],
+        [
+          820,
+          1620,
+          1.0
+        ],
+        [
+          1620,
+          1621,
+          1620.0
+        ],
+        [
+          1621,
+          2400,
+          1.0
+        ],
+        [
+          2400,
+          2440,
+          0.0
+        ],
+        [
+          2440,
+          3240,
+          1.0
+        ]
+      ]
+    },
+    "R_EXTEND": 7.2,
+    "R_SHRINK": 0.0,
+    "R_BYPASS": 3.91304347826087,
+    "R_FORK": 9.529411764705882,
+    "T_MAX": 10.0,
+    "N_SNAPSHOTS": 600,
+    "PROCESS_NAME": "replicating",
+    "ACTIVATION_TIMES": {
+      "encoding": "run_length",
+      "shape": [
+        80
+      ],
+      "dtype": "<f8",
+      "sha256_c_order_bytes": "d1b4ee1e164277e9f92546263be4b9cc5418f7ec1ebd1ca5a9210674853d5bf1",
+      "segments": [
+        [
+          0,
+          1,
+          0.0
+        ],
+        [
+          1,
+          2,
+          0.0641025641025641
+        ],
+        [
+          2,
+          3,
+          0.1282051282051282
+        ],
+        [
+          3,
+          4,
+          0.1923076923076923
+        ],
+        [
+          4,
+          5,
+          0.2564102564102564
+        ],
+        [
+          5,
+          6,
+          0.3205128205128205
+        ],
+        [
+          6,
+          7,
+          0.3846153846153846
+        ],
+        [
+          7,
+          8,
+          0.4487179487179487
+        ],
+        [
+          8,
+          9,
+          0.5128205128205128
+        ],
+        [
+          9,
+          10,
+          0.5769230769230769
+        ],
+        [
+          10,
+          11,
+          0.641025641025641
+        ],
+        [
+          11,
+          12,
+          0.7051282051282051
+        ],
+        [
+          12,
+          13,
+          0.7692307692307692
+        ],
+        [
+          13,
+          14,
+          0.8333333333333333
+        ],
+        [
+          14,
+          15,
+          0.8974358974358974
+        ],
+        [
+          15,
+          16,
+          0.9615384615384615
+        ],
+        [
+          16,
+          17,
+          1.0256410256410255
+        ],
+        [
+          17,
+          18,
+          1.0897435897435896
+        ],
+        [
+          18,
+          19,
+          1.1538461538461537
+        ],
+        [
+          19,
+          20,
+          1.2179487179487178
+        ],
+        [
+          20,
+          21,
+          1.282051282051282
+        ],
+        [
+          21,
+          22,
+          1.346153846153846
+        ],
+        [
+          22,
+          23,
+          1.4102564102564101
+        ],
+        [
+          23,
+          24,
+          1.4743589743589742
+        ],
+        [
+          24,
+          25,
+          1.5384615384615383
+        ],
+        [
+          25,
+          26,
+          1.6025641025641024
+        ],
+        [
+          26,
+          27,
+          1.6666666666666665
+        ],
+        [
+          27,
+          28,
+          1.7307692307692306
+        ],
+        [
+          28,
+          29,
+          1.7948717948717947
+        ],
+        [
+          29,
+          30,
+          1.8589743589743588
+        ],
+        [
+          30,
+          31,
+          1.923076923076923
+        ],
+        [
+          31,
+          32,
+          1.987179487179487
+        ],
+        [
+          32,
+          33,
+          2.051282051282051
+        ],
+        [
+          33,
+          34,
+          2.115384615384615
+        ],
+        [
+          34,
+          35,
+          2.1794871794871793
+        ],
+        [
+          35,
+          36,
+          2.2435897435897436
+        ],
+        [
+          36,
+          37,
+          2.3076923076923075
+        ],
+        [
+          37,
+          38,
+          2.3717948717948714
+        ],
+        [
+          38,
+          39,
+          2.4358974358974357
+        ],
+        [
+          39,
+          40,
+          2.5
+        ],
+        [
+          40,
+          80,
+          0.0
+        ]
+      ]
+    },
+    "BURNIN_TIME": 10.0
+  },
+  "workload_changes_from_author_driver": {
+    "burnin_min": [
+      340,
+      10.0
+    ],
+    "duration_min": [
+      80,
+      10.0
+    ],
+    "saved_trajectories": [
+      200,
+      1
+    ],
+    "skip_generations": [
+      20,
+      0
+    ],
+    "3D_polymer": "not run"
+  },
+  "seed": null,
+  "seed_limitation": "Unmodified source calls np.random.seed() with no argument at import and after each snapshot. No fixed seed or bitwise rerun is claimed.",
+  "continuity_limitation": "HDF5 columns are reusable SMC slots. No detach/rebind event log or molecular binding-episode IDs are emitted. Position continuity is not proof of one molecule.",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "1.26.4",
+    "cython": "3.0.12",
+    "h5py": "3.12.1",
+    "simulation_wall_seconds": 0.1713510579938884
+  },
+  "hdf5": {
+    "filename": "source_run_1d.h5",
+    "size_bytes": 786496,
+    "sha256": "7b7a35743e74f22327fc47b6a7ee9913a60547478c8ff2b87b56c562a6df0907",
+    "shape_sites": [
+      600,
+      80
+    ],
+    "first_time_min": 0.01908408928793115,
+    "last_time_min": 11.660254136816057,
+    "sample_delta_min_range": [
+      0.016666856715156442,
+      0.03361997285525398
+    ],
+    "first_forks_native_order": [
+      1619,
+      0
+    ],
+    "last_forks_native_order": [
+      1494,
+      116
+    ]
+  }
+}

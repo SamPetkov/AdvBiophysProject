@@ -1,0 +1,112 @@
+{
+  "label": "source_run",
+  "filename": "source_run_1d.h5",
+  "sha256": "7b7a35743e74f22327fc47b6a7ee9913a60547478c8ff2b87b56c562a6df0907",
+  "schema": {
+    "l_sites": {
+      "shape": [
+        600,
+        80
+      ],
+      "dtype": "int64",
+      "attrs": {}
+    },
+    "r_sites": {
+      "shape": [
+        600,
+        80
+      ],
+      "dtype": "int64",
+      "attrs": {}
+    },
+    "forks": {
+      "shape": [
+        600,
+        2
+      ],
+      "dtype": "int64",
+      "attrs": {}
+    },
+    "ts": {
+      "shape": [
+        600
+      ],
+      "dtype": "float64",
+      "attrs": {}
+    }
+  },
+  "root_attrs": {},
+  "n_parent_beads": 1620,
+  "genome_kb": 4050.0,
+  "kb_per_bead": 2.5,
+  "time": {
+    "units": "minutes",
+    "first": 0.01908408928793115,
+    "last": 11.660254136816057,
+    "min_delta": 0.016666856715156442,
+    "max_delta": 0.03361997285525398,
+    "mean_delta": 0.019434340646958474,
+    "sampling": "event-triggered; ts are not an exact uniform grid"
+  },
+  "forks": {
+    "native_order": "decreasing-left-moving fork first, increasing-right-moving fork second",
+    "first": [
+      1619,
+      0
+    ],
+    "last": [
+      1494,
+      116
+    ],
+    "first_complete_frame": null,
+    "first_complete_time_min": null,
+    "adapter_interval": "sort(forks); strictly between sorted boundaries is unreplicated parent"
+  },
+  "inconsistent_bound_pairs": 0,
+  "invalid_daughter_sites": {
+    "left": 0,
+    "right": 0
+  },
+  "observed_jump_audit": {
+    "left": {
+      "bound_to_bound_same_copy_circular_steps_over_10_beads": 7,
+      "largest_bound_to_bound_same_copy_circular_jump_beads": 801,
+      "warning": "Circular shortest distance excludes origin-wrap jumps. Jump screen only; small jumps cannot prove no hidden detach/rebind."
+    },
+    "right": {
+      "bound_to_bound_same_copy_circular_steps_over_10_beads": 8,
+      "largest_bound_to_bound_same_copy_circular_jump_beads": 792,
+      "warning": "Circular shortest distance excludes origin-wrap jumps. Jump screen only; small jumps cannot prove no hidden detach/rebind."
+    }
+  },
+  "identity": "Slots are reused after detach/rebind. Binding episodes cannot be established from snapshots alone.",
+  "default_t0_adapter_result": "Author time series does not span requested interval",
+  "tested_adapter_slice": {
+    "start_index": 0,
+    "stop_index_exclusive": 60,
+    "original_smc_slot": 0,
+    "adapter_options_full_h5": {
+      "smc_index": 0,
+      "leg": "right",
+      "fork_side": "left",
+      "n_parent_beads": 1620,
+      "genome_kb": 4050.0,
+      "time_zero_min": 0.01908408928793115,
+      "duration_min": 1.1612563724383786,
+      "max_step_speed_kb_min": 1000.0
+    },
+    "head_distance_kb_range": [
+      92.5,
+      107.5
+    ],
+    "head_time_min_range": [
+      0.0,
+      1.1612563724383786
+    ]
+  },
+  "fixture": {
+    "filename": "source_run_adapter_fixture.json",
+    "sha256": "116521afabc83fbaff206a29f6f721cbc22ec3193b859c35a12da4c7c8e596cd",
+    "size_bytes": 11031
+  }
+}

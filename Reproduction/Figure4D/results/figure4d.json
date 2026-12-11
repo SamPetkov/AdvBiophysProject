@@ -1,0 +1,20 @@
+{
+  "width_ahead_kb": 100,
+  "strict_times_min": [
+    30.0,
+    45.0,
+    60.0,
+    75.0
+  ],
+  "inclusive_times_min": [
+    10.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0
+  ],
+  "strict_gt10_fraction": -0.05384446899741187,
+  "inclusive_ge10_fraction": -0.038832269272748854,
+  "inferred_ensemble_means_not_biological_replicates": true,
+  "t75_windows_may_overlap": true
+}

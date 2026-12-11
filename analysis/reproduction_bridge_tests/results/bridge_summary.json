@@ -1,0 +1,41 @@
+{
+  "parameters": {
+    "n_bonds": 80,
+    "separation": 20.0,
+    "backbone": 3.0,
+    "bridge": [
+      28,
+      44
+    ],
+    "strength": 0.03,
+    "transverse": 0.0
+  },
+  "kBT": 1.0,
+  "mobility": 1.0,
+  "biological_calibration": false,
+  "rank_one_reassembly_max_error": 1.3500311979441904e-13,
+  "local_release_relative_distance": 0.1000675932882844,
+  "adjacent_relative_distance": -0.01550698207436041,
+  "unstrained_adjacent_relative_distance": 0.003565073696201182,
+  "adjacent_sign_transition_separation": 6.204948283969274,
+  "parameter_grid_cases": 30,
+  "calibrated_force_amplitude_reduced_units": 0.15880562197297715,
+  "local_centered_variance_increase": 0.128000000000003,
+  "slow_mode_time_reduced_units": 216.1796383567384,
+  "monte_carlo_check": {
+    "samples": 200000,
+    "seed": 20261025,
+    "exact_mean": 4.592311836779409,
+    "sample_mean": 4.5944704058351045,
+    "sample_SEM": 0.0037584546545430097,
+    "discrepancy_in_SEM": 0.5743235595742524
+  },
+  "spatial_limitation": "Unconfined homogeneous fixed-endpoint chain has broad compensation outside released bridge, not a localized ahead exponential.",
+  "not_claimed": [
+    "GapR bridging in vivo",
+    "topological supercoiling",
+    "whole-chromosome replication",
+    "fit to Harju profiles",
+    "physical time conversion"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "center_kb": 400,
+  "averaging_halfwidth_kb": 100,
+  "local_endpoint_separation_kb": 40,
+  "fit_times_min": [
+    30.0,
+    45.0,
+    60.0,
+    75.0
+  ],
+  "source_inferred_export_tau_min": 15.96320404692256,
+  "recomputed_integral_tau_min": 15.963204046922463,
+  "recomputed_vs_source_error_min": -9.592326932761353e-14,
+  "separate_pdf_vector_tau_min_approx": 15.963191,
+  "source_level": "recovered inferred ensemble means, NOT raw Hi-C or MaxEnt refit"
+}

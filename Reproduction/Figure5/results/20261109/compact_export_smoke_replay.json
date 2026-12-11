@@ -1,0 +1,11 @@
+{
+  "export": "short_source_trajectory.npz",
+  "returncode": 0,
+  "original_png_sha256": "06a3b1efbb05e8436844b0b61b217f08ec6ba0e850fdade6aa715948de530fc4",
+  "replayed_png_sha256": "06a3b1efbb05e8436844b0b61b217f08ec6ba0e850fdade6aa715948de530fc4",
+  "png_identical": true,
+  "scope": "Re-rendered from compact committed data without raw HDF5 or a new simulation",
+  "renderer_git_ref": "74b5681",
+  "historical_renderer_proof": true,
+  "current_renderer_proof": "final_renderer_replay.json"
+}
